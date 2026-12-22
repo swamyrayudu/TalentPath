@@ -7,6 +7,7 @@ import {
 } from '@/lib/daily-challenge';
 import { DailyProblemCard } from '@/components/dsa/daily-problem-card';
 import { SheetBrowser } from '@/components/dsa/sheet-browser';
+import { NqtShelf } from '@/components/tcs-nqt/nqt-shelf';
 
 export default async function DSASheetPage() {
   const session = await auth();
@@ -36,6 +37,7 @@ export default async function DSASheetPage() {
               isSignedIn={Boolean(userId)}
             />
           }
+          exams={<NqtShelf />}
         />
       </div>
     </div>

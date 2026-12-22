@@ -37,10 +37,17 @@ interface PatternData {
 }
 
 /**
- * The sheet/pattern browser. `daily` is a slot so the server page can hand down
- * the (server-rendered) problem of the day without this file losing 'use client'.
+ * The sheet/pattern browser. `daily` and `exams` are slots so the server page can
+ * hand down server-rendered blocks without this file losing 'use client'.
  */
-export function SheetBrowser({ daily }: { daily?: React.ReactNode }) {
+export function SheetBrowser({
+  daily,
+  exams,
+}: {
+  daily?: React.ReactNode;
+  /** Company exam preparation, shown under the curated sheets. */
+  exams?: React.ReactNode;
+}) {
   const { data: session, status } = useSession();
 
   const [userProgress, setUserProgress] = useState<UserProgressItem[]>([]);
@@ -201,7 +208,10 @@ export function SheetBrowser({ daily }: { daily?: React.ReactNode }) {
       </div>
 
       {activeMode === 'sheets' ? (
-        <SheetShelf />
+        <>
+          <SheetShelf />
+          {exams}
+        </>
       ) : (
         <>
           <div className="relative mt-4">

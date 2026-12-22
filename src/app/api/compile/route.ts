@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { auth } from '@/lib/auth';
-import { compilerRateLimiter } from '@/lib/ratelimit';
+import { compilerRateLimiter, limitCompile } from '@/lib/ratelimit';
 
 // Judge0 CE API Configuration (Free & Reliable)
 const JUDGE0_API = 'https://judge0-ce.p.rapidapi.com';
@@ -34,9 +34,10 @@ export async function POST(request: NextRequest) {
         request.headers.get('x-real-ip') ||
         'anonymous';
 
-      const { success, remaining, reset } = await compilerRateLimiter.limit(identifier);
+      const limit = await limitCompile(identifier);
 
-      if (!success) {
+      if (limit && !limit.success) {
+        const { remaining, reset } = limit;
         const retryAfterMs = Math.max(0, reset - Date.now());
         const retryAfterSec = Math.ceil(retryAfterMs / 1000);
         return NextResponse.json(
