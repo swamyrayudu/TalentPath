@@ -1,5 +1,5 @@
 import { auth } from '../../lib/auth';
-import React, { Suspense } from 'react';
+import React from 'react';
 import { redirect } from 'next/navigation';
 import { db } from '@/lib/db';
 import { sql } from 'drizzle-orm';
@@ -15,10 +15,7 @@ import {
 import Link from 'next/link';
 import { CORE_TOPICS } from '@/lib/ai-suggestions';
 import type { LearnerProfile } from '@/lib/ai-suggestions';
-import {
-  AiSuggestionsSection,
-  AiSuggestionsSkeleton,
-} from '@/components/dashboard/ai-suggestions-section';
+import { AiSuggestionsClient } from '@/components/dashboard/ai-suggestions-client';
 import { DashboardTabs } from '@/components/dashboard/dashboard-tabs';
 import { ProgressWithProblem } from '@/components/dashboard/recently-solved-paginated';
 
@@ -369,9 +366,7 @@ export default async function Dashboard() {
 
         {/* ── Personalised suggestions ─────────────────────────── */}
         <div className="mt-8">
-          <Suspense fallback={<AiSuggestionsSkeleton />}>
-            <AiSuggestionsSection userId={userId} profile={learnerProfile} />
-          </Suspense>
+          <AiSuggestionsClient profile={learnerProfile} />
         </div>
 
         {/* ── Detail Tabs (DSA loaded, Contest & Tests on click) ── */}

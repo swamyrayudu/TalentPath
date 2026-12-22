@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { Sparkles, Loader2, AlertCircle } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { AiSuggestionsCard } from '@/components/dashboard/ai-suggestions-card';
@@ -9,16 +9,35 @@ import type { LearnerProfile, SuggestionResult } from '@/lib/ai-suggestions-type
 
 interface AiSuggestionsClientProps {
   profile: LearnerProfile;
-  initialResult: SuggestionResult | null;
+  initialResult?: SuggestionResult | null;
 }
+
+const STORAGE_KEY = 'tp:ai-review-cache';
 
 export function AiSuggestionsClient({
   profile,
-  initialResult,
+  initialResult = null,
 }: AiSuggestionsClientProps) {
   const [reviewData, setReviewData] = useState<SuggestionResult | null>(initialResult);
   const [loading, setLoading] = useState<boolean>(false);
   const [error, setError] = useState<string | null>(null);
+
+  // Restore cached review on mount if present in local browser storage
+  useEffect(() => {
+    if (!reviewData && typeof window !== 'undefined') {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          if (parsed && parsed.suggestions) {
+            setReviewData(parsed);
+          }
+        }
+      } catch {
+        // Ignore parse error
+      }
+    }
+  }, [reviewData]);
 
   const handleGetAiReview = async () => {
     setLoading(true);
@@ -27,6 +46,13 @@ export function AiSuggestionsClient({
       const response = await generateAiReviewAction(profile);
       if (response.success && response.data) {
         setReviewData(response.data);
+        if (typeof window !== 'undefined') {
+          try {
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(response.data));
+          } catch {
+            // Ignore storage quota error
+          }
+        }
       } else {
         setError(response.error || 'Unable to generate AI review right now. Please try again.');
       }
@@ -37,6 +63,7 @@ export function AiSuggestionsClient({
       setLoading(false);
     }
   };
+
 
   // Loading state while waiting for AI model response
   if (loading && !reviewData) {
