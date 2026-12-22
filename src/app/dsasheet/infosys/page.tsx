@@ -22,7 +22,7 @@ import {
 
 export const metadata: Metadata = {
   title: 'Infosys SP and DSE preparation | TalentPath',
-  description: 'Infosys Specialist Programmer and DSE exam pattern, 100 questions to run here, a practice sheet and timed tests.',
+  description: 'Infosys Specialist Programmer and DSE exam pattern, 150 questions to run here, a practice sheet and timed tests.',
 };
 
 const RULE_ICONS = [Timer, PencilLine, BookOpen, Code2];
@@ -67,7 +67,7 @@ export default function InfosysPage() {
       {/* ── The exam ────────────────────────────────────────── */}
       <section className="mt-12">
         <h2 className={h2}>The exam: 4 questions, {TEST_MINUTES / 60} hours</h2>
-        <p className={intro}>Each question is harder than the one before. Click one to practise 25 of its kind here.</p>
+        <p className={intro}>Each question is harder than the one before. Click one to practise its kind here.</p>
         <div className="mt-4 divide-y overflow-hidden rounded-2xl border bg-card">
           {SLOTS.map((s, i) => (
             <Link

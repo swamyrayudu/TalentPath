@@ -981,5 +981,1129 @@ export const EASY: InfyQuestion[] = [
    "python": "import sys\n\n\ndef main():\n    data = list(map(int, sys.stdin.buffer.read().split()))\n    n = data[0]\n    code = [0] + data[1:n + 1]\n    top = max(code)\n    core = list(range(top + 1))\n    j = 2\n    while j * j <= top:\n        q = j * j\n        core[q::q] = range(1, top // q + 1)\n        j += 1\n    near = [[] for _ in range(n + 1)]\n    for i in range(n + 1, 3 * n - 1, 2):\n        a, b = data[i], data[i + 1]\n        near[a].append(b)\n        near[b].append(a)\n    parent = [0] * (n + 1)\n    order = [1]\n    for x in order:\n        for y in near[x]:\n            if y != parent[x]:\n                parent[y] = x\n                order.append(y)\n    table = [None] * (n + 1)\n    pairs = [0] * (n + 1)\n    total = 0\n    for x in reversed(order):\n        c = core[code[x]]\n        big = table[x]\n        if big is None:\n            big = {c: 1}\n        else:\n            old = big.get(c, 0)\n            pairs[x] += old\n            big[c] = old + 1\n        total += pairs[x]\n        p = parent[x]\n        if p:\n            other = table[p]\n            pairs[p] += pairs[x]\n            if other is None:\n                table[p] = big\n            else:\n                if len(other) < len(big):\n                    other, big = big, other\n                more = 0\n                for key, cnt in big.items():\n                    old = other.get(key, 0)\n                    more += old * cnt\n                    other[key] = old + cnt\n                pairs[p] += more\n                table[p] = other\n        table[x] = None\n    print(total % 1000000007)\n\n\nmain()",
    "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static StreamTokenizer in = new StreamTokenizer(new BufferedInputStream(System.in));\n\n    static int next() throws IOException {\n        in.nextToken();\n        return (int) in.nval;\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next();\n        int top = 1000000;\n        int[] core = new int[top + 1];\n        for (int i = 1; i <= top; i++) core[i] = i;\n        for (int j = 2; j * j <= top; j++)\n            for (int q = j * j, k = 1; q * k <= top; k++) core[q * k] = k;\n        int[] code = new int[n + 1];\n        for (int i = 1; i <= n; i++) code[i] = core[next()];\n        int[] head = new int[n + 1], link = new int[2 * n], to = new int[2 * n];\n        int used = 1;\n        for (int i = 1; i < n; i++) {\n            int a = next(), b = next();\n            to[used] = b;\n            link[used] = head[a];\n            head[a] = used++;\n            to[used] = a;\n            link[used] = head[b];\n            head[b] = used++;\n        }\n        int[] parent = new int[n + 1], order = new int[n];\n        order[0] = 1;\n        int size = 1;\n        for (int i = 0; i < size; i++) {\n            int x = order[i];\n            for (int e = head[x]; e != 0; e = link[e]) {\n                if (to[e] != parent[x]) {\n                    parent[to[e]] = x;\n                    order[size++] = to[e];\n                }\n            }\n        }\n        @SuppressWarnings(\"unchecked\")\n        HashMap<Integer, Integer>[] table = new HashMap[n + 1];\n        long[] pairs = new long[n + 1];\n        long mod = 1000000007L, total = 0;\n        for (int i = n - 1; i >= 0; i--) {\n            int x = order[i];\n            if (table[x] == null) table[x] = new HashMap<>(4);\n            int old = table[x].getOrDefault(code[x], 0);\n            pairs[x] += old;\n            table[x].put(code[x], old + 1);\n            total = (total + pairs[x]) % mod;\n            int p = parent[x];\n            if (p != 0) {\n                pairs[p] += pairs[x];\n                HashMap<Integer, Integer> large = table[p], small = table[x];\n                if (large == null) {\n                    table[p] = small;\n                } else {\n                    if (large.size() < small.size()) {\n                        HashMap<Integer, Integer> t = large;\n                        large = small;\n                        small = t;\n                    }\n                    for (Map.Entry<Integer, Integer> e : small.entrySet()) {\n                        int have = large.getOrDefault(e.getKey(), 0);\n                        pairs[p] += (long) have * e.getValue();\n                        large.put(e.getKey(), have + e.getValue());\n                    }\n                    table[p] = large;\n                }\n            }\n            table[x] = null;\n        }\n        System.out.println(total);\n    }\n}"
   }
+ },
+ {
+  "slug": "ropes-between-the-poles",
+  "title": "Ropes between the poles",
+  "slot": "easy",
+  "topic": "Monotonic stack over visible pairs",
+  "asked": [
+   {
+    "when": "18 December 2025",
+    "role": "DSE and SP online test, on campus (IIT Patna, NIT Patna, IIIT Bhagalpur)",
+    "what": "Easy question: count the pairs of places that reach the highest value",
+    "source": "GeeksforGeeks",
+    "url": "https://www.geeksforgeeks.org/interview-experiences/infosys-oa-experience-for-specialist-programmer/"
+   }
+  ],
+  "statement": "The temple street in Madurai has N poles in one straight row, 1 metre from each pole to the next. The poles have different ages, so their heights differ a lot. For the festival, Kavin wants to hang one rope with flower chains between two poles.\n\nA rope from one pole to another is FREE if every pole that stands between them is lower than both of them. A pole between them that is as high as one of the two already stops the rope. Two poles next to each other have nothing between them, so a rope between them is always FREE.\n\nThe rope is tied to both poles at the height of the lower one. The BEAUTY of a FREE rope is the height of its lower pole multiplied by the distance between the two poles in metres. The colour of the flowers changes the price but not the BEAUTY.\n\nKavin looks for the FREE rope with the highest BEAUTY. The street committee also asks how many different pairs of poles reach this highest BEAUTY, because they want to choose one of them by lot. Find both numbers.",
+  "plain": "Look at pairs of positions i < j where every number strictly between them is smaller than both numbers. The value of such a pair is min(A[i], A[j]) × (j − i). Print the highest value and how many pairs have it.",
+  "note": "A pole of the same height between the two blocks the rope. Only strictly lower poles may stand between them.",
+  "input": "Line 1: N, the number of poles.\nNext N lines: one integer each, the height of a pole, from left to right.",
+  "output": "Two integers on one line with a space between them, the highest BEAUTY and the number of pairs that reach it.",
+  "constraints": "2 ≤ N ≤ 100000\n1 ≤ height ≤ 1000000000",
+  "explain": "Poles 1 and 4 have the heights 6 and 5, and between them are only 2 and 3. The rope is FREE and its BEAUTY is 5 × 3 = 15.\nPoles 4 and 5 are neighbours with the heights 5 and 8. Their BEAUTY is 5.\nPoles 1 and 5 have the heights 6 and 8, and all poles between them are lower than 6. The BEAUTY is 6 × 4 = 24.\nNo other pair reaches 24, so the answer is 24 1.",
+  "tests": [
+   {
+    "input": "5\n6\n2\n3\n5\n8",
+    "output": "24 1"
+   },
+   {
+    "input": "3\n4\n4\n4",
+    "output": "4 2"
+   }
+  ],
+  "approach": [
+   "Go from left to right and keep a stack of poles that can still be seen, highest at the bottom.",
+   "A new pole forms a FREE pair with every lower pole on top of the stack. Take each of them off, because the new pole hides it from now on.",
+   "After that, the pole on top is as high or higher. It also forms a FREE pair with the new one. If it has the same height, take it off too.",
+   "Each pole goes on and off the stack once, so there are fewer than 2N pairs to check."
+  ],
+  "complexity": "O(N) time, O(N) space",
+  "solution": {
+   "python": "import sys\n\ndef main():\n    h = list(map(int, sys.stdin.read().split()))[1:]\n    best = count = 0\n    stack = []\n\n    def check(i, j):\n        nonlocal best, count\n        value = min(h[i], h[j]) * (j - i)\n        if value > best:\n            best, count = value, 1\n        elif value == best:\n            count += 1\n\n    for j in range(len(h)):\n        while stack and h[stack[-1]] < h[j]:\n            check(stack.pop(), j)\n        if stack:\n            check(stack[-1], j)\n            if h[stack[-1]] == h[j]:\n                stack.pop()\n        stack.append(j)\n    print(best, count)\n\nmain()",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    static long[] h;\n    static long best = 0, count = 0;\n\n    static void check(int i, int j) {\n        long value = Math.min(h[i], h[j]) * (j - i);\n        if (value > best) {\n            best = value;\n            count = 1;\n        } else if (value == best) {\n            count++;\n        }\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next();\n        h = new long[n];\n        int[] stack = new int[n];\n        int size = 0;\n        for (int j = 0; j < n; j++) {\n            h[j] = next();\n            while (size > 0 && h[stack[size - 1]] < h[j]) check(stack[--size], j);\n            if (size > 0) {\n                check(stack[size - 1], j);\n                if (h[stack[size - 1]] == h[j]) size--;\n            }\n            stack[size++] = j;\n        }\n        System.out.println(best + \" \" + count);\n    }\n}"
+  }
+ },
+ {
+  "slug": "one-stroke-of-the-painter",
+  "title": "One stroke of the painter",
+  "slot": "easy",
+  "topic": "Greedy on digits, one piece",
+  "asked": [
+   {
+    "when": "7 May 2021",
+    "role": "InfyTQ Advantage round",
+    "what": "Change the digits of one piece of a number to make it as large as possible",
+    "source": "LeetCode Discuss",
+    "url": "https://leetcode.com/discuss/post/1195692/"
+   }
+  ],
+  "statement": "A shop in Kochi has a long lucky number painted above the door. It has only the digits 1 to 9 and never a 0. Joseph, the painter, was called to make the number LARGER. He owns a card that says for every digit from 1 to 9 into which digit he can repaint it. Some digits stay the same on the card, and some would even become smaller.\n\nThe owner gives Joseph one condition. He may paint only ONE STROKE. A stroke starts at some digit, goes to the right without a gap, and ends at some digit. Every digit under the stroke must be repainted as the card says. Digits outside the stroke stay as they are. Joseph can also decide not to paint at all, and then the number stays the same. He gets 900 rupees in both cases.\n\nFind the largest number that can stand above the door in the end.",
+  "plain": "You have a string of digits 1 to 9 and a table that maps each digit to another digit. You may choose one continuous piece, or none, and replace every digit in it by its table value. Print the largest number you can get.",
+  "note": "A digit that stays the same on the card does not end the stroke. The stroke must end only before a digit that would become smaller.",
+  "input": "Line 1: the number above the door, one word of digits from 1 to 9.\nNext 9 lines: one integer each, the digit into which the digits 1, 2, 3, ..., 9 are repainted, in this order.",
+  "output": "One line, the largest number that can stand above the door.",
+  "constraints": "1 ≤ digits in the number ≤ 100000\n1 ≤ digit on the card ≤ 9",
+  "explain": "The card turns 1 into 4, 2 into 2, 3 into 1, 5 into 8, and the other digits stay the same.\nThe first digit 3 would become 1, so the stroke does not start there.\nIt starts at the digit 5, which becomes 8. The digit 2 stays 2, and the digit 1 becomes 4.\nThe next digit 3 would become smaller, so the stroke ends before it. The number is now 382435.",
+  "tests": [
+   {
+    "input": "352135\n4\n2\n1\n4\n8\n6\n7\n8\n9",
+    "output": "382435"
+   },
+   {
+    "input": "987\n1\n1\n1\n1\n1\n1\n1\n1\n1",
+    "output": "987"
+   }
+  ],
+  "approach": [
+   "The digits on the left matter most, so start the stroke at the first digit that really becomes larger.",
+   "Go on to the right while the new digit is larger or the same.",
+   "Stop at the first digit that would become smaller.",
+   "If no digit becomes larger, do not paint."
+  ],
+  "complexity": "O(L) time for L digits, O(L) space",
+  "solution": {
+   "python": "import sys\n\ndata = sys.stdin.read().split()\nboard, card = data[0], [''] + data[1:10]\ni = 0\nwhile i < len(board) and card[int(board[i])] <= board[i]:\n    i += 1\nj = i\nwhile j < len(board) and card[int(board[j])] >= board[j]:\n    j += 1\nprint(board[:i] + ''.join(card[int(c)] for c in board[i:j]) + board[j:])",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        char[] board = word().toCharArray();\n        char[] card = new char[10];\n        for (int d = 1; d <= 9; d++) card[d] = word().charAt(0);\n        int i = 0;\n        while (i < board.length && card[board[i] - '0'] <= board[i]) i++;\n        while (i < board.length && card[board[i] - '0'] >= board[i]) {\n            board[i] = card[board[i] - '0'];\n            i++;\n        }\n        System.out.println(new String(board));\n    }\n}"
+  }
+ },
+ {
+  "slug": "two-bags-of-tokens",
+  "title": "Two bags of tokens",
+  "slot": "easy",
+  "topic": "Sum formula, then take the largest first",
+  "asked": [
+   {
+    "when": "7 May 2021",
+    "role": "InfyTQ Advantage round",
+    "what": "Numbers 1 to N were put into two bags with the sums X and Y. Find the fewest numbers in the first bag",
+    "source": "LeetCode Discuss",
+    "url": "https://leetcode.com/discuss/post/1195692/"
+   }
+  ],
+  "statement": "At a school fair in Nashik there is a game with round tokens. Before the game starts, Sunita prepares a full SET. A SET has the tokens with the numbers 1, 2, 3 and so on up to some last number N, and every number is there exactly once. She tells nobody how large N is.\n\nThen she puts every token of the SET into one of two bags, the red bag or the blue bag. She can divide them in any way she likes, and the bags are closed. On the red bag she writes the sum X of all numbers inside it, and on the blue bag she writes the sum Y of all numbers inside it. The bags are heavy, because the tokens are made of brass.\n\nA visitor now has to say how FEW tokens can be in the red bag if both sums are true. Sunita sometimes makes a mistake when she adds, and then there is no SET at all that fits to the two sums. In this case the right answer is -1.\n\nFind the number that the visitor has to say.",
+  "plain": "The numbers 1 to N were split into two groups with the sums X and Y. N is not given. Print the smallest possible count of numbers in the group with the sum X, or -1 if no N fits.",
+  "note": "X + Y must be exactly 1 + 2 + ... + N for some N. If it is not, no way of dividing the tokens can help.",
+  "input": "Line 1: X, the sum written on the red bag.\nLine 2: Y, the sum written on the blue bag.",
+  "output": "One integer, the smallest possible number of tokens in the red bag, or -1.",
+  "constraints": "1 ≤ X ≤ 1000000000\n1 ≤ Y ≤ 1000000000",
+  "explain": "X + Y = 15 and 1 + 2 + 3 + 4 + 5 = 15, so the SET has the tokens 1 to 5.\nOne token is at most 5 and two tokens are at most 5 + 4 = 9, so two tokens are not enough for 11.\nThree tokens work, for example 5 + 4 + 2 = 11.\nThe answer is 3.",
+  "tests": [
+   {
+    "input": "11\n4",
+    "output": "3"
+   },
+   {
+    "input": "5\n7",
+    "output": "-1"
+   }
+  ],
+  "approach": [
+   "Add 1, 2, 3, ... until the sum is at least X + Y. If it is not equal to X + Y, print -1.",
+   "Now N is known. Take the largest tokens first: N, N - 1, N - 2 and so on.",
+   "Stop as soon as their sum is at least X. That many tokens are needed.",
+   "If the sum is too large, one of the tokens can be replaced by a smaller one, so the exact sum X is always possible."
+  ],
+  "complexity": "O(√(X + Y)) time, O(1) space",
+  "solution": {
+   "python": "x = int(input())\ny = int(input())\nn = total = 0\nwhile total < x + y:\n    n += 1\n    total += n\nif total != x + y:\n    print(-1)\nelse:\n    count = 0\n    while x > 0:\n        x -= n\n        n -= 1\n        count += 1\n    print(count)",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        long x = next(), y = next();\n        long n = 0, total = 0;\n        while (total < x + y) total += ++n;\n        int count = -1;\n        if (total == x + y) {\n            count = 0;\n            while (x > 0) {\n                x -= n--;\n                count++;\n            }\n        }\n        System.out.println(count);\n    }\n}"
+  }
+ },
+ {
+  "slug": "switches-of-the-long-hall",
+  "title": "Switches of the long hall",
+  "slot": "easy",
+  "topic": "Count the changes from left to right",
+  "asked": [
+   {
+    "when": "6 March 2022",
+    "role": "HackWithInfy 2022, round 1",
+    "what": "Flip the bits from some place to the end until all bits are 1, in as few moves as possible",
+    "source": "LeetCode Discuss",
+    "url": "https://leetcode.com/discuss/post/1825509/"
+   }
+  ],
+  "statement": "A wedding hall in Coimbatore has a row of lamps from the door to the stage. Each lamp is on or off, and each lamp has its own switch under it. The electrician, Mr Basha, made a mistake with the wires. If somebody presses the switch of a lamp, this lamp changes, and ALL lamps after it up to the stage change too. A lamp that was on goes off, and a lamp that was off goes on. The lamps before it stay as they are.\n\nThere is no time to repair the wires before the evening. The bride has drawn a picture that shows for every lamp whether it should be on or off. In the picture 1 means on and 0 means off. The row as it is now is written in the same way, starting at the door.\n\nPressing a switch makes a loud noise, so Mr Basha wants to do it as few times as possible. He may use the same switch again, and he may press the switches in any order.\n\nFind the smallest number of presses after which the row looks like the picture.",
+  "plain": "You have two strings of 0 and 1 with the same length. One move flips all characters from some position to the end of the first string. Find the fewest moves that make the first string equal to the second.",
+  "note": "The answer does not count the lamps that are wrong. One press can repair many of them.",
+  "input": "Line 1: the row as it is now, one word of 0 and 1, starting at the door.\nLine 2: the picture, one word of 0 and 1 with the same length.",
+  "output": "One integer, the smallest number of presses.",
+  "constraints": "1 ≤ number of lamps ≤ 100000",
+  "explain": "Now 10010 and wanted 11110. The lamps 2 and 3 are wrong.\nPress the switch of lamp 2. All lamps from 2 to 5 change and the row is 11101.\nNow lamps 4 and 5 are wrong. Press the switch of lamp 4 and the row is 11110.\nOne press is not enough, so the answer is 2.",
+  "tests": [
+   {
+    "input": "10010\n11110",
+    "output": "2"
+   },
+   {
+    "input": "0101\n0101",
+    "output": "0"
+   }
+  ],
+  "approach": [
+   "A lamp can be changed only by its own switch and by switches before it.",
+   "Go from left to right and remember if the number of presses so far is odd. If it is odd, every later lamp is turned around.",
+   "If the lamp is wrong now, its own switch must be pressed. Nothing after it can help.",
+   "So there is never a choice, and the count of these presses is the smallest one."
+  ],
+  "complexity": "O(L) time for L lamps, O(1) extra space",
+  "solution": {
+   "python": "now = input().strip()\nwish = input().strip()\npresses = 0\nturned = False\nfor a, b in zip(now, wish):\n    if (a != b) != turned:\n        presses += 1\n        turned = not turned\nprint(presses)",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        String now = word(), wish = word();\n        int presses = 0;\n        boolean turned = false;\n        for (int i = 0; i < now.length(); i++) {\n            if ((now.charAt(i) != wish.charAt(i)) != turned) {\n                presses++;\n                turned = !turned;\n            }\n        }\n        System.out.println(presses);\n    }\n}"
+  }
+ },
+ {
+  "slug": "shirts-in-the-right-order",
+  "title": "Shirts in the right order",
+  "slot": "easy",
+  "topic": "Greedy, wait for the next number",
+  "asked": [
+   {
+    "when": "15 March 2022",
+    "role": "Power Programmer online round",
+    "what": "Remove as few numbers as possible so that A[i] = i for every place",
+    "source": "LeetCode Discuss",
+    "url": "https://leetcode.com/discuss/post/1851043/"
+   }
+  ],
+  "statement": "The parade of a sports school in Rohtak starts in ten minutes. N children already stand in a row behind each other. Everybody has a number on the shirt, but the shirts were given out in a hurry. Some numbers are there two or more times, and some are missing.\n\nThe coach, Deepa, wants a TRUE ROW. In a TRUE ROW the first child has the number 1 on the shirt, the second child has the number 2, the third child has the number 3, and so on until the last child of the row. A row with only one child is a TRUE ROW if this child has the number 1.\n\nThere is no time to change shirts or places. Deepa can only ask some children to step out and sit in the shade with a glass of buttermilk. The others close the gaps and stay in the same order. At least one child must stay, because a parade without children is no parade.\n\nDeepa wants to send out as few children as possible. Find this number. If she cannot get a TRUE ROW in any way, the answer is -1.",
+  "plain": "Remove as few numbers as possible from the list, but not all of them, so that the first number left is 1, the second is 2, the third is 3 and so on. Print how many you remove, or -1 if it is impossible.",
+  "note": "What counts is the place after the others have left, not the place at the beginning.",
+  "input": "Line 1: N, the number of children.\nNext N lines: one integer each, the number on a shirt, from the first child to the last.",
+  "output": "One integer, the smallest number of children that must step out, or -1.",
+  "constraints": "1 ≤ N ≤ 100000\n1 ≤ number on a shirt ≤ 100000",
+  "explain": "The row is 3, 1, 1, 2, 4, 3.\nThe child with 3 at the front steps out, and one of the two children with 1 steps out.\nThen come 2 and later 3. The child with 4 stands before that 3 and must step out.\nThe row 1, 2, 3 is left, so 3 children step out.",
+  "tests": [
+   {
+    "input": "6\n3\n1\n1\n2\n4\n3",
+    "output": "3"
+   },
+   {
+    "input": "2\n2\n2",
+    "output": "-1"
+   }
+  ],
+  "approach": [
+   "Keep the number that you need next. It starts with 1.",
+   "Go through the row. If the child has the number that you need, the child stays and you need the next number.",
+   "Taking the first child that fits is always right, because it leaves the most children for the later numbers.",
+   "If nobody stayed, print -1. Otherwise print N minus the number of children that stayed."
+  ],
+  "complexity": "O(N) time, O(1) extra space",
+  "solution": {
+   "python": "import sys\n\ndata = list(map(int, sys.stdin.read().split()))\nstay = 0\nfor x in data[1:]:\n    if x == stay + 1:\n        stay += 1\nprint(data[0] - stay if stay else -1)",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next(), stay = 0;\n        for (int i = 0; i < n; i++) {\n            if (next() == stay + 1) stay++;\n        }\n        System.out.println(stay == 0 ? -1 : n - stay);\n    }\n}"
+  }
+ },
+ {
+  "slug": "the-counting-lamps",
+  "title": "The counting lamps",
+  "slot": "easy",
+  "topic": "Bits, neighbours must differ",
+  "asked": [
+   {
+    "when": "August 2024",
+    "role": "SP on-site interview after the on-campus test, VIT Vellore",
+    "what": "Bulbs that follow the binary form of the number of switch presses, glowing in turns",
+    "source": "GeeksforGeeks",
+    "url": "https://www.geeksforgeeks.org/interview-experiences/infosys-interview-experience-specialist-programmer-full-time-on-campus-2025-batch/"
+   }
+  ],
+  "statement": "In a science museum in Bengaluru there is a wall with a very long row of lamps and one big button. In the morning all lamps are off. Every press of the button changes the first lamp on the right side. Whenever a lamp goes from on to off, it changes the next lamp on its left, and so on. So after 1 press only the first lamp is on. After 2 presses only the second lamp is on. After 3 presses the first and the second lamp are on, and after 4 presses only the third one is on.\n\nThe guide, Lakshmi, calls the wall STRIPED if at least one lamp is on, and if from the leftmost lamp that is on down to the first lamp on the right side the lamps are on, off, on, off and so on, always in turns. The dark lamps on the left of the leftmost lamp that is on do not matter.\n\nOn N days Lakshmi wrote down how many times the button was pressed until the evening. The lamps are red on some days and green on others, but that depends only on the season. Find on how many of these days the wall was STRIPED in the evening.",
+  "plain": "You get N numbers. Count the numbers that have a binary form in which two neighbouring digits are never equal, like 1, 10, 101 and 1010.",
+  "note": "The number 1 has only one binary digit, so it counts. The numbers can be larger than 32 bits.",
+  "input": "Line 1: N, the number of days.\nNext N lines: one integer each, the number of presses on a day.",
+  "output": "One integer, the number of days with a STRIPED wall.",
+  "constraints": "1 ≤ N ≤ 100000\n1 ≤ presses on a day ≤ 1000000000000000000",
+  "explain": "After 5 presses the lamps are on, off, on. This is STRIPED.\nAfter 6 presses they are on, on, off. Two lamps that are on stand side by side, so this is not STRIPED.\nAfter 10 presses they are on, off, on, off. This is STRIPED.\nAfter 1 press only one lamp counts and it is on. This is STRIPED too, so the answer is 3.",
+  "tests": [
+   {
+    "input": "4\n5\n6\n10\n1",
+    "output": "3"
+   },
+   {
+    "input": "3\n3\n4\n9",
+    "output": "0"
+   }
+  ],
+  "approach": [
+   "The lamps show the number of presses in binary.",
+   "Compare the number x with x shifted by one place to the right. With XOR you get a 1 at every place where two neighbours differ.",
+   "For a STRIPED wall all places are 1, so the result y looks like 111...1.",
+   "This is true exactly when y AND (y + 1) is 0."
+  ],
+  "complexity": "O(N) time, O(1) extra space",
+  "solution": {
+   "python": "import sys\n\ndata = list(map(int, sys.stdin.read().split()))\nstriped = 0\nfor x in data[1:]:\n    y = x ^ (x >> 1)\n    if y & (y + 1) == 0:\n        striped += 1\nprint(striped)",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next(), striped = 0;\n        for (int i = 0; i < n; i++) {\n            long x = Long.parseLong(word());\n            long y = x ^ (x >> 1);\n            if ((y & (y + 1)) == 0) striped++;\n        }\n        System.out.println(striped);\n    }\n}"
+  }
+ },
+ {
+  "slug": "three-colours-of-crates",
+  "title": "Three colours of crates",
+  "slot": "easy",
+  "topic": "Count the wrong places, repair pairs first",
+  "asked": [
+   {
+    "when": "6 August 2026",
+    "role": "SP L3 interview after HackWithInfy 2026, code on paper",
+    "what": "Sort Colors: put a list of 0s, 1s and 2s in order in one pass",
+    "source": "LeetCode Discuss",
+    "url": "https://leetcode.com/discuss/post/8444640/"
+   }
+  ],
+  "statement": "A fruit packer in Nagpur has one long row of crates. Every crate has one of three colours. R is a red crate, G is a green crate and B is a blue crate. The lorry driver takes the crates from the left end, and he has three stops. So all red crates must stand first, then all green crates, and then all blue crates.\n\nThe crates are heavy, and the only machine in the hall is a small crane with two arms. In one MOVE the crane lifts any two crates of the row and puts each of them at the place of the other one. The two crates do not have to be neighbours. Every MOVE costs the same, no matter how far the crates are apart. A crate that is already well placed may stay where it is.\n\nHarpreet runs the crane and is paid by the hour, but the packer pays for the diesel. So the packer wants as few MOVES as possible. Find the smallest number of MOVES after which the row has the right order.",
+  "plain": "You get a string of the letters R, G and B. In one move you exchange any two letters. Find the fewest moves after which all R come first, then all G, then all B.",
+  "note": "If two crates each stand in the place of the other, one MOVE repairs both. If three crates stand in a circle of wrong places, two MOVES are needed.",
+  "input": "Line 1: the row of crates from left to right, one word of the letters R, G and B.",
+  "output": "One integer, the smallest number of MOVES.",
+  "constraints": "1 ≤ number of crates ≤ 100000",
+  "explain": "The row BGRRG has 2 red, 2 green and 1 blue crate, so it must become RRGGB.\nExchange the first crate B with the last crate G. The row is GGRRB.\nExchange crate 1 with crate 3, and then crate 2 with crate 4. The row is RRGGB.\nWith 2 MOVES it is not possible, so the answer is 3.",
+  "tests": [
+   {
+    "input": "BGRRG",
+    "output": "3"
+   },
+   {
+    "input": "RRGB",
+    "output": "0"
+   }
+  ],
+  "approach": [
+   "Count the letters. Then you know which places belong to R, to G and to B.",
+   "For every pair of colours count how many crates of one colour stand in the area of the other colour.",
+   "If an R stands in the area of G and a G stands in the area of R, one MOVE repairs both. Do this for all three pairs of colours.",
+   "What is left are circles of three crates, and each circle needs 2 MOVES."
+  ],
+  "complexity": "O(L) time for L crates, O(1) extra space",
+  "solution": {
+   "python": "row = input().strip()\ngoal = 'R' * row.count('R') + 'G' * row.count('G') + 'B' * row.count('B')\nwrong = {a + b: 0 for a in 'RGB' for b in 'RGB'}\nfor a, b in zip(row, goal):\n    wrong[a + b] += 1\nmoves = left = 0\nfor a, b in ('RG', 'RB', 'GB'):\n    pairs = min(wrong[a + b], wrong[b + a])\n    moves += pairs\n    left += max(wrong[a + b], wrong[b + a]) - pairs\nprint(moves + left // 3 * 2)",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        String row = word();\n        int n = row.length();\n        int[] count = new int[3];\n        for (int i = 0; i < n; i++) count[\"RGB\".indexOf(row.charAt(i))]++;\n        int[][] wrong = new int[3][3];\n        for (int i = 0; i < n; i++) {\n            int goal = i < count[0] ? 0 : i < count[0] + count[1] ? 1 : 2;\n            wrong[\"RGB\".indexOf(row.charAt(i))][goal]++;\n        }\n        int moves = 0, left = 0;\n        for (int a = 0; a < 3; a++) {\n            for (int b = a + 1; b < 3; b++) {\n                int pairs = Math.min(wrong[a][b], wrong[b][a]);\n                moves += pairs;\n                left += Math.max(wrong[a][b], wrong[b][a]) - pairs;\n            }\n        }\n        System.out.println(moves + left / 3 * 2);\n    }\n}"
+  }
+ },
+ {
+  "slug": "empty-plates-to-one-end",
+  "title": "Empty plates to one end",
+  "slot": "easy",
+  "topic": "Count the zeros that must be passed",
+  "asked": [
+   {
+    "when": "9 May 2026",
+    "role": "DSE interview, code on paper",
+    "what": "Move Zeroes: move all zeros to one end. The interviewer did not say which end",
+    "source": "Let’s Code",
+    "url": "https://www.lets-code.co.in/previousyearcodingquestion/infosys-sp-and-dse-previous-year-coding-questions/"
+   }
+  ],
+  "statement": "In a hostel kitchen in Hyderabad the plates stand in one long row on a narrow table. Each plate has some idlis on it, and some plates are EMPTY. The number on the list is the number of idlis, so an EMPTY plate has the number 0.\n\nBefore lunch the cook, Imran, wants all EMPTY plates together at one end of the table. It can be the left end or the right end. He does not care which one it is. But the plates with idlis belong to students who are waiting in a queue, so the plates with idlis must keep their order. The first full plate must stay the first full plate, and so on.\n\nThe table is so narrow that Imran can only exchange two plates that stand next to each other. This is one STEP. The steam from the pots makes the work slow, so he wants as few STEPS as possible.\n\nFind the smallest number of STEPS that Imran needs if he chooses the better end.",
+  "plain": "You have a list with some zeros. In one step you exchange two neighbours. All zeros must go to one end of the list, left or right, and the other numbers must keep their order. Print the fewest steps for the better end.",
+  "note": "The answer can be larger than 2147483647, so a 32-bit number is not enough.",
+  "input": "Line 1: N, the number of plates.\nNext N lines: one integer each, the number of idlis on a plate, from left to right.",
+  "output": "One integer, the smallest number of STEPS.",
+  "constraints": "1 ≤ N ≤ 100000\n0 ≤ idlis on a plate ≤ 1000",
+  "explain": "The row is 4, 0, 2, 0, 0, 3.\nRight end: the plate with 2 must pass one EMPTY plate and the plate with 3 must pass three. These are 4 STEPS.\nLeft end: the plate with 4 must pass three EMPTY plates and the plate with 2 must pass two. These are 5 STEPS.\nThe right end is better, so the answer is 4.",
+  "tests": [
+   {
+    "input": "6\n4\n0\n2\n0\n0\n3",
+    "output": "4"
+   },
+   {
+    "input": "3\n0\n0\n0",
+    "output": "0"
+   }
+  ],
+  "approach": [
+   "If the zeros go to the right end, every full plate must pass all zeros that stand before it. One step passes one zero.",
+   "So add up, for every full plate, the number of zeros before it.",
+   "For the left end add up the number of zeros after each full plate. This is all zeros minus the zeros before it.",
+   "Print the smaller of the two sums."
+  ],
+  "complexity": "O(N) time, O(1) extra space",
+  "solution": {
+   "python": "import sys\n\nplates = sys.stdin.read().split()[1:]\nzeros = plates.count('0')\nbefore = right = left = 0\nfor x in plates:\n    if x == '0':\n        before += 1\n    else:\n        right += before\n        left += zeros - before\nprint(min(left, right))",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next();\n        int[] plates = new int[n];\n        long zeros = 0, before = 0, right = 0, left = 0;\n        for (int i = 0; i < n; i++) {\n            plates[i] = next();\n            if (plates[i] == 0) zeros++;\n        }\n        for (int x : plates) {\n            if (x == 0) {\n                before++;\n            } else {\n                right += before;\n                left += zeros - before;\n            }\n        }\n        System.out.println(Math.min(left, right));\n    }\n}"
+  }
+ },
+ {
+  "slug": "steps-with-wet-paint",
+  "title": "Steps with wet paint",
+  "slot": "easy",
+  "topic": "Dynamic programming on stairs",
+  "asked": [
+   {
+    "when": "May 2026",
+    "role": "DSE on-site interview after HackWithInfy, Noida",
+    "what": "Fibonacci series, together with a sorting question",
+    "source": "Let’s Code",
+    "url": "https://www.lets-code.co.in/previousyearcodingquestion/infosys-sp-and-dse-previous-year-coding-questions/"
+   },
+   {
+    "when": "29 September 2025",
+    "role": "SP interview after HackWithInfy",
+    "what": "Climbing Stairs with 1 or 2 steps. Other candidates of the day got the Fibonacci series",
+    "source": "LeetCode Discuss",
+    "url": "https://leetcode.com/discuss/post/7233305/"
+   },
+   {
+    "when": "March 2025",
+    "role": "SP on-site interview, Noida",
+    "what": "Write a recursive Fibonacci function and explain its running time",
+    "source": "LeetCode Discuss",
+    "url": "https://leetcode.com/discuss/post/6567886/"
+   },
+   {
+    "when": "2021–23",
+    "role": "SE",
+    "what": "Fibonacci series",
+    "source": "CampusMonk list",
+    "url": "https://campusmonk.in/top-50-infosys-coding-questions-2021-2026-se-dse-sp-roles-pyq-easy-medium-hard/"
+   }
+  ],
+  "statement": "The lighthouse of Mahabalipuram has a staircase with N steps. The steps have the numbers 1 to N from the bottom to the top. Anjali stands on the ground in front of step 1 and wants to stand on step N, where one can see the sea.\n\nWith one MOVE Anjali goes up by exactly 1 step or by exactly 2 steps. She never goes down. A ROUTE is the list of the steps on which she puts her feet, from the first MOVE until she stands on step N. Two ROUTES are different if at least one step is on one of the lists and not on the other.\n\nThis morning M of the steps were painted yellow, and the paint is still WET. Anjali has new shoes, so she must not put her feet on a WET step. She can go over it with a MOVE of 2 steps. The top step N is never WET. The entry ticket costs 25 rupees and is good for the whole day, so she has time to try many ROUTES.\n\nFind how many different ROUTES there are. The number can be very large, so print the remainder when it is divided by 1000000007.",
+  "plain": "You climb N stairs with 1 or 2 steps at a time and must not stand on M given steps. Count the different ways to reach step N, modulo 1000000007.",
+  "note": "If two WET steps are next to each other, nobody can pass them, and the answer is 0.",
+  "input": "Line 1: N, the number of steps.\nLine 2: M, the number of WET steps.\nNext M lines: one integer each, the number of a WET step.",
+  "output": "One integer, the number of ROUTES, modulo 1000000007.",
+  "constraints": "2 ≤ N ≤ 100000\n0 ≤ M < N\n1 ≤ number of a WET step ≤ N - 1\nAll WET steps are different.",
+  "explain": "There are 5 steps and step 3 is WET.\nAnjali must stand on step 2 and then go to step 4, because this is the only way over step 3.\nShe can reach step 2 in two ways: 1, 2 or directly 2.\nFrom step 4 she goes to step 5. So there are 2 ROUTES.",
+  "tests": [
+   {
+    "input": "5\n1\n3",
+    "output": "2"
+   },
+   {
+    "input": "4\n0",
+    "output": "5"
+   }
+  ],
+  "approach": [
+   "The number of ways to stand on step i is the ways for step i - 1 plus the ways for step i - 2.",
+   "For a WET step the number is 0.",
+   "Start with 1 way for the ground. Only the last two numbers are needed.",
+   "Take the remainder after every addition."
+  ],
+  "complexity": "O(N) time, O(N) space for the marks",
+  "solution": {
+   "python": "import sys\n\ndata = list(map(int, sys.stdin.read().split()))\nn = data[0]\nwet = set(data[2:])\nbefore, here = 0, 1\nfor step in range(1, n + 1):\n    ways = 0 if step in wet else (before + here) % 1000000007\n    before, here = here, ways\nprint(here)",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next(), m = next();\n        boolean[] wet = new boolean[n + 1];\n        for (int i = 0; i < m; i++) wet[next()] = true;\n        long before = 0, here = 1;\n        for (int step = 1; step <= n; step++) {\n            long ways = wet[step] ? 0 : (before + here) % 1000000007;\n            before = here;\n            here = ways;\n        }\n        System.out.println(here);\n    }\n}"
+  }
+ },
+ {
+  "slug": "two-sorted-racks",
+  "title": "Two sorted racks",
+  "slot": "easy",
+  "topic": "Two pointers from the middle",
+  "asked": [
+   {
+    "when": "21 January 2026",
+    "role": "SP L3 interview, on campus",
+    "what": "Merge two sorted arrays without extra space",
+    "source": "Let’s Code",
+    "url": "https://www.lets-code.co.in/previousyearcodingquestion/infosys-sp-and-dse-previous-year-coding-questions/"
+   }
+  ],
+  "statement": "The office of a land survey in Ranchi keeps its files on two racks. Every file has a year on its back. The first rack has exactly N places and the second rack has exactly M places, and all places are full. On both racks the years never go down from left to right.\n\nThe new officer, Mr Toppo, has a rule. After the work no file on the first rack may have a later year than any file on the second rack. Both racks must again be sorted. The number of places does not change, so the first rack must still hold N files and the second rack must still hold M files.\n\nSorting inside one rack is easy, because the files only slide on the wood. But a file that goes from one rack to the other must be carried across the wet garden in a plastic cover. Mr Toppo has only a few plastic covers. If two files have the same year, it does not matter which one of them is on the first rack.\n\nFind the smallest number of files that must be carried FROM the first rack TO the second rack. The same number of files comes back the other way.",
+  "plain": "You have two sorted lists with N and M numbers. The first list must end up with the N smallest numbers of all. Print how many numbers of the first list must move to the second list. Equal numbers do not have to move.",
+  "note": "Do not carry two files with the same year in both directions. That would be work for nothing.",
+  "input": "Line 1: N, the number of places on the first rack.\nLine 2: M, the number of places on the second rack.\nNext N lines: one integer each, the years on the first rack, from left to right.\nNext M lines: one integer each, the years on the second rack, from left to right.",
+  "output": "One integer, the smallest number of files that go from the first rack to the second rack.",
+  "constraints": "1 ≤ N, M ≤ 100000\n1 ≤ year ≤ 1000000000",
+  "explain": "The first rack is 2, 5, 8, 9 and the second rack is 3, 5, 6.\nExchange 9 with 3. The racks then hold 2, 5, 8, 3 and 9, 5, 6.\nThe 8 is later than 5, so exchange 8 with 5. Now the first rack holds 2, 3, 5, 5 and the second holds 6, 8, 9.\nEverything is right, so 2 files were carried.",
+  "tests": [
+   {
+    "input": "4\n3\n2\n5\n8\n9\n3\n5\n6",
+    "output": "2"
+   },
+   {
+    "input": "2\n2\n1\n4\n4\n7",
+    "output": "0"
+   }
+  ],
+  "approach": [
+   "The files that leave the first rack are its largest ones, and the files that come are the smallest ones of the second rack.",
+   "Compare the largest file of the first rack with the smallest file of the second rack. If it is strictly larger, they must be exchanged.",
+   "Then compare the second largest with the second smallest, and so on.",
+   "Stop at the first pair that is not wrong. The number of exchanged pairs is the answer."
+  ],
+  "complexity": "O(N + M) time for reading, O(1) extra space",
+  "solution": {
+   "python": "import sys\n\ndata = list(map(int, sys.stdin.read().split()))\nn, m = data[0], data[1]\nfirst = data[2:n + 2]\nsecond = data[n + 2:]\nmoved = 0\nwhile moved < min(n, m) and first[n - 1 - moved] > second[moved]:\n    moved += 1\nprint(moved)",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next(), m = next();\n        int[] first = new int[n], second = new int[m];\n        for (int i = 0; i < n; i++) first[i] = next();\n        for (int i = 0; i < m; i++) second[i] = next();\n        int moved = 0;\n        while (moved < Math.min(n, m) && first[n - 1 - moved] > second[moved]) moved++;\n        System.out.println(moved);\n    }\n}"
+  }
+ },
+ {
+  "slug": "one-machine-rests",
+  "title": "One machine rests",
+  "slot": "easy",
+  "topic": "Products from the left and from the right",
+  "asked": [
+   {
+    "when": "9 September 2026",
+    "role": "DSE and SP interview, on campus",
+    "what": "Product of Array Except Self, without division",
+    "source": "LeetCode Discuss",
+    "url": "https://leetcode.com/discuss/post/8512263/"
+   }
+  ],
+  "statement": "A factory in Rajkot makes small steel balls. The balls run through a line of N machines, one after the other. Every machine has a FACTOR. A machine with the FACTOR 3 cuts every ball into 3 balls. A machine with the FACTOR 1 only polishes. An old machine can also have the FACTOR 0, and then nothing comes out of it, because it breaks every ball.\n\nIf one single ball goes into the line, the number of balls that come out is the product of all FACTORS. But every day exactly one machine rests and is oiled, and on that day the balls roll past it without any change. On day 1 machine 1 rests, on day 2 machine 2 rests, and so on until day N.\n\nOn each of the N days the manager, Mehul, puts exactly one ball into the line. The balls have a diameter of 6 millimetres. The balls that come out are collected in one large box over all N days.\n\nFind how many balls are in the box in the end. This number can be very large, so print the remainder when it is divided by 1000000007.",
+  "plain": "For every position i multiply all numbers of the list except the one at position i. Add up these N products and print the sum modulo 1000000007.",
+  "note": "With one FACTOR 0 in the list only one day gives balls. You cannot divide the whole product by 0.",
+  "input": "Line 1: N, the number of machines.\nNext N lines: one integer each, the FACTOR of a machine, in the order of the line.",
+  "output": "One integer, the number of balls in the box, modulo 1000000007.",
+  "constraints": "2 ≤ N ≤ 100000\n0 ≤ FACTOR ≤ 1000000000",
+  "explain": "The FACTORS are 2, 3 and 5.\nOn day 1 machine 1 rests and 3 × 5 = 15 balls come out.\nOn day 2 it is 2 × 5 = 10 and on day 3 it is 2 × 3 = 6.\nIn the box are 15 + 10 + 6 = 31 balls.",
+  "tests": [
+   {
+    "input": "3\n2\n3\n5",
+    "output": "31"
+   },
+   {
+    "input": "4\n4\n0\n1\n6",
+    "output": "24"
+   }
+  ],
+  "approach": [
+   "The result for day i is the product of everything on the left of i, multiplied by the product of everything on the right of i.",
+   "Go from left to right and store the product of all FACTORS before each place.",
+   "Then go from right to left with a second product and multiply it with the stored one.",
+   "Take the remainder after every multiplication. There is no division, so a 0 makes no trouble."
+  ],
+  "complexity": "O(N) time, O(N) space",
+  "solution": {
+   "python": "import sys\n\nMOD = 1000000007\na = list(map(int, sys.stdin.read().split()))[1:]\nleft = [1]\nfor x in a:\n    left.append(left[-1] * x % MOD)\ntotal = 0\nright = 1\nfor i in range(len(a) - 1, -1, -1):\n    total += left[i] * right\n    right = right * a[i] % MOD\nprint(total % MOD)",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        long mod = 1000000007;\n        int n = next();\n        long[] a = new long[n], left = new long[n + 1];\n        left[0] = 1;\n        for (int i = 0; i < n; i++) {\n            a[i] = next();\n            left[i + 1] = left[i] * a[i] % mod;\n        }\n        long total = 0, right = 1;\n        for (int i = n - 1; i >= 0; i--) {\n            total = (total + left[i] * right) % mod;\n            right = right * a[i] % mod;\n        }\n        System.out.println(total);\n    }\n}"
+  }
+ },
+ {
+  "slug": "same-bus-same-stop",
+  "title": "The same bus again",
+  "slot": "easy",
+  "topic": "Moving window with a count per value",
+  "asked": [
+   {
+    "when": "9 September 2026",
+    "role": "DSE and SP coding round on a laptop, on campus",
+    "what": "Count the pairs i < j with the same code and j - i at most K",
+    "source": "LeetCode Discuss",
+    "url": "https://leetcode.com/discuss/post/8512263/"
+   }
+  ],
+  "statement": "Yusuf sells tea at a bus stop in Lucknow. Every minute exactly one bus stops there. He has nothing to do between two customers, so he writes the number of each bus into a small book, one bus per minute, for N minutes.\n\nIn the evening he looks for ECHOES. An ECHO is a pair of two different minutes in which the same bus number was at the stop, and between the first and the second minute not more than K minutes went by. If a bus came in minute 4 and again in minute 9, then 5 minutes went by.\n\nOne bus number can be part of many ECHOES. If the same bus number came in minutes 1, 2 and 3, and K is large enough, then there are three ECHOES: 1 with 2, 1 with 3, and 2 with 3. The colour of the bus is also in the book, but Yusuf does not use it.\n\nFind the number of ECHOES in the book.",
+  "plain": "Count the pairs of positions i < j where the two numbers are equal and j − i is at most K.",
+  "note": "The number of pairs can be larger than 2147483647, so a 32-bit number is not enough.",
+  "input": "Line 1: N, the number of minutes.\nLine 2: K, the largest number of minutes that may go by.\nNext N lines: one integer each, the number of the bus in a minute, in the order of time.",
+  "output": "One integer, the number of ECHOES.",
+  "constraints": "1 ≤ N ≤ 100000\n1 ≤ K ≤ 100000\n1 ≤ number of a bus ≤ 1000000000",
+  "explain": "The buses are 7, 3, 7, 7, 3 and K is 2.\nBus 7 came in minutes 1, 3 and 4. The pairs 1 with 3 and 3 with 4 are ECHOES. Between 1 and 4 there are 3 minutes, which is too long.\nBus 3 came in minutes 2 and 5, and 3 minutes are too long as well.\nThere are 2 ECHOES.",
+  "tests": [
+   {
+    "input": "5\n2\n7\n3\n7\n7\n3",
+    "output": "2"
+   },
+   {
+    "input": "3\n5\n9\n9\n9",
+    "output": "3"
+   }
+  ],
+  "approach": [
+   "Go through the minutes and keep a count for each bus number, but only for the last K minutes.",
+   "Before you look at minute j, take the bus of minute j - K - 1 out of the counts, because it is too old now.",
+   "The count of the bus of minute j is the number of new ECHOES. Add it to the answer.",
+   "Then add the bus of minute j to the counts."
+  ],
+  "complexity": "O(N) time, O(N) space",
+  "solution": {
+   "python": "import sys\n\ndata = list(map(int, sys.stdin.read().split()))\nk = data[1]\nbus = data[2:]\ncount = {}\nechoes = 0\nfor j, x in enumerate(bus):\n    if j > k:\n        count[bus[j - k - 1]] -= 1\n    seen = count.get(x, 0)\n    echoes += seen\n    count[x] = seen + 1\nprint(echoes)",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next(), k = next();\n        int[] bus = new int[n];\n        HashMap<Integer, Integer> count = new HashMap<>();\n        long echoes = 0;\n        for (int j = 0; j < n; j++) {\n            bus[j] = next();\n            if (j > k) count.merge(bus[j - k - 1], -1, Integer::sum);\n            int seen = count.getOrDefault(bus[j], 0);\n            echoes += seen;\n            count.put(bus[j], seen + 1);\n        }\n        System.out.println(echoes);\n    }\n}"
+  }
+ },
+ {
+  "slug": "the-turned-price-board",
+  "title": "The turned price board",
+  "slot": "easy",
+  "topic": "Two pointers on a circle",
+  "asked": [
+   {
+    "when": "5 May 2026",
+    "role": "DSE and SP online test",
+    "what": "Find a pair with a given sum in a sorted list that was turned",
+    "source": "GeeksforGeeks",
+    "url": "https://www.geeksforgeeks.org/interview-experiences/infosys-interview-experience-specialist-programmer-sp-digital-specialist-engineer-dse-2026/"
+   }
+  ],
+  "statement": "A sweet shop in Agra has a round price board. The prices of N boxes of petha are written around the edge. They are all different, and they were written from the cheapest to the most expensive. After the most expensive one the circle starts again with the cheapest.\n\nDuring the night a cat turned the board. In the morning Rekha reads the prices from the top, clockwise, and starts now somewhere in the middle. So the list goes up, then it can fall one time from the most expensive price to the cheapest, and then it goes up again. If the cat turned the board by a full circle, the list simply goes up.\n\nA customer has a voucher of exactly S rupees. It must be used for exactly two DIFFERENT boxes, and the two prices together must be exactly S. The shop gives no money back and takes no extra money. The boxes weigh half a kilogram each. Buying box A and box B is the same choice as buying box B and box A.\n\nFind how many different choices the customer has.",
+  "plain": "You get a sorted list of N different numbers that was rotated by an unknown amount. Count the pairs of two different positions whose sum is exactly S.",
+  "note": "Two boxes of the same kind are not allowed. If S is 10, the box for 5 rupees cannot be bought twice.",
+  "input": "Line 1: N, the number of prices.\nLine 2: S, the value of the voucher.\nNext N lines: one integer each, the prices in the order in which Rekha reads them.",
+  "output": "One integer, the number of different choices.",
+  "constraints": "2 ≤ N ≤ 100000\n1 ≤ price ≤ 1000000000\n1 ≤ S ≤ 2000000000\nAll prices are different.",
+  "explain": "The prices are 40, 55, 70, 10, 25, 30 and S is 80.\n10 + 70 = 80 and 25 + 55 = 80, so these are two choices.\n40 + 40 would also be 80, but it is only one box.\nThe answer is 2.",
+  "tests": [
+   {
+    "input": "6\n80\n40\n55\n70\n10\n25\n30",
+    "output": "2"
+   },
+   {
+    "input": "2\n5\n4\n3",
+    "output": "0"
+   }
+  ],
+  "approach": [
+   "Find the place where the price falls. The cheapest price is right after it and the most expensive one is right before it.",
+   "Put one finger on the cheapest price and one finger on the most expensive price.",
+   "If the sum is too small, move the first finger to the next larger price. If it is too large, move the second finger to the next smaller price. On the circle this is one step with the remainder modulo N.",
+   "If the sum fits, count one choice and move both fingers. Stop when the fingers meet."
+  ],
+  "complexity": "O(N) time, O(1) extra space",
+  "solution": {
+   "python": "import sys\n\ndata = list(map(int, sys.stdin.read().split()))\nn, s = data[0], data[1]\na = data[2:]\nstart = a.index(min(a))\nlow, high = 0, n - 1\nchoices = 0\nwhile low < high:\n    total = a[(start + low) % n] + a[(start + high) % n]\n    if total == s:\n        choices += 1\n    if total <= s:\n        low += 1\n    if total >= s:\n        high -= 1\nprint(choices)",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next();\n        long s = next();\n        long[] a = new long[n];\n        int start = 0;\n        for (int i = 0; i < n; i++) {\n            a[i] = next();\n            if (a[i] < a[start]) start = i;\n        }\n        int low = 0, high = n - 1, choices = 0;\n        while (low < high) {\n            long total = a[(start + low) % n] + a[(start + high) % n];\n            if (total == s) choices++;\n            if (total <= s) low++;\n            if (total >= s) high--;\n        }\n        System.out.println(choices);\n    }\n}"
+  }
+ },
+ {
+  "slug": "shelters-on-the-ghat-road",
+  "title": "Shelters on the ghat road",
+  "slot": "easy",
+  "topic": "Greedy, farthest place so far",
+  "asked": [
+   {
+    "when": "May 2026",
+    "role": "SP L3 interview, off campus",
+    "what": "Jump Game: each number is the longest jump from its place. Can you reach the end?",
+    "source": "Let’s Code",
+    "url": "https://www.lets-code.co.in/previousyearcodingquestion/infosys-sp-and-dse-previous-year-coding-questions/"
+   }
+  ],
+  "statement": "A road with many bends goes up to a hill station near Munnar. Along the road there are N shelters with the numbers 1 to N from the bottom to the top. In the rainy season nobody walks between the shelters, because the road is slippery. People only take the small jeeps.\n\nIn every shelter a jeep driver sells a ticket. The ticket of shelter i has a number T on it. With this ticket you can go UP to any shelter that is at most T shelters away. You can leave the jeep earlier if you want. A ticket with T = 0 is only good for a cup of tea in the shelter. Jeeps never take anybody down, and the ticket of one shelter cannot be used in another one.\n\nMeena starts in shelter 1 and has enough money for as many tickets as she likes. She has a green umbrella and wants to take photos in the shelters. She can come up as often as she wants, so on every trip she can choose different shelters.\n\nFind how many of the N shelters Meena can NEVER reach.",
+  "plain": "You stand on the first place of a list. From place i you can go forward by at most A[i] places. Print how many places can never be reached.",
+  "note": "A ticket with a large number does not help if Meena cannot reach the shelter where it is sold.",
+  "input": "Line 1: N, the number of shelters.\nNext N lines: one integer each, the number T on the ticket of a shelter, from shelter 1 to shelter N.",
+  "output": "One integer, the number of shelters that Meena can never reach.",
+  "constraints": "1 ≤ N ≤ 100000\n0 ≤ T ≤ 1000000000",
+  "explain": "From shelter 1 Meena can reach the shelters 2 and 3.\nThe ticket of shelter 2 is good for 2 shelters, so she can reach shelter 4.\nThe tickets of the shelters 3 and 4 are good for 1 and 0 shelters. Nobody gets higher than shelter 4.\nThe ticket with 5 is sold in shelter 5, which she cannot reach. The shelters 5, 6 and 7 are left, so the answer is 3.",
+  "tests": [
+   {
+    "input": "7\n2\n2\n1\n0\n5\n1\n1",
+    "output": "3"
+   },
+   {
+    "input": "3\n1\n9\n0",
+    "output": "0"
+   }
+  ],
+  "approach": [
+   "Keep the highest shelter that can be reached so far. At the start this is shelter 1.",
+   "Go through the shelters from the bottom. If a shelter is higher than this mark, stop.",
+   "Otherwise its ticket can move the mark up to i + T.",
+   "All shelters up to the mark can be reached, because you can always leave the jeep earlier. The answer is N minus the mark."
+  ],
+  "complexity": "O(N) time, O(1) extra space",
+  "solution": {
+   "python": "import sys\n\ntickets = list(map(int, sys.stdin.read().split()))[1:]\nn = len(tickets)\ntop = 0\nfor i, t in enumerate(tickets):\n    if i > top:\n        break\n    top = max(top, i + t)\nprint(max(0, n - 1 - top))",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next();\n        long top = 0;\n        for (int i = 0; i < n && i <= top; i++) top = Math.max(top, i + (long) next());\n        System.out.println(Math.max(0, n - 1 - top));\n    }\n}"
+  }
+ },
+ {
+  "slug": "house-numbers-of-the-new-street",
+  "title": "House numbers of the new street",
+  "slot": "easy",
+  "topic": "Digit sums, count by sum",
+  "asked": [
+   {
+    "when": "14 July 2019",
+    "role": "HackWithInfy 2019 online test",
+    "what": "Playing with Prime: count the pairs x, y from 0 to N where the two digit sums add up to a prime. The original N could have 50 digits",
+    "source": "LeetCode Discuss",
+    "url": "https://leetcode.com/discuss/post/335000/"
+   }
+  ],
+  "statement": "A new street in Jaipur gets house numbers from 0 to N. The number 0 is for the small temple at the corner. Every number is used exactly once. The town pays a sign maker for the numbers, and the sign maker, Bhanwar, is a friend of old number games.\n\nFor every house number Bhanwar adds its digits and calls the result the WEIGHT of the number. The house 305 has the WEIGHT 3 + 0 + 5 = 8, and the temple has the WEIGHT 0.\n\nHe calls two house numbers a LUCKY PAIR if their two WEIGHTS together are a prime number. A prime number is a whole number larger than 1 that can be divided only by 1 and by itself. A house number can also be a LUCKY PAIR with itself, because Bhanwar often paints the same sign two times. The pair 4 and 7 is the same as the pair 7 and 4 and is counted once. The paint is dark blue for all signs.\n\nFind the number of LUCKY PAIRS among the house numbers from 0 to N.",
+  "plain": "Count the pairs x ≤ y with both numbers from 0 to N, where digit sum of x plus digit sum of y is a prime number.",
+  "note": "A pair of a number with itself is allowed. For example 1 with 1 gives 2, and 2 is a prime number.",
+  "input": "Line 1: N, the largest house number.",
+  "output": "One integer, the number of LUCKY PAIRS.",
+  "constraints": "1 ≤ N ≤ 1000000",
+  "explain": "The house numbers are 0, 1, 2, 3 and 4, and each WEIGHT is the number itself.\nThe sum 2 comes from 0 with 2 and from 1 with 1.\nThe sum 3 comes from 0 with 3 and from 1 with 2.\nThe sum 5 comes from 1 with 4 and from 2 with 3. The sum 7 comes from 3 with 4.\nThese are 2 + 2 + 2 + 1 = 7 pairs.",
+  "tests": [
+   {
+    "input": "4",
+    "output": "7"
+   },
+   {
+    "input": "1",
+    "output": "1"
+   }
+  ],
+  "approach": [
+   "There are up to 1000001 numbers, so you cannot try all pairs. But a WEIGHT is never larger than 54.",
+   "Count how many numbers have each WEIGHT.",
+   "For two different WEIGHTS a < b with a prime sum, add count[a] × count[b].",
+   "For a WEIGHT with itself, the sum 2a is prime only for a = 1. Then add c × (c + 1) / 2, because a number may be paired with itself."
+  ],
+  "complexity": "O(N) time, O(N) space or less",
+  "solution": {
+   "python": "n = int(input())\nweight = [0] * (n + 1)\nfor x in range(1, n + 1):\n    weight[x] = weight[x // 10] + x % 10\ncount = [0] * 60\nfor w in weight:\n    count[w] += 1\n\ndef is_prime(x):\n    return x > 1 and all(x % d for d in range(2, x))\n\npairs = 0\nfor a in range(60):\n    for b in range(a, 60):\n        if is_prime(a + b):\n            pairs += count[a] * count[b] if a < b else count[a] * (count[a] + 1) // 2\nprint(pairs)",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    static boolean isPrime(int x) {\n        for (int d = 2; d < x; d++) if (x % d == 0) return false;\n        return x > 1;\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next();\n        long[] count = new long[60];\n        for (int x = 0; x <= n; x++) {\n            int w = 0;\n            for (int y = x; y > 0; y /= 10) w += y % 10;\n            count[w]++;\n        }\n        long pairs = 0;\n        for (int a = 0; a < 60; a++) {\n            for (int b = a; b < 60; b++) {\n                if (isPrime(a + b)) pairs += a < b ? count[a] * count[b] : count[a] * (count[a] + 1) / 2;\n            }\n        }\n        System.out.println(pairs);\n    }\n}"
+  }
+ },
+ {
+  "slug": "half-of-the-colour-code",
+  "title": "Half of the colour code",
+  "slot": "easy",
+  "topic": "Greedy, make the two halves equal as long as possible",
+  "asked": [
+   {
+    "when": "3 March 2022",
+    "role": "InfyTQ Advantage round",
+    "what": "TOR: split a number of the digits 0, 1, 2 into two such numbers so that the larger one is as small as possible",
+    "source": "LeetCode Discuss",
+    "url": "https://leetcode.com/discuss/post/1816044/"
+   }
+  ],
+  "statement": "A weaving mill in Bhagalpur dyes silk with a long COLOUR CODE. The code is a row of digits, and every digit is 0, 1 or 2. The first digit is never 0. Two workers, Asha and Bilal, mix the colours together. Each of them gets a card with a row of digits, again only 0, 1 and 2, and both cards are exactly as long as the code. The first digit on a card is never 0 either.\n\nThe machine reads both cards from left to right. At every place it adds the digit of Asha and the digit of Bilal. If the sum is 3 it uses 0 instead, and if the sum is 4 it uses 1 instead. The results must be exactly the digits of the COLOUR CODE.\n\nRead as a normal number, the card with the larger number decides how much dye is ordered. If both cards have the same number, it is this number. Dye costs a lot, so the mill wants the larger of the two numbers to be as small as possible. The mill works in two shifts of eight hours.\n\nFind this number. It is as long as the code, so print it digit by digit.",
+  "plain": "You get a number c of the digits 0, 1, 2. Find two numbers a and b of the same length with the digits 0, 1, 2, both without a 0 at the front, so that at every place (a + b) modulo 3 is the digit of c. Make the larger of a and b as small as possible and print it.",
+  "note": "The first digit is special. If the code starts with 1, both cards must start with 2, because 0 and 1 is not allowed there.",
+  "input": "Line 1: the COLOUR CODE, one word of the digits 0, 1 and 2. The first digit is 1 or 2.",
+  "output": "One line, the smallest possible value of the larger card, with all its digits.",
+  "constraints": "1 ≤ digits in the code ≤ 100000",
+  "explain": "The code is 20212. At the first place both cards get 1, because 1 + 1 = 2.\nAt the second place both get 0, and at the third place both get 1. The cards are still equal.\nAt the fourth place the code has 1. One card gets 1 and the other gets 0. From now on the first card is the larger one.\nAt the last place the larger card gets 0 and the smaller one gets 2. The cards are 10110 and 10102, so the answer is 10110.",
+  "tests": [
+   {
+    "input": "20212",
+    "output": "10110"
+   },
+   {
+    "input": "102",
+    "output": "201"
+   }
+  ],
+  "approach": [
+   "As long as both cards are equal, give both the same digit if it is possible: 0 for a 0, and 1 and 1 for a 2.",
+   "For a 1 the digits are 1 and 0, or 2 and 2. The larger digit is smaller with 1 and 0, so take these. The card with the 1 is now the larger one for ever.",
+   "After that, the larger card gets 0 at every place, and the other card gets the digit of the code.",
+   "The first place cannot use 0. For a 2 both get 1, and for a 1 both get 2."
+  ],
+  "complexity": "O(L) time for L digits, O(L) space",
+  "solution": {
+   "python": "code = input().strip()\ncard = ['1' if code[0] == '2' else '2']\nequal = True\nfor c in code[1:]:\n    if not equal or c == '0':\n        card.append('0')\n    elif c == '2':\n        card.append('1')\n    else:\n        card.append('1')\n        equal = False\nprint(''.join(card))",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        String code = word();\n        StringBuilder card = new StringBuilder(code.charAt(0) == '2' ? \"1\" : \"2\");\n        boolean equal = true;\n        for (int i = 1; i < code.length(); i++) {\n            char c = code.charAt(i);\n            card.append(equal && c != '0' ? '1' : '0');\n            if (c == '1') equal = false;\n        }\n        System.out.println(card);\n    }\n}"
+  }
+ },
+ {
+  "slug": "rounds-of-the-drill-teacher",
+  "title": "Rounds of the drill teacher",
+  "slot": "easy",
+  "topic": "Bubble sort, step by step",
+  "asked": [
+   {
+    "when": "May 2026",
+    "role": "DSE on-site interview after HackWithInfy, Noida",
+    "what": "Bubble sort on paper, together with the Fibonacci series",
+    "source": "Let’s Code",
+    "url": "https://www.lets-code.co.in/previousyearcodingquestion/infosys-sp-and-dse-previous-year-coding-questions/"
+   },
+   {
+    "when": "26 October 2025",
+    "role": "SP on-site interview",
+    "what": "Pseudo code for bubble sort and quick sort",
+    "source": "GeeksforGeeks",
+    "url": "https://www.geeksforgeeks.org/interview-experiences/company-name-interview-experience-for-job-title-31/"
+   },
+   {
+    "when": "2021–23",
+    "role": "SE",
+    "what": "Bubble sort",
+    "source": "CampusMonk list",
+    "url": "https://campusmonk.in/top-50-infosys-coding-questions-2021-2026-se-dse-sp-roles-pyq-easy-medium-hard/"
+   }
+  ],
+  "statement": "At a school in Shimla N children stand in a line behind each other. The drill teacher, Mr Negi, wants them in the order of their heights, the shortest child at the front. He has his own way of doing this, and he has never changed it in thirty years.\n\nHe starts at the front of the line and looks at the first two children. If the child in front is TALLER than the child behind, the two change places. Then he goes one step back and looks at the second and the third place, then at the third and the fourth place, and so on until the end of the line. One such walk from the front to the end is called a ROUND. After a ROUND he goes to the front again and starts the next one.\n\nIf two children have the same height, they do not change places. When Mr Negi has made a ROUND in which nobody had to change places, he blows his brass whistle and the drill begins.\n\nThe children want to know how long they must wait. Find the number of ROUNDS that Mr Negi walks, including the last one in which nothing happens, and the number of times that two children change places.",
+  "plain": "Sort the list with bubble sort. Print how many passes are made, including the last pass without any exchange, and how many exchanges are made in total.",
+  "note": "If the line is already in order, Mr Negi still walks one ROUND before he can be sure.",
+  "input": "Line 1: N, the number of children.\nNext N lines: one integer each, the height of a child in millimetres, from the front to the end.",
+  "output": "Two integers on one line with a space between them, the number of ROUNDS and the number of changes.",
+  "constraints": "1 ≤ N ≤ 2000\n1 ≤ height ≤ 1000000",
+  "explain": "The line is 5, 1, 4, 2.\nROUND 1: the 5 changes with 1, then with 4, then with 2. The line is 1, 4, 2, 5 after 3 changes.\nROUND 2: the 4 changes with 2. The line is 1, 2, 4, 5 after 1 change.\nROUND 3: nothing happens, and the whistle blows. So there are 3 ROUNDS and 4 changes.",
+  "tests": [
+   {
+    "input": "4\n5\n1\n4\n2",
+    "output": "3 4"
+   },
+   {
+    "input": "3\n2\n2\n9",
+    "output": "1 0"
+   }
+  ],
+  "approach": [
+   "Do exactly what Mr Negi does, with one loop for the ROUNDS and one loop for the places.",
+   "Count every change. Keep a mark that says if something changed in this ROUND.",
+   "Stop after the first ROUND without a change, and count this ROUND too.",
+   "After every ROUND the tallest child of the rest is at the right place, so each ROUND can end one place earlier."
+  ],
+  "complexity": "O(N²) time, O(1) extra space",
+  "solution": {
+   "python": "import sys\n\nline = list(map(int, sys.stdin.read().split()))[1:]\nrounds = changes = 0\nend = len(line)\nwhile True:\n    rounds += 1\n    changed = False\n    for i in range(1, end):\n        if line[i - 1] > line[i]:\n            line[i - 1], line[i] = line[i], line[i - 1]\n            changes += 1\n            changed = True\n    end -= 1\n    if not changed:\n        break\nprint(rounds, changes)",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next();\n        int[] row = new int[n];\n        for (int i = 0; i < n; i++) row[i] = next();\n        int rounds = 0, changes = 0;\n        boolean changed = true;\n        while (changed) {\n            changed = false;\n            rounds++;\n            for (int i = 1; i <= n - rounds; i++) {\n                if (row[i - 1] > row[i]) {\n                    int t = row[i];\n                    row[i] = row[i - 1];\n                    row[i - 1] = t;\n                    changes++;\n                    changed = true;\n                }\n            }\n        }\n        System.out.println(rounds + \" \" + changes);\n    }\n}"
+  }
+ },
+ {
+  "slug": "winning-tickets-of-the-fair",
+  "title": "Winning tickets of the fair",
+  "slot": "easy",
+  "topic": "Sieve for prime numbers",
+  "asked": [
+   {
+    "when": "2021–25",
+    "role": "SE and DSE",
+    "what": "Prime number check",
+    "source": "CampusMonk list",
+    "url": "https://campusmonk.in/top-50-infosys-coding-questions-2021-2026-se-dse-sp-roles-pyq-easy-medium-hard/"
+   },
+   {
+    "when": "8 March 2022",
+    "role": "DSE interview, off campus",
+    "what": "Say for some given numbers if they are prime",
+    "source": "GeeksforGeeks",
+    "url": "https://www.geeksforgeeks.org/interview-experiences/infosys-interview-experience-for-dse-4/"
+   }
+  ],
+  "statement": "The spring fair in Imphal sells small paper tickets, and every ticket has a whole number on it. In the evening the fair director reads the rule for the prizes from the stage. A ticket WINS if its number is larger than 1 and if no whole number except 1 and the number itself divides it.\n\nThis year the printing shop made a mistake, and some numbers were printed on two or more tickets. The director does not want to pay the same number twice. If several visitors come with the same number, only the first of them gets a prize, and the others get a free balloon.\n\nA prize is not always the same. The first WINNER gets 1 kilogram of rice, the second WINNER gets 2 kilograms, the third gets 3 kilograms, and so on. A balloon does not count as a prize. Visitors without a winning number get nothing.\n\nN visitors come to the stage one after the other, and Thoibi reads their numbers. Find how many kilograms of rice the fair needs for all prizes together.",
+  "plain": "Count how many different prime numbers are in the list. If there are c of them, print 1 + 2 + ... + c.",
+  "note": "The number 1 does not win, and the number 2 wins. A number that wins two times gives only one prize.",
+  "input": "Line 1: N, the number of visitors.\nNext N lines: one integer each, the number on a ticket, in the order of the visitors.",
+  "output": "One integer, the kilograms of rice for all prizes.",
+  "constraints": "1 ≤ N ≤ 100000\n1 ≤ number on a ticket ≤ 1000000",
+  "explain": "The number 7 wins, and its visitor gets 1 kilogram.\nThe number 9 can be divided by 3, and the number 1 never wins.\nThe number 2 wins, and its visitor gets 2 kilograms. The second 7 gets only a balloon.\nThe number 11 wins and gets 3 kilograms. Together these are 1 + 2 + 3 = 6 kilograms.",
+  "tests": [
+   {
+    "input": "6\n7\n9\n1\n2\n7\n11",
+    "output": "6"
+   },
+   {
+    "input": "3\n1\n4\n6",
+    "output": "0"
+   }
+  ],
+  "approach": [
+   "Testing each number by division is slow for 100000 tickets, so first find all prime numbers up to 1000000.",
+   "Start with a list where every number from 2 on is marked as prime.",
+   "For each prime d take the marks away from d × d, d × d + d, and so on. This is called a sieve.",
+   "Count the different tickets that still have a mark. For c prizes the rice is c × (c + 1) / 2."
+  ],
+  "complexity": "O(M log log M + N) time for the largest number M, O(M) space",
+  "solution": {
+   "python": "import sys\n\ntickets = set(map(int, sys.stdin.read().split()[1:]))\ntop = 1000000\nprime = bytearray([1]) * (top + 1)\nprime[0] = prime[1] = 0\nfor d in range(2, 1001):\n    if prime[d]:\n        prime[d * d::d] = bytes(len(range(d * d, top + 1, d)))\nc = sum(prime[x] for x in tickets)\nprint(c * (c + 1) // 2)",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        int top = 1000000;\n        boolean[] no = new boolean[top + 1];\n        no[0] = no[1] = true;\n        for (int d = 2; d * d <= top; d++) {\n            if (!no[d]) for (int x = d * d; x <= top; x += d) no[x] = true;\n        }\n        int n = next();\n        long prizes = 0, rice = 0;\n        for (int i = 0; i < n; i++) {\n            int x = next();\n            if (!no[x]) {\n                no[x] = true;\n                prizes++;\n                rice += prizes;\n            }\n        }\n        System.out.println(rice);\n    }\n}"
+  }
+ },
+ {
+  "slug": "the-round-table-of-thali",
+  "title": "The round table of thalis",
+  "slot": "easy",
+  "topic": "Add up the turns, then use the remainder",
+  "asked": [
+   {
+    "when": "2026",
+    "role": "DSE and SP, preparation list",
+    "what": "Rotate an array by K places",
+    "source": "Great Learning list",
+    "url": "https://www.mygreatlearning.com/blog/infosys-sp-dse-coding-questions-with-answers-2026/"
+   },
+   {
+    "when": "2021–25",
+    "role": "SE and DSE",
+    "what": "Rotate an array by K places",
+    "source": "CampusMonk list",
+    "url": "https://campusmonk.in/top-50-infosys-coding-questions-2021-2026-se-dse-sp-roles-pyq-easy-medium-hard/"
+   }
+  ],
+  "statement": "In a restaurant in Udaipur there is a round table with a top that can be turned. N plates stand on it in a circle, one in front of each of the N chairs. The chairs have the numbers 1 to N clockwise. At the beginning plate 1 of the list stands in front of chair 1, plate 2 in front of chair 2, and so on. Every plate has a number that says which dish is on it.\n\nDuring the evening the guests turn the table D times. Each turn is written as a whole number. A turn of 3 means that every plate moves clockwise by 3 chairs. A plate that goes past chair N comes to chair 1 again. A turn of -2 means that every plate moves by 2 chairs in the other direction. Some children turn the table many full circles, so the numbers can be very large. Nobody takes a plate away and nobody changes the chair.\n\nThe food critic sits on chair P and does not take part in the turning. After the last turn the critic finally starts to eat.\n\nFind the number of the dish that stands in front of chair P then.",
+  "plain": "A list of N numbers is rotated D times. A positive turn moves every number to the right, a negative turn moves it to the left, both in a circle. Print the number that is at place P in the end.",
+  "note": "Do not turn the list step by step. In many languages the remainder of a negative number is negative, so be careful with it.",
+  "input": "Line 1: N, the number of plates.\nLine 2: D, the number of turns.\nLine 3: P, the chair of the critic.\nNext N lines: one integer each, the dish on a plate, from chair 1 to chair N.\nNext D lines: one integer each, the turns in the order of the evening.",
+  "output": "One integer, the dish in front of chair P after the last turn.",
+  "constraints": "1 ≤ N, D ≤ 100000\n1 ≤ P ≤ N\n1 ≤ number of a dish ≤ 1000000000\n-1000000000 ≤ turn ≤ 1000000000",
+  "explain": "The plates are 11, 22, 33, 44 and 55, and the turns are 7, -3 and 2.\nTogether the table turns by 7 - 3 + 2 = 6 chairs. This is one full circle and 1 more chair.\nEvery plate moves by 1 chair. The plate from chair 1 now stands in front of chair 2.\nSo the critic on chair 2 gets the dish 11.",
+  "tests": [
+   {
+    "input": "5\n3\n2\n11\n22\n33\n44\n55\n7\n-3\n2",
+    "output": "11"
+   },
+   {
+    "input": "3\n1\n1\n6\n7\n8\n-1",
+    "output": "7"
+   }
+  ],
+  "approach": [
+   "All turns can be put together into one turn, the sum of them.",
+   "Only the remainder after division by N matters, because a full circle changes nothing.",
+   "The plate that is now in front of chair P came from chair P minus the turn.",
+   "Bring this number into the range from 1 to N and print the plate that stood there at the beginning."
+  ],
+  "complexity": "O(N + D) time, O(N) space",
+  "solution": {
+   "python": "import sys\n\ndata = list(map(int, sys.stdin.read().split()))\nn, d, p = data[:3]\nplates = data[3:n + 3]\nturn = sum(data[n + 3:])\nprint(plates[(p - 1 - turn) % n])",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next(), d = next(), p = next();\n        int[] plates = new int[n];\n        for (int i = 0; i < n; i++) plates[i] = next();\n        long turn = 0;\n        for (int i = 0; i < d; i++) turn += next();\n        System.out.println(plates[(int) Math.floorMod(p - 1 - turn, (long) n)]);\n    }\n}"
+  }
+ },
+ {
+  "slug": "the-absent-roll-number",
+  "title": "The absent roll number",
+  "slot": "easy",
+  "topic": "Compare the sum with the full sum",
+  "asked": [
+   {
+    "when": "2021–26",
+    "role": "SE and DSE",
+    "what": "Missing number in a list",
+    "source": "CampusMonk list",
+    "url": "https://campusmonk.in/top-50-infosys-coding-questions-2021-2026-se-dse-sp-roles-pyq-easy-medium-hard/"
+   }
+  ],
+  "statement": "A school trip from Warangal goes to a dam. The children of one class have roll numbers that follow each other without a gap. In one class these can be the numbers 1 to 40, in another class they can be 212 to 260, because the school counts all children together. The bus has 52 seats and a blue roof.\n\nAfter lunch exactly ONE child of the class does not come back to the bus, because the child is still looking at the water. The other N children run to the bus in any order, and the teacher, Mrs Reddy, writes down their roll numbers in the order in which they come in.\n\nShe knows that the child with the smallest roll number of the class is in the bus, and that the child with the largest roll number of the class is in the bus too. These two always sit next to the driver. But she does not remember what these numbers are, and the class list is at home on her desk.\n\nFind the roll number of the child that is still at the dam.",
+  "plain": "The list has all numbers from some start to some end in mixed order, but one number between them is missing. The start and the end are in the list. Print the missing number.",
+  "note": "The numbers do not have to start with 1. First find the smallest and the largest number.",
+  "input": "Line 1: N, the number of children in the bus.\nNext N lines: one integer each, the roll numbers in the order in which the children come in.",
+  "output": "One integer, the roll number of the missing child.",
+  "constraints": "2 ≤ N ≤ 100000\n1 ≤ roll number ≤ 1000000000\nAll roll numbers are different, and exactly one number between the smallest and the largest one is missing.",
+  "explain": "The smallest roll number is 14 and the largest is 19.\nThe numbers from 14 to 19 are 14, 15, 16, 17, 18 and 19.\nAll of them are in the list, but 17 is not.\nSo the child with the number 17 is still at the dam.",
+  "tests": [
+   {
+    "input": "5\n18\n14\n16\n19\n15",
+    "output": "17"
+   },
+   {
+    "input": "2\n9\n7",
+    "output": "8"
+   }
+  ],
+  "approach": [
+   "Go through the list once. Find the smallest number, the largest number and the sum of all numbers.",
+   "If nobody was missing, the sum would be (smallest + largest) × (N + 1) / 2.",
+   "The difference between this full sum and the real sum is the missing number.",
+   "The sums can be larger than 32 bits, so use long in Java."
+  ],
+  "complexity": "O(N) time, O(1) extra space",
+  "solution": {
+   "python": "import sys\n\nrolls = list(map(int, sys.stdin.read().split()))[1:]\nfull = (min(rolls) + max(rolls)) * (len(rolls) + 1) // 2\nprint(full - sum(rolls))",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next();\n        long low = Long.MAX_VALUE, high = 0, sum = 0;\n        for (int i = 0; i < n; i++) {\n            long x = next();\n            low = Math.min(low, x);\n            high = Math.max(high, x);\n            sum += x;\n        }\n        System.out.println((low + high) * (n + 1) / 2 - sum);\n    }\n}"
+  }
+ },
+ {
+  "slug": "words-from-the-same-tiles",
+  "title": "Words from the same tiles",
+  "slot": "easy",
+  "topic": "Sorted letters as a key",
+  "asked": [
+   {
+    "when": "2021–25",
+    "role": "SE and DSE",
+    "what": "Check if two words are anagrams",
+    "source": "CampusMonk list",
+    "url": "https://campusmonk.in/top-50-infosys-coding-questions-2021-2026-se-dse-sp-roles-pyq-easy-medium-hard/"
+   }
+  ],
+  "statement": "In a children's club in Pune there is a big box with wooden letter tiles. N children play a game on the floor. Each child takes some tiles and puts one word on the carpet. The word does not have to mean anything.\n\nThen the club leader, Varsha, looks for TWIN WORDS. The words of two children are TWIN WORDS if one word can be made from the tiles of the other word, so that no tile is left over and no tile is missing. Only the order of the tiles may be different. If two children have put exactly the same word on the carpet, these are TWIN WORDS as well.\n\nFor every two children with TWIN WORDS, Varsha gives one ribbon that ties their hands together for the next game. A child can have many ribbons at the same time. The tiles are painted in six colours, but nobody looks at the colours in this game.\n\nFind how many ribbons Varsha needs.",
+  "plain": "You get N words. Count the pairs of words that are made of exactly the same letters, each letter the same number of times. Equal words count too.",
+  "note": "The words \"aab\" and \"abb\" use the same kinds of letters but not the same number of tiles. They are not TWIN WORDS.",
+  "input": "Line 1: N, the number of children.\nNext N lines: one word each, the word of a child in small letters.",
+  "output": "One integer, the number of ribbons.",
+  "constraints": "1 ≤ N ≤ 50000\n1 ≤ letters in a word ≤ 10",
+  "explain": "The words tar, rat and art are made of the same three tiles. They give the pairs tar with rat, tar with art, and rat with art.\nThe words tool and loot are made of the same four tiles and give one more pair.\nThe word lot has only one o, so it is not a twin of tool.\nVarsha needs 3 + 1 = 4 ribbons.",
+  "tests": [
+   {
+    "input": "6\ntar\ntool\nrat\nlot\nart\nloot",
+    "output": "4"
+   },
+   {
+    "input": "2\naab\nabb",
+    "output": "0"
+   }
+  ],
+  "approach": [
+   "Two words are TWIN WORDS exactly if they are equal after you sort their letters.",
+   "So sort the letters of every word and use the result as a key.",
+   "Keep a count for each key in a hash map.",
+   "When a word comes, add the count of its key to the answer and then raise the count by 1."
+  ],
+  "complexity": "O(N × L log L) time for words of L letters, O(N × L) space",
+  "solution": {
+   "python": "import sys\n\nwords = sys.stdin.read().split()[1:]\ncount = {}\nribbons = 0\nfor w in words:\n    key = ''.join(sorted(w))\n    seen = count.get(key, 0)\n    ribbons += seen\n    count[key] = seen + 1\nprint(ribbons)",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next();\n        HashMap<String, Integer> count = new HashMap<>();\n        long ribbons = 0;\n        for (int i = 0; i < n; i++) {\n            char[] w = word().toCharArray();\n            Arrays.sort(w);\n            String key = new String(w);\n            int seen = count.getOrDefault(key, 0);\n            ribbons += seen;\n            count.put(key, seen + 1);\n        }\n        System.out.println(ribbons);\n    }\n}"
+  }
+ },
+ {
+  "slug": "tiles-on-both-diagonals",
+  "title": "Tiles on both diagonals",
+  "slot": "easy",
+  "topic": "Walking the diagonals of a square",
+  "asked": [
+   {
+    "when": "2022–24",
+    "role": "SE and DSE",
+    "what": "Sum of the diagonals of a square matrix",
+    "source": "CampusMonk list",
+    "url": "https://campusmonk.in/top-50-infosys-coding-questions-2021-2026-se-dse-sp-roles-pyq-easy-medium-hard/"
+   }
+  ],
+  "statement": "The floor of an old palace room in Mysuru is a square with N rows and N columns of stone tiles. For every tile the restorer, Gowda, knows the price of a new one. Some old tiles are so rare that a museum buys them. For these tiles Gowda even gets money, so their price is a number below 0.\n\nThe king who built the room loved the form of an X. Gowda therefore wants to put new tiles on the two DIAGONALS of the floor. The first DIAGONAL goes from the top left corner to the bottom right corner. The second one goes from the top right corner to the bottom left corner. All other tiles stay as they are. A tile that lies on both DIAGONALS is still only one tile, and it is changed only once.\n\nThe stone shop has an offer this month. The one tile with the HIGHEST price among all tiles that Gowda changes is free. If several tiles have the same highest price, only one of them is free. The offer must be used, and it cannot be used for a tile outside the X. The room is 4 metres high.\n\nFind the total price of the work.",
+  "plain": "Add up all numbers on the two diagonals of an N × N table. Count the middle only once if N is odd. Then subtract the largest number that you added.",
+  "note": "If N is odd, both DIAGONALS cross in the middle tile. If N is even, they do not share a tile.",
+  "input": "Line 1: N, the number of rows and of columns.\nNext N lines: N integers each, the prices of the tiles in a row, from left to right.",
+  "output": "One integer, the total price. It can be below 0.",
+  "constraints": "1 ≤ N ≤ 300\n-1000000 ≤ price ≤ 1000000",
+  "explain": "The first DIAGONAL has the prices 4, 6 and 5. The second one has 2, 6 and 8.\nThe middle tile with the price 6 is on both, so it counts once.\nThe sum is 4 + 6 + 5 + 2 + 8 = 25.\nThe tile with the highest price costs 8 and is free, so the total is 25 - 8 = 17.",
+  "tests": [
+   {
+    "input": "3\n4 9 2\n1 6 7\n8 3 5",
+    "output": "17"
+   },
+   {
+    "input": "2\n-1 -4\n-2 -3",
+    "output": "-9"
+   }
+  ],
+  "approach": [
+   "In row i the first DIAGONAL is at column i, and the second one is at column N - 1 - i, if you count from 0.",
+   "Go through the rows and add both tiles. If the two columns are the same, add the tile only once.",
+   "Keep the largest price that you have added. Start this value with a very small number, because all prices can be below 0.",
+   "Subtract the largest price at the end."
+  ],
+  "complexity": "O(N²) time for reading, O(1) extra space",
+  "solution": {
+   "python": "n = int(input())\ntotal = 0\nhighest = -10 ** 9\nfor i in range(n):\n    row = list(map(int, input().split()))\n    for j in {i, n - 1 - i}:\n        total += row[j]\n        highest = max(highest, row[j])\nprint(total - highest)",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next();\n        long total = 0, highest = Long.MIN_VALUE;\n        for (int i = 0; i < n; i++) {\n            for (int j = 0; j < n; j++) {\n                int x = next();\n                if (j == i || j == n - 1 - i) {\n                    total += x;\n                    highest = Math.max(highest, x);\n                }\n            }\n        }\n        System.out.println(total - highest);\n    }\n}"
+  }
+ },
+ {
+  "slug": "the-sign-in-the-mirror",
+  "title": "The sign that reads both ways",
+  "slot": "easy",
+  "topic": "Two pointers with one mistake allowed",
+  "asked": [
+   {
+    "when": "2021–26",
+    "role": "SE, DSE and SP",
+    "what": "Check if a text is a palindrome",
+    "source": "CampusMonk list",
+    "url": "https://campusmonk.in/top-50-infosys-coding-questions-2021-2026-se-dse-sp-roles-pyq-easy-medium-hard/"
+   }
+  ],
+  "statement": "A toy shop in Panaji orders a neon sign with a long text for the front window. The owner, Fernandes, wants a text that reads the same from the left and from the right. Then it looks nice from the street and also in the large mirror on the other side.\n\nWhen Fernandes reads the text, only the LETTERS count. Digits and signs such as - ! ? . and _ are only small lights without a meaning, so they are left out. A capital letter and its small form are the same LETTER.\n\nThe neon tubes were already bent, so no LETTER can be added and no two LETTERS can change places. But the electrician can switch off tubes. A LETTER that is switched off is dark, and the reader goes on with the next one as if it was not there. The electrician has time to switch off at most ONE LETTER before the shop opens at nine.\n\nFind the smallest number of LETTERS that must be switched off so that the text reads the same from both sides. This is 0 or 1. If one LETTER is not enough, the answer is -1.",
+  "plain": "Take only the letters of the text and ignore capital and small. Print 0 if it is a palindrome, 1 if it becomes a palindrome after removing exactly one letter, and -1 if not.",
+  "note": "When the two sides differ for the first time, the left letter or the right letter can be the wrong one. You must try both.",
+  "input": "Line 1: the text of the sign, one word without spaces. It has letters, digits and the signs - ! ? . _",
+  "output": "One integer, 0, 1 or -1.",
+  "constraints": "1 ≤ characters in the text ≤ 100000",
+  "explain": "The letters of the text are n, o, x, o, m, n.\nThe first n and the last n are equal. Then o and m are different.\nIf the o is switched off, x and m are left over at the ends, and they are different.\nIf the m is switched off, the letters are n, o, x, o, n. This reads the same from both sides, so the answer is 1.",
+  "tests": [
+   {
+    "input": "No-xo!mN",
+    "output": "1"
+   },
+   {
+    "input": "Was-it_a-car",
+    "output": "-1"
+   }
+  ],
+  "approach": [
+   "First keep only the letters and make them all small.",
+   "Put one finger on the first letter and one on the last letter, and move both to the middle while the letters are equal.",
+   "If the fingers meet, the answer is 0.",
+   "At the first difference one of these two letters must go. Leave out the left one or the right one, and check if the rest between the fingers is a palindrome."
+  ],
+  "complexity": "O(L) time for L characters, O(L) space",
+  "solution": {
+   "python": "text = [c.lower() for c in input() if c.isalpha()]\ni, j = 0, len(text) - 1\nwhile i < j and text[i] == text[j]:\n    i += 1\n    j -= 1\nif i >= j:\n    print(0)\nelse:\n    a = text[i + 1:j + 1]\n    b = text[i:j]\n    print(1 if a == a[::-1] or b == b[::-1] else -1)",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    static boolean same(String text, int i, int j) {\n        while (i < j) if (text.charAt(i++) != text.charAt(j--)) return false;\n        return true;\n    }\n\n    public static void main(String[] args) throws IOException {\n        StringBuilder letters = new StringBuilder();\n        for (char c : word().toCharArray()) if (Character.isLetter(c)) letters.append(Character.toLowerCase(c));\n        String text = letters.toString();\n        int i = 0, j = text.length() - 1;\n        while (i < j && text.charAt(i) == text.charAt(j)) {\n            i++;\n            j--;\n        }\n        if (i >= j) System.out.println(0);\n        else System.out.println(same(text, i + 1, j) || same(text, i, j - 1) ? 1 : -1);\n    }\n}"
+  }
+ },
+ {
+  "slug": "orders-for-the-seed-trays",
+  "title": "Orders for the seed trays",
+  "slot": "easy",
+  "topic": "Keep totals for rows and columns",
+  "asked": [
+   {
+    "when": "4 January 2026",
+    "role": "DSE and SP off-campus test, second slot",
+    "what": "Easy question: queries that change a 2D list, inside a very long story",
+    "source": "LeetCode Discuss",
+    "url": "https://leetcode.com/discuss/post/7483679/"
+   }
+  ],
+  "statement": "A plant nursery in Ooty grows seeds in R rows and C columns of trays. For every tray there is a number that says how many seeds are in it. All day long the owner, Selvam, sends short orders to the workers, and each order has three numbers: TYPE, X and V.\n\nAn order of TYPE 1 means that V seeds are added to EVERY tray of row X. An order of TYPE 2 means that V seeds are added to EVERY tray of column X. An order of TYPE 3 means that row X and row V change places. All trays of these two rows are carried to the other row, together with the seeds that are in them. If X and V are the same row, nothing moves.\n\nRows have the numbers 1 to R and columns have the numbers 1 to C. These numbers belong to the places in the garden and not to the trays. So after an order of TYPE 3, an order for row X is about the trays that stand there now. It rains twice on this day, but the trays are covered.\n\nIn the evening Selvam wants to know which tray is the fullest. Find the number of seeds in this tray after all orders were done.",
+  "plain": "You get a table and Q changes: add V to a row, add V to a column, or exchange two rows. Print the largest number in the table at the end.",
+  "note": "Do not touch every tray for every order. With 100000 orders and 300 trays in a row this is too slow in some languages.",
+  "input": "Line 1: R, the number of rows.\nLine 2: C, the number of columns.\nLine 3: Q, the number of orders.\nNext R lines: C integers each, the seeds in the trays of a row at the beginning.\nNext Q lines: three integers each, the orders in the order of the day.",
+  "output": "One integer, the number of seeds in the fullest tray.",
+  "constraints": "1 ≤ R, C ≤ 300\n1 ≤ Q ≤ 100000\n0 ≤ seeds in a tray at the beginning ≤ 1000\nTYPE is 1, 2 or 3. For TYPE 1 and 2, 1 ≤ V ≤ 1000. For TYPE 3, V is a row.",
+  "explain": "At the beginning row 1 is 5 1 and row 2 is 2 4.\nThe first order adds 10 to row 1. It is now 15 11.\nThe second order exchanges the rows. Row 1 is now 2 4 and row 2 is 15 11.\nThe third order adds 3 to row 1, so it is 5 7. The last order adds 6 to column 2, so the rows are 5 13 and 15 17.\nThe fullest tray has 17 seeds.",
+  "tests": [
+   {
+    "input": "2\n2\n4\n5 1\n2 4\n1 1 10\n3 1 2\n1 1 3\n2 2 6",
+    "output": "17"
+   },
+   {
+    "input": "1\n1\n1\n0\n2 1 9",
+    "output": "9"
+   }
+  ],
+  "approach": [
+   "Do not change the trays. Keep one number for each row and one for each column that says how many seeds were added to all of its trays.",
+   "For TYPE 1 raise the number of the row, and for TYPE 2 raise the number of the column.",
+   "For TYPE 3 exchange the two rows together with their two numbers. The columns do not change.",
+   "At the end the seeds in a tray are its first number plus the number of its row plus the number of its column. Take the largest result."
+  ],
+  "complexity": "O(R × C + Q) time, O(R × C) space",
+  "solution": {
+   "python": "import sys\n\ndata = list(map(int, sys.stdin.buffer.read().split()))\nr, c, q = data[:3]\nat = 3\ntrays = []\nfor _ in range(r):\n    trays.append(data[at:at + c])\n    at += c\nrow = [0] * r\ncol = [0] * c\nfor i in range(at, at + 3 * q, 3):\n    kind, x, v = data[i], data[i + 1] - 1, data[i + 2]\n    if kind == 1:\n        row[x] += v\n    elif kind == 2:\n        col[x] += v\n    else:\n        v -= 1\n        trays[x], trays[v] = trays[v], trays[x]\n        row[x], row[v] = row[v], row[x]\nprint(max(row[i] + max(a + b for a, b in zip(trays[i], col)) for i in range(r)))",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        int r = next(), c = next(), q = next();\n        int[][] trays = new int[r][c];\n        for (int[] line : trays) for (int j = 0; j < c; j++) line[j] = next();\n        long[] row = new long[r], col = new long[c];\n        while (q-- > 0) {\n            int kind = next(), x = next() - 1, v = next();\n            if (kind == 1) {\n                row[x] += v;\n            } else if (kind == 2) {\n                col[x] += v;\n            } else {\n                int[] t = trays[x];\n                trays[x] = trays[v - 1];\n                trays[v - 1] = t;\n                long s = row[x];\n                row[x] = row[v - 1];\n                row[v - 1] = s;\n            }\n        }\n        long best = 0;\n        for (int i = 0; i < r; i++) for (int j = 0; j < c; j++) best = Math.max(best, trays[i][j] + row[i] + col[j]);\n        System.out.println(best);\n    }\n}"
+  }
+ },
+ {
+  "slug": "once-around-the-lake",
+  "title": "Once around the lake",
+  "slot": "easy",
+  "topic": "Greedy, start again after a failure",
+  "asked": [
+   {
+    "when": "September 2025",
+    "role": "SP final interview after HackWithInfy, on campus",
+    "what": "Gas Station: find a station from which you can drive one full circle",
+    "source": "GeeksforGeeks",
+    "url": "https://www.geeksforgeeks.org/interview-experiences/infosys-hackwithinfy-specialit-programmer-role/"
+   }
+  ],
+  "statement": "A road goes around a large lake near Bhopal. On the road there are N petrol pumps with the numbers 1 to N clockwise, and after pump N comes pump 1 again. Because of a strike, every pump can give each motorbike only a small fixed number of litres.\n\nZoya wants to ride ONE FULL CIRCLE around the lake on an old motorbike, always clockwise. She chooses one pump as the start. At the beginning the tank is empty. At the start pump and at every other pump that she comes to, she takes all the litres that she can get there. The tank is so large that it is never full. For the road from each pump to the next one she needs a certain number of litres. If the tank has fewer litres than she needs, the motorbike stops on the road and the trip has failed. If the tank is exactly empty when she arrives at a pump, everything is fine.\n\nThe circle is complete when she arrives at the start pump again. The view is best in the morning.\n\nFind the pump from which Zoya can ride the full circle. If there are several such pumps, take the one with the smallest number. If there is none, the answer is -1.",
+  "plain": "N stations stand in a circle. Station i gives F litres, and the way to the next one needs C litres. Find the smallest station from which you can drive once around with an empty tank at the start, or print -1.",
+  "note": "The road from pump N back to pump 1 also needs petrol.",
+  "input": "Line 1: N, the number of pumps.\nNext N lines: two integers each, LITRES and NEED, the litres that the pump gives and the litres for the road to the next pump.",
+  "output": "One integer, the number of the start pump, or -1.",
+  "constraints": "1 ≤ N ≤ 100000\n0 ≤ LITRES, NEED ≤ 1000000000",
+  "explain": "From pump 1 Zoya gets 2 litres but needs 3. From pump 2 she gets 3 but needs 4.\nFrom pump 3 she gets 6 and needs 2, so 4 are left. At pump 4 she gets 1 and needs 3, so 2 are left.\nAt pump 1 she gets 2 and needs 3, so 1 is left. At pump 2 she gets 3 and needs 4, so 0 are left.\nShe is back at pump 3, so the answer is 3.",
+  "tests": [
+   {
+    "input": "4\n2 3\n3 4\n6 2\n1 3",
+    "output": "3"
+   },
+   {
+    "input": "2\n1 2\n3 3",
+    "output": "-1"
+   }
+  ],
+  "approach": [
+   "If all pumps together give less than all roads need, no start is possible.",
+   "Otherwise start at pump 1 and add LITRES minus NEED at every pump.",
+   "If the tank falls below 0 on the way after pump i, no pump from your start up to i can be the right one. Each of them would reach pump i with the same or less petrol.",
+   "So start again at pump i + 1 with an empty tank. The last start that you choose is the answer."
+  ],
+  "complexity": "O(N) time, O(1) extra space",
+  "solution": {
+   "python": "import sys\n\ndata = list(map(int, sys.stdin.read().split()))[1:]\ntotal = tank = 0\nstart = 1\nfor i in range(0, len(data), 2):\n    change = data[i] - data[i + 1]\n    total += change\n    tank += change\n    if tank < 0:\n        tank = 0\n        start = i // 2 + 2\nprint(start if total >= 0 else -1)",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next(), start = 1;\n        long total = 0, tank = 0;\n        for (int i = 1; i <= n; i++) {\n            int change = next() - next();\n            total += change;\n            tank += change;\n            if (tank < 0) {\n                tank = 0;\n                start = i + 1;\n            }\n        }\n        System.out.println(total >= 0 ? start : -1);\n    }\n}"
+  }
  }
 ];

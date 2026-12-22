@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ArrowRight } from 'lucide-react';
 
+import { AskedReports } from '@/components/infosys/asked-reports';
 import { CodingWorkspace } from '@/components/tcs-nqt/coding-workspace';
 import { ProblemText } from '@/components/tcs-nqt/problem-text';
 import { NqtShell } from '@/components/tcs-nqt/shell';
@@ -61,6 +62,7 @@ export default async function InfosysQuestionPage({ params }: Params) {
                   </p>
                 </div>
                 <ProblemText problem={question} fn={functionSpec(question)} />
+                {question.asked && <AskedReports reports={question.asked} />}
                 {question.reported && (
                   <p className="mt-5 text-xs leading-relaxed text-muted-foreground">
                     Type of question asked: {question.reported.when}. The story, numbers and tests are ours.{' '}

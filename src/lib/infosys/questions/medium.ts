@@ -974,5 +974,1173 @@ export const MEDIUM: InfyQuestion[] = [
    "python": "import sys\nfrom bisect import bisect_right\nfrom heapq import heappush, heappop\n\ndef main():\n    data = list(map(int, sys.stdin.buffer.read().split()))\n    n, h = data[0], data[1]\n    closed = sorted(data[2:2 + h])\n    rest = data[2 + h:2 + h + 2 * n]\n    pumps = sorted(zip(rest[::2], rest[1::2]))\n    chosen = []\n    for date, reward in pumps:\n        heappush(chosen, reward)\n        if len(chosen) > date - bisect_right(closed, date):\n            heappop(chosen)\n    print(sum(chosen))\n\nmain()",
    "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    public static void main(String[] args) throws IOException {\n        StreamTokenizer in = new StreamTokenizer(new BufferedInputStream(System.in));\n        in.nextToken();\n        int n = (int) in.nval;\n        in.nextToken();\n        int h = (int) in.nval;\n        Integer[] closed = new Integer[h];\n        for (int i = 0; i < h; i++) {\n            in.nextToken();\n            closed[i] = (int) in.nval;\n        }\n        Arrays.sort(closed);\n        int[][] pumps = new int[n][2];\n        for (int i = 0; i < n; i++) {\n            in.nextToken();\n            pumps[i][0] = (int) in.nval;\n            in.nextToken();\n            pumps[i][1] = (int) in.nval;\n        }\n        Arrays.sort(pumps, (p, q) -> Integer.compare(p[0], q[0]));\n        PriorityQueue<Integer> chosen = new PriorityQueue<>();\n        long income = 0;\n        int past = 0;\n        for (int[] p : pumps) {\n            while (past < h && closed[past] <= p[0]) past++;\n            chosen.add(p[1]);\n            income += p[1];\n            if (chosen.size() > p[0] - past) income -= chosen.poll();\n        }\n        System.out.println(income);\n    }\n}"
   }
+ },
+ {
+  "slug": "one-fan-for-the-wet-walls",
+  "title": "One fan for the wet walls",
+  "slot": "medium",
+  "topic": "Binary search on the time",
+  "asked": [
+   {
+    "when": "17 February 2023",
+    "role": "Power Programmer online test",
+    "what": "N painted walls dry by themselves, and one machine makes one wall dry faster. Find the shortest time",
+    "source": "LeetCode Discuss",
+    "url": "https://leetcode.com/discuss/post/3196203/"
+   }
+  ],
+  "statement": "A new school in Raipur was painted yesterday, and N walls are still wet. For each wall the painter, Dilip, knows its WETNESS, a whole number. A wall is dry when its WETNESS is 0. In every minute the WETNESS of each wall goes down by 1 by itself, because all windows are open.\n\nDilip also has ONE strong fan. At the beginning of a minute he puts it in front of one wall, and it stays there for the whole minute. In this minute the WETNESS of this wall goes down by K MORE, so by 1 + K together. After the minute he can carry the fan to another wall, or leave it where it is. Carrying it takes no time. A WETNESS never goes below 0, so a part of the wind can be wasted.\n\nThe fan cannot dry two walls in the same minute, and it always works for full minutes. The walls are white, and the doors will be green. The furniture can come only when ALL walls are dry.\n\nFind the smallest number of minutes after which all walls can be dry.",
+  "plain": "N numbers all go down by 1 per minute. In each minute you can choose one number that goes down by K more. Find the fewest minutes until no number is above 0.",
+  "note": "In the same minute the wall with the fan also dries by itself. So it loses 1 + K, not K.",
+  "input": "Line 1: N, the number of walls.\nLine 2: K, the WETNESS that the fan takes away in one minute.\nNext N lines: one integer each, the WETNESS of a wall.",
+  "output": "One integer, the smallest number of minutes.",
+  "constraints": "1 ≤ N ≤ 100000\n1 ≤ K ≤ 1000000000\n1 ≤ WETNESS ≤ 1000000000",
+  "explain": "Try 4 minutes. By themselves the walls lose 4, so the walls with 3 and 4 are dry without the fan.\nThe wall with 9 has 5 left. The fan takes 2 per minute, so it needs 3 minutes there.\nThe wall with 6 has 2 left and needs the fan for 1 minute.\nTogether these are 4 minutes of the fan, and there are 4 minutes. With 3 minutes it is not possible, so the answer is 4.",
+  "tests": [
+   {
+    "input": "4\n2\n3\n9\n6\n4",
+    "output": "4"
+   },
+   {
+    "input": "2\n5\n1\n1",
+    "output": "1"
+   }
+  ],
+  "approach": [
+   "If T minutes are enough, every longer time is enough too. So search for the smallest T with binary search.",
+   "To test T, look at each wall. By itself it loses T. What is left must be dried by the fan.",
+   "For a rest of x the fan is needed for x / K minutes, rounded up.",
+   "T is enough if all these minutes together are at most T, because the fan works for one wall per minute."
+  ],
+  "complexity": "O(N log W) time for the largest WETNESS W, O(N) space",
+  "solution": {
+   "python": "import sys\n\ndata = list(map(int, sys.stdin.read().split()))\nk = data[1]\nwalls = data[2:]\nlow, high = 1, max(walls)\nwhile low < high:\n    t = (low + high) // 2\n    need = sum((w - t + k - 1) // k for w in walls if w > t)\n    if need <= t:\n        high = t\n    else:\n        low = t + 1\nprint(low)",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next();\n        long k = next();\n        long[] walls = new long[n];\n        long low = 1, high = 1;\n        for (int i = 0; i < n; i++) {\n            walls[i] = next();\n            high = Math.max(high, walls[i]);\n        }\n        while (low < high) {\n            long t = (low + high) / 2, need = 0;\n            for (long w : walls) if (w > t) need += (w - t + k - 1) / k;\n            if (need <= t) high = t;\n            else low = t + 1;\n        }\n        System.out.println(low);\n    }\n}"
+  }
+ },
+ {
+  "slug": "bundles-of-three-cards",
+  "title": "Bundles of three cards",
+  "slot": "medium",
+  "topic": "Dynamic programming over the values",
+  "asked": [
+   {
+    "when": "7 May 2021",
+    "role": "InfyTQ Advantage round",
+    "what": "Make as many triplets as possible. A triplet has three equal or three consecutive numbers",
+    "source": "LeetCode Discuss",
+    "url": "https://leetcode.com/discuss/post/1195692/"
+   },
+   {
+    "when": "May 2021",
+    "role": "HackWithInfy 2021 online test",
+    "what": "The same triplet question, given to another group of candidates",
+    "source": "Codeforces blog",
+    "url": "https://codeforces.com/blog/entry/90569"
+   }
+  ],
+  "statement": "In a tea shop in Kolkata some old friends play a card game of their own. The cards have only numbers, and the largest number on a card is M. In the middle of the table lie N open cards. Some numbers can be there many times, and some can be missing.\n\nBimal takes cards from the table and makes BUNDLES. A BUNDLE always has exactly three cards. There are only two kinds. In a SAME BUNDLE all three cards have the same number, for example 4, 4, 4. In a RUN BUNDLE the three numbers follow each other, for example 4, 5, 6. The order in which the cards lie on the table does not matter, so Bimal can take any three cards.\n\nA card can be part of only one BUNDLE. Cards that are left over stay on the table and give no points. Every BUNDLE gives one point, and both kinds are worth the same. The loser pays for the tea, which costs 12 rupees per cup.\n\nFind the largest number of BUNDLES that Bimal can make.",
+  "plain": "You have N numbers from 1 to M. Make as many groups of three as possible. A group is three equal numbers or three consecutive numbers, and every number is used at most once.",
+  "note": "Taking all SAME BUNDLES first is not always best, and taking all RUN BUNDLES first is not always best either.",
+  "input": "Line 1: N, the number of cards.\nLine 2: M, the largest number that a card can have.\nNext N lines: one integer each, the number on a card.",
+  "output": "One integer, the largest number of BUNDLES.",
+  "constraints": "1 ≤ N ≤ 100000\n1 ≤ M ≤ 10000\n1 ≤ number on a card ≤ M",
+  "explain": "The cards are 2, 2, 2, 3, 3, 4, 4 and 5.\nTake the RUN BUNDLES 2, 3, 4 and 2, 3, 4. Then 2 and 5 are left over, and there are 2 BUNDLES.\nIf you take 2, 2, 2 first, then 3, 4, 5 is the only other BUNDLE. This is also 2.\nThere are 8 cards, so 3 BUNDLES are not possible. The answer is 2.",
+  "tests": [
+   {
+    "input": "8\n5\n2\n2\n2\n3\n3\n4\n4\n5",
+    "output": "2"
+   },
+   {
+    "input": "4\n9\n1\n2\n4\n5",
+    "output": "0"
+   }
+  ],
+  "approach": [
+   "Count how many cards have each number.",
+   "You never need three RUN BUNDLES that start at the same number, because they can be changed into three SAME BUNDLES. So 0, 1 or 2 of them are enough.",
+   "Go through the numbers. The state is (a, b), where a RUN BUNDLES started two numbers before and b started one number before.",
+   "At number x choose c, the RUN BUNDLES that start here. They use a + b + c cards of x. The rest gives SAME BUNDLES, the rest divided by 3.",
+   "At the end no RUN BUNDLE may still be open, so read the state (0, 0)."
+  ],
+  "complexity": "O(N + 27 M) time, O(M) space",
+  "solution": {
+   "python": "import sys\n\ndata = list(map(int, sys.stdin.read().split()))\nm = data[1]\ncount = [0] * (m + 3)\nfor x in data[2:]:\n    count[x] += 1\nbest = {(0, 0): 0}\nfor x in range(1, m + 3):\n    new = {}\n    for (a, b), bundles in best.items():\n        rest = count[x] - a - b\n        for c in range(min(2, rest) + 1):\n            value = bundles + a + (rest - c) // 3\n            if value > new.get((b, c), -1):\n                new[b, c] = value\n    best = new\nprint(best[0, 0])",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next(), m = next();\n        int[] count = new int[m + 3];\n        for (int i = 0; i < n; i++) count[next()]++;\n        int[][] best = new int[3][3];\n        for (int[] line : best) Arrays.fill(line, -1);\n        best[0][0] = 0;\n        for (int x = 1; x <= m + 2; x++) {\n            int[][] made = new int[3][3];\n            for (int[] line : made) Arrays.fill(line, -1);\n            for (int a = 0; a < 3; a++) {\n                for (int b = 0; b < 3; b++) {\n                    if (best[a][b] < 0) continue;\n                    int rest = count[x] - a - b;\n                    for (int c = 0; c <= Math.min(2, rest); c++)\n                        made[b][c] = Math.max(made[b][c], best[a][b] + a + (rest - c) / 3);\n                }\n            }\n            best = made;\n        }\n        System.out.println(best[0][0]);\n    }\n}"
+  }
+ },
+ {
+  "slug": "exactly-k-gift-boxes",
+  "title": "Exactly K gift boxes",
+  "slot": "medium",
+  "topic": "Counting knapsack with an exact number of items",
+  "asked": [
+   {
+    "when": "6 March 2022",
+    "role": "HackWithInfy 2022, round 1",
+    "what": "Count the ways to choose exactly K numbers, with repeats, so that the sum is at most M",
+    "source": "LeetCode Discuss",
+    "url": "https://leetcode.com/discuss/post/1825509/"
+   }
+  ],
+  "statement": "The sweet shop of Mrs Pillai in Thrissur has N kinds of gift boxes for Onam. The boxes of one kind all look the same, and there are more than enough of each kind. Two different kinds can have the same price, but they are still different kinds, because they have different sweets inside.\n\nA company wants to give a present to exactly K workers, so it must buy exactly K boxes. It can take several boxes of the same kind, and it does not have to take every kind. All K boxes together may cost at most M rupees. A shop assistant puts them into one large basket, so the order in which they are taken does not matter.\n\nA PLAN says how many boxes of each kind are bought. Two PLANS are different if the number of boxes is different for at least one kind. The company does not have to spend all of its money. The baskets are made of cane and are free.\n\nFind how many different PLANS there are. The number can be very large, so print the remainder when it is divided by 1000000007.",
+  "plain": "You have N prices and can take each one any number of times. Count the ways to take exactly K items with a total of at most M, modulo 1000000007. The order does not matter.",
+  "note": "Kinds with the same price are different kinds. With two kinds for 5 rupees and K = 1 there are two PLANS.",
+  "input": "Line 1: N, the number of kinds.\nLine 2: K, the number of boxes to buy.\nLine 3: M, the money in rupees.\nNext N lines: one integer each, the price of one box of a kind.",
+  "output": "One integer, the number of PLANS, modulo 1000000007.",
+  "constraints": "1 ≤ N ≤ 50\n1 ≤ K ≤ 50\n1 ≤ M ≤ 500\n1 ≤ price ≤ 500",
+  "explain": "There are three kinds with the prices 2, 3 and 3. The company buys 2 boxes and has 5 rupees.\nTwo boxes of the first kind cost 4 rupees.\nOne box of the first kind and one of the second kind cost 5 rupees.\nOne box of the first kind and one of the third kind also cost 5 rupees.\nTwo boxes for 3 rupees cost 6, which is too much. There are 3 PLANS.",
+  "tests": [
+   {
+    "input": "3\n2\n5\n2\n3\n3",
+    "output": "3"
+   },
+   {
+    "input": "2\n3\n8\n4\n5",
+    "output": "0"
+   }
+  ],
+  "approach": [
+   "Let ways[j][s] be the number of ways to take exactly j boxes that cost s rupees together.",
+   "At the start only ways[0][0] is 1.",
+   "Go through the kinds one after the other. For a kind with the price c add ways[j - 1][s - c] to ways[j][s], with j going up. So the same kind can be used many times.",
+   "Because the kinds are done one after the other, each PLAN is counted only once.",
+   "The answer is the sum of ways[K][s] for all s up to M."
+  ],
+  "complexity": "O(N × K × M) time, O(K × M) space",
+  "solution": {
+   "python": "import sys\n\nMOD = 1000000007\nn, k, m, *prices = map(int, sys.stdin.read().split())\nways = [[0] * (m + 1) for _ in range(k + 1)]\nways[0][0] = 1\nfor c in prices:\n    for j in range(1, k + 1):\n        before, now = ways[j - 1], ways[j]\n        for s in range(c, m + 1):\n            if before[s - c]:\n                now[s] = (now[s] + before[s - c]) % MOD\nprint(sum(ways[k]) % MOD)",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next(), k = next(), m = next();\n        long mod = 1000000007;\n        long[][] ways = new long[k + 1][m + 1];\n        ways[0][0] = 1;\n        while (n-- > 0) {\n            int c = next();\n            for (int j = 1; j <= k; j++)\n                for (int s = c; s <= m; s++)\n                    ways[j][s] = (ways[j][s] + ways[j - 1][s - c]) % mod;\n        }\n        long total = 0;\n        for (long w : ways[k]) total += w;\n        System.out.println(total % mod);\n    }\n}"
+  }
+ },
+ {
+  "slug": "glue-for-the-number-strip",
+  "title": "Glue for the number strip",
+  "slot": "medium",
+  "topic": "Partition DP, few different OR values",
+  "asked": [
+   {
+    "when": "8 March 2022",
+    "role": "HackWithInfy 2022 online test",
+    "what": "Split Array: cut a list into parts of at most M numbers so that the sum of the bitwise ORs is as small as possible",
+    "source": "LeetCode Discuss",
+    "url": "https://leetcode.com/discuss/post/1831475/"
+   }
+  ],
+  "statement": "A printing house in Sivakasi makes long paper strips with N whole numbers in a row. For the parcels each strip must be cut into PARTS. A PART is a piece of neighbouring numbers, and every number is in exactly one PART. The numbers keep their order. The parcel boxes are short, so a PART can have at most M numbers. A PART with only one number is fine.\n\nThe back of every PART gets glue, and an old machine decides how much. The machine reads the numbers of the PART in BINARY form. At each binary place it looks if at least one of the numbers has a 1 there. If yes, the result has a 1 at this place, otherwise it has a 0. This result is the BITWISE OR of the numbers. For the numbers 5 (101) and 3 (011) it is 7 (111). The machine uses as many drops of glue as this result says.\n\nCutting itself costs nothing, and the paper is yellow. The owner, Murugan, wants to use as little glue as possible for the whole strip.\n\nFind the smallest number of drops.",
+  "plain": "Cut a list into groups of neighbours with at most M numbers each. The cost of a group is the bitwise OR of its numbers. Make the sum of the costs as small as possible.",
+  "note": "The answer can be larger than 2147483647, so a 32-bit number is not enough.",
+  "input": "Line 1: N, the number of numbers on the strip.\nLine 2: M, the largest number of numbers in one PART.\nNext N lines: one integer each, the numbers on the strip, from left to right.",
+  "output": "One integer, the smallest number of drops of glue.",
+  "constraints": "1 ≤ N ≤ 30000\n1 ≤ M ≤ N\n0 ≤ number on the strip ≤ 1000000000",
+  "explain": "The strip is 4, 4, 1, 8, 9 and a PART can have at most 2 numbers.\nTake 4 and 4 together. This costs 4 drops.\nTake 1 alone. This costs 1 drop.\nTake 8 and 9 together. This costs 9 drops.\nTogether these are 14 drops. No other way of cutting is cheaper.",
+  "tests": [
+   {
+    "input": "5\n2\n4\n4\n1\n8\n9",
+    "output": "14"
+   },
+   {
+    "input": "3\n1\n2\n2\n2",
+    "output": "6"
+   }
+  ],
+  "approach": [
+   "Let best[i] be the fewest drops for the first i numbers. The last PART ends at i and starts somewhere in the last M places.",
+   "More numbers never need less glue, so best never goes down. If several starts give the same OR, the leftmost of them is the best one.",
+   "If you go to the left from i, the OR can only get new 1s. So there are at most 31 different OR values.",
+   "Keep a short list of these values, each with its leftmost start. For the next number, OR it into all values and join the equal ones.",
+   "For each value test its leftmost start that is still inside the last M places."
+  ],
+  "complexity": "O(N × 31) time, O(N) space",
+  "solution": {
+   "python": "import sys\n\ndef main():\n    data = list(map(int, sys.stdin.read().split()))\n    n, m = data[0], data[1]\n    best = [0] * (n + 1)\n    groups = []\n    for i in range(1, n + 1):\n        x = data[i + 1]\n        first = i - m + 1\n        new = []\n        last = -1\n        for value, start in groups:\n            value |= x\n            if value != last:\n                new.append((value, start))\n                last = value\n        if x != last:\n            new.append((x, i))\n        while len(new) > 1 and new[1][1] <= first:\n            new.pop(0)\n        if new[0][1] < first:\n            new[0] = (new[0][0], first)\n        groups = new\n        best[i] = min(value + best[start - 1] for value, start in new)\n    print(best[n])\n\nmain()",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next(), m = next();\n        long[] best = new long[n + 1];\n        int[] value = new int[40], start = new int[40];\n        int size = 0;\n        for (int i = 1; i <= n; i++) {\n            int x = next(), first = i - m + 1, kept = 0;\n            value[size] = 0;\n            start[size++] = i;\n            for (int g = 0; g < size; g++) {\n                int v = value[g] | x;\n                if (kept > 0 && value[kept - 1] == v) continue;\n                value[kept] = v;\n                start[kept++] = start[g];\n            }\n            size = kept;\n            int drop = 0;\n            while (drop + 1 < size && start[drop + 1] <= first) drop++;\n            size -= drop;\n            System.arraycopy(value, drop, value, 0, size);\n            System.arraycopy(start, drop, start, 0, size);\n            start[0] = Math.max(start[0], first);\n            best[i] = Long.MAX_VALUE;\n            for (int g = 0; g < size; g++) best[i] = Math.min(best[i], value[g] + best[start[g] - 1]);\n        }\n        System.out.println(best[n]);\n    }\n}"
+  }
+ },
+ {
+  "slug": "engines-of-the-parade-clock",
+  "title": "Engines of the parade clock",
+  "slot": "medium",
+  "topic": "Prime powers as bits, set cover",
+  "asked": [
+   {
+    "when": "26 October 2025",
+    "role": "SP on-site coding round",
+    "what": "Find the fewest numbers whose LCM is the LCM of the whole list",
+    "source": "GeeksforGeeks",
+    "url": "https://www.geeksforgeeks.org/interview-experiences/company-name-interview-experience-for-job-title-31/"
+   },
+   {
+    "when": "29 September 2025",
+    "role": "SP on-site coding round after HackWithInfy",
+    "what": "Shortest subsequence with the same LCM as the whole list, N up to 50",
+    "source": "GeeksforGeeks",
+    "url": "https://www.geeksforgeeks.org/interview-experiences/infosys-interview-experience-for-specialist-programmer-sp-role/"
+   }
+  ],
+  "statement": "For the Dussehra parade in Mysuru there is a tall wooden clock with N small engines behind it. Each engine has a PERIOD, a whole number of seconds. An engine with the PERIOD 6 rings its bell after 6 seconds, after 12 seconds, after 18 seconds, and so on. All engines are started in the same moment.\n\nThe first moment after the start in which ALL engines ring together is called the GREAT BELL. The people love the GREAT BELL, and the parade starts with it. The clock weighs more than two elephants.\n\nThis year there is not enough diesel for all engines. The clock master, Raghavendra, wants to start only some of the engines and to leave the others silent. But nobody should hear a difference in the time of the GREAT BELL. So the first moment in which all STARTED engines ring together must be the same as with all N engines. At least one engine must be started.\n\nFind the smallest number of engines that Raghavendra must start.",
+  "plain": "You get N numbers from 1 to 40. Choose as few of them as possible so that the least common multiple of the chosen numbers is the least common multiple of all numbers.",
+  "note": "Taking the engine that helps most at the moment does not always give the smallest number.",
+  "input": "Line 1: N, the number of engines.\nNext N lines: one integer each, the PERIOD of an engine in seconds.",
+  "output": "One integer, the smallest number of engines.",
+  "constraints": "1 ≤ N ≤ 100000\n1 ≤ PERIOD ≤ 40",
+  "explain": "The PERIODS are 4, 6, 10, 15, 12 and 5. All engines ring together after 60 seconds.\nThe engine with 12 alone rings after 12 seconds, and no single engine reaches 60.\nWith 12 and 10 the first common moment is after 60 seconds.\nSo 2 engines are enough.",
+  "tests": [
+   {
+    "input": "6\n4\n6\n10\n15\n12\n5",
+    "output": "2"
+   },
+   {
+    "input": "3\n1\n1\n1",
+    "output": "1"
+   }
+  ],
+  "approach": [
+   "The least common multiple needs, for each prime, the highest power of this prime in any of the numbers.",
+   "There are at most 12 primes up to 40. Give each of these highest powers one bit.",
+   "A number covers a bit if it can be divided by this highest power. So each number becomes a set of bits, and there are at most 40 different sets.",
+   "Let best[mask] be the fewest engines that cover the bits of mask. From each mask try every different set.",
+   "If all PERIODS are 1, there are no bits, but one engine must still be started."
+  ],
+  "complexity": "O(N + 2^P × 40) time for P primes, O(2^P) space",
+  "solution": {
+   "python": "import sys\n\nperiods = set(map(int, sys.stdin.read().split()[1:]))\npowers = []\nfor p in range(2, 41):\n    if all(p % d for d in range(2, p)):\n        top = 1\n        for x in periods:\n            while x % (top * p) == 0:\n                top *= p\n        if top > 1:\n            powers.append(top)\nsets = {sum(1 << i for i, q in enumerate(powers) if x % q == 0) for x in periods}\nfull = (1 << len(powers)) - 1\nseen = {0}\nlevel = {0}\ncount = 0\nwhile full not in seen:\n    count += 1\n    level = {m | s for m in level for s in sets} - seen\n    seen |= level\nprint(max(1, count))",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next();\n        boolean[] there = new boolean[41];\n        for (int i = 0; i < n; i++) there[next()] = true;\n        int[] powers = new int[12];\n        int size = 0;\n        for (int p = 2; p <= 40; p++) {\n            boolean prime = true;\n            for (int d = 2; d < p; d++) if (p % d == 0) prime = false;\n            int top = 1;\n            for (int x = 1; x <= 40 && prime; x++) while (there[x] && x % (top * p) == 0) top *= p;\n            if (top > 1) powers[size++] = top;\n        }\n        int full = (1 << size) - 1;\n        int[] best = new int[full + 1];\n        Arrays.fill(best, 99);\n        best[0] = 0;\n        for (int mask = 0; mask <= full; mask++) {\n            for (int x = 1; x <= 40; x++) {\n                if (!there[x]) continue;\n                int to = mask;\n                for (int i = 0; i < size; i++) if (x % powers[i] == 0) to |= 1 << i;\n                best[to] = Math.min(best[to], best[mask] + 1);\n            }\n        }\n        System.out.println(Math.max(1, best[full]));\n    }\n}"
+  }
+ },
+ {
+  "slug": "ships-in-the-open-sea",
+  "title": "Ships in the open sea",
+  "slot": "medium",
+  "topic": "Flood fill, with a rule for the border",
+  "asked": [
+   {
+    "when": "2026",
+    "role": "DSE and SP, preparation list",
+    "what": "Number of Islands",
+    "source": "Great Learning list",
+    "url": "https://www.mygreatlearning.com/blog/infosys-sp-dse-coding-questions-with-answers-2026/"
+   },
+   {
+    "when": "August 2024",
+    "role": "SP on-site interview after the on-campus test, VIT Vellore",
+    "what": "Count the groups of warships on a grid, like Number of Islands",
+    "source": "GeeksforGeeks",
+    "url": "https://www.geeksforgeeks.org/interview-experiences/infosys-interview-experience-specialist-programmer-full-time-on-campus-2025-batch/"
+   }
+  ],
+  "statement": "A coast guard station near Visakhapatnam gets a picture of the sea from a satellite. The picture has R rows and C columns of small squares. A square with 1 shows a piece of a ship, and a square with 0 shows only water.\n\nTwo squares with 1 belong to the same SHIP if one of them is directly above, below, left or right of the other. If a third square touches the second one in the same way, it also belongs to this SHIP, and so on. Squares that touch only at a corner do not belong together because of this corner. The ships have very strange forms, because many of them pull nets.\n\nIf at least one square of a SHIP lies in the first row, the last row, the first column or the last column, the picture may have cut the SHIP. Then nobody can say how large it really is. The officer, Lieutenant Das, ignores such a SHIP completely. All others are called FULL SHIPS. The picture was taken at 6 in the morning.\n\nFind the number of FULL SHIPS and the number of squares of the largest FULL SHIP. If there is no FULL SHIP, both numbers are 0.",
+  "plain": "On a grid of 0 and 1, look at the groups of 1s that are connected up, down, left and right. Ignore every group that touches the border of the grid. Print how many groups are left and the size of the largest one.",
+  "note": "A SHIP that touches the border with only one square is ignored with all of its squares.",
+  "input": "Line 1: R, the number of rows.\nLine 2: C, the number of columns.\nNext R lines: one word each, C characters 0 or 1, a row of the picture.",
+  "output": "Two integers on one line with a space between them, the number of FULL SHIPS and the squares of the largest one.",
+  "constraints": "1 ≤ R, C ≤ 300",
+  "explain": "The SHIP at the top left has a square in the first row, so it is ignored.\nIn row 3 there are two squares side by side in the columns 4 and 5, and one more below them in row 4, column 4. This is a FULL SHIP with 3 squares.\nThe square in row 4, column 2 touches no other square with 1 and is a FULL SHIP with 1 square.\nThe answer is 2 3.",
+  "tests": [
+   {
+    "input": "5\n6\n110000\n010000\n000110\n010100\n000000",
+    "output": "2 3"
+   },
+   {
+    "input": "2\n2\n11\n01",
+    "output": "0 0"
+   }
+  ],
+  "approach": [
+   "Go through all squares. When you find a 1 that was not visited, start a search from there.",
+   "The search goes to all neighbours up, down, left and right that are 1, and marks each of them as visited.",
+   "On the way count the squares, and remember if one of them lies on the border.",
+   "If none does, count one FULL SHIP and compare its size with the largest one.",
+   "Use a list or a queue for the search. A very long SHIP can be too deep for recursion."
+  ],
+  "complexity": "O(R × C) time and space",
+  "solution": {
+   "python": "import sys\n\ndef main():\n    data = sys.stdin.read().split()\n    r, c = int(data[0]), int(data[1])\n    sea = [list(row) for row in data[2:]]\n    ships = largest = 0\n    for i in range(r):\n        for j in range(c):\n            if sea[i][j] == '0':\n                continue\n            sea[i][j] = '0'\n            todo = [(i, j)]\n            cut = False\n            for x, y in todo:\n                if x == 0 or y == 0 or x == r - 1 or y == c - 1:\n                    cut = True\n                for a, b in ((x - 1, y), (x + 1, y), (x, y - 1), (x, y + 1)):\n                    if 0 <= a < r and 0 <= b < c and sea[a][b] == '1':\n                        sea[a][b] = '0'\n                        todo.append((a, b))\n            if not cut:\n                ships += 1\n                largest = max(largest, len(todo))\n    print(ships, largest)\n\nmain()",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        int r = next(), c = next();\n        char[][] sea = new char[r][];\n        for (int i = 0; i < r; i++) sea[i] = word().toCharArray();\n        int[] todo = new int[r * c];\n        int[] dx = {-1, 1, 0, 0}, dy = {0, 0, -1, 1};\n        int ships = 0, largest = 0;\n        for (int s = 0; s < r * c; s++) {\n            if (sea[s / c][s % c] == '0') continue;\n            sea[s / c][s % c] = '0';\n            todo[0] = s;\n            int size = 1;\n            boolean cut = false;\n            for (int at = 0; at < size; at++) {\n                int x = todo[at] / c, y = todo[at] % c;\n                if (x == 0 || y == 0 || x == r - 1 || y == c - 1) cut = true;\n                for (int d = 0; d < 4; d++) {\n                    int a = x + dx[d], b = y + dy[d];\n                    if (a < 0 || b < 0 || a >= r || b >= c || sea[a][b] == '0') continue;\n                    sea[a][b] = '0';\n                    todo[size++] = a * c + b;\n                }\n            }\n            if (!cut) {\n                ships++;\n                largest = Math.max(largest, size);\n            }\n        }\n        System.out.println(ships + \" \" + largest);\n    }\n}"
+  }
+ },
+ {
+  "slug": "the-book-of-temple-steps",
+  "title": "The book of temple steps",
+  "slot": "medium",
+  "topic": "Count the patterns, then build the answer",
+  "asked": [
+   {
+    "when": "September 2025",
+    "role": "SP final interview after HackWithInfy, on campus",
+    "what": "Generate all valid strings of N pairs of brackets",
+    "source": "GeeksforGeeks",
+    "url": "https://www.geeksforgeeks.org/interview-experiences/infosys-hackwithinfy-specialit-programmer-role/"
+   }
+  ],
+  "statement": "In front of an old temple near Hampi the walkway goes up and down over many small steps. A dancer from the village, Kaveri, walks there in the evening. She writes every walk as a row of brackets. The sign ( means one step UP, and the sign ) means one step DOWN.\n\nA walk is GOOD if it has exactly N steps UP and exactly N steps DOWN, and if Kaveri never goes lower than the place where she started. So in every beginning part of the row there are at least as many ( as ). At the end she is again at the height where she started. All steps are 18 centimetres high.\n\nShe has a thick book with all GOOD walks for this N, one walk on each page. The walks are sorted like words in a dictionary, and the sign ( comes before the sign ). So the first page has the walk that starts with N steps UP and then has N steps DOWN.\n\nLast night the wind took one page out of the book. The numbers of the pages can still be read, and page K is missing. Find the walk that was on page K.",
+  "plain": "Look at all correct strings with N pairs of brackets, sorted so that ( comes before ). Print the string number K.",
+  "note": "For N = 30 the book has more than 3000000000000000 pages. You cannot write all walks and count them.",
+  "input": "Line 1: N, the number of steps UP.\nLine 2: K, the number of the missing page. The first page has the number 1.",
+  "output": "One line, the walk on page K.",
+  "constraints": "1 ≤ N ≤ 30\n1 ≤ K ≤ number of pages in the book",
+  "explain": "For N = 3 there are five GOOD walks.\nIn the order of the book they are ((())), (()()), (())(), ()(()) and ()()().\nPage 4 has the walk ()(()).",
+  "tests": [
+   {
+    "input": "3\n4",
+    "output": "()(())"
+   },
+   {
+    "input": "2\n1",
+    "output": "(())"
+   }
+  ],
+  "approach": [
+   "Let count[left][h] be the number of ways to finish a walk if there are still left steps and you are h steps above the start.",
+   "From height h one step goes to h + 1 or, if h is more than 0, to h - 1. With 0 steps left only the height 0 is good.",
+   "Build the walk sign by sign. First think of a ( at the next place and look how many walks start in this way.",
+   "If K is not larger than this number, take the (. Otherwise subtract the number from K and take the )."
+  ],
+  "complexity": "O(N²) time and space",
+  "solution": {
+   "python": "n = int(input())\nk = int(input())\nsize = 2 * n\ncount = [[0] * (size + 2) for _ in range(size + 1)]\ncount[0][0] = 1\nfor left in range(1, size + 1):\n    for h in range(size + 1):\n        count[left][h] = count[left - 1][h + 1] + (count[left - 1][h - 1] if h else 0)\nwalk = ''\nh = 0\nfor left in range(size - 1, -1, -1):\n    ways = count[left][h + 1]\n    if k <= ways:\n        walk += '('\n        h += 1\n    else:\n        k -= ways\n        walk += ')'\n        h -= 1\nprint(walk)",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        int size = 2 * next();\n        long k = Long.parseLong(word());\n        long[][] count = new long[size + 1][size + 2];\n        count[0][0] = 1;\n        for (int left = 1; left <= size; left++)\n            for (int h = 0; h <= size; h++)\n                count[left][h] = count[left - 1][h + 1] + (h > 0 ? count[left - 1][h - 1] : 0);\n        StringBuilder walk = new StringBuilder();\n        int h = 0;\n        for (int left = size - 1; left >= 0; left--) {\n            long ways = count[left][h + 1];\n            if (k <= ways) {\n                walk.append('(');\n                h++;\n            } else {\n                k -= ways;\n                walk.append(')');\n                h--;\n            }\n        }\n        System.out.println(walk);\n    }\n}"
+  }
+ },
+ {
+  "slug": "the-next-lucky-number",
+  "title": "The next lucky number",
+  "slot": "medium",
+  "topic": "Next permutation, several times",
+  "asked": [
+   {
+    "when": "2022–25",
+    "role": "DSE and SP",
+    "what": "Next permutation",
+    "source": "CampusMonk list",
+    "url": "https://campusmonk.in/top-50-infosys-coding-questions-2021-2026-se-dse-sp-roles-pyq-easy-medium-hard/"
+   },
+   {
+    "when": "30 September 2024",
+    "role": "SP interview in the office after HackWithInfy",
+    "what": "Find the smallest larger number that can be made from the same digits",
+    "source": "GeeksforGeeks",
+    "url": "https://www.geeksforgeeks.org/interview-experiences/infosys-interview-experience-for-specialist-programmer-role/"
+   }
+  ],
+  "statement": "A small bank in Guwahati gives every locker a long number made of brass digits. The digits hang on hooks beside each other on the door. When a customer gives a locker back, the bank does not buy new digits. The locksmith, Pranjal, takes the old digits off the door and hangs all of them up again in a different order.\n\nThe bank has a fixed rule for this. The new number must be the NEXT NUMBER. This is the smallest number that is larger than the old one and that has exactly the same digits, each of them the same number of times. Not one digit may be left over. The brass is cleaned with lemon juice.\n\nA locker was given back K times since the door was made. Each time Pranjal hung up the NEXT NUMBER of the number that was on the door at that time. If there is no NEXT NUMBER at some time, because the digits already show the largest number that is possible, the door must be thrown away, and no number is left.\n\nFind the number on the door after K changes. If the door was thrown away, the answer is -1.",
+  "plain": "You get a number as a string. Replace it K times by the next larger number that has the same digits. Print the result, or -1 if at some time there is no larger number.",
+  "note": "The number can have 1000 digits, so it does not fit into a normal number type. Work with the digits.",
+  "input": "Line 1: the first number on the door, one word of digits. It does not start with 0.\nLine 2: K, the number of changes.",
+  "output": "One line, the number on the door after K changes, or -1.",
+  "constraints": "1 ≤ digits in the number ≤ 1000\n1 ≤ K ≤ 1000",
+  "explain": "The first number is 2431.\nThe next larger number with the digits 1, 2, 3 and 4 is 3124.\nThe one after it is 3142.\nAfter 2 changes the door shows 3142.",
+  "tests": [
+   {
+    "input": "2431\n2",
+    "output": "3142"
+   },
+   {
+    "input": "551\n1",
+    "output": "-1"
+   }
+  ],
+  "approach": [
+   "From the right end, find the first digit that is smaller than the digit after it. Everything behind this place goes down, so it cannot become larger.",
+   "If there is no such digit, the number is already the largest one. Print -1.",
+   "Exchange this digit with the smallest larger digit behind it. This is the first larger one from the right.",
+   "Turn the part behind the place around, so that it goes up. Now it is as small as possible.",
+   "Do all of this K times."
+  ],
+  "complexity": "O(K × L) time for L digits, O(L) space",
+  "solution": {
+   "python": "digits = list(input().strip())\nk = int(input())\nfor _ in range(k):\n    i = len(digits) - 2\n    while i >= 0 and digits[i] >= digits[i + 1]:\n        i -= 1\n    if i < 0:\n        digits = ['-1']\n        break\n    j = len(digits) - 1\n    while digits[j] <= digits[i]:\n        j -= 1\n    digits[i], digits[j] = digits[j], digits[i]\n    digits[i + 1:] = digits[:i:-1]\nprint(''.join(digits))",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    static void swap(char[] d, int i, int j) {\n        char t = d[i];\n        d[i] = d[j];\n        d[j] = t;\n    }\n\n    public static void main(String[] args) throws IOException {\n        char[] digits = word().toCharArray();\n        int k = next(), n = digits.length;\n        while (k-- > 0) {\n            int i = n - 2;\n            while (i >= 0 && digits[i] >= digits[i + 1]) i--;\n            if (i < 0) {\n                System.out.println(-1);\n                return;\n            }\n            int j = n - 1;\n            while (digits[j] <= digits[i]) j--;\n            swap(digits, i, j);\n            for (int a = i + 1, b = n - 1; a < b; a++, b--) swap(digits, a, b);\n        }\n        System.out.println(new String(digits));\n    }\n}"
+  }
+ },
+ {
+  "slug": "one-song-from-two-singers",
+  "title": "One song from two singers",
+  "slot": "medium",
+  "topic": "Longest common subsequence with weights",
+  "asked": [
+   {
+    "when": "2 August 2026",
+    "role": "DSE and SP online test",
+    "what": "Longest Common Subsequence of two strings, with some more conditions",
+    "source": "LeetCode Discuss",
+    "url": "https://leetcode.com/discuss/post/8436797/"
+   },
+   {
+    "when": "2026",
+    "role": "DSE and SP, preparation list",
+    "what": "Longest Common Subsequence",
+    "source": "Great Learning list",
+    "url": "https://www.mygreatlearning.com/blog/infosys-sp-dse-coding-questions-with-answers-2026/"
+   },
+   {
+    "when": "September 2025",
+    "role": "SP interviews after HackWithInfy",
+    "what": "Longest Common Subsequence, asked to other candidates of the day",
+    "source": "LeetCode Discuss",
+    "url": "https://leetcode.com/discuss/post/7233305/"
+   },
+   {
+    "when": "17 November 2022",
+    "role": "SP interview after HackWithInfy 2022",
+    "what": "Make two strings equal with the fewest deletions, which needs the same table",
+    "source": "LeetCode Discuss",
+    "url": "https://leetcode.com/discuss/post/2822960/"
+   },
+   {
+    "when": "8 March 2022",
+    "role": "DSE interview, off campus",
+    "what": "Length of the Longest Common Subsequence, code on paper",
+    "source": "GeeksforGeeks",
+    "url": "https://www.geeksforgeeks.org/interview-experiences/infosys-interview-experience-for-dse-4/"
+   }
+  ],
+  "statement": "Two old singers near Jodhpur, Bhuri and Kanha, both know a very old song, but each of them remembers it a little differently. A music student wrote both versions down. Every sound of the song is one small letter, so each version is one long word.\n\nThe student wants to find the CORE of the song. A CORE is a row of letters that can be found in both versions in the same order. Between two letters of the CORE there can be other letters in both versions, and these are simply left out. No letter may be used twice, and the order must never be changed.\n\nNot all sounds are equal. The sounds a, e, i, o and u are sung long, and each of them has a VALUE of 2. All other letters are short and have a VALUE of 1. The VALUE of a CORE is the sum over all of its letters. The recording was made with an old tape machine.\n\nThere can be many different COREs. Find the largest VALUE that a CORE can have. If the two versions have no letter in common, the answer is 0.",
+  "plain": "Find a common subsequence of two strings. Each vowel in it is worth 2 and every other letter is worth 1. Print the largest total worth.",
+  "note": "The CORE with the most letters is not always the one with the largest VALUE.",
+  "input": "Line 1: the version of Bhuri, one word of small letters.\nLine 2: the version of Kanha, one word of small letters.",
+  "output": "One integer, the largest VALUE of a CORE.",
+  "constraints": "1 ≤ letters in each version ≤ 1500",
+  "explain": "The versions are mandir and nadi.\nThe letters a, d, i stand in this order in both versions. Their VALUE is 2 + 1 + 2 = 5.\nThe letter n comes before a in the second version. In the first version it comes after a, so it cannot be used together with a.\nWith n, d, i the VALUE is only 4. The answer is 5.",
+  "tests": [
+   {
+    "input": "mandir\nnadi",
+    "output": "5"
+   },
+   {
+    "input": "pqr\nxyz",
+    "output": "0"
+   }
+  ],
+  "approach": [
+   "Let best[i][j] be the largest VALUE for the first i letters of one version and the first j letters of the other one.",
+   "If the last two letters are equal, use them: best[i - 1][j - 1] plus the VALUE of this letter.",
+   "Otherwise leave out one of them: the larger one of best[i - 1][j] and best[i][j - 1].",
+   "Each row needs only the row before it, so two rows are enough."
+  ],
+  "complexity": "O(L × M) time for the two lengths, O(M) space",
+  "solution": {
+   "python": "def main():\n    first = input().strip()\n    second = input().strip()\n    best = [0] * (len(second) + 1)\n    for a in first:\n        value = 2 if a in 'aeiou' else 1\n        corner = left = 0\n        new = [0]\n        for b, up in zip(second, best[1:]):\n            if a == b:\n                left = corner + value\n            elif up > left:\n                left = up\n            new.append(left)\n            corner = up\n        best = new\n    print(best[-1])\n\nmain()",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        char[] first = word().toCharArray(), second = word().toCharArray();\n        int[] best = new int[second.length + 1];\n        for (char a : first) {\n            int value = \"aeiou\".indexOf(a) >= 0 ? 2 : 1;\n            int[] now = new int[second.length + 1];\n            for (int j = 1; j <= second.length; j++)\n                now[j] = a == second[j - 1] ? best[j - 1] + value : Math.max(best[j], now[j - 1]);\n            best = now;\n        }\n        System.out.println(best[second.length]);\n    }\n}"
+  }
+ },
+ {
+  "slug": "the-shelf-behind-the-counter",
+  "title": "The shelf behind the counter",
+  "slot": "medium",
+  "topic": "LRU cache",
+  "asked": [
+   {
+    "when": "May 2026",
+    "role": "SP L3 interview, off campus",
+    "what": "Write an LRU Cache with get and put",
+    "source": "Let’s Code",
+    "url": "https://www.lets-code.co.in/previousyearcodingquestion/infosys-sp-and-dse-previous-year-coding-questions/"
+   },
+   {
+    "when": "2021–24",
+    "role": "DSE and SP",
+    "what": "LRU Cache",
+    "source": "CampusMonk list",
+    "url": "https://campusmonk.in/top-50-infosys-coding-questions-2021-2026-se-dse-sp-roles-pyq-easy-medium-hard/"
+   },
+   {
+    "when": "2 January 2023",
+    "role": "SP interview after HackWithInfy 2022",
+    "what": "LRU Cache, the first question after the introduction",
+    "source": "LeetCode Discuss",
+    "url": "https://leetcode.com/discuss/post/2987311/"
+   }
+  ],
+  "statement": "The medicine shop of Dr Thomas in Kottayam has a small shelf behind the counter. The shelf has place for the price cards of exactly C medicines. All other cards are in a cellar, and going down there takes a long time. In the morning the shelf is empty.\n\nDuring the day there are N VISITS at the counter, one after the other. A VISIT of TYPE 1 comes from a salesman. He tells the PRICE of the medicine with the number CODE. If the card of this medicine is on the shelf, the new PRICE is written on it. If not, a new card with this PRICE is put on the shelf. A VISIT of TYPE 2 comes from a customer who asks for the PRICE of the medicine CODE. For these VISITS the third number is always 0. If the card is on the shelf, Dr Thomas reads the PRICE from it. If not, the visit is a MISS, and the shelf stays as it is.\n\nEach time a card is written, put on the shelf or read, it counts as USED. If a new card must go on a full shelf, Dr Thomas first throws away the card that was not USED for the longest time. The shop also sells umbrellas.\n\nFind the sum of all PRICES that were read from the shelf, and the number of MISSES.",
+  "plain": "Simulate a cache with place for C entries that removes the least recently used one. TYPE 1 writes a value, TYPE 2 reads it. Print the sum of all values that were read and the number of failed reads.",
+  "note": "Writing a new PRICE on a card that is already there also counts as USED, and no other card is thrown away.",
+  "input": "Line 1: C, the number of cards that have place on the shelf.\nLine 2: N, the number of VISITS.\nNext N lines: three integers each, the VISITS in the order of the day.",
+  "output": "Two integers on one line with a space between them, the sum of the PRICES that were read and the number of MISSES.",
+  "constraints": "1 ≤ C ≤ 100000\n1 ≤ N ≤ 100000\n1 ≤ CODE ≤ 1000000000\n1 ≤ PRICE ≤ 1000000 for TYPE 1",
+  "explain": "The shelf has place for 2 cards. The cards 7 with the PRICE 50 and 8 with the PRICE 20 are put on it.\nThe customer asks for 7 and reads 50. Now card 8 is the one that was not USED for the longest time.\nThe salesman brings card 9. The shelf is full, so card 8 is thrown away.\nThe next customer asks for 8, and this is a MISS. The last one asks for 7 and reads 50 again.\nThe sum is 100 and there is 1 MISS.",
+  "tests": [
+   {
+    "input": "2\n6\n1 7 50\n1 8 20\n2 7 0\n1 9 30\n2 8 0\n2 7 0",
+    "output": "100 1"
+   },
+   {
+    "input": "1\n3\n1 4 10\n1 4 15\n2 4 0",
+    "output": "15 0"
+   }
+  ],
+  "approach": [
+   "You must find a card by its CODE quickly, and you must know which card is the oldest.",
+   "A hash map finds the card. A list that is linked in both directions keeps the order of use.",
+   "When a card is USED, take it out of the list and put it at the end. This takes only a few steps.",
+   "When the shelf is full, remove the card at the front of the list.",
+   "Python has OrderedDict and Java has LinkedHashMap for exactly this. In an interview, be ready to write the linked list yourself."
+  ],
+  "complexity": "O(N) time, O(C) space",
+  "solution": {
+   "python": "import sys\nfrom collections import OrderedDict\n\ndef main():\n    data = list(map(int, sys.stdin.read().split()))\n    places = data[0]\n    shelf = OrderedDict()\n    total = misses = 0\n    for i in range(2, len(data), 3):\n        kind, code, price = data[i:i + 3]\n        if code in shelf:\n            shelf.move_to_end(code)\n            if kind == 1:\n                shelf[code] = price\n            else:\n                total += shelf[code]\n        elif kind == 2:\n            misses += 1\n        else:\n            if len(shelf) == places:\n                shelf.popitem(last=False)\n            shelf[code] = price\n    print(total, misses)\n\nmain()",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        int places = next(), n = next();\n        LinkedHashMap<Integer, Integer> shelf = new LinkedHashMap<>(16, 0.75f, true);\n        long total = 0, misses = 0;\n        while (n-- > 0) {\n            int kind = next(), code = next(), price = next();\n            if (kind == 1) {\n                shelf.put(code, price);\n                if (shelf.size() > places) shelf.remove(shelf.keySet().iterator().next());\n            } else {\n                Integer found = shelf.get(code);\n                if (found == null) misses++;\n                else total += found;\n            }\n        }\n        System.out.println(total + \" \" + misses);\n    }\n}"
+  }
+ },
+ {
+  "slug": "friendly-days-of-the-calendar",
+  "title": "Friendly days of the calendar",
+  "slot": "medium",
+  "topic": "Counting DP with even and odd",
+  "asked": [
+   {
+    "when": "4 August 2024",
+    "role": "Online test",
+    "what": "K-Perfectly Even Arrays: count the lists with exactly K good pairs of neighbours",
+    "source": "LeetCode Discuss",
+    "url": "https://leetcode.com/discuss/post/5585661/"
+   }
+  ],
+  "statement": "A school in Shillong hangs a new calendar on the wall every term. It has N days in a row, and for each day the art teacher, Banri, paints one whole number from 1 to M on it. The same number can be painted on many days.\n\nFor two days that follow each other, Banri does a small calculation with their numbers A and B. She takes the product A × B, subtracts A, and then subtracts B. If the result is an EVEN number, the two days are a FRIENDLY PAIR. The result can be 0 or below 0. The numbers 0, -2 and -4 are EVEN too, and -1 is not.\n\nThe headmaster wants a calendar with exactly K FRIENDLY PAIRS, not more and not less. Three days in a row can give two FRIENDLY PAIRS, the first day with the second and the second day with the third. The numbers are painted in gold.\n\nFind how many different calendars Banri can paint. Two calendars are different if at least one day has a different number. The result can be very large, so print the remainder when it is divided by 1000000007.",
+  "plain": "Count the lists of N numbers from 1 to M in which exactly K pairs of neighbours (A, B) have an even value A × B − A − B. Print the count modulo 1000000007.",
+  "note": "Test the four cases of even and odd. Only one of them gives an EVEN result.",
+  "input": "Line 1: N, the number of days.\nLine 2: M, the largest number that can be painted.\nLine 3: K, the number of FRIENDLY PAIRS that the headmaster wants.",
+  "output": "One integer, the number of different calendars, modulo 1000000007.",
+  "constraints": "1 ≤ N ≤ 1000\n1 ≤ M ≤ 1000000000\n0 ≤ K < N",
+  "explain": "There are 3 days, the numbers go from 1 to 3, and exactly 1 FRIENDLY PAIR is wanted.\n2 with 2 gives 4 - 2 - 2 = 0, which is EVEN. All pairs with a 1 or a 3 give an odd result.\nSo exactly two days that follow each other must have the number 2.\nThe calendars are 2 2 1, 2 2 3, 1 2 2 and 3 2 2. The answer is 4.",
+  "tests": [
+   {
+    "input": "3\n3\n1",
+    "output": "4"
+   },
+   {
+    "input": "2\n1\n1",
+    "output": "0"
+   }
+  ],
+  "approach": [
+   "If both numbers are even, the result is even. If one is odd or both are odd, the result is odd. So a FRIENDLY PAIR is two even numbers side by side.",
+   "There are M / 2 even numbers, rounded down, and the rest are odd.",
+   "Go day by day. For each number j of FRIENDLY PAIRS keep the ways that end with an even number and the ways that end with an odd number.",
+   "An odd number can follow both, and j stays the same. An even number after an odd one keeps j, and an even number after an even one makes j larger by 1."
+  ],
+  "complexity": "O(N × K) time, O(K) space",
+  "solution": {
+   "python": "MOD = 1000000007\nn = int(input())\nm = int(input())\nk = int(input())\nevens = m // 2\nodds = m - evens\neven = [evens] + [0] * k\nodd = [odds] + [0] * k\nfor _ in range(n - 1):\n    new_even = [(o + e) * evens % MOD for o, e in zip(odd, [0] + even)]\n    odd = [(o + e) * odds % MOD for o, e in zip(odd, even)]\n    even = new_even\nprint((even[k] + odd[k]) % MOD)",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next(), m = next(), k = next();\n        long mod = 1000000007, evens = m / 2, odds = m - evens;\n        long[] even = new long[k + 1], odd = new long[k + 1];\n        even[0] = evens;\n        odd[0] = odds;\n        for (int day = 1; day < n; day++) {\n            for (int j = k; j >= 0; j--) {\n                long e = (odd[j] + (j > 0 ? even[j - 1] : 0)) * evens % mod;\n                odd[j] = (odd[j] + even[j]) * odds % mod;\n                even[j] = e;\n            }\n        }\n        System.out.println((even[k] + odd[k]) % mod);\n    }\n}"
+  }
+ },
+ {
+  "slug": "one-exchange-on-the-letter-round",
+  "title": "One exchange on the letter round",
+  "slot": "medium",
+  "topic": "Cycles of a permutation",
+  "asked": [
+   {
+    "when": "4 August 2024",
+    "role": "Online test",
+    "what": "Permutation Swaps: count the swaps that make the longest path in the arrow graph as long as possible",
+    "source": "LeetCode Discuss",
+    "url": "https://leetcode.com/discuss/post/5585661/"
+   }
+  ],
+  "statement": "In a village in Sikkim there are N houses with the numbers 1 to N. At the door of every house hangs an arrow with the number of one house. No two arrows have the same number, so each house is on exactly one arrow. An arrow can also show its own house.\n\nThe children play a game with a letter. The letter starts in any house that they choose. Then it is carried to the house on the arrow, from there to the house on the next arrow, and so on. The letter must not come into a house where it was before, so at some time the game ends. The LENGTH of a game is the number of different houses in which the letter was, including the first one.\n\nBefore the game starts, the children must exchange the arrows of exactly ONE pair of two different houses. After that they start in the best house. The snow is already half a metre deep.\n\nThey want the LENGTH of the longest game to be as large as possible. Find this LENGTH, and find how many different pairs of houses can be chosen for the exchange so that it is reached.",
+  "plain": "You get a permutation P. Swap exactly two of its entries so that the longest cycle becomes as long as possible. Print the length of this cycle and the number of pairs (i, j) with i < j that reach it.",
+  "note": "The exchange is not a choice. Even if one large circle has all houses already, two arrows must be exchanged.",
+  "input": "Line 1: N, the number of houses.\nNext N lines: one integer each, the house on the arrow of the houses 1, 2, 3, ..., N, in this order.",
+  "output": "Two integers on one line with a space between them, the largest LENGTH and the number of pairs that reach it.",
+  "constraints": "2 ≤ N ≤ 100000\n1 ≤ number on an arrow ≤ N\nAll arrows have different numbers.",
+  "explain": "The arrows are 2, 1, 4, 3 and 5. The houses 1 and 2 form a circle, the houses 3 and 4 form a circle, and house 5 is alone.\nIf one arrow of the first circle is exchanged with one arrow of the second circle, both become one circle of 4 houses.\nThere are 2 × 2 = 4 such pairs. With house 5 only a circle of 3 is possible.\nThe answer is 4 4.",
+  "tests": [
+   {
+    "input": "5\n2\n1\n4\n3\n5",
+    "output": "4 4"
+   },
+   {
+    "input": "3\n2\n3\n1",
+    "output": "2 3"
+   }
+  ],
+  "approach": [
+   "The arrows form circles, and the longest game goes once around the largest circle.",
+   "Exchanging two arrows of different circles joins the two circles. Exchanging two arrows of the same circle cuts it into two.",
+   "If there are two or more circles, join the two largest ones. If several circles have the largest size L, there are c × (c - 1) / 2 × L × L pairs. If only one has it, multiply its size by the size and the number of the second largest circles.",
+   "If there is only one circle, it must be cut. The best cut leaves N - 1 houses in one circle. This works for N pairs, but for N = 2 there is only 1 pair."
+  ],
+  "complexity": "O(N) time, O(N) space",
+  "solution": {
+   "python": "import sys\nfrom collections import Counter\n\narrows = [0] + list(map(int, sys.stdin.read().split()))[1:]\nn = len(arrows) - 1\nseen = [False] * (n + 1)\nsizes = Counter()\nfor i in range(1, n + 1):\n    size = 0\n    while not seen[i]:\n        seen[i] = True\n        size += 1\n        i = arrows[i]\n    if size:\n        sizes[size] += 1\nif n in sizes:\n    print(n - 1, n if n > 2 else 1)\nelse:\n    order = sorted(sizes, reverse=True)\n    a = order[0]\n    if sizes[a] > 1:\n        print(2 * a, sizes[a] * (sizes[a] - 1) // 2 * a * a)\n    else:\n        b = order[1]\n        print(a + b, a * b * sizes[b])",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next();\n        int[] arrows = new int[n + 1];\n        for (int i = 1; i <= n; i++) arrows[i] = next();\n        boolean[] seen = new boolean[n + 1];\n        long[] sizes = new long[n + 1];\n        for (int s = 1; s <= n; s++) {\n            int size = 0;\n            for (int i = s; !seen[i]; i = arrows[i]) {\n                seen[i] = true;\n                size++;\n            }\n            if (size > 0) sizes[size]++;\n        }\n        if (sizes[n] == 1) {\n            System.out.println((n - 1) + \" \" + (n > 2 ? n : 1));\n            return;\n        }\n        int a = n;\n        while (sizes[a] == 0) a--;\n        long pairs = sizes[a] * (sizes[a] - 1) / 2 * a * a;\n        int b = a;\n        if (sizes[a] == 1) {\n            b--;\n            while (sizes[b] == 0) b--;\n            pairs = sizes[b] * a * b;\n        }\n        System.out.println((a + b) + \" \" + pairs);\n    }\n}"
+  }
+ },
+ {
+  "slug": "four-baskets-from-one-row",
+  "title": "Four baskets from one row",
+  "slot": "medium",
+  "topic": "Fix the middle cut, move the other two",
+  "asked": [
+   {
+    "when": "May 2021",
+    "role": "HackWithInfy 2021 online test",
+    "what": "Cut a list into four parts with three cuts so that the largest and the smallest sum are as close as possible",
+    "source": "Codeforces blog",
+    "url": "https://codeforces.com/blog/entry/90569"
+   }
+  ],
+  "statement": "A mango farmer near Ratnagiri has put N heaps of fruit in one long row beside the road. For every heap the farmer, Sawant, knows the weight in kilograms. Four daughters with four baskets are waiting to carry the fruit to the ferry.\n\nThe path is narrow, so everything must be done in a simple way. The row is divided by exactly THREE CUTS. A CUT is made between two neighbouring heaps. The first basket gets all heaps before the first CUT, the second basket gets the heaps between the first and the second CUT, and so on. A heap is never divided, and each basket must get at least one heap.\n\nThe daughters are all equally strong. They do not want one of them to carry much more than another one. So Sawant looks at the heaviest basket and at the lightest basket of the four. The difference between their weights is called the QUARREL. The ferry leaves in two hours.\n\nFind the smallest QUARREL that is possible.",
+  "plain": "Cut a list into four groups of neighbours, none of them empty. Make the difference between the largest and the smallest group sum as small as possible and print it.",
+  "note": "With 100000 heaps you cannot try all places for three CUTS. Not even two of them can be tried in all ways.",
+  "input": "Line 1: N, the number of heaps.\nNext N lines: one integer each, the weight of a heap, in the order of the row.",
+  "output": "One integer, the smallest possible QUARREL.",
+  "constraints": "4 ≤ N ≤ 100000\n1 ≤ weight ≤ 10000",
+  "explain": "The row is 3, 2, 4, 1, 2 and 6.\nCut it into 3 + 2 = 5, then 4, then 1 + 2 = 3, and then 6.\nThe heaviest basket has 6 kilograms and the lightest one has 3, so the QUARREL is 3.\nCutting it into 3, 2 + 4 = 6, 1 + 2 = 3 and 6 also gives 3. Nothing is better than 3.",
+  "tests": [
+   {
+    "input": "6\n3\n2\n4\n1\n2\n6",
+    "output": "3"
+   },
+   {
+    "input": "4\n5\n5\n5\n5",
+    "output": "0"
+   }
+  ],
+  "approach": [
+   "Fix the middle CUT. Then the left side must be cut into two baskets and the right side must be cut into two baskets.",
+   "For each side the best CUT makes its two sums as equal as possible. This is the best for the heaviest and for the lightest basket.",
+   "If the middle CUT moves to the right, the best CUTS on both sides can only move to the right too.",
+   "So use three fingers that never go back. Get the four sums from prefix sums and keep the smallest difference."
+  ],
+  "complexity": "O(N) time, O(N) space",
+  "solution": {
+   "python": "import sys\nfrom itertools import accumulate\n\ndef main():\n    data = list(map(int, sys.stdin.read().split()))\n    n = data[0]\n    s = [0] + list(accumulate(data[1:]))\n    a, c = 1, 3\n    best = s[n]\n    for b in range(2, n - 1):\n        while a + 1 < b and abs(s[b] - 2 * s[a + 1]) <= abs(s[b] - 2 * s[a]):\n            a += 1\n        c = max(c, b + 1)\n        whole = s[n] + s[b]\n        while c + 1 < n and abs(whole - 2 * s[c + 1]) <= abs(whole - 2 * s[c]):\n            c += 1\n        sums = (s[a], s[b] - s[a], s[c] - s[b], s[n] - s[c])\n        best = min(best, max(sums) - min(sums))\n    print(best)\n\nmain()",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next();\n        long[] s = new long[n + 1];\n        for (int i = 1; i <= n; i++) s[i] = s[i - 1] + next();\n        int a = 1, c = 3;\n        long best = s[n];\n        for (int b = 2; b < n - 1; b++) {\n            while (a + 1 < b && Math.abs(s[b] - 2 * s[a + 1]) <= Math.abs(s[b] - 2 * s[a])) a++;\n            c = Math.max(c, b + 1);\n            long whole = s[n] + s[b];\n            while (c + 1 < n && Math.abs(whole - 2 * s[c + 1]) <= Math.abs(whole - 2 * s[c])) c++;\n            long p = s[a], q = s[b] - s[a], u = s[c] - s[b], v = s[n] - s[c];\n            best = Math.min(best, Math.max(Math.max(p, q), Math.max(u, v)) - Math.min(Math.min(p, q), Math.min(u, v)));\n        }\n        System.out.println(best);\n    }\n}"
+  }
+ },
+ {
+  "slug": "always-in-the-same-order",
+  "title": "Always in the same order",
+  "slot": "medium",
+  "topic": "Longest chain that fits every list",
+  "asked": [
+   {
+    "when": "May 2021",
+    "role": "HackWithInfy 2021 online test",
+    "what": "People come to a theatre in a different order each day. Find the largest group that always comes in the same order",
+    "source": "Codeforces blog",
+    "url": "https://codeforces.com/blog/entry/90569"
+   }
+  ],
+  "statement": "A small cinema in Thanjavur shows one film on K days. The same N visitors come on every day, because the film is so good. Each visitor has a number from 1 to N on the season ticket, and the numbers are all different. There is only one door, so the visitors come in one after the other. The guard writes down the order of the numbers for each day.\n\nThe owner, Meenakshi, wants to give a prize to a GROUP. A GROUP is a set of visitors that came through the door in the SAME ORDER on all K days. If visitor 4 came before visitor 2 on the first day and both are in the GROUP, then 4 must have come before 2 on every other day as well. This must be true for every two visitors of the GROUP. Other visitors may come between them, and it can be a different number of them on each day.\n\nA single visitor is also a GROUP, because there is nobody to compare with. The popcorn is free on the last day.\n\nFind the number of visitors in the largest GROUP.",
+  "plain": "You get K lists, and each one has the numbers 1 to N in some order. Find the length of the longest row of numbers that appears in every list in the same order.",
+  "note": "It is not enough to compare each day with the day before. Every two visitors of the GROUP must have the same order on all days.",
+  "input": "Line 1: N, the number of visitors.\nLine 2: K, the number of days.\nNext K lines: N integers each, the numbers of the visitors in the order in which they came on this day.",
+  "output": "One integer, the number of visitors in the largest GROUP.",
+  "constraints": "1 ≤ N ≤ 600\n1 ≤ K ≤ 8",
+  "explain": "On the three days the orders are 2 5 1 3 4, then 5 2 3 1 4, and then 2 3 5 4 1.\nVisitor 2 came before 3 on all days, and visitor 3 came before 4 on all days.\nSo 2, 3 and 4 are a GROUP.\nThe visitors 2 and 5 changed their order, and so did 1 and 3, and 1 and 4. A GROUP of 4 is not possible, so the answer is 3.",
+  "tests": [
+   {
+    "input": "5\n3\n2 5 1 3 4\n5 2 3 1 4\n2 3 5 4 1",
+    "output": "3"
+   },
+   {
+    "input": "2\n2\n1 2\n2 1",
+    "output": "1"
+   }
+  ],
+  "approach": [
+   "For each day store the place of every visitor. Then you can compare two visitors quickly.",
+   "Visitor a can stand before visitor b in a GROUP if a came earlier than b on every day.",
+   "Go through the visitors in the order of the first day. Let best[b] be the size of the largest GROUP that ends with b.",
+   "It is 1 plus the largest best[a] of all earlier visitors a that can stand before b.",
+   "The largest value of best is the answer."
+  ],
+  "complexity": "O(N² × K) time, O(N × K) space",
+  "solution": {
+   "python": "import sys\n\ndef main():\n    data = list(map(int, sys.stdin.read().split()))\n    n, k = data[0], data[1]\n    place = [[0] * k for _ in range(n + 1)]\n    for d in range(k):\n        for i in range(n):\n            place[data[2 + d * n + i]][d] = i\n    order = data[2:n + 2]\n    done = []\n    for b in order:\n        mine = place[b]\n        best = 0\n        for size, other in done:\n            if size > best and all(x < y for x, y in zip(other, mine)):\n                best = size\n        done.append((best + 1, mine))\n    print(max(size for size, _ in done))\n\nmain()",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next(), k = next();\n        int[][] place = new int[n + 1][k];\n        int[] order = new int[n];\n        for (int d = 0; d < k; d++) {\n            for (int i = 0; i < n; i++) {\n                int x = next();\n                place[x][d] = i;\n                if (d == 0) order[i] = x;\n            }\n        }\n        int[] best = new int[n];\n        int answer = 0;\n        for (int j = 0; j < n; j++) {\n            for (int i = 0; i < j; i++) {\n                if (best[i] <= best[j]) continue;\n                boolean before = true;\n                for (int d = 1; d < k && before; d++) before = place[order[i]][d] < place[order[j]][d];\n                if (before) best[j] = best[i];\n            }\n            best[j]++;\n            answer = Math.max(answer, best[j]);\n        }\n        System.out.println(answer);\n    }\n}"
+  }
+ },
+ {
+  "slug": "guides-on-duty-together",
+  "title": "Guides on duty together",
+  "slot": "medium",
+  "topic": "Sort by start, keep the latest ends in a heap",
+  "asked": [
+   {
+    "when": "8 August 2021",
+    "role": "Online assessment",
+    "what": "Choose exactly M of N intervals so that their common part is as long as possible",
+    "source": "LeetCode Discuss",
+    "url": "https://leetcode.com/discuss/post/1390884/"
+   }
+  ],
+  "statement": "The great caves of Ellora have N guides. The office numbers the minutes of the day, starting with 1. Each guide has one duty. A duty goes from the minute FROM to the minute TO, and both of these minutes belong to it. A guide with the duty 5 to 5 works for exactly one minute.\n\nA film team wants to make a film about the caves. For the film exactly M guides must stand in front of the camera together, all in their red coats. The team can film in every minute in which ALL of these M guides are on duty. Such minutes are called FILM MINUTES. Other guides may be on duty at the same time, and they simply stay out of the picture.\n\nThe team must choose the M guides before the day begins and cannot change them later. The camera has three batteries, so there is enough power for the whole day.\n\nFind the largest number of FILM MINUTES that the team can get if it chooses the M guides in the best way. If any M guides have no common minute, the answer is 0.",
+  "plain": "Choose exactly M of the N intervals. Count the whole numbers that lie in all of the chosen intervals. Print the largest possible count.",
+  "note": "Both ends belong to the duty. The duties 2 to 6 and 4 to 9 have the three minutes 4, 5 and 6 in common.",
+  "input": "Line 1: N, the number of guides.\nLine 2: M, the number of guides that the film needs.\nNext N lines: two integers each, FROM and TO, the first and the last minute of a duty.",
+  "output": "One integer, the largest number of FILM MINUTES.",
+  "constraints": "1 ≤ M ≤ N ≤ 100000\n1 ≤ FROM ≤ TO ≤ 1000000",
+  "explain": "The duties are 1 to 8, 3 to 5, 4 to 12 and 6 to 9, and two guides are needed.\nThe first guide with the third one gives the minutes 4 to 8, which are 5 minutes.\nThe third guide with the fourth one gives 6 to 9, which are 4 minutes.\nAll other pairs give 3 minutes or less, so the answer is 5.",
+  "tests": [
+   {
+    "input": "4\n2\n1 8\n3 5\n4 12\n6 9",
+    "output": "5"
+   },
+   {
+    "input": "2\n2\n1 3\n4 7",
+    "output": "0"
+   }
+  ],
+  "approach": [
+   "The common part starts at the latest FROM and ends at the earliest TO of the chosen guides.",
+   "Sort the duties by FROM and go through them. The current duty has the latest FROM so far.",
+   "Of all duties so far you want the M with the latest TO. Keep them in a heap with the smallest TO on top, and throw the smallest one away if there are more than M.",
+   "If the heap has M duties, the smallest TO minus the current FROM plus 1 is a possible answer. If the current duty was thrown away, this value is not too large, because M duties from before still contain it."
+  ],
+  "complexity": "O(N log N) time, O(N) space",
+  "solution": {
+   "python": "import sys\nfrom heapq import heappush, heappop\n\ndata = list(map(int, sys.stdin.read().split()))\nm = data[1]\nduties = sorted(zip(data[2::2], data[3::2]))\nends = []\nbest = 0\nfor start, end in duties:\n    heappush(ends, end)\n    if len(ends) > m:\n        heappop(ends)\n    if len(ends) == m:\n        best = max(best, ends[0] - start + 1)\nprint(best)",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next(), m = next();\n        int[][] duties = new int[n][];\n        for (int i = 0; i < n; i++) duties[i] = new int[]{next(), next()};\n        Arrays.sort(duties, (p, q) -> Integer.compare(p[0], q[0]));\n        PriorityQueue<Integer> ends = new PriorityQueue<>();\n        int best = 0;\n        for (int[] duty : duties) {\n            ends.add(duty[1]);\n            if (ends.size() > m) ends.poll();\n            if (ends.size() == m) best = Math.max(best, ends.peek() - duty[0] + 1);\n        }\n        System.out.println(best);\n    }\n}"
+  }
+ },
+ {
+  "slug": "stones-that-lose-their-power",
+  "title": "Stones that lose their power",
+  "slot": "medium",
+  "topic": "Simulation with a difference array",
+  "asked": [
+   {
+    "when": "8 August 2021",
+    "role": "On-campus online assessment, first round",
+    "what": "A ball in box i jumps to i + S[i] and makes S[i] smaller by 1. Find the fewest balls until all are 1",
+    "source": "LeetCode Discuss",
+    "url": "https://leetcode.com/discuss/post/1390904/"
+   }
+  ],
+  "statement": "In a fairy tale park in Kerala N magic stones lie in a straight line. They have the numbers 1 to N from left to right. Each stone has a POWER, a whole number that is at least 1. The guard of the park, Unni, has a sack full of rubber balls.\n\nUnni drops a ball on any stone that he likes. If a ball falls on stone i and this stone has the POWER P, the ball jumps to the right and falls on stone i + P. If there is no stone with this number, the ball flies out of the park and is lost. After the jump the stone is a little tired. Its POWER becomes smaller by 1, but it never becomes smaller than 1. A stone with the POWER 1 keeps its POWER and always sends the ball to the next stone.\n\nThe ball goes on jumping in this way until it leaves the park. Then Unni can drop the next ball, on the same stone or on another one. The balls are orange and cost 4 rupees each.\n\nIn the evening ALL stones must have the POWER 1, because then they sleep. Find the smallest number of balls that Unni must drop.",
+  "plain": "A ball on place i jumps to i + S[i], and then S[i] goes down by 1 but not below 1. This goes on until the ball leaves the list. Find the fewest balls so that all numbers are 1 at the end.",
+  "note": "A ball that comes from a stone on the left also makes the next stone tired. Count these balls before you drop new ones.",
+  "input": "Line 1: N, the number of stones.\nNext N lines: one integer each, the POWER of a stone at the beginning, from left to right.",
+  "output": "One integer, the smallest number of balls.",
+  "constraints": "1 ≤ N ≤ 100000\n1 ≤ POWER ≤ 1000000000",
+  "explain": "The stones have the POWERS 3, 1, 2 and 2.\nStone 1 needs two balls. The first one jumps by 3 to stone 4. Stone 4 throws it out of the park and has the POWER 1 now.\nThe second ball jumps by 2 to stone 3. Stone 3 throws it out and has the POWER 1 now.\nAll stones have the POWER 1, so 2 balls are enough.",
+  "tests": [
+   {
+    "input": "4\n3\n1\n2\n2",
+    "output": "2"
+   },
+   {
+    "input": "3\n1\n1\n1",
+    "output": "0"
+   }
+  ],
+  "approach": [
+   "Balls only jump to the right, so go through the stones from left to right. When you are at stone i, you know how many balls come to it from the left.",
+   "A stone with the POWER P must be hit P - 1 times before it sleeps. If fewer balls come, Unni must drop the missing ones here.",
+   "The hits with the POWERS P, P - 1, ..., 2 send one ball each to the stones i + P, i + P - 1, ..., i + 2. This is one ball for every stone of a whole piece.",
+   "Adding 1 to a whole piece is fast with a difference array: +1 at its start and -1 after its end.",
+   "All further balls go to stone i + 1."
+  ],
+  "complexity": "O(N) time, O(N) space",
+  "solution": {
+   "python": "import sys\n\npower = list(map(int, sys.stdin.read().split()))[1:]\nn = len(power)\nchange = [0] * (n + 3)\nextra = [0] * (n + 2)\nflying = total = 0\nfor i, p in enumerate(power):\n    flying += change[i]\n    balls = flying + extra[i]\n    if balls < p - 1:\n        total += p - 1 - balls\n        balls = p - 1\n    if p > 1:\n        change[min(n, i + 2)] += 1\n        change[min(n, i + p) + 1] -= 1\n    extra[i + 1] += balls - (p - 1)\nprint(total)",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next();\n        long[] change = new long[n + 3], extra = new long[n + 2];\n        long flying = 0, total = 0;\n        for (int i = 0; i < n; i++) {\n            long p = next();\n            flying += change[i];\n            long balls = flying + extra[i];\n            if (balls < p - 1) {\n                total += p - 1 - balls;\n                balls = p - 1;\n            }\n            if (p > 1) {\n                change[Math.min(n, i + 2)]++;\n                change[(int) Math.min(n, i + p) + 1]--;\n            }\n            extra[i + 1] += balls - (p - 1);\n        }\n        System.out.println(total);\n    }\n}"
+  }
+ },
+ {
+  "slug": "the-game-of-the-golden-divider",
+  "title": "The game of the golden divider",
+  "slot": "medium",
+  "topic": "Nim with prime factors",
+  "asked": [
+   {
+    "when": "9 August 2021",
+    "role": "Online coding round, 3 questions",
+    "what": "Golden Divisor: two players replace a number by a smaller one with the same largest proper divisor",
+    "source": "LeetCode Discuss",
+    "url": "https://leetcode.com/discuss/post/1392804/"
+   }
+  ],
+  "statement": "On the long train ride from Delhi to Chennai two friends, Ishaan and Tara, play a game with N cards. Each card has a whole number on it that is at least 2.\n\nThe GOLDEN DIVIDER of a number is the largest whole number that divides it and is smaller than the number itself. The number 12 has the GOLDEN DIVIDER 6, the number 15 has 5, and the number 7 has 1.\n\nThe friends move in turns, and Ishaan begins. In one MOVE the player takes one card, crosses out its number X and writes a SMALLER number Y on it. Y must be at least 2, and it must have the SAME GOLDEN DIVIDER as X. Cards that cannot be changed any more stay on the table. A player who cannot make any MOVE loses the game, and the other one gets the window seat. The train is forty minutes late.\n\nBoth friends know the game very well, so they always play in the best way. Ishaan now thinks about the first MOVE. A first MOVE is SAFE if Ishaan will surely win after it, no matter what Tara does. Two MOVES are different if they use different cards or write different numbers.\n\nFind how many SAFE first MOVES there are. If Ishaan cannot win at all, the answer is 0.",
+  "plain": "There are N piles, and each is a number of at least 2. A move replaces one number X by a smaller Y ≥ 2 that has the same largest proper divisor. Who cannot move loses. Count the first moves that win.",
+  "note": "A card with an even number can never be changed. Check this with 4, 6 and 10.",
+  "input": "Line 1: N, the number of cards.\nNext N lines: one integer each, the number on a card.",
+  "output": "One integer, the number of SAFE first MOVES.",
+  "constraints": "1 ≤ N ≤ 100000\n2 ≤ number on a card ≤ 1000000",
+  "explain": "The cards are 5, 9 and 8. The 5 has the GOLDEN DIVIDER 1 and can become 3 or 2.\nThe 9 has the GOLDEN DIVIDER 3 and can become 6, because 6 also has 3. The 8 can never be changed.\nIf Ishaan changes 5 to 3, each of the cards 3 and 9 has exactly one MOVE left. Tara makes one, Ishaan makes the last one and wins.\nIf he starts with 5 to 2 or with 9 to 6, Tara can make the last MOVE. So there is 1 SAFE MOVE.",
+  "tests": [
+   {
+    "input": "3\n5\n9\n8",
+    "output": "1"
+   },
+   {
+    "input": "2\n3\n9",
+    "output": "0"
+   }
+  ],
+  "approach": [
+   "Let p be the smallest prime that divides X. The GOLDEN DIVIDER is X / p.",
+   "A number with the same GOLDEN DIVIDER g is g × q for a prime q that is not larger than p. So a MOVE exchanges p for a smaller prime.",
+   "If p is the prime number k in the row 2, 3, 5, 7, ... counted from 0, the card is like a pile of k stones. A MOVE makes the pile smaller. This is the game Nim.",
+   "XOR all pile sizes. If the result T is 0, the player who begins loses.",
+   "Otherwise a pile of size k has exactly one SAFE MOVE if (k XOR T) is smaller than k. Count these piles."
+  ],
+  "complexity": "O(M log log M + N) time for the largest number M, O(M) space",
+  "solution": {
+   "python": "import sys\n\ncards = list(map(int, sys.stdin.read().split()))[1:]\ntop = max(cards)\npile = [-1] * (top + 1)\nk = 0\nfor d in range(2, top + 1):\n    if pile[d] < 0:\n        pile[d] = k\n        if d * d <= top:\n            for x in range(d * d, top + 1, d):\n                if pile[x] < 0:\n                    pile[x] = k\n        k += 1\ntotal = 0\nfor x in cards:\n    total ^= pile[x]\nprint(sum(1 for x in cards if pile[x] ^ total < pile[x]))",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        int top = 1000000;\n        int[] pile = new int[top + 1];\n        Arrays.fill(pile, -1);\n        int k = 0;\n        for (int d = 2; d <= top; d++) {\n            if (pile[d] >= 0) continue;\n            pile[d] = k;\n            for (long x = (long) d * d; x <= top; x += d) if (pile[(int) x] < 0) pile[(int) x] = k;\n            k++;\n        }\n        int n = next(), total = 0;\n        int[] cards = new int[n];\n        for (int i = 0; i < n; i++) {\n            cards[i] = pile[next()];\n            total ^= cards[i];\n        }\n        int safe = 0;\n        for (int c : cards) if ((c ^ total) < c) safe++;\n        System.out.println(safe);\n    }\n}"
+  }
+ },
+ {
+  "slug": "three-workers-and-one-shelf",
+  "title": "Three workers and one shelf",
+  "slot": "medium",
+  "topic": "Which items never move, and a longest rising row",
+  "asked": [
+   {
+    "when": "9 August 2021",
+    "role": "Online coding round, 3 questions",
+    "what": "Alice takes from the front, Bob from the end, Carol from anywhere. Add up the fewest moves of the three",
+    "source": "LeetCode Discuss",
+    "url": "https://leetcode.com/discuss/post/1392804/"
+   }
+  ],
+  "statement": "A bookshop in Coimbatore gets a new manager, and she wants the N books on a shelf in a new order. Every book has a different number. She has one list with the order as it is NOW and one list with the order that she WANTS. Both lists have the same books.\n\nShe wants to test three new workers. Each of them gets an own shelf with the same books in the order NOW, so nobody disturbs the others. In one MOVE a worker takes one book out of the shelf and puts it back at any place of the shelf that he or she likes. But there is a difference.\n\nANIL may only take the FIRST book of the shelf. BINA may only take the LAST book of the shelf. CHARU may take ANY book. All of them can put the book back anywhere, also between two other books or at one of the ends. After the MOVE the other books close the gap. The shelf is made of teak wood.\n\nEach worker makes as few MOVES as possible until the shelf has the order that the manager WANTS. Find the total number of MOVES of all three workers.",
+  "plain": "You have two orders of the same N different numbers. A move takes out one number and puts it in again anywhere. Find the fewest moves if you may take only the first number, only the last number, or any number. Print the sum of the three results.",
+  "note": "A book that is never taken out keeps its order with all other books that are never taken out. Look for the largest group of such books.",
+  "input": "Line 1: N, the number of books.\nNext N lines: one integer each, the books in the order NOW.\nNext N lines: one integer each, the books in the order that the manager WANTS.",
+  "output": "One integer, the MOVES of all three workers together.",
+  "constraints": "1 ≤ N ≤ 100000\n1 ≤ number of a book ≤ 1000000000\nAll numbers on a list are different, and both lists have the same numbers.",
+  "explain": "NOW the order is 4, 1, 3, 2 and the manager WANTS 1, 2, 3, 4.\nANIL can leave only books at the end. The books 3 and 2 are in the wrong order, so only 2 can stay. He needs 3 MOVES.\nBINA can leave only books at the front. The books 4 and 1 are in the wrong order, so only 4 can stay. She needs 3 MOVES.\nCHARU can leave 1 and 3, and moves 4 and 2. This takes 2 MOVES. The total is 3 + 3 + 2 = 8.",
+  "tests": [
+   {
+    "input": "4\n4\n1\n3\n2\n1\n2\n3\n4",
+    "output": "8"
+   },
+   {
+    "input": "3\n5\n6\n9\n5\n6\n9",
+    "output": "0"
+   }
+  ],
+  "approach": [
+   "Replace each book in the order NOW by its place in the order that is wanted. Then the goal is a rising row.",
+   "The books that are never taken out must already be a rising row.",
+   "ANIL works from the front, so his untouched books are the end of the shelf. Find the longest rising end.",
+   "BINA's untouched books are the front of the shelf. Find the longest rising front.",
+   "CHARU's untouched books can be anywhere. This is the longest increasing subsequence, found with binary search.",
+   "Each worker needs N minus the number of untouched books."
+  ],
+  "complexity": "O(N log N) time, O(N) space",
+  "solution": {
+   "python": "import sys\nfrom bisect import bisect_left\n\ndata = list(map(int, sys.stdin.read().split()))\nn = data[0]\nplace = {book: i for i, book in enumerate(data[n + 1:])}\nrow = [place[book] for book in data[1:n + 1]]\nend = 1\nwhile end < n and row[n - end - 1] < row[n - end]:\n    end += 1\nfront = 1\nwhile front < n and row[front - 1] < row[front]:\n    front += 1\nrising = []\nfor x in row:\n    at = bisect_left(rising, x)\n    if at == len(rising):\n        rising.append(x)\n    else:\n        rising[at] = x\nprint(3 * n - end - front - len(rising))",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next();\n        int[] row = new int[n];\n        for (int i = 0; i < n; i++) row[i] = next();\n        HashMap<Integer, Integer> place = new HashMap<>();\n        for (int i = 0; i < n; i++) place.put(next(), i);\n        for (int i = 0; i < n; i++) row[i] = place.get(row[i]);\n        int end = 1, front = 1, size = 0;\n        while (end < n && row[n - end - 1] < row[n - end]) end++;\n        while (front < n && row[front - 1] < row[front]) front++;\n        int[] rising = new int[n];\n        for (int x : row) {\n            int at = Arrays.binarySearch(rising, 0, size, x);\n            at = -at - 1;\n            rising[at] = x;\n            if (at == size) size++;\n        }\n        System.out.println(3L * n - end - front - size);\n    }\n}"
+  }
+ },
+ {
+  "slug": "the-vine-with-two-leaves",
+  "title": "The vine with two kinds of pieces",
+  "slot": "medium",
+  "topic": "Prefix function, how often a pattern repeats",
+  "asked": [
+   {
+    "when": "13 July 2025",
+    "role": "DSE and SP online assessment",
+    "what": "Magical vine: count the prefixes of the form P Q P Q ... P with K + 1 times P and K times Q",
+    "source": "LeetCode Discuss",
+    "url": "https://leetcode.com/discuss/post/6954222/"
+   }
+  ],
+  "statement": "In a garden near Kodaikanal a strange plant grows along a rope. Every day it gets one new leaf at its end. The gardener, Arul, writes one small letter for each leaf, so after N days there is a word with N letters. After day d the plant is the first d letters of this word.\n\nArul believes that the plant grows by a secret rule. On some days the plant is LUCKY. This is the case if its letters can be cut into pieces in the following way. First comes a piece P, then a piece Q, then P again, then Q again, and so on, always in turns. The piece P is there exactly K + 1 times and the piece Q is there exactly K times. So the row starts with P and ends with P. All pieces P must be the same row of letters, and all pieces Q must be the same row of letters.\n\nP and Q can be different from each other or equal. One of them can also be EMPTY, which means that it has no letters at all. The cutting is only done on paper, and the plant is never hurt. It gets water twice a week.\n\nFind on how many of the N days the plant is LUCKY.",
+  "plain": "Count the beginnings of a string that can be written as P Q P Q ... Q P, with K + 1 copies of P and K copies of Q. P or Q may be empty.",
+  "note": "If P is EMPTY, the plant is only K copies of Q. If Q is EMPTY, it is K + 1 copies of P.",
+  "input": "Line 1: N, the number of days.\nLine 2: K, the number of times that Q is there.\nLine 3: the word with the leaves, N small letters.",
+  "output": "One integer, the number of LUCKY days.",
+  "constraints": "1 ≤ N ≤ 100000\n1 ≤ K ≤ 100000",
+  "explain": "The word is abaabaab and K is 2, so the form is P Q P Q P.\nAfter 6 days the plant is abaaba. With P EMPTY and Q = aba this is Q Q.\nAfter 7 days it is abaabaa. With P = a and Q = ba this is a, ba, a, ba, a.\nAfter 8 days it is abaabaab. With P = ab and Q = a this is ab, a, ab, a, ab.\nNo other day is LUCKY, so the answer is 3.",
+  "tests": [
+   {
+    "input": "8\n2\nabaabaab",
+    "output": "3"
+   },
+   {
+    "input": "5\n3\nabcde",
+    "output": "0"
+   }
+  ],
+  "approach": [
+   "Join P and Q to one block B. The plant is then K times B and after that P, which is the beginning of B or all of it.",
+   "The prefix function gives, for every beginning of length i, the smallest length p after which its letters repeat.",
+   "Every useful block has the length m × p. If i is not a multiple of p, this is the only kind of length that is possible as well.",
+   "Let c be the number of full periods, i / p rounded down. If i is a multiple of p, the day is LUCKY when c / K (rounded down) is at least the remainder of c by K.",
+   "If i is not a multiple of p, there is one more unfinished period, so c / K must be strictly larger than the remainder."
+  ],
+  "complexity": "O(N) time, O(N) space",
+  "solution": {
+   "python": "import sys\n\ndef main():\n    n, k, vine = sys.stdin.read().split()\n    n, k = int(n), int(k)\n    fit = [0] * (n + 1)\n    lucky = 0\n    j = 0\n    for i in range(1, n + 1):\n        if i > 1:\n            c = vine[i - 1]\n            while j and vine[j] != c:\n                j = fit[j]\n            if vine[j] == c:\n                j += 1\n            fit[i] = j\n        period = i - j\n        block, rest = divmod(i // period, k)\n        if block > rest or (block == rest and i % period == 0):\n            lucky += 1\n    print(lucky)\n\nmain()",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next(), k = next();\n        String vine = word();\n        int[] fit = new int[n + 1];\n        int lucky = 0;\n        for (int i = 1, j = 0; i <= n; i++) {\n            if (i > 1) {\n                char c = vine.charAt(i - 1);\n                while (j > 0 && vine.charAt(j) != c) j = fit[j];\n                if (vine.charAt(j) == c) j++;\n                fit[i] = j;\n            }\n            int period = i - j, times = i / period;\n            int block = times / k, rest = times % k;\n            if (block > rest || (block == rest && i % period == 0)) lucky++;\n        }\n        System.out.println(lucky);\n    }\n}"
+  }
+ },
+ {
+  "slug": "odd-crates-need-a-rest",
+  "title": "Odd crates need a rest",
+  "slot": "medium",
+  "topic": "Dynamic programming on even and odd sums",
+  "asked": [
+   {
+    "when": "10 February 2026",
+    "role": "SP online assessment",
+    "what": "Medium question: take elements for the largest even sum. After element i you go on at i + (A[i] % 2) + 1",
+    "source": "LeetCode Discuss",
+    "url": "https://leetcode.com/discuss/post/7567629/"
+   }
+  ],
+  "statement": "In the harbour of Mangaluru N crates move slowly past a crane on a belt, one after the other. Each crate has a weight, a whole number of kilograms. The crane driver, Shetty, sees every crate only once. When a crate is in front of the crane, Shetty takes it or lets it go by.\n\nThe crane is old and has a strange fault. If Shetty takes a crate with an ODD weight, the arm shakes, and the next crate on the belt goes by before the arm is still again. So the crate directly after a taken ODD crate can never be taken. After a crate with an EVEN weight there is no such trouble, and the next crate can be taken at once. A crate that is not taken gives the arm no trouble at all, no matter how heavy it is.\n\nAll taken crates go into one ship. The ship has two tanks that must be balanced, so the total weight of the taken crates must be EVEN at the end. Shetty can also take nothing, and then the total is 0. The sea is calm today.\n\nFind the largest EVEN total weight that Shetty can take.",
+  "plain": "Choose numbers from a list from left to right. If you take an odd number, you cannot take the number directly after it. The sum of the chosen numbers must be even. Print the largest possible sum.",
+  "note": "Only a TAKEN odd crate blocks the next one. The answer can be larger than 2147483647.",
+  "input": "Line 1: N, the number of crates.\nNext N lines: one integer each, the weight of a crate, in the order of the belt.",
+  "output": "One integer, the largest EVEN total weight.",
+  "constraints": "1 ≤ N ≤ 100000\n1 ≤ weight ≤ 1000000000",
+  "explain": "The crates are 7, 9, 4, 5 and 8.\nShetty lets the 7 go by and takes the 9. Then the 4 goes by because the arm shakes.\nShetty takes the 5, and the 8 goes by. The total is 9 + 5 = 14, which is EVEN.\nBut 7, 4 and 5 are better: the 9 goes by after the 7, and the 8 goes by after the 5. The total is 16.\nNo EVEN total is larger, so the answer is 16.",
+  "tests": [
+   {
+    "input": "5\n7\n9\n4\n5\n8",
+    "output": "16"
+   },
+   {
+    "input": "1\n3",
+    "output": "0"
+   }
+  ],
+  "approach": [
+   "Keep the best total for even and for odd sums, because at the end the sum must be even but on the way it can be odd.",
+   "You also need to know if the crane is ready. Use two states: the arm is still, or the arm shakes. A taken EVEN crate needs a still arm and leaves it still. A taken ODD crate also needs a still arm, but then the arm shakes. The next crate brings the arm back to \"still\" without being taken."
+  ],
+  "complexity": "O(N) time, O(1) extra space",
+  "solution": {
+   "python": "import sys\n\nNO = -10 ** 18\ncrates = list(map(int, sys.stdin.read().split()))[1:]\nstill = [0, NO]\nshakes = [NO, NO]\nfor w in crates:\n    free = [max(still[0], shakes[0]), max(still[1], shakes[1])]\n    if w % 2 == 0:\n        free = [max(free[0], still[0] + w), max(free[1], still[1] + w)]\n        shakes = [NO, NO]\n    else:\n        shakes = [still[1] + w, still[0] + w]\n    still = free\nprint(max(still[0], shakes[0]))",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next();\n        long no = Long.MIN_VALUE / 4;\n        long[] still = {0, no}, shakes = {no, no};\n        while (n-- > 0) {\n            long w = next();\n            long[] free = {Math.max(still[0], shakes[0]), Math.max(still[1], shakes[1])};\n            if (w % 2 == 0) {\n                free[0] = Math.max(free[0], still[0] + w);\n                free[1] = Math.max(free[1], still[1] + w);\n                shakes = new long[]{no, no};\n            } else {\n                shakes = new long[]{still[1] + w, still[0] + w};\n            }\n            still = free;\n        }\n        System.out.println(Math.max(still[0], shakes[0]));\n    }\n}"
+  }
+ },
+ {
+  "slug": "one-cut-in-the-parade-row",
+  "title": "One cut in the parade row",
+  "slot": "medium",
+  "topic": "Moving window with a Fenwick tree",
+  "asked": [
+   {
+    "when": "18 December 2025",
+    "role": "DSE and SP online test, on campus (IIT Patna, NIT Patna, IIIT Bhagalpur)",
+    "what": "Medium question: delete one piece of at most k numbers from a permutation so that the fewest inversions are left",
+    "source": "GeeksforGeeks",
+    "url": "https://www.geeksforgeeks.org/interview-experiences/infosys-oa-experience-for-specialist-programmer/"
+   }
+  ],
+  "statement": "For a parade in Patna N musicians stand in one row. Each of them has a rank from 1 to N, and no two have the same rank. In a perfect row the rank 1 stands at the front, then rank 2, then rank 3, and so on. But the musicians came late and just stood anywhere.\n\nThe general sits on the stage and looks for MISTAKES. A MISTAKE is a pair of two musicians in which the one who stands nearer to the front has the LARGER rank. The two do not have to be neighbours. If there are many MISTAKES, the general becomes angry.\n\nThere is no time to change places. The leader of the band, Sinha, can do only one thing. He can send away ONE GROUP of musicians who stand directly behind each other. The group can have at most K musicians. The others close the gap and keep their order. Sinha can also send nobody away. The musicians who leave get their money anyway.\n\nAfter that the general counts the MISTAKES among the musicians who are left. Find the smallest number of MISTAKES that is possible.",
+  "plain": "You get a permutation of 1 to N. Remove one group of at most K neighbours. Count the inversions that are left, which are pairs with a larger number before a smaller one. Print the smallest possible count.",
+  "note": "A pair with one musician in the group and one outside is gone too. Do not subtract a pair twice if both of them are in the group.",
+  "input": "Line 1: N, the number of musicians.\nLine 2: K, the largest number of musicians in the group.\nNext N lines: one integer each, the rank of a musician, from the front to the end.",
+  "output": "One integer, the smallest number of MISTAKES that are left.",
+  "constraints": "1 ≤ N ≤ 30000\n1 ≤ K ≤ N",
+  "explain": "The row is 2, 5, 4, 1, 3. The MISTAKES are 2 1, 5 4, 5 1, 5 3, 4 1 and 4 3. These are 6.\nSinha can send away at most 2 musicians.\nIf 5 and 4 leave, the row is 2, 1, 3 and only the pair 2 1 is left.\nNo other group is better, so the answer is 1.",
+  "tests": [
+   {
+    "input": "5\n2\n2\n5\n4\n1\n3",
+    "output": "1"
+   },
+   {
+    "input": "3\n1\n1\n2\n3",
+    "output": "0"
+   }
+  ],
+  "approach": [
+   "Sending away more musicians never makes new MISTAKES. So always send away exactly K.",
+   "For every musician count the MISTAKES that he is part of: larger ranks before him and smaller ranks behind him. A Fenwick tree does this quickly.",
+   "For a group, add these counts of all its musicians. Pairs inside the group are then counted twice, so subtract the MISTAKES inside the group once.",
+   "Move the group along the row by one place. Keep a second Fenwick tree with the ranks in the group. It tells you how many inside MISTAKES come with the new musician and how many go with the old one.",
+   "The answer is all MISTAKES minus the best value of a group."
+  ],
+  "complexity": "O(N log N) time, O(N) space",
+  "solution": {
+   "python": "import sys\n\ndef main():\n    data = list(map(int, sys.stdin.read().split()))\n    n, k = data[0], data[1]\n    row = data[2:]\n    part = [0] * n\n    tree = [0] * (n + 1)\n    total = 0\n    for i, x in enumerate(row):\n        smaller = 0\n        j = x\n        while j:\n            smaller += tree[j]\n            j &= j - 1\n        before = i - smaller\n        total += before\n        part[i] = before + x - 1 - smaller\n        j = x\n        while j <= n:\n            tree[j] += 1\n            j += j & -j\n    tree = [0] * (n + 1)\n    outside = inside = best = 0\n    for i, x in enumerate(row):\n        size = min(i, k)\n        if i >= k:\n            old = row[i - k]\n            outside -= part[i - k]\n            j = old\n            while j <= n:\n                tree[j] -= 1\n                j += j & -j\n            j = old\n            while j:\n                inside -= tree[j]\n                j &= j - 1\n            size = k - 1\n        inside += size\n        j = x\n        while j:\n            inside -= tree[j]\n            j &= j - 1\n        j = x\n        while j <= n:\n            tree[j] += 1\n            j += j & -j\n        outside += part[i]\n        best = max(best, outside - inside)\n    print(total - best)\n\nmain()",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    static void add(int[] tree, int i, int v) {\n        for (; i < tree.length; i += i & -i) tree[i] += v;\n    }\n\n    static int sum(int[] tree, int i) {\n        int s = 0;\n        for (; i > 0; i &= i - 1) s += tree[i];\n        return s;\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next(), k = next();\n        int[] row = new int[n];\n        long[] part = new long[n];\n        int[] tree = new int[n + 1];\n        long total = 0;\n        for (int i = 0; i < n; i++) {\n            row[i] = next();\n            int smaller = sum(tree, row[i]);\n            total += i - smaller;\n            part[i] = i - smaller + row[i] - 1 - smaller;\n            add(tree, row[i], 1);\n        }\n        tree = new int[n + 1];\n        long outside = 0, inside = 0, best = 0;\n        for (int i = 0; i < n; i++) {\n            if (i >= k) {\n                int old = row[i - k];\n                add(tree, old, -1);\n                outside -= part[i - k];\n                inside -= sum(tree, old);\n            }\n            inside += Math.min(i, k - 1) - sum(tree, row[i]);\n            add(tree, row[i], 1);\n            outside += part[i];\n            best = Math.max(best, outside - inside);\n        }\n        System.out.println(total - best);\n    }\n}"
+  }
+ },
+ {
+  "slug": "jumping-chairs-at-the-round-table",
+  "title": "Jumping chairs at the round table",
+  "slot": "medium",
+  "topic": "Breadth first search on a circle",
+  "asked": [
+   {
+    "when": "4 August 2024",
+    "role": "SP online test, on campus, Visakhapatnam",
+    "what": "Circular Table Jumping Game: from chair i jump A[i] chairs to the left or right. Find the fewest jumps from X to Y",
+    "source": "GeeksforGeeks",
+    "url": "https://www.geeksforgeeks.org/interview-experiences/infosys-interview-experience-for-specialist-programmer-6/"
+   }
+  ],
+  "statement": "At a birthday party in Vijayawada N chairs stand around a large round table. They have the numbers 1 to N clockwise, and after chair N comes chair 1 again. On the back of each chair is a paper with a whole number, the REACH of the chair.\n\nBobby sits on chair X. Behind chair Y there is a door that leads to the ice cream. The rules of the game are strict. If Bobby sits on a chair with the REACH 3, the next chair must be exactly 3 chairs further clockwise or exactly 3 chairs further in the other direction. Nothing between is allowed. This is one JUMP. On the new chair the REACH of the new chair is used. Bobby may come to the same chair more than once.\n\nA REACH can be larger than N. Then Bobby goes around the table, maybe several times, and counts every chair on the way. This is still only one JUMP. If the REACH is a multiple of N, Bobby lands on the same chair again. The other children sing and clap.\n\nFind the smallest number of JUMPS after which Bobby sits on chair Y. If this is impossible, the answer is -1. If X and Y are the same chair, the answer is 0.",
+  "plain": "From chair i on a circle of N chairs you can go exactly A[i] chairs forward or exactly A[i] chairs back. Find the fewest moves from chair X to chair Y, or print -1.",
+  "note": "The way back is not always possible. From chair 1 you may reach chair 4, but chair 4 can have a different REACH.",
+  "input": "Line 1: N, the number of chairs.\nLine 2: X, the chair on which Bobby sits at the beginning.\nLine 3: Y, the chair in front of the door.\nNext N lines: one integer each, the REACH of the chairs 1 to N, in this order.",
+  "output": "One integer, the smallest number of JUMPS, or -1.",
+  "constraints": "1 ≤ N ≤ 100000\n1 ≤ X, Y ≤ N\n1 ≤ REACH ≤ 1000000000",
+  "explain": "There are 6 chairs with the REACH 2, 1, 4, 3, 1 and 2. Bobby is on chair 1 and wants to go to chair 6.\nFrom chair 1 the REACH is 2, so Bobby can go to chair 3 or to chair 5.\nFrom chair 3 the REACH is 4, and from there he comes only to the chairs 1 and 5.\nFrom chair 5 the REACH is 1, so he can go to chair 6 or to chair 4.\nThe way 1, 5, 6 has 2 JUMPS.",
+  "tests": [
+   {
+    "input": "6\n1\n6\n2\n1\n4\n3\n1\n2",
+    "output": "2"
+   },
+   {
+    "input": "4\n1\n2\n2\n1\n2\n1",
+    "output": "-1"
+   }
+  ],
+  "approach": [
+   "Think of every chair as a point with two arrows, one for each direction. All JUMPS cost the same, so breadth first search finds the shortest way.",
+   "Start with chair X and the number 0.",
+   "Take the chairs from the queue one by one. Their two goals are i + A[i] and i - A[i], both with the remainder by N.",
+   "If a goal has no number yet, it gets the number of the current chair plus 1 and goes into the queue.",
+   "If chair Y never gets a number, print -1."
+  ],
+  "complexity": "O(N) time, O(N) space",
+  "solution": {
+   "python": "import sys\n\ndata = list(map(int, sys.stdin.read().split()))\nn, x, y = data[0], data[1] - 1, data[2] - 1\njump = data[3:]\nsteps = [-1] * n\nsteps[x] = 0\nqueue = [x]\nfor i in queue:\n    for to in ((i + jump[i]) % n, (i - jump[i]) % n):\n        if steps[to] < 0:\n            steps[to] = steps[i] + 1\n            queue.append(to)\nprint(steps[y])",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next(), x = next() - 1, y = next() - 1;\n        int[] jump = new int[n], steps = new int[n], queue = new int[n];\n        for (int i = 0; i < n; i++) jump[i] = next() % n;\n        Arrays.fill(steps, -1);\n        steps[x] = 0;\n        queue[0] = x;\n        int size = 1;\n        for (int at = 0; at < size; at++) {\n            int i = queue[at];\n            for (int to : new int[]{(i + jump[i]) % n, (i - jump[i] + n) % n}) {\n                if (steps[to] < 0) {\n                    steps[to] = steps[i] + 1;\n                    queue[size++] = to;\n                }\n            }\n        }\n        System.out.println(steps[y]);\n    }\n}"
+  }
+ },
+ {
+  "slug": "stains-on-the-old-map",
+  "title": "Stains on the old map",
+  "slot": "medium",
+  "topic": "Counting DP with two neighbours",
+  "asked": [
+   {
+    "when": "7 May 2021",
+    "role": "HackWithInfy 2021, round 1",
+    "what": "A one-line minesweeper with question marks. Count the ways to fill them, up to 100000 characters",
+    "source": "LeetCode Discuss",
+    "url": "https://leetcode.com/discuss/post/1198775/"
+   }
+  ],
+  "statement": "Near Jhansi a treasure hunter, Rani, has found a very old map of a straight road. The road has cells in one line, and each cell has one sign. The sign * means that there is a hidden WELL in this cell. A digit means that there is no WELL in the cell, and it says how many of its direct neighbours are WELLS. The direct neighbours are the cell on the left and the cell on the right. The first and the last cell have only one neighbour. So the digit can only be 0, 1 or 2.\n\nRain has made some stains on the map. In a cell with a stain nothing can be read any more, and Rani writes the sign ? there. Under a stain there was a * or one of the digits 0, 1 or 2. The signs without a stain are certainly right. The map is drawn on goat skin.\n\nA COMPLETE MAP has a * or a digit in every cell, it has the same signs as the old map wherever no stain is, and every digit on it is true.\n\nFind how many different COMPLETE MAPS are possible. The number can be very large, so print the remainder when it is divided by 1000000007. If a sign on the old map can never be true, the answer is 0.",
+  "plain": "A string has the characters *, 0, 1, 2 and ?. A digit must be the number of * directly beside it. Count the ways to replace every ? by *, 0, 1 or 2 so that all digits are true, modulo 1000000007.",
+  "note": "The answer can be 0. In the map 2? the first cell has only one neighbour, so the 2 can never be true.",
+  "input": "Line 1: the old map, one word of the signs *, 0, 1, 2 and ?.",
+  "output": "One integer, the number of COMPLETE MAPS, modulo 1000000007.",
+  "constraints": "1 ≤ cells ≤ 100000",
+  "explain": "The map is ?1?. The cell in the middle has a 1, so exactly one of its two neighbours is a WELL.\nIf the left cell is the WELL, the right cell has no WELL beside it and gets a 0. The map is *10.\nIf the right cell is the WELL, the map is 01*.\nThere are 2 COMPLETE MAPS.",
+  "tests": [
+   {
+    "input": "?1?",
+    "output": "2"
+   },
+   {
+    "input": "2?",
+    "output": "0"
+   }
+  ],
+  "approach": [
+   "If you know in which cells the WELLS are, all digits are fixed. So count the ways to place the WELLS.",
+   "Go from left to right. The state is two bits: is there a WELL in the cell before, and is there a WELL in the current cell?",
+   "Now choose if the next cell has a WELL. Then all neighbours of the current cell are known, and you can check its sign.",
+   "A * or ? fits a cell with a WELL. A ? or the right digit fits a cell without a WELL.",
+   "Outside the map there are no WELLS, so start and end with an empty cell."
+  ],
+  "complexity": "O(L) time for L cells, O(1) extra space",
+  "solution": {
+   "python": "def main():\n    MOD = 1000000007\n    road = input().strip()\n    ways = {(0, 0): 1, (0, 1): 1}\n    for at, sign in enumerate(road):\n        new = {}\n        for (before, here), count in ways.items():\n            for after in (0, 1) if at < len(road) - 1 else (0,):\n                true = '*' if here else str(before + after)\n                if sign == '?' or sign == true:\n                    new[here, after] = (new.get((here, after), 0) + count) % MOD\n        ways = new\n    print(sum(ways.values()) % MOD)\n\nmain()",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        String road = word();\n        long mod = 1000000007;\n        long[][] ways = {{1, 1}, {0, 0}};\n        for (int at = 0; at < road.length(); at++) {\n            char sign = road.charAt(at);\n            long[][] made = new long[2][2];\n            int last = at < road.length() - 1 ? 1 : 0;\n            for (int before = 0; before < 2; before++) {\n                for (int here = 0; here < 2; here++) {\n                    for (int after = 0; after <= last; after++) {\n                        char right = here == 1 ? '*' : (char) ('0' + before + after);\n                        if (sign == '?' || sign == right)\n                            made[here][after] = (made[here][after] + ways[before][here]) % mod;\n                    }\n                }\n            }\n            ways = made;\n        }\n        System.out.println((ways[0][0] + ways[1][0]) % mod);\n    }\n}"
+  }
+ },
+ {
+  "slug": "wash-iron-and-one-free-coupon",
+  "title": "Wash, iron and one free coupon",
+  "slot": "medium",
+  "topic": "Best order for two machines, then prefix maximums",
+  "asked": [
+   {
+    "when": "5 September 2026",
+    "role": "DSE and SP on-site test, off campus, problem 2 of 4",
+    "what": "Two stations and jobs with two times. Choose the order and erase exactly one second time. Johnson’s Rule was named in the question",
+    "source": "LeetCode Discuss",
+    "url": "https://leetcode.com/discuss/post/8503419/"
+   }
+  ],
+  "statement": "A small laundry in Surat has one washing machine and one ironing table. N orders are waiting. Every order must first be washed and then be ironed. For each order it is known how many minutes it needs in the machine (WASH) and how many minutes it needs on the table (IRON).\n\nThe machine can wash only one order at a time, and on the table only one order can be ironed at a time. But while one order is on the table, another one can be in the machine. An order that has started is never stopped. A washed order can wait in a basket as long as needed before it is ironed. The owner, Hetal, can choose the order of the work freely.\n\nHetal has ONE COUPON from the hotel next door. The hotel irons exactly one of the orders for free with its own machine. For this order the IRON time is simply gone. It is finished as soon as it is washed, and it never needs the table. The coupon must be used today, for one order that Hetal can choose. The soap smells of roses.\n\nThe work starts at minute 0. It ends when all orders are finished. Find the smallest number of minutes after which all N orders can be finished.",
+  "plain": "N jobs go through machine 1 and then machine 2, with the times A and B. You choose the order. For exactly one job of your choice B becomes 0. Find the smallest time after which all jobs are done.",
+  "note": "The coupon is not always best for the order with the longest IRON time. It depends on where the table must work without a break.",
+  "input": "Line 1: N, the number of orders.\nNext N lines: two integers each, WASH and IRON, the minutes in the machine and on the table.",
+  "output": "One integer, the smallest number of minutes.",
+  "constraints": "1 ≤ N ≤ 100000\n1 ≤ WASH, IRON ≤ 1000000000",
+  "explain": "The orders are (3, 6), (5, 2) and (4, 7).\nUse the coupon for the third order. Then the table needs only 6 + 2 = 8 minutes.\nWash the first order from 0 to 3, and iron it from 3 to 9. Wash the second order from 3 to 8, and iron it from 9 to 11.\nWash the third order from 8 to 12, and then it is finished.\nThe machine alone needs 3 + 5 + 4 = 12 minutes, so nothing can be faster than 12.",
+  "tests": [
+   {
+    "input": "3\n3 6\n5 2\n4 7",
+    "output": "12"
+   },
+   {
+    "input": "2\n1 10\n1 9",
+    "output": "10"
+   }
+  ],
+  "approach": [
+   "First think about the work without a coupon. There is a known best order, called Johnson's Rule. First come the orders with WASH < IRON, sorted by WASH going up. Then come the others, sorted by IRON going down.",
+   "For a fixed order the end time is the largest value of (WASH times of the orders 1 to j) + (IRON times of the orders j to N), over all j.",
+   "An order with the coupon has IRON 0, so it moves to the very end. The other orders keep their places.",
+   "If order i gets the coupon, every value with j < i loses the IRON time of i, and every value with j > i loses the WASH time of i. The last place gives the sum of all WASH times.",
+   "Prepare the largest value from the front and from the back. Then each i can be tested in one step."
+  ],
+  "complexity": "O(N log N) time, O(N) space",
+  "solution": {
+   "python": "import sys\n\ndef main():\n    data = list(map(int, sys.stdin.read().split()))\n    jobs = list(zip(data[1::2], data[2::2]))\n    jobs = sorted(j for j in jobs if j[0] < j[1]) + sorted((j for j in jobs if j[0] >= j[1]), key=lambda j: -j[1])\n    n = len(jobs)\n    washed = 0\n    iron = sum(b for _, b in jobs)\n    value = []\n    for a, b in jobs:\n        washed += a\n        value.append(washed + iron)\n        iron -= b\n    back = [0] * (n + 1)\n    for i in range(n - 1, -1, -1):\n        back[i] = max(back[i + 1], value[i])\n    best = 10 ** 18\n    front = 0\n    for i, (a, b) in enumerate(jobs):\n        best = min(best, max(washed, front - b, back[i + 1] - a))\n        front = max(front, value[i])\n    print(best)\n\nmain()",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next();\n        int[][] jobs = new int[n][];\n        long washed = 0, iron = 0;\n        for (int i = 0; i < n; i++) {\n            jobs[i] = new int[]{next(), next()};\n            iron += jobs[i][1];\n        }\n        Arrays.sort(jobs, (p, q) -> {\n            boolean x = p[0] < p[1], y = q[0] < q[1];\n            if (x != y) return x ? -1 : 1;\n            return x ? Integer.compare(p[0], q[0]) : Integer.compare(q[1], p[1]);\n        });\n        long[] value = new long[n], back = new long[n + 1];\n        for (int i = 0; i < n; i++) {\n            washed += jobs[i][0];\n            value[i] = washed + iron;\n            iron -= jobs[i][1];\n        }\n        for (int i = n - 1; i >= 0; i--) back[i] = Math.max(back[i + 1], value[i]);\n        long best = Long.MAX_VALUE, front = 0;\n        for (int i = 0; i < n; i++) {\n            best = Math.min(best, Math.max(washed, Math.max(front - jobs[i][1], back[i + 1] - jobs[i][0])));\n            front = Math.max(front, value[i]);\n        }\n        System.out.println(best);\n    }\n}"
+  }
+ },
+ {
+  "slug": "empty-the-water-towers",
+  "title": "Empty the water towers",
+  "slot": "medium",
+  "topic": "Dynamic programming over heights",
+  "asked": [
+   {
+    "when": "1 December 2025",
+    "role": "SP, preparation site",
+    "what": "The same question with N up to 100000",
+    "source": "PrepInsta",
+    "url": "https://prepinsta.com/infosys-sp-and-dse/specialist-programmer/coding-questions/"
+   },
+   {
+    "when": "9 August 2021",
+    "role": "Online coding round, 3 questions",
+    "what": "Make all numbers 0: subtract 1 from a whole piece for the cost X, or set one number to 0 for the cost Y",
+    "source": "LeetCode Discuss",
+    "url": "https://leetcode.com/discuss/post/1392804/"
+   }
+  ],
+  "statement": "Along a canal in Punjab stand N water tanks in one row. In each tank the water has a certain height, a whole number of centimetres. The canal will be cleaned, so ALL tanks must be EMPTY in the evening. The engineer, Gurpreet, has two tools.\n\nThe first tool is a LONG PIPE. Gurpreet chooses some tanks that stand directly beside each other, without a gap, and connects them. It can also be only one tank. Then the water in EACH of these tanks goes down by exactly 1 centimetre. This costs X rupees, no matter how many tanks are connected. The pipe cannot be used if one of the connected tanks is already EMPTY, because then it would suck in air and break.\n\nThe second tool is a BIG PUMP. It empties ONE tank completely, no matter how much water is in it. This costs Y rupees for each tank. Both tools can be used as often as needed and in any order. The water goes to the fields of a farmer who is very happy about it.\n\nFind the smallest number of rupees that is enough to empty all tanks.",
+  "plain": "Make all numbers of a list 0. You can subtract 1 from every number of a group of neighbours for the cost X, but only if all of them are above 0. You can also set one number to 0 for the cost Y. Print the smallest total cost.",
+  "note": "A high tank between low ones can first be used with the LONG PIPE together with its neighbours, and get the BIG PUMP at the end.",
+  "input": "Line 1: N, the number of tanks.\nLine 2: X, the cost of using the LONG PIPE once.\nLine 3: Y, the cost of using the BIG PUMP once.\nNext N lines: one integer each, the height of the water in a tank, in the order of the row.",
+  "output": "One integer, the smallest number of rupees.",
+  "constraints": "1 ≤ N ≤ 3000\n1 ≤ X ≤ 1000\n1 ≤ Y ≤ 100000\n0 ≤ height ≤ 100",
+  "explain": "The heights are 2, 9, 2 and 1. The pipe costs 3 and the pump costs 5.\nUse the pipe for all four tanks. The heights are 1, 8, 1 and 0, and this costs 3.\nUse the pipe for the first three tanks. The heights are 0, 7, 0 and 0, and this costs 3 again.\nThen empty the second tank with the pump for 5 rupees.\nThe total is 3 + 3 + 5 = 11.",
+  "tests": [
+   {
+    "input": "4\n3\n5\n2\n9\n2\n1",
+    "output": "11"
+   },
+   {
+    "input": "2\n10\n1\n4\n0",
+    "output": "1"
+   }
+  ],
+  "approach": [
+   "For each tank choose how many times the pipe is used on it. Call this number c. It can be at most the height of the tank.",
+   "If c is equal to the height, the tank is empty. If c is smaller, the pump must do the rest for Y rupees.",
+   "If the tank before has the number d, then only the part of c that is larger than d needs new pipe uses. The others can simply be made longer. So the cost is X for every step up from d to c, and going down is free.",
+   "Let best[c] be the smallest cost up to this tank with the number c.",
+   "For the next tank take the smallest value from above, or go up from below with X per step. Two passes over the heights are enough."
+  ],
+  "complexity": "O(N × H) time for the largest height H, O(H) space",
+  "solution": {
+   "python": "import sys\n\ndef main():\n    data = list(map(int, sys.stdin.read().split()))\n    x, y = data[1], data[2]\n    best = [0]\n    for height in data[3:]:\n        if len(best) <= height:\n            best += [best[-1] + x * (i + 1) for i in range(height + 1 - len(best))]\n        for c in range(len(best) - 2, -1, -1):\n            if best[c + 1] < best[c]:\n                best[c] = best[c + 1]\n        for c in range(1, height + 1):\n            if best[c - 1] + x < best[c]:\n                best[c] = best[c - 1] + x\n        best = [b + y for b in best[:height]] + [best[height]]\n    print(min(best))\n\nmain()",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n    static StringTokenizer line = new StringTokenizer(\"\");\n\n    static String word() throws IOException {\n        while (!line.hasMoreTokens()) line = new StringTokenizer(in.readLine());\n        return line.nextToken();\n    }\n\n    static int next() throws IOException {\n        return Integer.parseInt(word());\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next();\n        long x = next(), y = next();\n        long big = Long.MAX_VALUE / 4;\n        long[] best = new long[101];\n        Arrays.fill(best, big);\n        best[0] = 0;\n        while (n-- > 0) {\n            int height = next();\n            for (int c = 99; c >= 0; c--) best[c] = Math.min(best[c], best[c + 1]);\n            for (int c = 1; c <= 100; c++) best[c] = Math.min(best[c], best[c - 1] + x);\n            for (int c = 0; c < height; c++) best[c] += y;\n            for (int c = height + 1; c <= 100; c++) best[c] = big;\n        }\n        long answer = big;\n        for (long b : best) answer = Math.min(answer, b);\n        System.out.println(answer);\n    }\n}"
+  }
  }
 ];

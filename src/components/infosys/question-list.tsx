@@ -13,11 +13,11 @@ interface Row {
   slug: string;
   slot: string;
   title: string;
-  /** When candidates reported this type. */
-  when?: string;
+  /** When, and how often, candidates reported this type. */
+  asked?: string;
 }
 
-/** The 25 questions of one slot at a time. Each opens in its own tab, so the list stays where it is. Topics are not named, because that gives the answer away. */
+/** The questions of one slot at a time. Each opens in its own tab, so the list stays where it is. Topics are not named, because that gives the answer away. */
 export function QuestionList({ slots, questions }: { slots: SheetSlot[]; questions: Row[] }) {
   const { progress } = useSheetProgress();
   const [slot, setSlot] = useState(slots[0].slot);
@@ -75,7 +75,7 @@ export function QuestionList({ slots, questions }: { slots: SheetSlot[]; questio
               <span className="w-6 shrink-0 text-sm tabular-nums text-muted-foreground">{i + 1}</span>
               <span className="min-w-0 flex-1 sm:flex sm:items-center sm:justify-between sm:gap-4">
                 <span className="block text-sm font-medium">{q.title}</span>
-                {q.when && <span className="mt-0.5 block text-xs text-muted-foreground sm:mt-0">Asked: {q.when}</span>}
+                {q.asked && <span className="mt-0.5 block text-xs text-muted-foreground sm:mt-0 sm:shrink-0">{q.asked}</span>}
               </span>
             </Link>
           </li>

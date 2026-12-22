@@ -12,8 +12,8 @@ export default function InfosysTestsPage() {
   return (
     <NqtShell exam={INFY} crumbs={[{ label: 'Timed tests' }]}>
       <PageHeading title="Timed tests">
-        Like the real test: 4 questions, 3 hours, no hints. The questions come from the 100 here, so take a test before
-        you practise its questions if you can.
+        Like the real test: 4 questions, 3 hours, no hints. The questions come from the practice questions here, so take a
+        test before you practise its questions if you can.
       </PageHeading>
       <ul className="mt-6 space-y-3">
         {TESTS.map((test) => (
