@@ -8,8 +8,8 @@ export const CODING_SHEET: SheetGroup[] = [
   {
     id: 'fees',
     slot: 'q1',
-    title: 'Fees, slabs and discounts',
-    tip: 'Read the rules and pick the right rate.',
+    title: 'Fees and discounts',
+    tip: 'Pick the right rate, then work out the bill',
     asked: [
       { type: 'Gym fee by plan', when: '20–21 March 2026', source: 'pdi21' },
       { type: 'Parking charge by hours', when: '21 March 2026', source: 'letscode' },
@@ -29,8 +29,8 @@ export const CODING_SHEET: SheetGroup[] = [
   {
     id: 'count',
     slot: 'q1',
-    title: 'Count while you read a list',
-    tip: 'One loop and a few counters.',
+    title: 'Counting',
+    tip: 'Go through a list and count what matches',
     asked: [
       { type: 'Count profit, loss and zero days', when: 'March 2026', source: 'pdi4' },
       { type: 'Count items that reach a limit', when: '1 April 2026', source: 'letscode' },
@@ -49,8 +49,8 @@ export const CODING_SHEET: SheetGroup[] = [
   {
     id: 'rank',
     slot: 'q1',
-    title: 'Second largest, ranks and repeats',
-    tip: 'Watch out for equal values.',
+    title: 'Second largest and ranks',
+    tip: 'Compare values, and watch for equal ones',
     asked: [
       { type: 'Second largest value', when: 'March 2026', source: 'pdi4' },
       { type: 'Replace each value with its rank', when: '7 July 2026', source: 'letscode' },
@@ -69,8 +69,8 @@ export const CODING_SHEET: SheetGroup[] = [
   {
     id: 'digits',
     slot: 'q1',
-    title: 'Digits and number rules',
-    tip: 'Use % 10 and / 10, and test 0 and negatives.',
+    title: 'Digits and numbers',
+    tip: 'Reverse, prime, palindrome, GCD',
     asked: [
       { type: 'Reverse the digits and keep the sign', when: 'March 2026', source: 'pdi4' },
     ],
@@ -91,7 +91,7 @@ export const CODING_SHEET: SheetGroup[] = [
     id: 'strings',
     slot: 'q1',
     title: 'Strings',
-    tip: 'Clean the text first, then compare or count.',
+    tip: 'Check, count and change letters',
     asked: [
       { type: 'Palindrome that ignores spaces and signs', when: 'March 2026', source: 'pdi4' },
       { type: 'Does the text use every letter?', when: 'date not given', source: 'unstop' },
@@ -110,8 +110,8 @@ export const CODING_SHEET: SheetGroup[] = [
   {
     id: 'patterns',
     slot: 'q1',
-    title: 'Star and number patterns',
-    tip: 'One loop for the rows, one for each row.',
+    title: 'Star patterns',
+    tip: 'Print shapes with loops',
     asked: [
       { type: 'Right-angled star triangle', when: 'March 2026', source: 'pdi4' },
     ],
@@ -127,8 +127,8 @@ export const CODING_SHEET: SheetGroup[] = [
   {
     id: 'window',
     slot: 'q2',
-    title: 'Best run of days in a row',
-    tip: 'Kadane, sliding window and prefix sums.',
+    title: 'Subarrays',
+    tip: 'Find the best run of days in a row',
     asked: [
       { type: 'Best total from days in a row', when: 'March 2026', source: 'pdi4' },
     ],
@@ -147,8 +147,8 @@ export const CODING_SHEET: SheetGroup[] = [
   {
     id: 'greedy',
     slot: 'q2',
-    title: 'Sort, then choose the best',
-    tip: 'Greedy choices and time slots.',
+    title: 'Greedy',
+    tip: 'Sort first, then take the best choice',
     asked: [
       { type: 'Most people within a weight limit', when: '21 March 2026', source: 'letscode' },
       { type: 'Cheapest slots to meet a demand', when: 'posted September 2026', source: 'letscode' },
@@ -168,8 +168,8 @@ export const CODING_SHEET: SheetGroup[] = [
   {
     id: 'sorting',
     slot: 'q2',
-    title: 'Sorting with a twist',
-    tip: 'Know merge sort well enough to change it.',
+    title: 'Sorting',
+    tip: 'Use sorting to count or compare',
     asked: [
       { type: 'Count pairs in the wrong order', when: '9 August 2026', source: 'letscode' },
       { type: 'Largest gap after sorting', when: 'posted September 2026', source: 'letscode' },
@@ -187,8 +187,8 @@ export const CODING_SHEET: SheetGroup[] = [
   {
     id: 'hash',
     slot: 'q2',
-    title: 'Find pairs and repeats fast',
-    tip: 'Remember what you saw in a set or a map.',
+    title: 'Hashing',
+    tip: 'Find pairs and repeats quickly',
     asked: [
       { type: 'Repeated and too-late transactions', when: '20–21 March 2026', source: 'pdi21' },
     ],
@@ -206,8 +206,8 @@ export const CODING_SHEET: SheetGroup[] = [
   {
     id: 'subset',
     slot: 'q2',
-    title: 'Choose items within a limit',
-    tip: 'Dynamic programming on the total.',
+    title: 'Dynamic programming: choosing items',
+    tip: 'Pick items without passing a limit',
     asked: [
       { type: 'Best total that does not pass K', when: '20–21 March 2026', source: 'pdi21' },
     ],
@@ -224,8 +224,8 @@ export const CODING_SHEET: SheetGroup[] = [
   {
     id: 'ways',
     slot: 'q2',
-    title: 'Count the ways, compare two strings',
-    tip: 'Build the answer from smaller answers.',
+    title: 'Dynamic programming: counting ways',
+    tip: 'Build a big answer from small ones',
     asked: [
       { type: 'Count lines with neighbour rules', when: '20–21 March 2026', source: 'pdi21' },
       { type: 'Longest common subsequence', when: 'before January 2026', source: 'letscode' },
@@ -244,8 +244,8 @@ export const CODING_SHEET: SheetGroup[] = [
   {
     id: 'simulate',
     slot: 'q2',
-    title: 'Follow the steps exactly',
-    tip: 'Simulation and grids. Update everything at the same moment.',
+    title: 'Simulation and grids',
+    tip: 'Follow the steps exactly as told',
     asked: [
       { type: 'People moving between two groups for a few steps', when: '1 April 2026', source: 'letscode' },
     ],
@@ -262,8 +262,8 @@ export const CODING_SHEET: SheetGroup[] = [
   {
     id: 'graphs',
     slot: 'q2',
-    title: 'Networks and maps',
-    tip: 'Spanning tree, and BFS on a grid.',
+    title: 'Graphs',
+    tip: 'Connect places and find short paths',
     asked: [
       { type: 'Cheapest way to connect every place', when: '20–21 March 2026', source: 'pdi21' },
     ],
@@ -280,8 +280,8 @@ export const CODING_SHEET: SheetGroup[] = [
   {
     id: 'stack',
     slot: 'q2',
-    title: 'Brackets and undo',
-    tip: 'Use a stack.',
+    title: 'Stacks',
+    tip: 'Match brackets and undo typing',
     asked: [
       { type: 'Two texts typed with a backspace key', when: 'date not given', source: 'unstop' },
     ],

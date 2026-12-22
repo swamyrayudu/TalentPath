@@ -77,13 +77,11 @@ export const CODING_ANALYSIS = {
   q1: {
     title: 'Question 1: the easier program',
     time: '20–25 minutes',
-    looksLike: 'A short story with simple rules. You read a few values, apply conditions or one loop, and print.',
     loseMarks: ['Printing extra text such as “Enter N”', 'Missing 0, negative or duplicate values', 'Wrong decimal places', 'int overflow in Java and C++'],
   },
   q2: {
     title: 'Question 2: the harder program',
     time: '55–65 minutes',
-    looksLike: 'A longer story hiding a known pattern. The brute-force answer passes a few tests, and the right pattern passes them all.',
     loseMarks: ['Coding before finding the pattern', 'Using O(N²) when N is 100000', 'All-negative or empty cases', 'Submitting nothing instead of a brute force'],
   },
 };
