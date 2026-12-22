@@ -5,7 +5,7 @@ import { ArrowRight, Check, Code2, ExternalLink, Lock, PencilLine, Timer } from 
 
 import { ProgressLine, Reveal } from '@/components/tcs-nqt/bits';
 import { NextStep, type Step } from '@/components/tcs-nqt/next-step';
-import { NqtShell, PageHeading } from '@/components/tcs-nqt/shell';
+import { DevelopedBy, NqtShell, PageHeading } from '@/components/tcs-nqt/shell';
 import { CODING_SHEET, NQT_BASE, PAPERS, SECTIONS, sheetKey, topicKey, type Priority } from '@/lib/tcs-nqt';
 import {
   CHECKED_ON,
@@ -82,6 +82,7 @@ export default function TcsNqtPage() {
         TCS NQT is one computer test that TCS uses to hire freshers. Your score decides which job you are called to
         interview for.
       </PageHeading>
+      <DevelopedBy />
 
       <NextStep steps={learningOrder()} papersHref={`${NQT_BASE}/papers`} />
 

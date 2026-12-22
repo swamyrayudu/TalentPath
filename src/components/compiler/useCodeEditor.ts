@@ -46,15 +46,15 @@ const LANGUAGES = [
 
 export const DEFAULT_CODE: Record<string, string> = {
   python: `print("TalentPath")
-print("Developed by: RVV Swamy, Durga Prasad, P. Hima & Ch. Abhishek")`,
+print("Developed by: RVV Swamy & Durga Prasad")`,
   
   javascript: `console.log("TalentPath");
-console.log("Developed by: RVV Swamy, Durga Prasad, P. Hima & Ch. Abhishek");`,
+console.log("Developed by: RVV Swamy & Durga Prasad");`,
   
   java: `public class Main {
     public static void main(String[] args) {
         System.out.println("TalentPath");
-        System.out.println("Developed by: RVV Swamy, Durga Prasad, P. Hima & Ch. Abhishek");
+        System.out.println("Developed by: RVV Swamy & Durga Prasad");
     }
 }`,
 
@@ -63,7 +63,7 @@ using namespace std;
 
 int main() {
     cout << "TalentPath" << endl;
-    cout << "Developed by: RVV Swamy, Durga Prasad, P. Hima & Ch. Abhishek" << endl;
+    cout << "Developed by: RVV Swamy & Durga Prasad" << endl;
     return 0;
 }`,
 
@@ -71,7 +71,7 @@ int main() {
 
 int main() {
     printf("TalentPath\\n");
-    printf("Developed by: RVV Swamy, Durga Prasad, P. Hima & Ch. Abhishek\\n");
+    printf("Developed by: RVV Swamy & Durga Prasad\\n");
     return 0;
 }`,
 
@@ -81,7 +81,7 @@ import "fmt"
 
 func main() {
     fmt.Println("TalentPath")
-    fmt.Println("Developed by: RVV Swamy, Durga Prasad, P. Hima & Ch. Abhishek")
+    fmt.Println("Developed by: RVV Swamy & Durga Prasad")
 }`,
 };
 

@@ -1,4 +1,6 @@
 import React from 'react';
+import { Linkedin } from 'lucide-react';
+
 import { SheetBreadcrumb, type Crumb } from '@/components/dsa/sheet-breadcrumb';
 
 const TCS_NQT: Crumb = { label: 'TCS NQT', href: '/dsasheet/tcs-nqt' };
@@ -48,5 +50,24 @@ export function PageHeading({ title, children }: { title: string; children?: Rea
         <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted-foreground">{children}</p>
       )}
     </header>
+  );
+}
+
+/** Author credit shown on the main page of each exam sheet. */
+export function DevelopedBy() {
+  return (
+    <p className="mt-3 text-sm text-muted-foreground">
+      Developed by{' '}
+      <a
+        href="https://www.linkedin.com/in/rayudu-veera-venkata-swamy/"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Swamy Rayudu on LinkedIn"
+        className="inline-flex items-center gap-1.5 font-medium text-foreground underline-offset-4 hover:underline"
+      >
+        Swamy Rayudu
+        <Linkedin className="size-4" strokeWidth={1.75} aria-hidden />
+      </a>
+    </p>
   );
 }

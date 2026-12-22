@@ -5,7 +5,7 @@ import { ArrowRight, BookOpen, Code2, ExternalLink, PencilLine, Timer } from 'lu
 
 import { ProgressLine, Reveal } from '@/components/tcs-nqt/bits';
 import { NextStep } from '@/components/tcs-nqt/next-step';
-import { NqtShell, PageHeading } from '@/components/tcs-nqt/shell';
+import { DevelopedBy, NqtShell, PageHeading } from '@/components/tcs-nqt/shell';
 import { INFY, INFY_BASE, INFY_SHEET, QUESTIONS, SLOTS, TESTS, codeKey } from '@/lib/infosys';
 import {
   CHECKED_ON,
@@ -60,6 +60,7 @@ export default function InfosysPage() {
         Infosys uses one coding test to hire Digital Specialist Engineers (DSE) and Specialist Programmers (SP). There is
         no aptitude or English part in it.
       </PageHeading>
+      <DevelopedBy />
 
       <NextStep steps={steps} papersHref={`${INFY_BASE}/tests`} startLabel="Start solving" newTab />
 
