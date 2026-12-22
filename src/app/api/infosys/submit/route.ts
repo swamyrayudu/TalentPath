@@ -2,12 +2,10 @@ import { NextRequest, NextResponse } from 'next/server';
 
 import { auth } from '@/lib/auth';
 import { formatCode } from '@/lib/format-code';
-import { DailyLimitError, canJudge, judge } from '@/lib/infosys/judge';
+import { DailyLimitError, MAX_CODE, canJudge, judge } from '@/lib/infosys/judge';
 import { limitCompile } from '@/lib/ratelimit';
 
 export const maxDuration = 60;
-
-const MAX_CODE = 60_000;
 
 /**
  * Runs code on the 12 hidden tests of an Infosys question. The answer holds

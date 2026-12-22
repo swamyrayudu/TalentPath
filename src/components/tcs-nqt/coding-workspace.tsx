@@ -14,6 +14,8 @@ import {
   SelectValue,
 } from '@/components/ui/select';
 import { useSheetProgress } from '@/components/dsa/use-sheet-progress';
+import { runPython, type PythonResult } from '@/lib/browser-python';
+import { formatCode } from '@/lib/format-code';
 
 const Editor = dynamic(() => import('@monaco-editor/react'), {
   ssr: false,
@@ -44,7 +46,7 @@ type Test = { input: string; output: string };
 type Result = { ok: boolean; output: string; error?: string };
 
 /** Tests that stay on the server. The browser only learns how each one ended. */
-export type HiddenTests = { url: string; slug: string; count: number };
+export type HiddenTests = { url: string; samplesUrl: string; slug: string; count: number };
 type Verdict = 'passed' | 'wrong' | 'slow' | 'crashed';
 
 const VERDICTS: Record<Verdict, string> = {
@@ -179,6 +181,54 @@ export function CodingWorkspace({
     return { ok: normalise(data.output) === normalise(test.output), output: data.output };
   };
 
+  const check = (test: Test, output: string, error?: string): Result => ({
+    ok: !error && normalise(output) === normalise(test.output),
+    output,
+    error: error || undefined,
+  });
+
+  /**
+   * Samples in Python run in this browser, without any limit. Null means that Python did not load.
+   * `sure` is false when the code nests its calls too deep for a browser, so the service should decide.
+   */
+  const runHere = async (list: Test[]): Promise<{ results: Result[]; sure: boolean } | null> => {
+    const script = formatCode(code, 'python');
+    const done: PythonResult[] = [];
+    try {
+      for (const test of list) {
+        done.push(await runPython(script, test.input + '\n'));
+        if (done[done.length - 1].error) break;
+      }
+    } catch {
+      return null;
+    }
+    return {
+      results: done.map((d, i) => check(list[i], d.output, d.error)),
+      sure: !done.some((d) => d.tooDeep),
+    };
+  };
+
+  /** Run the visible tests one after the other on the compiler service. */
+  const runThere = async (list: Test[]) => {
+    const collected: Result[] = [];
+    for (const test of list) {
+      const result = await runOne(test);
+      collected.push(result);
+      setResults([...collected]);
+      // A compile or runtime error will repeat for every test.
+      if (result.error) break;
+    }
+    return collected;
+  };
+
+  /** All samples of a question with hidden tests, in one run on the compiler service. */
+  const runSamples = async ({ samplesUrl, slug }: HiddenTests): Promise<Result[]> => {
+    const data = await post(samplesUrl, { slug }, false);
+    if (data.compileError) return [{ ok: false, output: '', error: data.compileError }];
+    if (!Array.isArray(data.results)) throw new Error('The code was not accepted');
+    return data.results.map((r: { output: string; error: string }, i: number) => check(tests[i], r.output, r.error));
+  };
+
   const score = (passed: number, total: number) => {
     if (passed === total) setStatus(progressKey, 'solved');
     else if (progress[progressKey] !== 'solved') setStatus(progressKey, 'attempted');
@@ -200,24 +250,31 @@ export function CodingWorkspace({
     setVerdicts([]);
     setCompileError('');
     setMessage('');
-    const list = kind === 'run' && !hidden ? tests.slice(0, 1) : tests;
-    const collected: Result[] = [];
 
     try {
-      if (kind === 'submit' && hidden) return await submitHidden(hidden);
-      for (const test of list) {
-        const result = await runOne(test);
-        collected.push(result);
-        setResults([...collected]);
-        // A compile or runtime error will repeat for every test.
-        if (result.error) break;
+      if (kind === 'run') {
+        const samples = hidden ? tests : tests.slice(0, 1);
+        const local = language === 'python' ? await runHere(samples) : null;
+        if (local?.sure) return setResults(local.results);
+        try {
+          setResults(await (hidden ? runSamples(hidden) : runThere(samples)));
+        } catch (error) {
+          if (!local) throw error;
+          setResults(local.results);
+        }
+      } else if (hidden) {
+        await submitHidden(hidden);
+      } else {
+        const all = await runThere(tests);
+        score(all.filter((r) => r.ok).length, tests.length);
       }
-      if (kind === 'submit') score(collected.filter((r) => r.ok).length, tests.length);
     } catch (error) {
       setResults([]);
       setMessage(
         error instanceof DailyLimitError
-          ? 'The compiler has reached its limit for today, so this was not scored. Your code is saved. Try again tomorrow.'
+          ? kind === 'run'
+            ? 'The compiler for this language has reached its limit for today. Your code is saved. Samples in Python have no limit.'
+            : 'The compiler has reached its limit for today, so this was not scored. Your code is saved. Try again tomorrow.'
           : 'The compiler is not available right now, so this was not scored. Your code is saved. Try again in a minute.'
       );
     } finally {

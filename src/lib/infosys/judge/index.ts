@@ -59,6 +59,9 @@ const LANGUAGES: Record<string, { file: string; compile: string; run: string; he
   c: { file: 'main.c', compile: `${GCC}/bin/gcc -O2 main.c -lm`, run: './a.out', heavy: 2 },
 };
 
+/** Longest code that is accepted, in characters. */
+export const MAX_CODE = 60_000;
+
 export const canJudge = (slug: string, language: string) =>
   Object.hasOwn(HIDDEN, slug) && Object.hasOwn(LANGUAGES, language);
 
@@ -78,41 +81,54 @@ const testSpec = (hidden: Hidden, n: number) =>
 
 type Run = { status_id: number; stdout: string | null; compile_output: string | null };
 
-/** Run the code on all 12 hidden tests. Costs one batch on the compiler service. */
-export async function judge(slug: string, language: string, code: string): Promise<SubmitResult> {
-  const hidden = HIDDEN[slug];
+/** One "multi-file" submission: the code, the driver and the tests for the driver. */
+function submission(language: string, code: string, spec: object) {
   const lang = LANGUAGES[language];
-
-  const files = zip({
-    [lang.file]: code,
-    'driver.py': DRIVER,
-    cmd: lang.run,
-    compile: `${lang.compile}\n`,
-    run: `export LD_LIBRARY_PATH=${GCC}/lib64\n${PYTHON} driver.py\n`,
-  }).toString('base64');
-
-  const submissions = GROUPS.map((group) => ({
+  return {
     language_id: MULTI_FILE,
-    additional_files: files,
+    additional_files: zip({
+      [lang.file]: code,
+      'driver.py': DRIVER,
+      cmd: lang.run,
+      compile: `${lang.compile}\n`,
+      run: `export LD_LIBRARY_PATH=${GCC}/lib64\n${PYTHON} driver.py\n`,
+    }).toString('base64'),
     // Only the run step can read this, so a compile step has no test data to show.
-    stdin: encode(
-      encode(
-        JSON.stringify({
-          seed: hidden.seed,
-          gen: hidden.gen,
-          big: hidden.big,
-          small: 3,
-          heavy: lang.heavy,
-          tests: group.map((n) => testSpec(hidden, n)),
-        })
-      )
-    ),
+    stdin: encode(encode(JSON.stringify({ small: 3, heavy: lang.heavy, ...spec }))),
     cpu_time_limit: 20,
     wall_time_limit: 30,
     memory_limit: 1024000,
     max_processes_and_or_threads: 200,
-  }));
+  };
+}
 
+const FIELDS = 'base64_encoded=true&fields=status_id,stdout,compile_output';
+
+/** Ask again until every run has ended. */
+async function finished(read: () => Promise<Run[]>) {
+  const deadline = Date.now() + 50_000;
+  for (;;) {
+    if (Date.now() > deadline) throw new Error('Judge0 took too long');
+    await new Promise((resolve) => setTimeout(resolve, 1500));
+    const runs = await read();
+    if (runs.some((r) => r.status_id <= 2)) continue;
+    if (runs.some((r) => r.status_id >= 13)) throw new Error('Judge0 internal error');
+    return runs;
+  }
+}
+
+/** The lines of the driver, by test number. */
+const readLines = (run: Run) =>
+  new Map(decode(run.stdout).split('\n').map((line) => [line.split(' ')[0], line.split(' ')]));
+
+/** Run the code on all 12 hidden tests. Costs one batch on the compiler service. */
+export async function judge(slug: string, language: string, code: string): Promise<SubmitResult> {
+  const hidden = HIDDEN[slug];
+  const { seed, gen, big } = hidden;
+
+  const submissions = GROUPS.map((group) =>
+    submission(language, code, { seed, gen, big, tests: group.map((n) => testSpec(hidden, n)) })
+  );
   const created: { token?: string }[] = await call('/submissions/batch?base64_encoded=true', {
     method: 'POST',
     body: JSON.stringify({ submissions }),
@@ -120,23 +136,13 @@ export async function judge(slug: string, language: string, code: string): Promi
   const tokens = created.map((c) => c.token);
   if (tokens.some((t) => !t)) throw new Error('Judge0 did not accept the submission');
 
-  let runs: Run[] = [];
-  const deadline = Date.now() + 50_000;
-  do {
-    if (Date.now() > deadline) throw new Error('Judge0 took too long');
-    await new Promise((resolve) => setTimeout(resolve, 1500));
-    const data: { submissions: Run[] } = await call(
-      `/submissions/batch?tokens=${tokens.join(',')}&base64_encoded=true&fields=status_id,stdout,compile_output`
-    );
-    runs = data.submissions;
-  } while (runs.some((r) => r.status_id <= 2));
+  const runs = await finished(async () => (await call(`/submissions/batch?tokens=${tokens.join(',')}&${FIELDS}`)).submissions);
 
   const failed = runs.find((r) => r.status_id === 6);
   if (failed) return { compileError: decode(failed.compile_output) || 'The code did not compile.' };
-  if (runs.some((r) => r.status_id >= 13)) throw new Error('Judge0 internal error');
 
   const verdicts = runs.flatMap((run, g) => {
-    const lines = new Map(decode(run.stdout).split('\n').map((line) => [line.split(' ')[0], line.split(' ')]));
+    const lines = readLines(run);
     return GROUPS[g].map((n): Verdict => {
       const line = lines.get(String(n));
       // The sandbox stopped before this test: time ran out, or the memory.
@@ -148,4 +154,30 @@ export async function judge(slug: string, language: string, code: string): Promi
     });
   });
   return { verdicts };
+}
+
+export type SampleResult = { results: { output: string; error: string }[] } | { compileError: string };
+
+/** Run the code on the visible samples. Costs one run on the compiler service, however many samples there are. */
+export async function runSamples(inputs: string[], language: string, code: string): Promise<SampleResult> {
+  const tests = inputs.map((text, i) => ({ n: i + 1, text: `${text}\n` }));
+  const { token }: { token?: string } = await call('/submissions?base64_encoded=true', {
+    method: 'POST',
+    body: JSON.stringify(submission(language, code, { show: true, tests })),
+  });
+  if (!token) throw new Error('Judge0 did not accept the run');
+
+  const [run] = await finished(async () => [await call(`/submissions/${token}?${FIELDS}`)]);
+  if (run.status_id === 6) return { compileError: decode(run.compile_output) || 'The code did not compile.' };
+
+  const lines = readLines(run);
+  return {
+    results: tests.map(({ n }) => {
+      const [, verdict = 'crash', , , output = '', error = ''] = lines.get(String(n)) ?? [];
+      return {
+        output: decode(output),
+        error: verdict === 'ok' ? '' : verdict === 'slow' ? 'The code took too long.' : decode(error) || 'The code crashed.',
+      };
+    }),
+  };
 }
