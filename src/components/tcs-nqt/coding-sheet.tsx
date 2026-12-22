@@ -5,13 +5,21 @@ import { ArrowUpRight, Check, ChevronDown } from 'lucide-react';
 
 import { useSheetProgress } from '@/components/dsa/use-sheet-progress';
 import { DifficultyBadge } from '@/components/ui/difficulty-badge';
-import { sheetKey } from '@/lib/tcs-nqt/keys';
-import type { CodingSlot, SheetGroup, SheetProblem } from '@/lib/tcs-nqt/types';
+import type { SheetProblem } from '@/lib/tcs-nqt/types';
 
-const SLOTS: { slot: CodingSlot; title: string; about: string }[] = [
-  { slot: 'q1', title: 'Question 1', about: 'Easier, start here' },
-  { slot: 'q2', title: 'Question 2', about: 'Harder, do later' },
-];
+export interface SheetSlot {
+  slot: string;
+  title: string;
+  about: string;
+}
+
+interface Group {
+  id: string;
+  slot: string;
+  title: string;
+  tip: string;
+  problems: SheetProblem[];
+}
 
 function ProblemRow({ problem, solved, onToggle }: { problem: SheetProblem; solved: boolean; onToggle: () => void }) {
   return (
@@ -60,15 +68,63 @@ function ProblemRow({ problem, solved, onToggle }: { problem: SheetProblem; solv
   );
 }
 
+/** The big buttons that switch between the questions of the exam. */
+export function SlotPicker({
+  slots,
+  active,
+  onPick,
+}: {
+  slots: (SheetSlot & { done: number; total: number })[];
+  active: string;
+  onPick: (slot: string) => void;
+}) {
+  return (
+    <div className={`mt-6 grid grid-cols-2 gap-3 ${slots.length > 2 ? 'lg:grid-cols-4' : ''}`}>
+      {slots.map((s) => (
+        <button
+          key={s.slot}
+          type="button"
+          aria-pressed={s.slot === active}
+          onClick={() => onPick(s.slot)}
+          className={`rounded-2xl border-2 p-4 text-left transition-colors sm:p-5 ${
+            s.slot === active ? 'border-primary bg-primary/10' : 'border-border bg-card hover:border-primary/40'
+          }`}
+        >
+          <span className="block text-base font-semibold tracking-tight sm:text-lg">{s.title}</span>
+          <span className="mt-0.5 block text-sm text-muted-foreground">{s.about}</span>
+          <span className="mt-4 block h-1.5 overflow-hidden rounded-full bg-muted">
+            <span
+              className="block h-full rounded-full bg-emerald-500 transition-[width] duration-500"
+              style={{ width: `${(s.done / s.total) * 100}%` }}
+            />
+          </span>
+          <span className="mt-2 block text-sm tabular-nums">
+            {s.done} of {s.total} solved
+          </span>
+        </button>
+      ))}
+    </div>
+  );
+}
+
 /** One question at a time, one topic open at a time. */
-export function CodingSheet({ groups }: { groups: SheetGroup[] }) {
+export function CodingSheet({
+  groups,
+  slots,
+  keyPrefix,
+}: {
+  groups: Group[];
+  slots: SheetSlot[];
+  /** Where ticks are saved, for example `tcs-nqt:sheet:`. */
+  keyPrefix: string;
+}) {
   const { progress, toggleSolved } = useSheetProgress();
-  const [slot, setSlot] = useState<CodingSlot>('q1');
+  const [slot, setSlot] = useState(slots[0].slot);
   /** undefined: nothing chosen yet, so the first unfinished topic is open. */
   const [chosen, setChosen] = useState<string | null | undefined>(undefined);
   const [scrollTo, setScrollTo] = useState<string | null>(null);
 
-  const isSolved = (p: SheetProblem) => progress[sheetKey(p.id)] === 'solved';
+  const isSolved = (p: SheetProblem) => progress[keyPrefix + p.id] === 'solved';
   const topics = groups.filter((g) => g.slot === slot);
   const next = topics.flatMap((g) => g.problems).find((p) => !isSolved(p));
   const openId = chosen === undefined ? topics.find((g) => !g.problems.every(isSolved))?.id : chosen;
@@ -95,39 +151,17 @@ export function CodingSheet({ groups }: { groups: SheetGroup[] }) {
 
   return (
     <>
-      <div className="mt-6 grid grid-cols-2 gap-3">
-        {SLOTS.map((s) => {
+      <SlotPicker
+        slots={slots.map((s) => {
           const problems = groups.filter((g) => g.slot === s.slot).flatMap((g) => g.problems);
-          const done = problems.filter(isSolved).length;
-          const active = s.slot === slot;
-          return (
-            <button
-              key={s.slot}
-              type="button"
-              aria-pressed={active}
-              onClick={() => {
-                setSlot(s.slot);
-                setChosen(undefined);
-              }}
-              className={`rounded-2xl border-2 p-4 text-left transition-colors sm:p-5 ${
-                active ? 'border-primary bg-primary/10' : 'border-border bg-card hover:border-primary/40'
-              }`}
-            >
-              <span className="block text-base font-semibold tracking-tight sm:text-lg">{s.title}</span>
-              <span className="mt-0.5 block text-sm text-muted-foreground">{s.about}</span>
-              <span className="mt-4 block h-1.5 overflow-hidden rounded-full bg-muted">
-                <span
-                  className="block h-full rounded-full bg-emerald-500 transition-[width] duration-500"
-                  style={{ width: `${(done / problems.length) * 100}%` }}
-                />
-              </span>
-              <span className="mt-2 block text-sm tabular-nums">
-                {done} of {problems.length} solved
-              </span>
-            </button>
-          );
+          return { ...s, done: problems.filter(isSolved).length, total: problems.length };
         })}
-      </div>
+        active={slot}
+        onPick={(picked) => {
+          setSlot(picked);
+          setChosen(undefined);
+        }}
+      />
 
       {next && (
         <a
@@ -185,7 +219,7 @@ export function CodingSheet({ groups }: { groups: SheetGroup[] }) {
                       problem={p}
                       solved={isSolved(p)}
                       onToggle={() => {
-                        toggleSolved(sheetKey(p.id));
+                        toggleSolved(keyPrefix + p.id);
                         // Stay on this topic when its last problem is ticked.
                         setChosen(group.id);
                       }}

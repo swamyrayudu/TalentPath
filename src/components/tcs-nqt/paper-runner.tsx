@@ -13,7 +13,7 @@ import type { CodingProblem } from '@/lib/tcs-nqt/types';
 
 type PaperProblem = Pick<
   CodingProblem,
-  'slug' | 'title' | 'slot' | 'statement' | 'input' | 'output' | 'constraints' | 'explain' | 'tests'
+  'slug' | 'title' | 'statement' | 'input' | 'output' | 'constraints' | 'explain' | 'tests'
 >;
 
 interface Attempt {
@@ -28,6 +28,29 @@ interface Attempt {
 }
 
 const BASE = '/dsasheet/tcs-nqt';
+
+/** What changes from one exam to another. */
+export interface PaperExam {
+  intro: string;
+  rules: string[];
+  /** A program's own page is `${programBase}/${slug}`. */
+  programBase: string;
+  /** Progress key of a program is `${keyPrefix}${slug}`. */
+  keyPrefix: string;
+}
+
+const TCS_NQT: PaperExam = {
+  intro: 'Full length, in the same order as the hiring test.',
+  rules: [
+    'You cannot go back to an earlier question or section.',
+    'When a section’s time ends, the next one starts by itself.',
+    'There is no negative marking, so answer everything.',
+    'Verbal here is multiple choice only. Practise passage recall and email writing on their topic pages.',
+    'If you close the page, the clock of the open section keeps running.',
+  ],
+  programBase: `${BASE}/papers/coding`,
+  keyPrefix: 'tcs-nqt:code:',
+};
 const paperKey = (slug: string) => `talentpath:nqt-paper:${slug}`;
 
 const clock = (ms: number) => {
@@ -41,12 +64,14 @@ export function PaperRunner({
   sections,
   problems,
   codingMinutes,
+  exam = TCS_NQT,
 }: {
   slug: string;
   title: string;
   sections: PaperSection[];
   problems: PaperProblem[];
   codingMinutes: number;
+  exam?: PaperExam;
 }) {
   const [attempt, setAttempt] = useState<Attempt | null>(null);
   const [loaded, setLoaded] = useState(false);
@@ -138,7 +163,7 @@ export function PaperRunner({
       <section className="rounded-2xl border bg-card p-6">
         <h1 className="text-xl font-semibold tracking-tight">{title}</h1>
         <p className="mt-1 text-sm text-muted-foreground">
-          Full length, {total} minutes, in the same order as the hiring test.
+          {total} minutes. {exam.intro}
         </p>
         <ol className="mt-5 divide-y rounded-xl border text-sm">
           {sections.map((s) => (
@@ -157,11 +182,9 @@ export function PaperRunner({
           </li>
         </ol>
         <ul className="mt-5 list-disc space-y-1.5 pl-5 text-sm text-muted-foreground">
-          <li>You cannot go back to an earlier question or section.</li>
-          <li>When a section’s time ends, the next one starts by itself.</li>
-          <li>There is no negative marking, so answer everything.</li>
-          <li>Verbal here is multiple choice only. Practise passage recall and email writing on their topic pages.</li>
-          <li>If you close the page, the clock of the open section keeps running.</li>
+          {exam.rules.map((rule) => (
+            <li key={rule}>{rule}</li>
+          ))}
         </ul>
         <Button className="mt-6" onClick={start}>
           Start paper
@@ -191,9 +214,11 @@ export function PaperRunner({
           <div className="flex flex-wrap items-start justify-between gap-3">
             <div>
               <h1 className="text-xl font-semibold tracking-tight">{title}: your result</h1>
-              <p className="mt-1 text-sm text-muted-foreground tabular-nums">
-                {right} of {total} questions right
-              </p>
+              {total > 0 && (
+                <p className="mt-1 text-sm text-muted-foreground tabular-nums">
+                  {right} of {total} questions right
+                </p>
+              )}
             </div>
             <Button variant="outline" size="sm" className="gap-2" onClick={() => setAttempt(null)}>
               <RotateCcw className="size-4" />
@@ -216,7 +241,7 @@ export function PaperRunner({
               const c = attempt.coding[p.slug];
               return (
                 <li key={p.slug} className="flex justify-between gap-4 px-4 py-3">
-                  <Link href={`${BASE}/papers/coding/${p.slug}`} className="underline-offset-4 hover:underline">
+                  <Link href={`${exam.programBase}/${p.slug}`} className="underline-offset-4 hover:underline">
                     Program: {p.title}
                   </Link>
                   <span className="shrink-0 font-semibold tabular-nums">
@@ -280,7 +305,9 @@ export function PaperRunner({
         <div className="min-w-0">
           <p className="truncate text-sm font-semibold">{section?.title ?? 'Coding'}</p>
           <p className="text-xs text-muted-foreground tabular-nums">
-            Section {attempt.stage + 1} of {sections.length + 1}
+            {sections.length > 0
+              ? `Section ${attempt.stage + 1} of ${sections.length + 1}`
+              : `${problems.filter((p) => attempt.coding[p.slug]).length} of ${problems.length} submitted`}
             {section && ` · Question ${attempt.question + 1} of ${section.questions.length}`}
           </p>
         </div>
@@ -320,14 +347,14 @@ export function PaperRunner({
         </div>
       ) : (
         <div className="mt-4">
-          <div className="inline-flex rounded-full border bg-card p-1">
+          <div className="inline-flex max-w-full overflow-x-auto rounded-full border bg-card p-1">
             {problems.map((p, i) => (
               <button
                 key={p.slug}
                 type="button"
                 aria-pressed={openProblem === i}
                 onClick={() => setOpenProblem(i)}
-                className={`inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-sm transition-colors ${
+                className={`inline-flex shrink-0 items-center gap-2 rounded-full px-4 py-1.5 text-sm transition-colors ${
                   openProblem === i ? 'bg-muted font-medium' : 'text-muted-foreground hover:text-foreground'
                 }`}
               >
@@ -345,7 +372,7 @@ export function PaperRunner({
               key={problems[openProblem].slug}
               slug={`${slug}:${problems[openProblem].slug}`}
               tests={problems[openProblem].tests}
-              progressKey={`tcs-nqt:code:${problems[openProblem].slug}`}
+              progressKey={exam.keyPrefix + problems[openProblem].slug}
               onScore={(passed, total) =>
                 setAttempt((a) =>
                   a && { ...a, coding: { ...a.coding, [problems[openProblem].slug]: { passed, total } } }

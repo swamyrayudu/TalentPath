@@ -6,10 +6,15 @@ import { ArrowRight } from 'lucide-react';
 import { Reveal } from '@/components/tcs-nqt/bits';
 import { CodingSheet } from '@/components/tcs-nqt/coding-sheet';
 import { NqtShell, PageHeading } from '@/components/tcs-nqt/shell';
-import { CODING_SHEET, NQT_BASE } from '@/lib/tcs-nqt';
+import { CODING_SHEET, NQT_BASE, sheetKey } from '@/lib/tcs-nqt';
 import { CODING_ANALYSIS, REPORT_SOURCES } from '@/lib/tcs-nqt/exam';
 
 export const metadata: Metadata = { title: 'TCS NQT coding sheet | TalentPath' };
+
+const SLOTS = [
+  { slot: 'q1', title: 'Question 1', about: 'Easier, start here' },
+  { slot: 'q2', title: 'Question 2', about: 'Harder, do later' },
+];
 
 export default function NqtCodingPage() {
   return (
@@ -18,7 +23,7 @@ export default function NqtCodingPage() {
         The exam has 2 programs. Click a problem to solve it on its own site, then come back and tick the circle.
       </PageHeading>
 
-      <CodingSheet groups={CODING_SHEET} />
+      <CodingSheet groups={CODING_SHEET} slots={SLOTS} keyPrefix={sheetKey('')} />
 
       <Link
         href={`${NQT_BASE}/papers#programs`}

@@ -268,7 +268,7 @@ export function CodingWorkspace({
                 Test {i + 1} {r.ok ? 'passed' : 'failed'}
               </p>
               {!r.ok && (
-                <pre className="mt-2 overflow-x-auto whitespace-pre-wrap font-mono text-xs text-muted-foreground">
+                <pre className="mt-2 max-h-72 overflow-auto whitespace-pre-wrap font-mono text-xs text-muted-foreground">
                   {r.error ?? `Input:\n${tests[i].input}\n\nExpected:\n${tests[i].output}\n\nYour output:\n${r.output}`}
                 </pre>
               )}

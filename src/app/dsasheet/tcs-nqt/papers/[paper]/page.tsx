@@ -28,7 +28,6 @@ export default async function NqtPaperPage({ params }: Params) {
     return {
       slug: p.slug,
       title: p.title,
-      slot: p.slot,
       statement: p.statement,
       input: p.input,
       output: p.output,

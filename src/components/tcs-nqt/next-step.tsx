@@ -14,7 +14,15 @@ export interface Step {
 }
 
 /** One clear thing to do: the first step in the learning order that is not done. */
-export function NextStep({ steps, papersHref }: { steps: Step[]; papersHref: string }) {
+export function NextStep({
+  steps,
+  papersHref,
+  startLabel = 'Start learning',
+}: {
+  steps: Step[];
+  papersHref: string;
+  startLabel?: string;
+}) {
   const { progress } = useSheetProgress();
   const next = steps.find((s) => progress[s.key] !== 'solved');
   const started = steps.some((s) => progress[s.key]);
@@ -31,7 +39,7 @@ export function NextStep({ steps, papersHref }: { steps: Step[]; papersHref: str
         href={next?.href ?? papersHref}
         className="inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-primary px-5 py-2.5 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90"
       >
-        {!next ? 'See the papers' : started ? 'Continue' : 'Start learning'}
+        {!next ? 'See the papers' : started ? 'Continue' : startLabel}
         <ArrowRight className="size-4" />
       </Link>
     </section>

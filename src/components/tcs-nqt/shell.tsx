@@ -1,13 +1,18 @@
 import React from 'react';
 import { SheetBreadcrumb, type Crumb } from '@/components/dsa/sheet-breadcrumb';
 
-/** Page frame shared by every TCS NQT page. */
+const TCS_NQT: Crumb = { label: 'TCS NQT', href: '/dsasheet/tcs-nqt' };
+
+/** Page frame shared by every exam preparation page. */
 export function NqtShell({
+  exam = TCS_NQT,
   crumbs = [],
   wide = false,
   children,
 }: {
-  /** Trail below "TCS NQT". Empty on the hub itself. */
+  /** The exam these pages belong to. */
+  exam?: Crumb;
+  /** Trail below the exam. Empty on its main page. */
   crumbs?: Crumb[];
   wide?: boolean;
   children: React.ReactNode;
@@ -18,7 +23,7 @@ export function NqtShell({
         <SheetBreadcrumb
           items={[
             { label: 'DSA Sheets', href: '/dsasheet' },
-            { label: 'TCS NQT', href: '/dsasheet/tcs-nqt' },
+            exam,
             ...crumbs,
           ]}
         />
