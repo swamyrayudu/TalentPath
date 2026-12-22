@@ -1,0 +1,534 @@
+import type { FunctionSpec } from '@/lib/tcs-nqt/types';
+import type { InfyQuestion } from './types';
+
+/**
+ * Starter code in the style of the official sample paper: the student completes
+ * `get_ans`, and a driver below it reads the input and prints the answer.
+ *
+ * Each question lists its input, one entry for each line of `input`:
+ *
+ *   N               one whole number
+ *   R C S           whole numbers together on one line
+ *   S:str           one line of text
+ *   a[N]            N lines, one whole number each
+ *   words[N]:str    N lines of text
+ *   grid[R][C]      R lines of C whole numbers
+ *   p[N]:(X, Y)     N lines, the named whole numbers on each
+ *   a+b[N]          N lines, a word and a whole number on each
+ *
+ * `long` in front marks values that do not fit into 32 bits.
+ */
+const INPUTS: Record<string, string[]> = {
+  // Easy
+  'the-silver-stall': ['N', 'sales[N]'],
+  'the-tilted-rope': ['N', 'pull[N]'],
+  'lonely-labels': ['N', 'labels[N]'],
+  'sweets-that-do-not-shake': ['N', 'orders[N]'],
+  'the-quiet-house': ['entries:str'],
+  'one-sack-of-turmeric': ['N', 'F', 'prices[N]'],
+  'the-order-of-the-chits': ['N', 'K', 'words[N]:str'],
+  'the-broken-tile': ['board:str', 'D:str'],
+  'cards-on-sports-day': ['N', 'cards[N]'],
+  'pads-in-the-helmet': ['N', 'heads[N]', 'M', 'helmets[M]'],
+  'the-wheel-that-greets': ['reading:str', 'greeting:str'],
+  'the-locked-counters': ['N', 'M', 'B', 'F', 'open_prices[N]', 'locked_prices[M]'],
+  'the-painted-wheel': ['N', 'pieces[N]:(ARC, RATE)'],
+  'heaps-beside-the-road': ['N', 'K', 'weights[N]'],
+  'proud-mango-trees': ['R', 'C', 'K', 'grid[R][C]'],
+  'the-long-arm': ['N', 'S', 'players[N]:(FORCE, BONUS)'],
+  'spots-for-the-carts': ['N', 'carts[N]:(A, D)'],
+  'the-long-break': ['K', 'diary:str'],
+  'two-training-camps': ['N', 'fares[2 * N]:(CITY, LAKE)'],
+  'climbs-at-the-carrom-club': ['N', 'points[N]'],
+  'shade-over-the-street': ['N', 'cloths[N]:(S, E)'],
+  'the-honest-register': ['entries:str'],
+  'horns-in-the-hills': ['N', 'L', 'upper[N - 1]', 'noise[N]'],
+  'the-school-photo': ['N', 'heights[N]'],
+  'tanks-and-pipes': ['N', 'codes[N]', 'pipes[N - 1]:(A, B)'],
+
+  // Medium
+  'the-gear-room-at-hosur': ['N', 'P', 'teeth[N]', 'Q', 'changes[Q]:(H, T)'],
+  'unrest-at-the-depot': ['N', 'late[N]'],
+  'lamps-of-the-long-corridor': ['K', 'lamps:str'],
+  'two-floors-of-the-parcel-yard': ['R C S', 'lower[R][C]', 'upper[R][C]'],
+  'the-counting-panel': ['N', 'limits[N]'],
+  'one-key-for-all-machines': ['N', 'K', 'codes[N]'],
+  'riders-on-one-road': ['N', 'M', 'K', 'riders[N]', 'parcels[M]'],
+  'the-office-door-code': ['A B C', 'tiles:str'],
+  'pickers-of-the-guava-rows': ['N', 'K', 'G', 'minutes[N]'],
+  'the-saw-that-eats-a-metre': ['N', 'K', 'lengths[N]'],
+  'cans-on-the-milk-road': ['N', 'farms[N]:(X, B)'],
+  'the-half-stamp': ['FARE', 'N', 'worth[N]'],
+  'the-long-label-strip': ['M', 'words[M]:str', 'strip:str'],
+  'the-weighbridge-target': ['N', 'S', 'weights[N]'],
+  'gate-book-of-the-stand': ['N', 'M', 'book[N]'],
+  'trays-inside-trays': ['N', 'trays[N]:(length, breadth)'],
+  'busy-areas-of-the-courier': ['N', 'K', 'areas[N]'],
+  'the-express-with-slips': ['N', 'M', 'A[N]'],
+  'number-plates-in-the-mirror': ['T', 'long numbers[T]'],
+  'a-shaft-of-wheels': ['L', 'N', 'sizes[N]'],
+  'rice-bags-of-the-mess': ['N', 'M', 'K', 'changes[N]'],
+  'water-over-the-paddy': ['R C', 'field[R]:str'],
+  'bundles-around-the-table': ['N', 'weights[N]'],
+  'a-full-kit-from-the-belt': ['N', 'K', 'need[K]', 'belt[N]'],
+  'repairs-before-the-date': ['N', 'H', 'closed[H]', 'pumps[N]:(DATE, REWARD)'],
+
+  // Hard
+  'the-calm-tray': ['N', 'M', 'tones[N]'],
+  'the-golden-coupon-run': ['D', 'S', 'N', 'sheds[N]:(P, C)'],
+  'the-heat-of-the-pulses': ['Q', 'long lengths[Q]'],
+  'crossing-the-hall': ['N', 'K', 'stages[N]:(A_i, B_i)'],
+  'the-faded-logbook': ['N', 'M', 'G', 'L', 'readings[N]'],
+  'cutting-the-paper-chain': ['chain:str'],
+  'the-double-name-boards': ['N', 'words[N]:str'],
+  'the-return-gift-boxes': ['N', 'K', 'types[N]'],
+  'the-hill-of-drums': ['N', 'heights[N]'],
+  'the-lamp-wall': ['N', 'long S', 'long cards[N]'],
+  'the-hidden-key': ['N', 'scores[N]'],
+  'the-gene-strip': ['N', 'codes[N]'],
+  'the-wrong-label': ['X', 'Y', 'Z', 'S:str', 'T:str'],
+  'the-mirror-banner': ['S:str', 'K', 'letters+prices[K]'],
+  'one-trolley-for-the-night': ['N', 'W', 'V', 'parcels[N]:(MASS, ROOM, REWARD)'],
+  'weeks-between-the-cities': ['N', 'K', 'flights[N][N]', 'free_days[N][K]'],
+  'the-stage-booking-diary': ['N', 'requests[N]:(first day, last day, PAY)'],
+  'cable-and-radio': ['N', 'M', 'L', 'links[M]:(A, B, R, T)'],
+  'testing-the-branches': ['N', 'K', 'boxes[N]:(FEEDER, FEE)'],
+  'the-climbing-hero': ['R', 'C', 'D', 'levels[R][C]'],
+  'taking-down-the-light-boxes': ['N', 'power[N]'],
+  'the-weak-wires': ['N', 'M', 'wires[M]:(A, B)'],
+  'the-prototype-plan': ['N', 'M', 'hours[N]', 'rules[M]:(a, b)'],
+  'the-uneasy-shelves': ['N', 'C', 'temperatures[N]'],
+  'the-night-watch': ['N', 'K', 'scores[N]'],
+
+  // Complex
+  'lanterns-of-suryagarh': ['N', 'burning[N]', 'walls[N - 1]:(U, V)'],
+  'one-kitchen-for-the-town': ['N', 'residents[N]', 'roads[N - 1]:(U, V, L)'],
+  'twins-on-the-ring': ['N', 'F', 'cost[N][N]'],
+  'trusted-file-numbers': ['long L', 'long R', 'K'],
+  'the-auditors-notebook': ['N', 'results[N]', 'Q', 'corrections[Q]:(P, V)'],
+  'long-duty-in-the-tunnels': ['N', 'M', 'long K', 'A B', 'soft[N]', 'tunnels[M]:(U, V)'],
+  'the-tax-walk': ['N', 'M', 'coins[N]', 'roads[M]:(U, V)'],
+  'goods-over-old-bridges': ['N', 'M', 'E', 'tracks[M]:(U, V, W)', 'Q', 'orders[Q]:(A, B)'],
+  'quiet-corridors': ['N', 'M', 'G', 'corridors[M]:(U, V, L)', 'Q', 'requests[Q]:(A, B, S)'],
+  'binding-the-letters': ['N', 'K', 'F', 'pages[N]'],
+  'two-surveyors': ['R', 'C', 'fields[R][C]'],
+  'the-last-hatch': ['R', 'C', 'T', 'area[R]:str'],
+  'seats-for-the-group': ['N', 'C', 'Q', 'requests[Q]:(A, B, G)'],
+  'the-photo-wall': ['N', 'years[N]'],
+  'forts-of-the-young-queen': ['N', 'K', 'income[N]', 'roads[N - 1]:(P, W)'],
+  'the-stone-yard': ['R', 'C', 'yard[R]:str'],
+  'morning-in-the-goods-yard': ['N', 'C', 'weights[N]'],
+  'posts-at-the-palace': ['N', 'M', 'L', 'able[L]:(X, Y)'],
+  'codes-for-the-vault': ['N', 'A', 'P:str'],
+  'signals-far-apart': ['N', 'D', 'signals[N]'],
+  'the-game-of-gold-bars': ['N', 'chests[N]:(B, H)'],
+  'the-letter-that-never-stops': ['N', 'signs[N]', 'Q', 'long questions[Q]:(P, D)'],
+  'coins-in-equal-packets': ['N', 'G', 'coins[N]'],
+  'boxes-inside-boxes': ['N', 'stamps[N]', 'homes[N - 1]', 'Q', 'asked[Q]'],
+  'days-of-the-tunnel-machine': ['N', 'K', 'F', 'gain[N]'],
+};
+
+/** Questions whose answer is not one whole number: text, or a list with this many numbers. */
+const RETURNS: Partial<Record<string, 'text' | '2' | 'K'>> = {
+  'lonely-labels': '2',
+  'the-quiet-house': 'text',
+  'the-order-of-the-chits': 'text',
+  'the-broken-tile': 'text',
+  'cards-on-sports-day': 'text',
+  'shade-over-the-street': '2',
+  'the-office-door-code': 'text',
+  'busy-areas-of-the-courier': 'K',
+  'the-hidden-key': '2',
+  'lanterns-of-suryagarh': '2',
+  'one-kitchen-for-the-town': '2',
+};
+
+/** Descriptions of values that the input text names without explaining. */
+const ABOUT: Record<string, Record<string, string>> = {
+  'two-floors-of-the-parcel-yard': { R: 'The number of rows.', C: 'The number of columns.', S: 'The cost of one ride of the lift.' },
+  'the-office-door-code': { A: 'The cost of one CHANGE.', B: 'The cost of one TURN.', C: 'The money that Nalini has.' },
+  'water-over-the-paddy': { R: 'The number of rows.', C: 'The number of columns.' },
+  'the-mirror-banner': { letters: 'The small letters that the shop sells.', prices: 'The PRICE of each letter, in the same order.' },
+  'trusted-file-numbers': { K: 'The number that must divide the WEIGHT.' },
+  'long-duty-in-the-tunnels': { A: 'The first cabin.', B: 'The last cabin.' },
+  'signals-far-apart': { D: 'The smallest distance between the places of two CLEAN SIGNALS.' },
+  'coins-in-equal-packets': { G: 'The PACKET SIZE of the machine.' },
+};
+
+type Part = { long: boolean } & (
+  | { kind: 'numbers'; names: string[] }
+  | { kind: 'text'; name: string }
+  | { kind: 'list' | 'texts'; name: string; count: string }
+  | { kind: 'table'; name: string; count: string; width: string; columns?: string }
+  | { kind: 'pairs'; name: string; second: string; count: string }
+);
+
+function parse(entry: string): Part {
+  const long = entry.startsWith('long ');
+  const spec = long ? entry.slice(5) : entry;
+
+  const pairs = spec.match(/^(\w+)\+(\w+)\[(.+)\]$/);
+  if (pairs) return { kind: 'pairs', name: pairs[1], second: pairs[2], count: pairs[3], long };
+
+  const list = spec.match(/^(\w+)\[(.+?)\](?:\[(\w+)\]|:\((.+)\)|(:str))?$/);
+  if (list) {
+    const [, name, count, width, columns, text] = list;
+    if (width) return { kind: 'table', name, count, width, long };
+    if (columns) return { kind: 'table', name, count, width: String(columns.split(', ').length), columns, long };
+    return { kind: text ? 'texts' : 'list', name, count, long };
+  }
+
+  if (spec.endsWith(':str')) return { kind: 'text', name: spec.slice(0, -4), long };
+  return { kind: 'numbers', names: spec.split(' '), long };
+}
+
+const namesOf = (part: Part) =>
+  part.kind === 'numbers' ? part.names : part.kind === 'pairs' ? [part.name, part.second] : [part.name];
+
+/** Text for the body of `get_ans`, above the place for the code. */
+const columnNotes = (parts: Part[], mark: string) =>
+  parts.flatMap((p) => (p.kind === 'table' && p.columns ? [`${mark} ${p.name}: each row is [${p.columns}]`] : []));
+
+type Answer = 'number' | 'text' | '2' | 'K';
+
+/** Put lines at one level of indentation. */
+const indent = (lines: string[], by = '    ') => lines.map((line) => (line ? by + line : line)).join('\n');
+
+function python(parts: Part[], answer: Answer): string {
+  const args = parts.flatMap(namesOf).join(', ');
+  const read = parts.flatMap((p) => {
+    switch (p.kind) {
+      case 'numbers':
+        return p.names.length === 1
+          ? [`${p.names[0]} = int(input())`]
+          : [`${p.names.join(', ')} = map(int, input().split())`];
+      case 'text':
+        return [`${p.name} = input().strip()`];
+      case 'list':
+        return [`${p.name} = [int(input()) for _ in range(${p.count})]`];
+      case 'texts':
+        return [`${p.name} = [input().strip() for _ in range(${p.count})]`];
+      case 'table':
+        return [`${p.name} = [list(map(int, input().split())) for _ in range(${p.count})]`];
+      case 'pairs':
+        return [
+          `${p.name}, ${p.second} = [], []`,
+          `for _ in range(${p.count}):`,
+          '    word, number = input().split()',
+          `    ${p.name}.append(word)`,
+          `    ${p.second}.append(int(number))`,
+        ];
+    }
+  });
+  const empty = { number: '0', text: '""', '2': '[0, 0]', K: '[0] * K' }[answer];
+  const list = answer === '2' || answer === 'K';
+
+  return `def get_ans(${args}):
+${indent([...columnNotes(parts, '#'), '# Write your code here', `return ${empty}`])}
+
+
+def main():
+${indent([...read, `print(${list ? '*' : ''}get_ans(${args}))`])}
+
+
+if __name__ == "__main__":
+    main()
+`;
+}
+
+function java(parts: Part[], answer: Answer): string {
+  const type = (p: Part) => (p.long ? 'long' : 'int');
+  const next = (p: Part) => (p.long ? 'Long.parseLong(next())' : 'Integer.parseInt(next())');
+  const params = parts.flatMap((p) => {
+    switch (p.kind) {
+      case 'numbers':
+        return p.names.map((name) => `${type(p)} ${name}`);
+      case 'text':
+        return [`String ${p.name}`];
+      case 'list':
+        return [`${type(p)}[] ${p.name}`];
+      case 'texts':
+        return [`String[] ${p.name}`];
+      case 'table':
+        return [`${type(p)}[][] ${p.name}`];
+      case 'pairs':
+        return [`String[] ${p.name}`, `int[] ${p.second}`];
+    }
+  });
+  const read = parts.flatMap((p) => {
+    const loop = 'count' in p ? `for (int i = 0; i < ${p.count}; i++)` : '';
+    switch (p.kind) {
+      case 'numbers':
+        return p.names.map((name) => `${type(p)} ${name} = ${next(p)};`);
+      case 'text':
+        return [`String ${p.name} = next();`];
+      case 'list':
+        return [`${type(p)}[] ${p.name} = new ${type(p)}[${p.count}];`, `${loop} ${p.name}[i] = ${next(p)};`];
+      case 'texts':
+        return [`String[] ${p.name} = new String[${p.count}];`, `${loop} ${p.name}[i] = next();`];
+      case 'table':
+        return [
+          `${type(p)}[][] ${p.name} = new ${type(p)}[${p.count}][${p.width}];`,
+          loop,
+          `    for (int j = 0; j < ${p.width}; j++) ${p.name}[i][j] = ${next(p)};`,
+        ];
+      case 'pairs':
+        return [
+          `String[] ${p.name} = new String[${p.count}];`,
+          `int[] ${p.second} = new int[${p.count}];`,
+          `${loop} {`,
+          `    ${p.name}[i] = next();`,
+          `    ${p.second}[i] = Integer.parseInt(next());`,
+          '}',
+        ];
+    }
+  });
+  const call = `get_ans(${parts.flatMap(namesOf).join(', ')})`;
+  const [result, empty, print] = {
+    number: ['long', '0', [`System.out.println(${call});`]],
+    text: ['String', '""', [`System.out.println(${call});`]],
+    '2': ['long[]', 'new long[2]', listOutput()],
+    K: ['long[]', 'new long[K]', listOutput()],
+  }[answer] as [string, string, string[]];
+
+  function listOutput() {
+    return [
+      'StringBuilder out = new StringBuilder();',
+      `for (long x : ${call}) out.append(x).append(' ');`,
+      'System.out.println(out.toString().trim());',
+    ];
+  }
+
+  return `import java.io.*;
+import java.util.*;
+
+public class Main {
+    static ${result} get_ans(${params.join(', ')}) {
+${indent([...columnNotes(parts, '//'), '// Write your code here', `return ${empty};`], '        ')}
+    }
+
+    public static void main(String[] args) throws IOException {
+${indent([...read, '', ...print], '        ')}
+    }
+
+    static BufferedReader reader = new BufferedReader(new InputStreamReader(System.in));
+    static StringTokenizer tokens = new StringTokenizer("");
+
+    static String next() throws IOException {
+        while (!tokens.hasMoreTokens()) tokens = new StringTokenizer(reader.readLine());
+        return tokens.nextToken();
+    }
+}
+`;
+}
+
+function cpp(parts: Part[], answer: Answer): string {
+  const type = (p: Part) => (p.long ? 'long long' : 'int');
+  const params = parts.flatMap((p) => {
+    switch (p.kind) {
+      case 'numbers':
+        return p.names.map((name) => `${type(p)} ${name}`);
+      case 'text':
+        return [`string ${p.name}`];
+      case 'list':
+        return [`vector<${type(p)}> &${p.name}`];
+      case 'texts':
+        return [`vector<string> &${p.name}`];
+      case 'table':
+        return [`vector<vector<${type(p)}>> &${p.name}`];
+      case 'pairs':
+        return [`vector<string> &${p.name}`, `vector<int> &${p.second}`];
+    }
+  });
+  const read = parts.flatMap((p) => {
+    switch (p.kind) {
+      case 'numbers':
+        return [`${type(p)} ${p.names.join(', ')};`, `cin >> ${p.names.join(' >> ')};`];
+      case 'text':
+        return [`string ${p.name};`, `cin >> ${p.name};`];
+      case 'list':
+      case 'texts':
+        return [
+          `vector<${p.kind === 'texts' ? 'string' : type(p)}> ${p.name}(${p.count});`,
+          `for (auto &x : ${p.name}) cin >> x;`,
+        ];
+      case 'table':
+        return [
+          `vector<vector<${type(p)}>> ${p.name}(${p.count}, vector<${type(p)}>(${p.width}));`,
+          `for (auto &row : ${p.name})`,
+          '    for (auto &x : row) cin >> x;',
+        ];
+      case 'pairs':
+        return [
+          `vector<string> ${p.name}(${p.count});`,
+          `vector<int> ${p.second}(${p.count});`,
+          `for (int i = 0; i < ${p.count}; i++) cin >> ${p.name}[i] >> ${p.second}[i];`,
+        ];
+    }
+  });
+  const call = `get_ans(${parts.flatMap(namesOf).join(', ')})`;
+  const list = answer === '2' || answer === 'K';
+  const result = list ? 'vector<long long>' : answer === 'text' ? 'string' : 'long long';
+  const empty = list ? `vector<long long>(${answer})` : answer === 'text' ? '""' : '0';
+
+  return `#include <bits/stdc++.h>
+using namespace std;
+
+${result} get_ans(${params.join(', ')}) {
+${indent([...columnNotes(parts, '//'), '// Write your code here', `return ${empty};`])}
+}
+
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+${indent([...read, '', ...(list ? [`for (long long x : ${call}) cout << x << ' ';`, "cout << '\\n';"] : [`cout << ${call} << '\\n';`]), 'return 0;'])}
+}
+`;
+}
+
+function c(parts: Part[], answer: Answer): string {
+  const type = (p: Part) => (p.long ? 'long long' : 'int');
+  const mark = (p: Part) => (p.long ? '%lld' : '%d');
+  const params = parts.flatMap((p) => {
+    switch (p.kind) {
+      case 'numbers':
+        return p.names.map((name) => `${type(p)} ${name}`);
+      case 'text':
+        return [`char *${p.name}`];
+      case 'list':
+        return [`${type(p)} ${p.name}[]`];
+      case 'texts':
+        return [`char *${p.name}[]`];
+      case 'table':
+        return [`${type(p)} ${p.name}[][${p.width}]`];
+      case 'pairs':
+        return [`char *${p.name}[]`, `int ${p.second}[]`];
+    }
+  });
+  const read = parts.flatMap((p) => {
+    const size = 'count' in p ? (/\W/.test(p.count) ? `(${p.count})` : p.count) : '';
+    const loop = 'count' in p ? `for (int i = 0; i < ${p.count}; i++)` : '';
+    switch (p.kind) {
+      case 'numbers':
+        return [
+          `${type(p)} ${p.names.join(', ')};`,
+          `scanf("${p.names.map(() => mark(p)).join(' ')}", ${p.names.map((name) => `&${name}`).join(', ')});`,
+        ];
+      case 'text':
+        return [`char *${p.name} = read_text();`];
+      case 'list':
+        return [
+          `${type(p)} *${p.name} = malloc(${size} * sizeof(${type(p)}));`,
+          `${loop} scanf("${mark(p)}", &${p.name}[i]);`,
+        ];
+      case 'texts':
+        return [`char **${p.name} = malloc(${size} * sizeof(char *));`, `${loop} ${p.name}[i] = read_text();`];
+      case 'table':
+        return [
+          `${type(p)} (*${p.name})[${p.width}] = malloc(${size} * sizeof(*${p.name}));`,
+          loop,
+          `    for (int j = 0; j < ${p.width}; j++) scanf("${mark(p)}", &${p.name}[i][j]);`,
+        ];
+      case 'pairs':
+        return [
+          `char **${p.name} = malloc(${size} * sizeof(char *));`,
+          `int *${p.second} = malloc(${size} * sizeof(int));`,
+          `${loop} {`,
+          `    ${p.name}[i] = read_text();`,
+          `    scanf("%d", &${p.second}[i]);`,
+          '}',
+        ];
+    }
+  });
+  const args = parts.flatMap(namesOf).join(', ');
+  const list = answer === '2' || answer === 'K';
+  const readsText = parts.some((p) => p.kind === 'text' || p.kind === 'texts' || p.kind === 'pairs');
+
+  // C cannot return a list, so the function fills one.
+  const [head, end, print] = list
+    ? [
+        `void get_ans(${[...params, 'long long ans[]'].join(', ')})`,
+        [`// Put the answer into ${answer === '2' ? 'ans[0] and ans[1]' : 'ans[0], ans[1], ..., ans[K - 1]'}`],
+        [
+          `long long *ans = calloc(${answer}, sizeof(long long));`,
+          `get_ans(${args}, ans);`,
+          `for (int i = 0; i < ${answer}; i++) printf("%lld ", ans[i]);`,
+          'printf("\\n");',
+        ],
+      ]
+    : answer === 'text'
+      ? [`char *get_ans(${params.join(', ')})`, ['return "";'], [`printf("%s\\n", get_ans(${args}));`]]
+      : [`long long get_ans(${params.join(', ')})`, ['return 0;'], [`printf("%lld\\n", get_ans(${args}));`]];
+
+  return `#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+
+${head} {
+${indent([...columnNotes(parts, '//'), '// Write your code here', ...end])}
+}
+${
+  readsText
+    ? `
+char *read_text() {
+    static char buffer[200005];
+    scanf("%200004s", buffer);
+    return strdup(buffer);
+}
+`
+    : ''
+}
+int main() {
+${indent([...read, '', ...print, 'return 0;'])}
+}
+`;
+}
+
+const partsOf = (slug: string) => INPUTS[slug].map(parse);
+
+/** Code for each language, with `get_ans` left to the student. */
+export function startersFor(slug: string): Record<string, string> {
+  const parts = partsOf(slug);
+  const answer = RETURNS[slug] ?? 'number';
+  return { python: python(parts, answer), java: java(parts, answer), cpp: cpp(parts, answer), c: c(parts, answer) };
+}
+
+const sentence = (text: string) => text.charAt(0).toUpperCase() + text.slice(1);
+
+/** "Next N lines: one integer each, the sale of a stall." becomes "The sale of a stall." */
+function describe(line: string, name: string): string {
+  const text = line
+    .replace(/^[^:]*: /, '')
+    .replace(/^(one|two|three|four|[A-Z]) (integers?|words?|characters)( each)?, (?=the |an? |\d|[A-Z])/, '')
+    .replace(new RegExp(`^${name}, `), '');
+  return sentence(text);
+}
+
+const TYPES = {
+  numbers: 'INTEGER',
+  text: 'STRING',
+  list: 'INTEGER ARRAY',
+  texts: 'STRING ARRAY',
+  table: 'INTEGER 2D ARRAY',
+} as const;
+
+/** The "Function Description" of the official sample paper, made from the text of the question. */
+export function functionSpec(question: Pick<InfyQuestion, 'slug' | 'input' | 'output'>): FunctionSpec {
+  const lines = question.input.split('\n');
+  const answer = RETURNS[question.slug] ?? 'number';
+  return {
+    name: 'get_ans',
+    params: partsOf(question.slug).flatMap((p, i) =>
+      namesOf(p).map((name, j) => {
+        const type = p.kind === 'pairs' ? (j === 0 ? TYPES.texts : TYPES.list) : TYPES[p.kind];
+        const columns = p.kind === 'table' && p.columns ? ` Each row is [${p.columns}].` : '';
+        return { name, type, about: ABOUT[question.slug]?.[name] ?? describe(lines[i], name) + columns };
+      }),
+    ),
+    returns: {
+      type: answer === 'number' ? 'INTEGER' : answer === 'text' ? 'STRING' : 'INTEGER ARRAY',
+      about: sentence(question.output.replace(/^One (integer|line|character), /, '')),
+    },
+  };
+}

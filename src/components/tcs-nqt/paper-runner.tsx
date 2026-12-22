@@ -5,17 +5,17 @@ import Link from 'next/link';
 import { Clock, Code2, RotateCcw } from 'lucide-react';
 
 import { Button } from '@/components/ui/button';
-import { CodingWorkspace, clearDrafts, type HiddenTests } from '@/components/tcs-nqt/coding-workspace';
+import { CodingWorkspace, clearDrafts, type HiddenTests, type Starters } from '@/components/tcs-nqt/coding-workspace';
 import { ProblemText } from '@/components/tcs-nqt/problem-text';
 import { QuestionCard, sharesContext } from '@/components/tcs-nqt/question-card';
 import { FIT_SCREEN, SplitView } from '@/components/tcs-nqt/split-view';
 import type { PaperSection } from '@/lib/tcs-nqt';
-import type { CodingProblem } from '@/lib/tcs-nqt/types';
+import type { CodingProblem, FunctionSpec } from '@/lib/tcs-nqt/types';
 
 type PaperProblem = Pick<
   CodingProblem,
   'slug' | 'title' | 'statement' | 'input' | 'output' | 'constraints' | 'explain' | 'tests'
->;
+> & { starters?: Starters; fn?: FunctionSpec };
 
 interface Attempt {
   /** Index into the sections; the coding round comes after the last one. */
@@ -379,7 +379,7 @@ export function PaperRunner({
             left={
               <section className="rounded-2xl border bg-card p-5">
                 <h2 className="mb-4 text-base font-semibold tracking-tight">{problems[openProblem].title}</h2>
-                <ProblemText problem={problems[openProblem]} />
+                <ProblemText problem={problems[openProblem]} fn={problems[openProblem].fn} />
               </section>
             }
             right={
@@ -388,6 +388,7 @@ export function PaperRunner({
                 tests={problems[openProblem].tests}
                 progressKey={exam.keyPrefix + problems[openProblem].slug}
                 hidden={exam.hidden && { ...exam.hidden, slug: problems[openProblem].slug }}
+                starters={problems[openProblem].starters}
                 onScore={(passed, total) =>
                   setAttempt((a) =>
                     a && { ...a, coding: { ...a.coding, [problems[openProblem].slug]: { passed, total } } }

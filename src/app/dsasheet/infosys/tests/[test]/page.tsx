@@ -6,6 +6,7 @@ import { PaperRunner } from '@/components/tcs-nqt/paper-runner';
 import { NqtShell } from '@/components/tcs-nqt/shell';
 import { INFY, INFY_BASE, TESTS, codeKey } from '@/lib/infosys';
 import { HIDDEN_TESTS, TEST_MINUTES } from '@/lib/infosys/exam';
+import { functionSpec, startersFor } from '@/lib/infosys/starter-code';
 
 type Params = { params: Promise<{ test: string }> };
 
@@ -33,6 +34,8 @@ export default async function InfosysTestPage({ params }: Params) {
     constraints,
     explain,
     tests,
+    starters: startersFor(slug),
+    fn: functionSpec({ slug, input, output }),
   }));
 
   return (

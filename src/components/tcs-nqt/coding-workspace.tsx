@@ -27,7 +27,7 @@ const Editor = dynamic(() => import('@monaco-editor/react'), {
 });
 
 const LANGUAGES = [
-  { value: 'python', label: 'Python', starter: '# Read with input(), print only the answer\n' },
+  { value: 'python', label: 'Python 3', starter: '# Read with input(), print only the answer\n' },
   {
     value: 'java',
     label: 'Java',
@@ -56,7 +56,10 @@ const VERDICTS: Record<Verdict, string> = {
   crashed: 'Crashed',
 };
 
-const starterFor = (language: string) => LANGUAGES.find((l) => l.value === language)!.starter;
+/** Starter code by language. A language that is missing gets the general one. */
+export type Starters = Partial<Record<string, string>>;
+
+const generalStarter = (language: string) => LANGUAGES.find((l) => l.value === language)!.starter;
 const draftKey = (slug: string, language: string) => `talentpath:nqt-code:${slug}:${language}`;
 
 /** Remove saved code whose slug starts with `prefix`. */
@@ -91,6 +94,7 @@ export function CodingWorkspace({
   tests,
   progressKey,
   hidden,
+  starters,
   onScore,
 }: {
   slug: string;
@@ -98,11 +102,15 @@ export function CodingWorkspace({
   progressKey: string;
   /** When set, `tests` are only samples and Submit runs these instead. */
   hidden?: HiddenTests;
+  /** Starter code made for this question. */
+  starters?: Starters;
   /** Called after a full submit. */
   onScore?: (passed: number, total: number) => void;
 }) {
   const { resolvedTheme } = useTheme();
   const { progress, setStatus } = useSheetProgress();
+
+  const starterFor = (lang: string) => starters?.[lang] ?? generalStarter(lang);
 
   const [language, setLanguage] = useState('python');
   const [code, setCode] = useState(starterFor('python'));
@@ -115,7 +123,9 @@ export function CodingWorkspace({
   const load = (lang: string) => {
     setLanguage(lang);
     try {
-      setCode(localStorage.getItem(draftKey(slug, lang)) ?? starterFor(lang));
+      const draft = localStorage.getItem(draftKey(slug, lang));
+      // A saved general starter holds no work, so the one for this question replaces it.
+      setCode(draft === null || draft === generalStarter(lang) ? starterFor(lang) : draft);
     } catch {
       setCode(starterFor(lang));
     }

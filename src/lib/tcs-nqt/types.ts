@@ -142,6 +142,13 @@ export interface SheetGroup {
   problems: SheetProblem[];
 }
 
+/** The function to complete, described as in the official Infosys sample paper. */
+export interface FunctionSpec {
+  name: string;
+  params: { name: string; type: string; about: string }[];
+  returns: { type: string; about: string };
+}
+
 export interface CodingProblem {
   slug: string;
   title: string;

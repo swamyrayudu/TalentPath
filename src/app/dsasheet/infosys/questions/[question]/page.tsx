@@ -11,6 +11,7 @@ import { SolutionPanel } from '@/components/tcs-nqt/solution-panel';
 import { FIT_SCREEN, SplitView } from '@/components/tcs-nqt/split-view';
 import { INFY, INFY_BASE, QUESTIONS, SLOTS, codeKey, getQuestion } from '@/lib/infosys';
 import { HIDDEN_TESTS } from '@/lib/infosys/exam';
+import { functionSpec, startersFor } from '@/lib/infosys/starter-code';
 
 type Params = { params: Promise<{ question: string }> };
 
@@ -59,7 +60,7 @@ export default async function InfosysQuestionPage({ params }: Params) {
                     test cases.
                   </p>
                 </div>
-                <ProblemText problem={question} />
+                <ProblemText problem={question} fn={functionSpec(question)} />
                 {question.reported && (
                   <p className="mt-5 text-xs leading-relaxed text-muted-foreground">
                     Type of question asked: {question.reported.when}. The story, numbers and tests are ours.{' '}
@@ -82,6 +83,7 @@ export default async function InfosysQuestionPage({ params }: Params) {
                 approach={question.approach}
                 complexity={question.complexity}
                 solution={question.solution}
+                solutionNote="This is a complete program that reads the input itself. To run it, replace all the code in the editor."
               />
             </>
           }
@@ -91,6 +93,7 @@ export default async function InfosysQuestionPage({ params }: Params) {
               tests={question.tests}
               progressKey={codeKey(question.slug)}
               hidden={{ ...HIDDEN_TESTS, slug: question.slug }}
+              starters={startersFor(question.slug)}
             />
           }
         />

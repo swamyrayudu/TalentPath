@@ -11,6 +11,7 @@ export function SolutionPanel({
   approach,
   complexity,
   solution,
+  solutionNote,
 }: {
   plain: string;
   topic: string;
@@ -18,6 +19,7 @@ export function SolutionPanel({
   approach: string[];
   complexity: string;
   solution: { python: string; java: string };
+  solutionNote?: string;
 }) {
   const [language, setLanguage] = useState<'python' | 'java'>('python');
 
@@ -39,6 +41,7 @@ export function SolutionPanel({
         <p className="mt-4 text-sm text-muted-foreground">Complexity: {complexity}</p>
       </Reveal>
       <Reveal title="Full solution">
+        {solutionNote && <p className="mb-3 text-sm text-muted-foreground">{solutionNote}</p>}
         <div className="inline-flex rounded-full border p-1">
           {(['python', 'java'] as const).map((l) => (
             <button
