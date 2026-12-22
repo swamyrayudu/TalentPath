@@ -1,6 +1,7 @@
 import { auth } from '../../lib/auth';
 import React from 'react';
 import { redirect } from 'next/navigation';
+import { after } from 'next/server';
 import { db } from '@/lib/db';
 import { sql } from 'drizzle-orm';
 import { getCachedDashboardData, setCachedDashboardData } from '@/lib/redis';
@@ -21,7 +22,7 @@ import { ProgressWithProblem } from '@/components/dashboard/recently-solved-pagi
 
 interface DashboardCacheData {
   userProgressData: ProgressWithProblem[];
-  contestOverview: { uniqueSolved: number; totalSubmissions: number };
+  contestOverview: { uniqueSolved: number; totalAccepted: number; totalSubmissions: number };
   aptitudeOverview: { totalTests: number; avgScore: number; bestScore: number };
 }
 
@@ -61,7 +62,7 @@ export default async function Dashboard() {
   const userId = session.user.id as string;
 
   let userProgressData: ProgressWithProblem[] = [];
-  let contestOverview = { uniqueSolved: 0, totalSubmissions: 0 };
+  let contestOverview = { uniqueSolved: 0, totalAccepted: 0, totalSubmissions: 0 };
   let aptitudeOverview = { totalTests: 0, avgScore: 0, bestScore: 0 };
 
   const cachedData = (await getCachedDashboardData(userId)) as DashboardCacheData | null;
@@ -71,7 +72,7 @@ export default async function Dashboard() {
     contestOverview = cachedData.contestOverview || contestOverview;
     aptitudeOverview = cachedData.aptitudeOverview || aptitudeOverview;
   } else {
-    // Fast parallel queries: only DSA full rows + fast aggregate counts for overview cards
+    // Fast parallel queries: only solved DSA rows + fast aggregate counts for overview cards
     const [progressResult, contestCountResult, aptitudeCountResult] = await Promise.all([
       db.execute(sql`
         SELECT
@@ -88,12 +89,13 @@ export default async function Dashboard() {
           vp.topic_tags as "topicTags"
         FROM user_progress up
         LEFT JOIN visible_problems vp ON up.problem_id = vp.id
-        WHERE up.user_id = ${userId}
+        WHERE up.user_id = ${userId} AND up.status = 'solved'
         ORDER BY up.updated_at DESC
       `) as Promise<unknown>,
       db.execute(sql`
         SELECT
-          COUNT(DISTINCT question_id)::int as "uniqueSolved",
+          (COUNT(DISTINCT question_id) FILTER (WHERE verdict = 'accepted'))::int as "uniqueSolved",
+          (COUNT(*) FILTER (WHERE verdict = 'accepted'))::int as "totalAccepted",
           COUNT(*)::int as "totalSubmissions"
         FROM contest_submissions
         WHERE user_id = ${userId}
@@ -110,10 +112,11 @@ export default async function Dashboard() {
 
     userProgressData = (progressResult as ProgressWithProblem[]) || [];
 
-    const contestRows = (contestCountResult as unknown as Array<{ uniqueSolved: number; totalSubmissions: number }>);
+    const contestRows = (contestCountResult as unknown as Array<{ uniqueSolved: number; totalAccepted: number; totalSubmissions: number }>);
     if (contestRows && contestRows[0]) {
       contestOverview = {
         uniqueSolved: Number(contestRows[0].uniqueSolved) || 0,
+        totalAccepted: Number(contestRows[0].totalAccepted) || 0,
         totalSubmissions: Number(contestRows[0].totalSubmissions) || 0,
       };
     }
@@ -127,11 +130,13 @@ export default async function Dashboard() {
       };
     }
 
-    await setCachedDashboardData(userId, {
+    // Write the cache after the response is sent, so it never delays the page
+    const freshData: DashboardCacheData = {
       userProgressData,
       contestOverview,
       aptitudeOverview,
-    });
+    };
+    after(() => setCachedDashboardData(userId, freshData));
   }
 
   const solved = userProgressData.filter(p => p.status === 'solved');
@@ -140,7 +145,8 @@ export default async function Dashboard() {
     easy: solved.filter(p => p.difficulty?.toUpperCase() === 'EASY').length,
     medium: solved.filter(p => p.difficulty?.toUpperCase() === 'MEDIUM').length,
     hard: solved.filter(p => p.difficulty?.toUpperCase() === 'HARD').length,
-    recentSubmissions: solved,
+    // Topic tags are only needed on the server; don't ship them to the browser
+    recentSubmissions: solved.map(p => ({ ...p, topicTags: undefined })),
   };
 
   // Solved in the last 7 days
@@ -149,7 +155,12 @@ export default async function Dashboard() {
     p => p.solvedAt && new Date(p.solvedAt).getTime() >= weekAgo
   ).length;
 
-  const lastSolvedAt = solved.find(p => p.solvedAt)?.solvedAt ?? null;
+  // Rows are ordered by updated_at, so the latest solve isn't always the first row
+  const lastSolvedAt = solved.reduce<string | null>(
+    (latest, p) =>
+      p.solvedAt && (!latest || new Date(p.solvedAt) > new Date(latest)) ? p.solvedAt : latest,
+    null
+  );
 
   const calculateStreak = () => {
     if (solved.length === 0) return 0;
@@ -236,7 +247,7 @@ export default async function Dashboard() {
     contestSubmissions: contestOverview.totalSubmissions,
     contestAcceptance:
       contestOverview.totalSubmissions > 0
-        ? Math.round((contestOverview.uniqueSolved / contestOverview.totalSubmissions) * 100)
+        ? Math.round((contestOverview.totalAccepted / contestOverview.totalSubmissions) * 100)
         : null,
     contestSolved: contestOverview.uniqueSolved,
     dailyStreak: 0,

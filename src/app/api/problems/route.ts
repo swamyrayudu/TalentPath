@@ -4,7 +4,7 @@ import { db } from '@/lib/db';
 import { userProgress, problems, users, visibleProblems, patternProblems, dsaPatterns } from '@/lib/db/schema';
 import { eq, and, desc, sql, or, ilike } from 'drizzle-orm';
 import { recalculatePatternCounts } from '@/lib/db/patterns';
-import { patternCache } from '@/lib/redis';
+import { patternCache, invalidateDashboardCache } from '@/lib/redis';
 
 export const dynamic = 'force-dynamic';
 export const revalidate = 300; // Cache for 5 minutes
@@ -297,6 +297,8 @@ export async function POST(request: NextRequest) {
           })
           .returning();
       }
+
+      await invalidateDashboardCache(session.user.id);
 
       return NextResponse.json({
         success: true,

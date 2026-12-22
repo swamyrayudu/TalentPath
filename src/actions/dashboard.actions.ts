@@ -103,7 +103,14 @@ export async function getAptitudeTabStatsAction(): Promise<{
     }
 
     const aptitudeResult = await db
-      .select()
+      .select({
+        id: aptitudeResults.id,
+        topic: aptitudeResults.topic,
+        score: aptitudeResults.score,
+        totalQuestions: aptitudeResults.totalQuestions,
+        correctAnswers: aptitudeResults.correctAnswers,
+        completedAt: aptitudeResults.completedAt,
+      })
       .from(aptitudeResults)
       .where(eq(aptitudeResults.userId, userId))
       .orderBy(desc(aptitudeResults.completedAt));

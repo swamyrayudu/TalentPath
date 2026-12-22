@@ -3,12 +3,36 @@ import { Redis } from '@upstash/redis';
 const redisUrl1 = process.env.UPSTASH_REDIS_REST_URL1;
 const redisToken1 = process.env.UPSTASH_REDIS_REST_TOKEN1;
 
-// Initialize cacheRedis client if configuration is present
+const REDIS_TIMEOUT_MS = 2000;
+const REDIS_COOLDOWN_MS = 30_000;
+
+// Initialize cacheRedis client if configuration is present.
+// The client's default of 5 retries with backoff adds over 4 seconds to every
+// call when Redis is unreachable. A cache must fail fast, so don't back off.
 export const cacheRedis = redisUrl1 && redisToken1
-  ? new Redis({ url: redisUrl1, token: redisToken1 })
+  ? new Redis({
+      url: redisUrl1,
+      token: redisToken1,
+      retry: false,
+      signal: () => AbortSignal.timeout(REDIS_TIMEOUT_MS),
+    })
   : null;
 
-export const getDashboardCacheKey = (userId: string) => `dashboard:user:${userId}`;
+// After a connection failure, reads and writes skip Redis for a short while so
+// that an outage doesn't slow down every request. Invalidations are always
+// attempted, because skipping one could leave stale data behind.
+let redisDownUntil = 0;
+
+const isRedisCoolingDown = () => Date.now() < redisDownUntil;
+
+function noteRedisFailure(error: unknown) {
+  // UpstashError means Redis answered and rejected the command, so it is up.
+  if (error instanceof Error && error.name === 'UpstashError') return;
+  redisDownUntil = Date.now() + REDIS_COOLDOWN_MS;
+}
+
+// Bump the version when the shape or meaning of the cached data changes.
+export const getDashboardCacheKey = (userId: string) => `dashboard:v2:user:${userId}`;
 
 export const DASHBOARD_CACHE_TTL = 3600; // 1 hour in seconds
 
@@ -21,6 +45,7 @@ export async function getCachedDashboardData(userId: string): Promise<unknown | 
     console.warn('[Redis Cache] Upstash Redis cache is not configured. Caching is disabled.');
     return null;
   }
+  if (isRedisCoolingDown()) return null;
   try {
     const key = getDashboardCacheKey(userId);
     const cached = await cacheRedis.get(key);
@@ -29,6 +54,7 @@ export async function getCachedDashboardData(userId: string): Promise<unknown | 
       return cached;
     }
   } catch (error) {
+    noteRedisFailure(error);
     console.error(`[Redis Cache] Error reading cache for user ${userId}:`, error);
   }
   return null;
@@ -39,12 +65,13 @@ export async function getCachedDashboardData(userId: string): Promise<unknown | 
  * Fails gracefully without throwing on connection error.
  */
 export async function setCachedDashboardData(userId: string, data: unknown): Promise<void> {
-  if (!cacheRedis) return;
+  if (!cacheRedis || isRedisCoolingDown()) return;
   try {
     const key = getDashboardCacheKey(userId);
     await cacheRedis.set(key, data, { ex: DASHBOARD_CACHE_TTL });
   
   } catch (error) {
+    noteRedisFailure(error);
     console.error(`[Redis Cache] Error setting cache for user ${userId}:`, error);
   }
 }
@@ -68,13 +95,14 @@ export async function invalidateDashboardCache(userId: string): Promise<void> {
  * Falls back to null on cache miss or connection error.
  */
 export async function getCachedData<T>(key: string): Promise<T | null> {
-  if (!cacheRedis) return null;
+  if (!cacheRedis || isRedisCoolingDown()) return null;
   try {
     const cached = await cacheRedis.get(key);
     if (cached) {
       return cached as T;
     }
   } catch (error) {
+    noteRedisFailure(error);
     console.error(`[Redis Cache] Error reading cache for key ${key}:`, error);
   }
   return null;
@@ -85,10 +113,11 @@ export async function getCachedData<T>(key: string): Promise<T | null> {
  * Fails gracefully without throwing on connection error.
  */
 export async function setCachedData(key: string, data: unknown, ttlSeconds: number): Promise<void> {
-  if (!cacheRedis) return;
+  if (!cacheRedis || isRedisCoolingDown()) return;
   try {
     await cacheRedis.set(key, data, { ex: ttlSeconds });
   } catch (error) {
+    noteRedisFailure(error);
     console.error(`[Redis Cache] Error setting cache for key ${key}:`, error);
   }
 }
@@ -120,7 +149,7 @@ export class LimitedQueueCache {
   }
 
   async get(key: string): Promise<unknown | null> {
-    if (!cacheRedis) return null;
+    if (!cacheRedis || isRedisCoolingDown()) return null;
     try {
       const data = await cacheRedis.get(key);
       if (data) {
@@ -130,13 +159,14 @@ export class LimitedQueueCache {
         return data;
       }
     } catch (error) {
+      noteRedisFailure(error);
       console.error(`[Redis Queue Cache] Error getting key ${key}:`, error);
     }
     return null;
   }
 
   async set(key: string, data: unknown): Promise<void> {
-    if (!cacheRedis) return;
+    if (!cacheRedis || isRedisCoolingDown()) return;
     try {
       // 1. Set the data in Redis
       await cacheRedis.set(key, data);
@@ -158,6 +188,7 @@ export class LimitedQueueCache {
         }
       }
     } catch (error) {
+      noteRedisFailure(error);
       console.error(`[Redis Queue Cache] Error setting key ${key}:`, error);
     }
   }
