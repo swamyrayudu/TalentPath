@@ -53,6 +53,7 @@ export default async function InfosysTestPage({ params }: Params) {
           ],
           programBase: `${INFY_BASE}/questions`,
           keyPrefix: codeKey(''),
+          newTab: true,
         }}
       />
     </NqtShell>

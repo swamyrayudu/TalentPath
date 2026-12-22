@@ -2,7 +2,7 @@
 
 import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
-import { ArrowRight } from 'lucide-react';
+import { ArrowUpRight } from 'lucide-react';
 
 import { useSheetProgress } from '@/components/dsa/use-sheet-progress';
 import { DoneTick } from '@/components/tcs-nqt/bits';
@@ -17,7 +17,7 @@ interface Row {
   when?: string;
 }
 
-/** The 25 questions of one slot at a time. Topics are not named, because that gives the answer away. */
+/** The 25 questions of one slot at a time. Each opens in its own tab, so the list stays where it is. Topics are not named, because that gives the answer away. */
 export function QuestionList({ slots, questions }: { slots: SheetSlot[]; questions: Row[] }) {
   const { progress } = useSheetProgress();
   const [slot, setSlot] = useState(slots[0].slot);
@@ -51,13 +51,14 @@ export function QuestionList({ slots, questions }: { slots: SheetSlot[]; questio
       {next && (
         <Link
           href={`${INFY_BASE}/questions/${next.slug}`}
+          target="_blank"
           className="mt-4 flex items-center justify-between gap-4 rounded-2xl bg-primary px-5 py-4 text-primary-foreground transition-opacity hover:opacity-90"
         >
           <span className="min-w-0">
             <span className="block text-sm">Solve this next</span>
             <span className="block text-base font-semibold tracking-tight">{next.title}</span>
           </span>
-          <ArrowRight className="size-5 shrink-0" />
+          <ArrowUpRight className="size-5 shrink-0" aria-label="Opens in a new tab" />
         </Link>
       )}
 
@@ -67,6 +68,7 @@ export function QuestionList({ slots, questions }: { slots: SheetSlot[]; questio
             <Link
               href={`${INFY_BASE}/questions/${q.slug}`}
               prefetch={false}
+              target="_blank"
               className="flex items-center gap-3 px-4 py-3 transition-colors hover:bg-muted/50 sm:px-5"
             >
               <DoneTick progressKey={codeKey(q.slug)} />

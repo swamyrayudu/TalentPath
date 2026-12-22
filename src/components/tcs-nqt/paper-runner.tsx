@@ -37,6 +37,8 @@ export interface PaperExam {
   programBase: string;
   /** Progress key of a program is `${keyPrefix}${slug}`. */
   keyPrefix: string;
+  /** Open a program from the result in its own tab, so the result stays open. */
+  newTab?: boolean;
 }
 
 const TCS_NQT: PaperExam = {
@@ -241,7 +243,11 @@ export function PaperRunner({
               const c = attempt.coding[p.slug];
               return (
                 <li key={p.slug} className="flex justify-between gap-4 px-4 py-3">
-                  <Link href={`${exam.programBase}/${p.slug}`} className="underline-offset-4 hover:underline">
+                  <Link
+                    href={`${exam.programBase}/${p.slug}`}
+                    target={exam.newTab ? '_blank' : undefined}
+                    className="underline-offset-4 hover:underline"
+                  >
                     Program: {p.title}
                   </Link>
                   <span className="shrink-0 font-semibold tabular-nums">

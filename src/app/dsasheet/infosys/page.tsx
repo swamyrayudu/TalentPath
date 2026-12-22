@@ -61,7 +61,7 @@ export default function InfosysPage() {
         no aptitude or English part in it.
       </PageHeading>
 
-      <NextStep steps={steps} papersHref={`${INFY_BASE}/tests`} startLabel="Start solving" />
+      <NextStep steps={steps} papersHref={`${INFY_BASE}/tests`} startLabel="Start solving" newTab />
 
       {/* ── The exam ────────────────────────────────────────── */}
       <section className="mt-12">
