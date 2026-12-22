@@ -27,18 +27,6 @@ export const HARD: InfyQuestion[] = [
    {
     "input": "3\n7\n1\n1\n2",
     "output": "0"
-   },
-   {
-    "input": "3\n1\n1\n1\n1",
-    "output": "3"
-   },
-   {
-    "input": "5\n3\n3\n3\n3\n3\n3",
-    "output": "5"
-   },
-   {
-    "input": "60\n50\n0\n38\n17\n59\n42\n27\n14\n3\n55\n48\n43\n40\n39\n40\n43\n48\n55\n3\n14\n27\n42\n59\n17\n38\n0\n25\n52\n20\n51\n23\n58\n34\n12\n53\n35\n19\n5\n54\n44\n36\n30\n26\n24\n24\n26\n30\n36\n44\n54\n5\n19\n35\n53\n12\n34\n58\n23\n51\n20\n52",
-    "output": "14"
    }
   ],
   "approach": [
@@ -79,18 +67,6 @@ export const HARD: InfyQuestion[] = [
    {
     "input": "50\n10\n1\n20 100",
     "output": "-1"
-   },
-   {
-    "input": "10\n10\n2\n3 5\n8 9",
-    "output": "0"
-   },
-   {
-    "input": "15\n5\n1\n5 5",
-    "output": "1"
-   },
-   {
-    "input": "1000\n40\n60\n5 9\n597 16\n229 23\n821 30\n453 14\n85 21\n677 28\n309 12\n901 19\n533 26\n165 10\n757 17\n389 24\n21 31\n613 15\n245 22\n837 29\n469 13\n101 20\n693 27\n325 11\n917 18\n549 25\n181 9\n773 16\n405 23\n37 30\n629 14\n261 21\n853 28\n485 12\n117 19\n709 26\n341 10\n933 17\n565 24\n197 31\n789 15\n421 22\n53 29\n645 13\n277 20\n869 27\n501 11\n133 18\n725 25\n357 9\n949 16\n581 23\n213 30\n805 14\n437 21\n69 28\n661 12\n293 19\n885 26\n517 10\n149 17\n741 24\n373 31",
-    "output": "39"
    }
   ],
   "approach": [
@@ -131,18 +107,6 @@ export const HARD: InfyQuestion[] = [
    {
     "input": "1\n5",
     "output": "57"
-   },
-   {
-    "input": "3\n1\n1\n1",
-    "output": "3"
-   },
-   {
-    "input": "2\n8\n4",
-    "output": "1182"
-   },
-   {
-    "input": "12\n100000000000000007\n200000000123456796\n300000000493827163\n400000001111111108\n500000001975308631\n600000003086419732\n700000004444444411\n800000006049382668\n900000007901234503\n100000009999999916\n200000012345678907\n300000014938271476",
-    "output": "529165013"
    }
   ],
   "approach": [
@@ -183,18 +147,6 @@ export const HARD: InfyQuestion[] = [
    {
     "input": "2\n1\n5 7\n5 4",
     "output": "4"
-   },
-   {
-    "input": "1\n1\n6 8",
-    "output": "0"
-   },
-   {
-    "input": "4\n4\n3 5\n3 5\n3 5\n3 5",
-    "output": "5"
-   },
-   {
-    "input": "50\n7\n0 10\n23 63\n29 19\n35 72\n41 28\n47 81\n70 37\n76 90\n82 46\n88 99\n94 55\n100 11\n123 64\n129 20\n135 73\n141 29\n147 82\n153 38\n176 91\n182 47\n188 100\n194 56\n200 12\n223 65\n229 21\n235 74\n241 30\n247 83\n253 39\n276 92\n282 48\n288 101\n294 57\n300 13\n306 66\n329 22\n335 75\n341 31\n347 84\n353 40\n376 93\n382 49\n388 102\n394 58\n400 14\n406 67\n429 23\n435 76\n441 32\n447 85",
-    "output": "29186"
    }
   ],
   "approach": [
@@ -234,18 +186,6 @@ export const HARD: InfyQuestion[] = [
    {
     "input": "2\n5\n2\n10\n3\n4",
     "output": "0"
-   },
-   {
-    "input": "1\n4\n1\n1\n0",
-    "output": "4"
-   },
-   {
-    "input": "2\n1\n0\n1\n0\n0",
-    "output": "1"
-   },
-   {
-    "input": "80\n20\n1\n50\n0\n0\n0\n0\n0\n12\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n12\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n12\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n12\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n12\n0\n0\n0\n0\n0\n0",
-    "output": "407522457"
    }
   ],
   "approach": [
@@ -286,18 +226,6 @@ export const HARD: InfyQuestion[] = [
    {
     "input": "zzz",
     "output": "4"
-   },
-   {
-    "input": "q",
-    "output": "1"
-   },
-   {
-    "input": "abcabc",
-    "output": "4"
-   },
-   {
-    "input": "abeddfdcdaffbfegcabdaabeddfdcdaffbfegcabdaabeddfdcdaffbfegcabdaabeddfdcdaffbfegcabdaabeddfdcdaffbfegcabdaabeddfdcdaffbfegcabdaabeddfdcdaffbfegcabdaabeddfdcdaffbfegcabdaabeddfdcdaffbfegcabdaabeddfdcdaffbfegcabdaabeddfdcdaffbfegcabdaabeddfdcdaffbfegcabdaabeddfdcdaffbfegcabdaabeddfdcdaffbfegcabdaabeddf",
-    "output": "895675718"
    }
   ],
   "approach": [
@@ -338,18 +266,6 @@ export const HARD: InfyQuestion[] = [
    {
     "input": "3\ncat\ntac\nact",
     "output": "2"
-   },
-   {
-    "input": "1\nlevel",
-    "output": "0"
-   },
-   {
-    "input": "4\nx\nxx\nxxx\nxxxx",
-    "output": "12"
-   },
-   {
-    "input": "199\na\nba\ncaa\nabaa\nbbaaa\nc\nac\nbca\nccaa\naabaa\nb\nca\nabb\nbbba\ncbbaa\nbc\nccb\naaca\nbacaa\nab\nbbc\ncbca\naccaa\ncc\naaa\nbaab\ncaaba\nbb\ncba\nacab\nbcaba\naa\nbab\ncabb\nabbba\ncb\nacb\nbcbb\nccbba\ncac\nabcb\nbbcba\nbcc\ncccb\naaaca\naba\nbbac\ncbaca\ncca\naabc\nbabca\nbbb\ncbbc\nacbca\naac\nbacc\ncacca\ncbc\naccc\nbccca\nbaa\ncaaa\nabaab\naca\nbcaa\nccaab\ncab\nabba\nbbbab\nbcb\nccba\naacab\nabc\nbbca\ncbcab\nccc\naaab\nbaabb\nbba\ncbab\nacabb\naab\nbabb\ncabbb\ncbb\nacbb\nbcbbb\nbac\ncacb\nabcbb\nacc\nbccb\ncccbb\nabac\nbbacb\nccac\naabcb\nbbbc\ncbbcb\naacc\nbaccb\ncbcc\nacccb\nbaaa\ncaaac\nacaa\nbcaac\ncaba\nabbac\nbcba\nccbac\nabca\nbbcac\nccca\naaabc\nbbab\ncbabc\naabb\nbabbc\ncbbb\nacbbc\nbacb\ncacbc\naccb\nbccbc\ncaac\nabacc\nbcac\nccacc\nabbc\nbbbcc\nccbc\naaccc\nbbcc\ncbccc\naaaa\nbaaaa\ncbaa\nacaaa\nbaba\ncabaa\nacba\nbcbaa\ncaca\nabcaa\nbcca\ncccaa\nabab\nbbaba\nccab\naabba\nbbbb\ncbbba\naacb\nbacba\ncbcb\naccba\nbaac\ncaaca\nacac\nbcaca\ncabc\nabbca\nbcbc\nccbca\nabcc\nbbcca\ncccc\naaaab\nbbaa\ncbaab\naaba\nbabab\ncbba\nacbab\nbaca\ncacab\nacca\nbccab\ncaab\nababb\nbcab\nccabb\nabbb\nbbbbb\nccbb\naacbb\nbbcb\ncbcbb\naaac\nbaacb\ncbac\nacacb\nbabc\ncabcb\nacbc\nbcbcb\ncacc\nabccb",
-    "output": "751"
    }
   ],
   "approach": [
@@ -390,18 +306,6 @@ export const HARD: InfyQuestion[] = [
    {
     "input": "4\n4\n7\n7\n7\n7",
     "output": "4"
-   },
-   {
-    "input": "1\n1\n5",
-    "output": "1"
-   },
-   {
-    "input": "5\n1\n1\n2\n1\n2\n1",
-    "output": "2"
-   },
-   {
-    "input": "80\n9\n1\n2\n5\n10\n17\n3\n14\n4\n19\n13\n9\n7\n7\n9\n13\n19\n4\n14\n3\n17\n10\n5\n2\n1\n2\n5\n10\n17\n3\n14\n4\n19\n13\n9\n7\n7\n9\n13\n19\n4\n14\n3\n17\n10\n5\n2\n1\n2\n5\n10\n17\n3\n14\n4\n19\n13\n9\n7\n7\n9\n13\n19\n4\n14\n3\n17\n10\n5\n2\n1\n2\n5\n10\n17\n3\n14\n4\n19\n13\n9",
-    "output": "80"
    }
   ],
   "approach": [
@@ -441,18 +345,6 @@ export const HARD: InfyQuestion[] = [
    {
     "input": "3\n5\n5\n5",
     "output": "1"
-   },
-   {
-    "input": "5\n1\n3\n5\n4\n2",
-    "output": "0"
-   },
-   {
-    "input": "4\n9\n7\n5\n3",
-    "output": "1"
-   },
-   {
-    "input": "90\n200\n204\n210\n218\n228\n221\n235\n232\n231\n232\n235\n240\n247\n256\n248\n261\n257\n255\n255\n257\n261\n267\n275\n285\n278\n292\n289\n288\n289\n292\n297\n304\n313\n305\n318\n314\n312\n312\n314\n318\n324\n332\n342\n335\n349\n346\n339\n334\n331\n330\n331\n334\n320\n327\n317\n309\n303\n299\n297\n297\n299\n303\n290\n298\n289\n282\n277\n274\n273\n274\n277\n263\n270\n260\n252\n246\n242\n240\n240\n242\n246\n233\n241\n232\n225\n220\n217\n216\n217\n220",
-    "output": "35"
    }
   ],
   "approach": [
@@ -493,18 +385,6 @@ export const HARD: InfyQuestion[] = [
    {
     "input": "2\n10\n8\n2",
     "output": "10"
-   },
-   {
-    "input": "1\n0\n0",
-    "output": "0"
-   },
-   {
-    "input": "2\n0\n1000000000000000000\n1000000000000000000",
-    "output": "1000000000000000000"
-   },
-   {
-    "input": "30\n987654321\n27648\n958501575557120\n128673520147456\n239577166409728\n403020909383680\n113560206544896\n248497577800704\n67882605494272\n214511934400512\n713929271726080\n974425387113472\n787038112636928\n325552342805504\n146500034560000\n189160207273984\n775558942757888\n610469385251840\n781411741429760\n758653280400384\n395208333704192\n926838295317504\n972051621646336\n532103831531520\n990997506249728\n115482289506304\n55054887444480\n341959068637184\n891185664092160\n472567249920\n350304733986816",
-    "output": "1125899906340017"
    }
   ],
   "approach": [
@@ -544,18 +424,6 @@ export const HARD: InfyQuestion[] = [
    {
     "input": "3\n1\n2\n2",
     "output": "0 0"
-   },
-   {
-    "input": "1\n9",
-    "output": "0 0"
-   },
-   {
-    "input": "4\n8\n3\n2\n0",
-    "output": "0 11"
-   },
-   {
-    "input": "70\n31\n7950\n31707\n71302\n26732\n98003\n85109\n88053\n6832\n41452\n91910\n58203\n40334\n38303\n52110\n81755\n27235\n88556\n65712\n58706\n67538\n92208\n32713\n89059\n61240\n49259\n53116\n72811\n8341\n59712\n26918\n9962\n8844\n23564\n54122\n515\n62749\n40818\n34725\n44470\n70053\n11471\n68730\n41824\n30756\n35526\n56134\n92580\n44861\n12980\n96940\n96735\n12365\n43836\n91145\n54289\n33271\n28091\n38749\n65245\n7576\n65748\n39755\n29600\n35283\n56804\n94163\n47357\n16389\n1259",
-    "output": "1009 90112"
    }
   ],
   "approach": [
@@ -596,18 +464,6 @@ export const HARD: InfyQuestion[] = [
    {
     "input": "4\n7\n6\n5\n4",
     "output": "1"
-   },
-   {
-    "input": "1\n0",
-    "output": "1"
-   },
-   {
-    "input": "5\n1\n2\n4\n8\n16",
-    "output": "5"
-   },
-   {
-    "input": "80\n0\n77\n228\n453\n251\n624\n570\n590\n684\n852\n593\n909\n798\n761\n798\n909\n1094\n852\n1185\n1091\n1071\n1125\n1253\n954\n1230\n1079\n1503\n1500\n1571\n1215\n1434\n1727\n1593\n1533\n1547\n1635\n1797\n1532\n1842\n1725\n1682\n1713\n1818\n1997\n2250\n2076\n1976\n1950\n1998\n2120\n2316\n2085\n2429\n2346\n2337\n2402\n2541\n2754\n2540\n2400\n2835\n2843\n2925\n2580\n2810\n2613\n2991\n2942\n2967\n3066\n3239\n2985\n3306\n3200\n3168\n3210\n3326\n3516\n3279\n3617",
-    "output": "7"
    }
   ],
   "approach": [
@@ -647,18 +503,6 @@ export const HARD: InfyQuestion[] = [
    {
     "input": "5\n5\n1\ncat\nbat",
     "output": "1"
-   },
-   {
-    "input": "1\n1\n10\nz\na",
-    "output": "2"
-   },
-   {
-    "input": "4\n9\n2\nsame\nsame",
-    "output": "0"
-   },
-   {
-    "input": "12\n15\n4\naekscocskeayyaekscocskeayyaekscocskeayyaekscocskeayyaekscocskeayyaekscocskeayyaekscocskeayyaekscocskeayyaekscocskeayyaekscocskeayyaekscocskeayyaekscoc\nagoykyohbxvvxbiqamaqidzxxzdjscocskebzzbflteqeumgcbbdhnvfsgwoiecdfjpxhtiyqkgeehlrzjvjasmiggintblxlbuokiikovdnzndvqmkkmqwfpbpfxrommosygrdrhztp",
-    "output": "1742"
    }
   ],
   "approach": [
@@ -698,18 +542,6 @@ export const HARD: InfyQuestion[] = [
    {
     "input": "noon\n2\nn 3\no 2",
     "output": "0"
-   },
-   {
-    "input": "k\n2\nk 7\nm 1",
-    "output": "0"
-   },
-   {
-    "input": "aab\n2\nb 9\na 4",
-    "output": "8"
-   },
-   {
-    "input": "abedecbcfeadcdaabedecbcfeadcdaabedecbcfeadcdaabedecbcfeadcdaabedecbcfeadcdaabedecbcfeadcdaabedecbcfeadcdaabedecbcfeadcdaabedecbcfeadcdaabedecbcfeadcdaabedecbcfeadcdaabedecbcfeadcdaabedecbcfeadcdaabede\n6\na 5\nb 8\nc 17\nd 18\ne 11\nf 10",
-    "output": "697"
    }
   ],
   "approach": [
@@ -750,18 +582,6 @@ export const HARD: InfyQuestion[] = [
    {
     "input": "1\n3\n5\n3 1 50",
     "output": "0"
-   },
-   {
-    "input": "1\n4\n1\n3 1 9",
-    "output": "9"
-   },
-   {
-    "input": "3\n200\n2\n1 1 5\n1 1 8\n1 1 6",
-    "output": "14"
-   },
-   {
-    "input": "40\n90\n80\n3 2 100\n10 7 137\n6 12 174\n13 4 120\n9 9 157\n5 14 103\n12 6 140\n8 11 177\n4 3 123\n11 8 160\n7 13 106\n3 5 143\n10 10 180\n6 2 126\n13 7 163\n9 12 109\n5 4 146\n12 9 183\n8 14 129\n4 6 166\n11 11 112\n7 3 149\n3 8 186\n10 13 132\n6 5 169\n13 10 115\n9 2 152\n5 7 189\n12 12 135\n8 4 172\n4 9 118\n11 14 155\n7 6 101\n3 11 138\n10 3 175\n6 8 121\n13 13 158\n9 5 104\n5 10 141\n12 2 178",
-    "output": "2182"
    }
   ],
   "approach": [
@@ -802,18 +622,6 @@ export const HARD: InfyQuestion[] = [
    {
     "input": "2\n2\n0 0\n1 0\n2 3\n7 7",
     "output": "5"
-   },
-   {
-    "input": "1\n1\n0\n7",
-    "output": "7"
-   },
-   {
-    "input": "2\n1\n0 1\n0 0\n0\n1",
-    "output": "0"
-   },
-   {
-    "input": "10\n30\n0 0 0 1 0 0 0 0 0 0\n0 0 0 0 0 0 0 0 1 0\n0 0 0 0 0 0 1 0 0 0\n0 0 0 0 1 0 0 0 0 0\n0 0 1 0 0 0 0 0 0 1\n1 0 0 0 0 0 0 1 0 0\n0 0 0 0 0 1 0 0 0 0\n0 0 0 1 0 0 0 0 0 0\n0 1 0 0 0 0 0 0 0 0\n0 0 0 0 0 0 1 0 0 0\n0 1 4 1 0 1 4 1 0 1 4 1 0 1 4 1 0 1 4 1 0 1 4 1 0 1 4 1 0 1\n1 3 7 5 5 7 3 1 1 3 7 5 5 7 3 1 1 3 7 5 5 7 3 1 1 3 7 5 5 7\n2 5 2 1 2 5 2 1 2 5 2 1 2 5 2 1 2 5 2 1 2 5 2 1 2 5 2 1 2 5\n3 7 5 5 7 3 1 1 3 7 5 5 7 3 1 1 3 7 5 5 7 3 1 1 3 7 5 5 7 3\n4 1 0 1 4 1 0 1 4 1 0 1 4 1 0 1 4 1 0 1 4 1 0 1 4 1 0 1 4 1\n5 3 3 5 1 7 7 1 5 3 3 5 1 7 7 1 5 3 3 5 1 7 7 1 5 3 3 5 1 7\n6 5 6 1 6 5 6 1 6 5 6 1 6 5 6 1 6 5 6 1 6 5 6 1 6 5 6 1 6 5\n7 7 1 5 3 3 5 1 7 7 1 5 3 3 5 1 7 7 1 5 3 3 5 1 7 7 1 5 3 3\n0 1 4 1 0 1 4 1 0 1 4 1 0 1 4 1 0 1 4 1 0 1 4 1 0 1 4 1 0 1\n1 3 7 5 5 7 3 1 1 3 7 5 5 7 3 1 1 3 7 5 5 7 3 1 1 3 7 5 5 7",
-    "output": "140"
    }
   ],
   "approach": [
@@ -848,18 +656,6 @@ export const HARD: InfyQuestion[] = [
    {
     "input": "2\n1 2 4\n2 3 4",
     "output": "8"
-   },
-   {
-    "input": "1\n1000000000 1000000000 1000000000",
-    "output": "2000000000"
-   },
-   {
-    "input": "3\n3 3 7\n1 1 5\n2 2 5",
-    "output": "24"
-   },
-   {
-    "input": "70\n1 1 20\n54 61 51\n107 121 82\n160 162 30\n2 11 61\n55 71 92\n108 112 40\n161 172 71\n3 21 102\n56 62 50\n109 122 81\n162 163 29\n4 12 60\n57 72 91\n110 113 39\n163 173 70\n5 22 101\n58 63 49\n111 123 80\n164 164 28\n6 13 59\n59 73 90\n112 114 38\n165 174 69\n7 23 100\n60 64 48\n113 124 79\n166 184 27\n8 14 58\n61 74 89\n114 115 37\n167 175 68\n9 24 99\n62 65 47\n115 125 78\n168 185 26\n10 15 57\n63 75 88\n116 116 36\n169 176 67\n11 25 98\n64 66 46\n117 126 77\n170 186 25\n12 16 56\n65 76 87\n118 136 35\n171 177 66\n13 26 97\n66 67 45\n119 127 76\n172 187 24\n14 17 55\n67 77 86\n120 137 34\n173 178 65\n15 27 96\n68 68 44\n121 128 75\n174 188 23\n16 18 54\n69 78 85\n122 138 33\n175 179 64\n17 28 95\n70 88 43\n123 129 74\n176 189 22\n18 19 53\n71 79 84",
-    "output": "980"
    }
   ],
   "approach": [
@@ -895,18 +691,6 @@ export const HARD: InfyQuestion[] = [
    {
     "input": "3\n2\n1\n1 2 1 5\n2 3 1 5",
     "output": "-1"
-   },
-   {
-    "input": "2\n0\n1",
-    "output": "-1"
-   },
-   {
-    "input": "4\n3\n3\n1 2 1 4\n2 3 1 4\n3 4 1 4",
-    "output": "12"
-   },
-   {
-    "input": "30\n60\n2\n1 2 1 10\n2 3 1 6\n3 4 1 13\n4 5 1 9\n5 6 0 5\n6 7 1 12\n7 8 1 8\n8 9 1 4\n9 10 1 11\n10 11 0 7\n11 12 1 3\n12 13 1 10\n13 14 1 6\n14 15 1 13\n15 16 0 9\n16 17 1 5\n17 18 1 12\n18 19 1 8\n19 20 1 4\n20 21 0 11\n21 22 1 7\n22 23 1 3\n23 24 1 10\n24 25 1 6\n25 26 0 13\n26 27 1 9\n27 28 1 5\n28 29 1 12\n29 30 1 8\n1 3 0 9\n12 15 1 22\n23 27 1 18\n9 11 1 14\n20 23 0 10\n6 10 1 23\n17 19 1 19\n3 6 1 15\n14 18 0 11\n25 27 1 24\n11 14 1 20\n22 26 1 16\n8 10 0 12\n19 22 1 25\n5 9 1 21\n16 18 1 17\n2 5 0 13\n13 17 1 9\n24 26 1 22\n10 13 1 18\n21 25 0 14\n7 9 1 10\n18 21 1 23\n4 8 1 19\n15 17 0 15\n1 4 1 11\n12 16 1 24\n23 25 1 20\n9 12 0 16\n20 24 1 12\n6 8 1 25",
-    "output": "-1"
    }
   ],
   "approach": [
@@ -941,18 +725,6 @@ export const HARD: InfyQuestion[] = [
    {
     "input": "3\n1\n0 10\n1 1\n1 1",
     "output": "10"
-   },
-   {
-    "input": "1\n1\n0 5",
-    "output": "5"
-   },
-   {
-    "input": "3\n2\n0 7\n1 3\n2 4",
-    "output": "3"
-   },
-   {
-    "input": "90\n12\n0 900\n1 305\n1 298\n1 291\n1 284\n3 277\n2 270\n2 263\n4 256\n4 249\n3 283\n6 276\n5 269\n5 262\n7 255\n7 248\n6 241\n9 234\n8 227\n8 220\n10 254\n10 247\n9 240\n12 233\n11 226\n11 219\n13 212\n13 205\n12 198\n15 191\n14 225\n14 218\n16 211\n16 204\n15 197\n18 190\n17 183\n17 176\n19 169\n19 162\n18 155\n21 189\n20 182\n20 175\n22 168\n22 161\n21 154\n24 147\n23 140\n23 133\n25 126\n25 160\n24 153\n27 146\n26 139\n26 132\n28 125\n28 118\n27 111\n30 104\n29 97\n29 131\n31 124\n31 117\n30 110\n33 103\n32 96\n32 89\n34 82\n34 75\n33 68\n36 102\n35 95\n35 88\n37 81\n37 74\n36 67\n39 60\n38 53\n38 46\n40 39\n40 32\n39 66\n42 59\n41 52\n41 45\n43 38\n43 31\n42 24\n45 17",
-    "output": "900"
    }
   ],
   "approach": [
@@ -988,18 +760,6 @@ export const HARD: InfyQuestion[] = [
    {
     "input": "2\n2\n4\n5 5\n5 5",
     "output": "1"
-   },
-   {
-    "input": "1\n1\n1\n1000000000",
-    "output": "1"
-   },
-   {
-    "input": "1\n5\n1\n1 2 3 4 5",
-    "output": "5"
-   },
-   {
-    "input": "14\n14\n9\n1 6 11 16 21 26 31 36 41 46 51 56 1 6\n8 14 20 26 32 38 44 50 56 2 8 3 9 15\n15 22 29 36 43 50 46 53 60 7 14 10 17 24\n22 30 38 46 43 51 59 7 4 12 20 17 25 33\n29 38 47 45 54 3 1 10 19 17 26 24 33 42\n36 46 56 55 5 4 14 13 23 22 32 31 41 51\n43 54 54 5 5 16 16 27 27 38 38 38 49 49\n50 2 3 15 16 17 29 30 31 43 44 45 57 58\n57 10 12 14 27 29 31 33 46 48 50 52 5 7\n4 18 21 24 27 30 44 47 50 53 56 59 13 16\n11 26 30 34 38 42 46 50 54 58 2 6 21 25\n18 23 28 33 38 43 48 53 58 3 8 13 18 23\n25 31 37 43 49 55 1 7 13 19 25 20 26 32\n32 39 46 53 60 7 3 10 17 24 31 27 34 41",
-    "output": "13"
    }
   ],
   "approach": [
@@ -1035,18 +795,6 @@ export const HARD: InfyQuestion[] = [
    {
     "input": "1\n7",
     "output": "14"
-   },
-   {
-    "input": "4\n1\n1\n1\n1",
-    "output": "8"
-   },
-   {
-    "input": "5\n9\n1\n9\n1\n9",
-    "output": "306"
-   },
-   {
-    "input": "60\n1\n14\n53\n29\n31\n59\n24\n15\n32\n75\n55\n61\n4\n62\n57\n78\n36\n20\n30\n66\n39\n38\n63\n25\n13\n27\n67\n44\n47\n76\n42\n34\n52\n7\n77\n84\n28\n87\n83\n16\n64\n49\n60\n8\n71\n71\n8\n60\n49\n64\n16\n83\n87\n28\n84\n77\n7\n52\n34\n42",
-    "output": "384029"
    }
   ],
   "approach": [
@@ -1082,18 +830,6 @@ export const HARD: InfyQuestion[] = [
    {
     "input": "3\n3\n1 2\n2 3\n1 3",
     "output": "0"
-   },
-   {
-    "input": "2\n1\n1 2",
-    "output": "0"
-   },
-   {
-    "input": "7\n6\n1 2\n1 3\n1 4\n4 5\n3 6\n2 7",
-    "output": "2"
-   },
-   {
-    "input": "60\n62\n1 2\n1 3\n1 4\n2 7\n3 6\n4 5\n5 9\n5 40\n6 8\n7 12\n8 11\n9 10\n10 14\n11 13\n12 17\n12 20\n13 16\n14 15\n15 19\n16 18\n17 22\n18 21\n19 20\n20 24\n21 23\n22 27\n23 26\n24 25\n25 29\n26 28\n27 32\n28 31\n29 30\n30 34\n31 33\n32 37\n33 36\n33 50\n34 35\n35 39\n36 38\n37 42\n38 41\n39 40\n40 44\n41 43\n42 47\n43 46\n44 45\n45 49\n46 48\n47 52\n48 51\n49 50\n50 54\n51 53\n52 57\n53 56\n54 55\n55 59\n56 58\n59 60",
-    "output": "4"
    }
   ],
   "approach": [
@@ -1129,18 +865,6 @@ export const HARD: InfyQuestion[] = [
    {
     "input": "3\n3\n4\n4\n4\n1 2\n2 3\n3 1",
     "output": "-1"
-   },
-   {
-    "input": "1\n0\n7",
-    "output": "3"
-   },
-   {
-    "input": "3\n0\n4\n4\n4",
-    "output": "4"
-   },
-   {
-    "input": "50\n90\n3\n32\n24\n16\n8\n37\n29\n21\n13\n5\n34\n26\n18\n10\n39\n31\n23\n15\n7\n36\n28\n20\n12\n4\n33\n25\n17\n9\n38\n30\n22\n14\n6\n35\n27\n19\n11\n3\n32\n24\n16\n8\n37\n29\n21\n13\n5\n34\n26\n18\n1 2\n18 20\n35 38\n5 6\n22 24\n39 42\n9 10\n26 28\n43 46\n13 14\n30 32\n47 50\n17 18\n34 36\n4 7\n21 22\n38 40\n8 11\n25 26\n42 44\n12 15\n29 30\n46 48\n16 19\n33 34\n3 5\n20 23\n37 38\n7 9\n24 27\n41 42\n11 13\n28 31\n45 46\n15 17\n32 35\n2 3\n19 21\n36 39\n6 7\n23 25\n40 43\n10 11\n27 29\n44 47\n14 15\n31 33\n1 4\n18 19\n35 37\n5 8\n22 23\n39 41\n9 12\n26 27\n43 45\n13 16\n30 31\n47 49\n17 20\n34 35\n4 6\n21 24\n38 39\n8 10\n25 28\n42 43\n12 14\n29 32\n46 47\n16 18\n33 36\n3 4\n20 22\n37 40\n7 8\n24 26\n41 44\n11 12\n28 30\n45 48\n15 16\n32 34\n2 5\n19 20\n36 38\n6 9\n23 24\n40 42\n10 13",
-    "output": "785"
    }
   ],
   "approach": [
@@ -1176,18 +900,6 @@ export const HARD: InfyQuestion[] = [
    {
     "input": "3\n-5\n1\n1\n1",
     "output": "3"
-   },
-   {
-    "input": "1\n0\n-7",
-    "output": "0"
-   },
-   {
-    "input": "4\n0\n1\n2\n4\n8",
-    "output": "0"
-   },
-   {
-    "input": "100\n3\n-40\n-9\n-13\n45\n-29\n56\n9\n24\n4\n46\n53\n25\n-38\n-39\n22\n48\n39\n-5\n13\n-4\n41\n51\n26\n-34\n-32\n32\n-36\n55\n14\n35\n21\n-28\n-15\n-37\n3\n8\n-22\n10\n7\n-31\n-7\n-18\n33\n49\n30\n-24\n-16\n54\n-8\n-8\n54\n-16\n-24\n30\n49\n33\n-18\n-7\n-31\n7\n10\n-22\n8\n3\n-37\n-15\n-28\n21\n35\n14\n55\n-36\n32\n-32\n-34\n26\n51\n41\n-4\n13\n-5\n39\n48\n22\n-39\n-38\n25\n53\n46\n4\n24\n9\n56\n-29\n45\n-13\n-9\n-40\n-9\n-13",
-    "output": "2286"
    }
   ],
   "approach": [
@@ -1223,18 +935,6 @@ export const HARD: InfyQuestion[] = [
    {
     "input": "3\n2\n-5\n-2\n-7",
     "output": "-2"
-   },
-   {
-    "input": "1\n5\n-3",
-    "output": "-3"
-   },
-   {
-    "input": "5\n2\n1\n1\n1\n1\n1",
-    "output": "3"
-   },
-   {
-    "input": "90\n4\n-38\n-21\n-31\n-7\n-10\n21\n-36\n2\n13\n-3\n15\n6\n-30\n-32\n0\n5\n-17\n-5\n-20\n-1\n-9\n17\n16\n-12\n-6\n-27\n-14\n-28\n-8\n-15\n12\n12\n-15\n-8\n-28\n-14\n-27\n-6\n-12\n16\n17\n-9\n-1\n-20\n-5\n-17\n5\n0\n-32\n-30\n6\n15\n-3\n13\n2\n-36\n21\n-10\n-7\n-31\n-21\n-38\n-21\n-31\n-7\n-10\n21\n-36\n2\n13\n-3\n15\n6\n-30\n-32\n0\n5\n-17\n-5\n-20\n-1\n-9\n17\n16\n-12\n-6\n-27\n-14\n-28\n-8",
-    "output": "139"
    }
   ],
   "approach": [

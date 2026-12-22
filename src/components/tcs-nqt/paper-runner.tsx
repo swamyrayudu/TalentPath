@@ -5,9 +5,10 @@ import Link from 'next/link';
 import { Clock, Code2, RotateCcw } from 'lucide-react';
 
 import { Button } from '@/components/ui/button';
-import { CodingWorkspace, clearDrafts } from '@/components/tcs-nqt/coding-workspace';
+import { CodingWorkspace, clearDrafts, type HiddenTests } from '@/components/tcs-nqt/coding-workspace';
 import { ProblemText } from '@/components/tcs-nqt/problem-text';
 import { QuestionCard, sharesContext } from '@/components/tcs-nqt/question-card';
+import { FIT_SCREEN, SplitView } from '@/components/tcs-nqt/split-view';
 import type { PaperSection } from '@/lib/tcs-nqt';
 import type { CodingProblem } from '@/lib/tcs-nqt/types';
 
@@ -39,6 +40,8 @@ export interface PaperExam {
   keyPrefix: string;
   /** Open a program from the result in its own tab, so the result stays open. */
   newTab?: boolean;
+  /** Submit runs hidden tests on the server. The problems then carry only their samples. */
+  hidden?: Omit<HiddenTests, 'slug'>;
 }
 
 const TCS_NQT: PaperExam = {
@@ -251,7 +254,7 @@ export function PaperRunner({
                     Program: {p.title}
                   </Link>
                   <span className="shrink-0 font-semibold tabular-nums">
-                    {c ? `${c.passed}/${c.total} tests` : 'Not submitted'}
+                    {c ? `${c.passed}/${c.total} ${exam.hidden ? 'test cases' : 'tests'}` : 'Not submitted'}
                   </span>
                 </li>
               );
@@ -306,7 +309,7 @@ export function PaperRunner({
   const remaining = attempt.deadline - now;
 
   return (
-    <div>
+    <div className={inCoding ? FIT_SCREEN : undefined}>
       <div className="sticky top-16 z-20 flex items-center justify-between gap-3 rounded-2xl border bg-card px-5 py-3">
         <div className="min-w-0">
           <p className="truncate text-sm font-semibold">{section?.title ?? 'Coding'}</p>
@@ -352,8 +355,8 @@ export function PaperRunner({
           </div>
         </div>
       ) : (
-        <div className="mt-4">
-          <div className="inline-flex max-w-full overflow-x-auto rounded-full border bg-card p-1">
+        <div className="mt-4 lg:flex lg:min-h-0 lg:flex-1 lg:flex-col">
+          <div className="inline-flex max-w-full shrink-0 self-start overflow-x-auto rounded-full border bg-card p-1">
             {problems.map((p, i) => (
               <button
                 key={p.slug}
@@ -369,24 +372,32 @@ export function PaperRunner({
               </button>
             ))}
           </div>
-          <div className="mt-4 grid gap-4 lg:grid-cols-2">
-            <section className="min-w-0 rounded-2xl border bg-card p-5">
-              <h2 className="mb-4 text-base font-semibold tracking-tight">{problems[openProblem].title}</h2>
-              <ProblemText problem={problems[openProblem]} />
-            </section>
-            <CodingWorkspace
-              key={problems[openProblem].slug}
-              slug={`${slug}:${problems[openProblem].slug}`}
-              tests={problems[openProblem].tests}
-              progressKey={exam.keyPrefix + problems[openProblem].slug}
-              onScore={(passed, total) =>
-                setAttempt((a) =>
-                  a && { ...a, coding: { ...a.coding, [problems[openProblem].slug]: { passed, total } } }
-                )
-              }
-            />
-          </div>
-          <div className="mt-4 flex justify-end">
+          {/* A new key per question, so the next one starts at its top. */}
+          <SplitView
+            key={problems[openProblem].slug}
+            className="mt-4"
+            left={
+              <section className="rounded-2xl border bg-card p-5">
+                <h2 className="mb-4 text-base font-semibold tracking-tight">{problems[openProblem].title}</h2>
+                <ProblemText problem={problems[openProblem]} />
+              </section>
+            }
+            right={
+              <CodingWorkspace
+                slug={`${slug}:${problems[openProblem].slug}`}
+                tests={problems[openProblem].tests}
+                progressKey={exam.keyPrefix + problems[openProblem].slug}
+                hidden={exam.hidden && { ...exam.hidden, slug: problems[openProblem].slug }}
+                onScore={(passed, total) =>
+                  setAttempt((a) =>
+                    a && { ...a, coding: { ...a.coding, [problems[openProblem].slug]: { passed, total } } }
+                  )
+                }
+              />
+            }
+          />
+          {/* On the left on large screens: the chat button sits in the right corner. */}
+          <div className="mt-4 flex justify-end lg:shrink-0 lg:justify-start">
             <Button onClick={nextStage}>Finish paper</Button>
           </div>
         </div>

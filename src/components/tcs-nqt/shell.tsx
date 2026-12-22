@@ -8,26 +8,33 @@ export function NqtShell({
   exam = TCS_NQT,
   crumbs = [],
   wide = false,
+  action,
   children,
 }: {
   /** The exam these pages belong to. */
   exam?: Crumb;
   /** Trail below the exam. Empty on its main page. */
   crumbs?: Crumb[];
+  /** Coding pages: use the full width and leave little space around. */
   wide?: boolean;
+  /** Shown at the end of the breadcrumb row. */
+  action?: React.ReactNode;
   children: React.ReactNode;
 }) {
   return (
-    <div className="min-h-screen bg-background">
-      <div className={`mx-auto px-4 py-8 md:px-6 md:py-10 ${wide ? 'max-w-7xl' : 'max-w-5xl'}`}>
-        <SheetBreadcrumb
-          items={[
-            { label: 'DSA Sheets', href: '/dsasheet' },
-            exam,
-            ...crumbs,
-          ]}
-        />
-        <div className="mt-6">{children}</div>
+    <div className={`min-h-screen bg-background ${wide ? 'lg:min-h-0' : ''}`}>
+      <div className={`mx-auto px-4 md:px-6 ${wide ? 'max-w-7xl py-6' : 'max-w-5xl py-8 md:py-10'}`}>
+        <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
+          <SheetBreadcrumb
+            items={[
+              { label: 'DSA Sheets', href: '/dsasheet' },
+              exam,
+              ...crumbs,
+            ]}
+          />
+          {action}
+        </div>
+        <div className={wide ? 'mt-4' : 'mt-6'}>{children}</div>
       </div>
     </div>
   );

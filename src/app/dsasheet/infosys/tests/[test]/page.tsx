@@ -5,7 +5,7 @@ import { notFound } from 'next/navigation';
 import { PaperRunner } from '@/components/tcs-nqt/paper-runner';
 import { NqtShell } from '@/components/tcs-nqt/shell';
 import { INFY, INFY_BASE, TESTS, codeKey } from '@/lib/infosys';
-import { TEST_MINUTES } from '@/lib/infosys/exam';
+import { HIDDEN_TESTS, TEST_MINUTES } from '@/lib/infosys/exam';
 
 type Params = { params: Promise<{ test: string }> };
 
@@ -48,12 +48,13 @@ export default async function InfosysTestPage({ params }: Params) {
           intro: 'Four questions, from Easy to Complex. No hints.',
           rules: [
             'One clock runs for all four questions. Move between them as you like.',
-            'Submit a slow solution too. Each test case you pass counts.',
+            `Submit checks ${HIDDEN_TESTS.count} hidden test cases. Submit a slow solution too: each one you pass counts.`,
             'Your code is saved. If you close the page, the clock keeps running.',
           ],
           programBase: `${INFY_BASE}/questions`,
           keyPrefix: codeKey(''),
           newTab: true,
+          hidden: HIDDEN_TESTS,
         }}
       />
     </NqtShell>

@@ -1,0 +1,151 @@
+import 'server-only';
+
+import { DRIVER } from './driver';
+import hiddenTests from './hidden-tests.json';
+import { zip } from './zip';
+
+/**
+ * Hidden tests for one question. Nothing in here may reach the browser.
+ * Tests 1–6 are stored as text. The larger ones are made by a small Python
+ * program inside the sandbox, and `in` proves that it made the right input.
+ */
+interface Hidden {
+  seed: number;
+  /** Text of tests 1–6. */
+  texts: string[];
+  /** Python that makes tests 7, 8, 10, 11 and 12 (k = 0 to 4). */
+  gen: string;
+  /** Python that prints test 9. */
+  big: string;
+  /** MD5 of every input. */
+  in: string[];
+  /** MD5 of every right answer. The answers never enter the sandbox. */
+  out: string[];
+}
+
+const HIDDEN = hiddenTests as Record<string, Hidden>;
+
+export type Verdict = 'passed' | 'wrong' | 'slow' | 'crashed';
+export type SubmitResult = { verdicts: Verdict[] } | { compileError: string };
+
+export class DailyLimitError extends Error {}
+
+const API = 'https://judge0-ce.p.rapidapi.com';
+const HEADERS = {
+  'Content-Type': 'application/json',
+  'X-RapidAPI-Key': process.env.RAPID_API_KEY ?? '',
+  'X-RapidAPI-Host': 'judge0-ce.p.rapidapi.com',
+};
+
+/** Judge0's "Multi-file program". */
+const MULTI_FILE = 89;
+
+/** The tests are split over three runs, so slow code cannot use up the time of the others. */
+const GROUPS = [
+  [1, 2, 3, 4, 5, 6, 7, 8],
+  [9, 10],
+  [11, 12],
+];
+
+const GCC = '/usr/local/gcc-9.2.0';
+const JDK = '/usr/local/openjdk13/bin';
+const PYTHON = '/usr/local/python-3.8.1/bin/python3';
+
+/** `heavy` is the CPU time in seconds for one large test. */
+const LANGUAGES: Record<string, { file: string; compile: string; run: string; heavy: number }> = {
+  python: { file: 'script.py', compile: `${PYTHON} -m py_compile script.py`, run: `${PYTHON} script.py`, heavy: 8 },
+  java: { file: 'Main.java', compile: `${JDK}/javac Main.java`, run: `${JDK}/java -Xmx512m -XX:+UseSerialGC Main`, heavy: 4 },
+  cpp: { file: 'main.cpp', compile: `${GCC}/bin/g++ -O2 main.cpp`, run: './a.out', heavy: 2 },
+  c: { file: 'main.c', compile: `${GCC}/bin/gcc -O2 main.c -lm`, run: './a.out', heavy: 2 },
+};
+
+export const canJudge = (slug: string, language: string) =>
+  Object.hasOwn(HIDDEN, slug) && Object.hasOwn(LANGUAGES, language);
+
+const encode = (text: string) => Buffer.from(text, 'utf8').toString('base64');
+const decode = (text: string | null) => (text ? Buffer.from(text, 'base64').toString('utf8') : '');
+
+async function call(path: string, init?: RequestInit) {
+  const res = await fetch(API + path, { ...init, headers: HEADERS, cache: 'no-store' });
+  if (res.ok) return res.json();
+  const text = await res.text();
+  if (res.status === 429 && /quota/i.test(text)) throw new DailyLimitError();
+  throw new Error(`Judge0 returned ${res.status}`);
+}
+
+const testSpec = (hidden: Hidden, n: number) =>
+  n <= 6 ? { n, text: hidden.texts[n - 1] } : n === 9 ? { n, big: true } : { n, k: n < 9 ? n - 7 : n - 8 };
+
+type Run = { status_id: number; stdout: string | null; compile_output: string | null };
+
+/** Run the code on all 12 hidden tests. Costs one batch on the compiler service. */
+export async function judge(slug: string, language: string, code: string): Promise<SubmitResult> {
+  const hidden = HIDDEN[slug];
+  const lang = LANGUAGES[language];
+
+  const files = zip({
+    [lang.file]: code,
+    'driver.py': DRIVER,
+    cmd: lang.run,
+    compile: `${lang.compile}\n`,
+    run: `export LD_LIBRARY_PATH=${GCC}/lib64\n${PYTHON} driver.py\n`,
+  }).toString('base64');
+
+  const submissions = GROUPS.map((group) => ({
+    language_id: MULTI_FILE,
+    additional_files: files,
+    // Only the run step can read this, so a compile step has no test data to show.
+    stdin: encode(
+      encode(
+        JSON.stringify({
+          seed: hidden.seed,
+          gen: hidden.gen,
+          big: hidden.big,
+          small: 3,
+          heavy: lang.heavy,
+          tests: group.map((n) => testSpec(hidden, n)),
+        })
+      )
+    ),
+    cpu_time_limit: 20,
+    wall_time_limit: 30,
+    memory_limit: 1024000,
+    max_processes_and_or_threads: 200,
+  }));
+
+  const created: { token?: string }[] = await call('/submissions/batch?base64_encoded=true', {
+    method: 'POST',
+    body: JSON.stringify({ submissions }),
+  });
+  const tokens = created.map((c) => c.token);
+  if (tokens.some((t) => !t)) throw new Error('Judge0 did not accept the submission');
+
+  let runs: Run[] = [];
+  const deadline = Date.now() + 50_000;
+  do {
+    if (Date.now() > deadline) throw new Error('Judge0 took too long');
+    await new Promise((resolve) => setTimeout(resolve, 1500));
+    const data: { submissions: Run[] } = await call(
+      `/submissions/batch?tokens=${tokens.join(',')}&base64_encoded=true&fields=status_id,stdout,compile_output`
+    );
+    runs = data.submissions;
+  } while (runs.some((r) => r.status_id <= 2));
+
+  const failed = runs.find((r) => r.status_id === 6);
+  if (failed) return { compileError: decode(failed.compile_output) || 'The code did not compile.' };
+  if (runs.some((r) => r.status_id >= 13)) throw new Error('Judge0 internal error');
+
+  const verdicts = runs.flatMap((run, g) => {
+    const lines = new Map(decode(run.stdout).split('\n').map((line) => [line.split(' ')[0], line.split(' ')]));
+    return GROUPS[g].map((n): Verdict => {
+      const line = lines.get(String(n));
+      // The sandbox stopped before this test: time ran out, or the memory.
+      if (!line) return run.status_id === 5 ? 'slow' : 'crashed';
+      const [, verdict, input, output] = line;
+      if (input !== hidden.in[n - 1]) throw new Error(`Hidden test ${n} of ${slug} was not made correctly`);
+      if (verdict !== 'ok') return verdict === 'slow' ? 'slow' : 'crashed';
+      return output === hidden.out[n - 1] ? 'passed' : 'wrong';
+    });
+  });
+  return { verdicts };
+}

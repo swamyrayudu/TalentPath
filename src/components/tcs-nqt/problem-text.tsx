@@ -30,7 +30,7 @@ export function ProblemText({ problem }: { problem: Pick<CodingProblem, 'stateme
             ).map(([label, text]) => (
               <div key={label} className="min-w-0 rounded-xl bg-muted/50 p-3">
                 <p className="text-xs text-muted-foreground">{label}</p>
-                <pre className="mt-1 max-h-72 overflow-auto font-mono text-xs">{text}</pre>
+                <pre className="mt-1 max-h-72 overflow-auto lg:max-h-none font-mono text-xs">{text}</pre>
               </div>
             ))}
           </div>
