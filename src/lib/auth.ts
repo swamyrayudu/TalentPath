@@ -46,7 +46,7 @@ export const { handlers, signIn, signOut, auth } = NextAuth({
   // Disable unnecessary redirects and session checks
   useSecureCookies: process.env.NODE_ENV === 'production',
   callbacks: {
-    async jwt({ token, user, trigger, session }) {
+    async jwt({ token, user, trigger }) {
       // Initial sign in - store user data in token
       if (user) {
         token.id = user.id;
@@ -76,9 +76,18 @@ export const { handlers, signIn, signOut, auth } = NextAuth({
         }
       }
 
-      // Manual session update (e.g., role change)
-      if (trigger === 'update' && session) {
-        return { ...token, ...session };
+      // Manual session update (e.g., role change): read the role again from the database.
+      // Never copy what the browser sends, or anyone could claim another email or the admin role.
+      if (trigger === 'update' && token.email) {
+        const dbUser = await db.query.users.findFirst({
+          where: eq(users.email, token.email as string),
+          columns: { role: true, emailVerified: true },
+        });
+        if (dbUser) {
+          token.role = dbUser.role;
+          token.emailVerified = dbUser.emailVerified;
+        }
+        return token;
       }
 
       // Only refetch from DB if token doesn't have role (backward compatibility)

@@ -32,7 +32,7 @@ import {
   AlertDialogHeader,
   AlertDialogTitle,
 } from '@/components/ui/alert-dialog';
-import { MoreHorizontal, Shield, User, Trash2, CheckCircle2, Clock, Activity, LogOut, Eye } from 'lucide-react';
+import { MoreHorizontal, Shield, User, Trash2, CheckCircle2, Clock, Activity, LogOut, Eye, Lock } from 'lucide-react';
 import { updateUserRole, deleteUser } from '@/actions/user';
 import { toast } from 'sonner';
 
@@ -47,7 +47,18 @@ type UserType = {
   lastLoginAt: Date | null;
   lastActiveAt: Date | null;
   lastLogoutAt: Date | null;
+  /** A private account: only its owner sees the activity. */
+  locked?: boolean;
 };
+
+function LockedCell() {
+  return (
+    <span className="flex items-center gap-1.5 text-sm text-muted-foreground">
+      <Lock className="h-3.5 w-3.5" />
+      Private
+    </span>
+  );
+}
 
 /** Finished exam items by user, and how many each exam has. */
 type PrepOverview = {
@@ -84,8 +95,12 @@ export function UserTable({
   const [deleteDialogOpen, setDeleteDialogOpen] = useState(false);
   const [userToDelete, setUserToDelete] = useState<string | null>(null);
 
-  const handleViewUser = (userId: string) => {
-    router.push(`/admin/viewuser/${userId}`);
+  const handleViewUser = (user: UserType) => {
+    if (user.locked) {
+      toast.error('No access', { description: 'This account is private.' });
+      return;
+    }
+    router.push(`/admin/viewuser/${user.id}`);
   };
 
   const handleRoleChange = async (userId: string, newRole: 'user' | 'admin') => {
@@ -275,7 +290,7 @@ export function UserTable({
                 <TableRow 
                   key={user.id} 
                   className="cursor-pointer hover:bg-muted/50 transition-colors"
-                  onClick={() => handleViewUser(user.id)}
+                  onClick={() => handleViewUser(user)}
                 >
                   <TableCell>
                     <div className="flex items-center space-x-3">
@@ -319,44 +334,64 @@ export function UserTable({
                   {prep && (
                     <>
                       <TableCell>
-                        <PrepCell done={prep.done[user.id]?.tcs ?? 0} total={prep.total.tcs} />
+                        {user.locked ? <LockedCell /> : <PrepCell done={prep.done[user.id]?.tcs ?? 0} total={prep.total.tcs} />}
                       </TableCell>
                       <TableCell>
-                        <PrepCell done={prep.done[user.id]?.infosys ?? 0} total={prep.total.infosys} />
+                        {user.locked ? (
+                          <LockedCell />
+                        ) : (
+                          <PrepCell done={prep.done[user.id]?.infosys ?? 0} total={prep.total.infosys} />
+                        )}
                       </TableCell>
                     </>
                   )}
                   <TableCell>{formatDate(user.createdAt)}</TableCell>
-                  <TableCell>
-                    <div className="flex items-center gap-1.5">
-                      <Clock className="h-3.5 w-3.5 text-muted-foreground" />
-                      <span className="text-sm">{formatLastLogin(user.lastLoginAt)}</span>
-                    </div>
-                  </TableCell>
-                  <TableCell>
-                    <div className="flex items-center gap-1.5">
-                      {isOnline(user.lastActiveAt) ? (
-                        <>
-                          <span className="relative flex h-2.5 w-2.5">
-                            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
-                            <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-green-500"></span>
-                          </span>
-                          <span className="text-sm text-green-600 font-medium">Online</span>
-                        </>
-                      ) : (
-                        <>
-                          <Activity className="h-3.5 w-3.5 text-muted-foreground" />
-                          <span className="text-sm">{formatLastActive(user.lastActiveAt)}</span>
-                        </>
-                      )}
-                    </div>
-                  </TableCell>
-                  <TableCell>
-                    <div className="flex items-center gap-1.5">
-                      <LogOut className="h-3.5 w-3.5 text-muted-foreground" />
-                      <span className="text-sm">{formatLastLogout(user.lastLogoutAt)}</span>
-                    </div>
-                  </TableCell>
+                  {user.locked ? (
+                    <>
+                      <TableCell>
+                        <LockedCell />
+                      </TableCell>
+                      <TableCell>
+                        <LockedCell />
+                      </TableCell>
+                      <TableCell>
+                        <LockedCell />
+                      </TableCell>
+                    </>
+                  ) : (
+                    <>
+                      <TableCell>
+                        <div className="flex items-center gap-1.5">
+                          <Clock className="h-3.5 w-3.5 text-muted-foreground" />
+                          <span className="text-sm">{formatLastLogin(user.lastLoginAt)}</span>
+                        </div>
+                      </TableCell>
+                      <TableCell>
+                        <div className="flex items-center gap-1.5">
+                          {isOnline(user.lastActiveAt) ? (
+                            <>
+                              <span className="relative flex h-2.5 w-2.5">
+                                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+                                <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-green-500"></span>
+                              </span>
+                              <span className="text-sm text-green-600 font-medium">Online</span>
+                            </>
+                          ) : (
+                            <>
+                              <Activity className="h-3.5 w-3.5 text-muted-foreground" />
+                              <span className="text-sm">{formatLastActive(user.lastActiveAt)}</span>
+                            </>
+                          )}
+                        </div>
+                      </TableCell>
+                      <TableCell>
+                        <div className="flex items-center gap-1.5">
+                          <LogOut className="h-3.5 w-3.5 text-muted-foreground" />
+                          <span className="text-sm">{formatLastLogout(user.lastLogoutAt)}</span>
+                        </div>
+                      </TableCell>
+                    </>
+                  )}
                   <TableCell className="text-right" onClick={(e) => e.stopPropagation()}>
                     <DropdownMenu>
                       <DropdownMenuTrigger asChild>
@@ -372,9 +407,9 @@ export function UserTable({
                         <DropdownMenuLabel>Actions</DropdownMenuLabel>
                         <DropdownMenuSeparator />
                         <DropdownMenuItem
-                          onClick={() => handleViewUser(user.id)}
+                          onClick={() => handleViewUser(user)}
                         >
-                          <Eye className="mr-2 h-4 w-4" />
+                          {user.locked ? <Lock className="mr-2 h-4 w-4" /> : <Eye className="mr-2 h-4 w-4" />}
                           View Details
                         </DropdownMenuItem>
                         <DropdownMenuSeparator />

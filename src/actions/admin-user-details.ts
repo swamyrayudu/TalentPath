@@ -2,6 +2,7 @@
 
 import { auth } from '../lib/auth';
 import { db } from '@/lib/db';
+import { NoAccessError, isLockedFor } from '@/lib/private-accounts';
 import { 
   users, 
   userProgress, 
@@ -43,6 +44,10 @@ export async function getUserDetailsById(userId: string) {
 
   if (!user) {
     throw new Error('User not found');
+  }
+
+  if (isLockedFor(user.email, session.user?.email)) {
+    throw new NoAccessError();
   }
 
   // Get DSA progress
@@ -340,6 +345,17 @@ export async function getChatMessagesForConversation(conversationId: string) {
 
   if (currentUser?.role !== 'admin') {
     throw new Error('Unauthorized: Admin access required');
+  }
+
+  const [owner] = await db
+    .select({ email: users.email })
+    .from(chatConversations)
+    .innerJoin(users, eq(chatConversations.userId, users.id))
+    .where(eq(chatConversations.id, conversationId))
+    .limit(1);
+
+  if (isLockedFor(owner?.email, session.user?.email)) {
+    throw new NoAccessError();
   }
 
   const messages = await db

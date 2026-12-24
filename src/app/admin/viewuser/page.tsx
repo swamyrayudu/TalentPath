@@ -36,8 +36,10 @@ export default async function Viewusers() {
 
   // Fetch all users
   const [users, prepCounts] = await Promise.all([getAllUsers(), tryPrepCounts()]);
+  const lockedIds = new Set(users.filter((u) => u.locked).map((u) => u.id));
   const prep = prepCounts && {
-    done: Object.fromEntries(prepCounts),
+    // A private account's numbers must not reach another admin's browser.
+    done: Object.fromEntries([...prepCounts].filter(([id]) => !lockedIds.has(id))),
     total: { tcs: examTotal('tcs-nqt'), infosys: examTotal('infosys') },
   };
 

@@ -14,6 +14,7 @@ import {
 } from '@/lib/db/schema';
 import { eq, and, desc, sql, asc, or } from 'drizzle-orm';
 import { auth } from '@/lib/auth';
+import { isUserLocked } from '@/lib/private-accounts';
 import { revalidatePath } from 'next/cache';
 import { invalidateDashboardCache, getCachedData, setCachedData, invalidateCacheKey, cacheRedis } from '@/lib/redis';
 // Helper function to get the base URL for API calls
@@ -1533,6 +1534,8 @@ export async function submitSolution(data: {
 // Get User Submissions
 export async function getUserSubmissions(contestId: string, userId: string) {
   try {
+    if (await isUserLocked(userId)) return { success: false, error: 'No access' };
+
     const submissions = await db
       .select({
         id: contestSubmissions.id,
@@ -1568,6 +1571,8 @@ export async function getUserSubmissions(contestId: string, userId: string) {
 // Get Question Completion Status
 export async function getQuestionCompletionStatus(contestId: string, userId: string) {
   try {
+    if (await isUserLocked(userId)) return { success: false, error: 'No access' };
+
     // Get all accepted submissions for this user in this contest
     const acceptedSubmissions = await db
       .select({
@@ -1738,6 +1743,8 @@ export async function getUserRank(contestId: string, userId: string) {
 // Get User Contest Submissions Statistics
 export async function getUserContestStats(userId: string) {
   try {
+    if (await isUserLocked(userId)) return { success: false, error: 'No access' };
+
     // Get all submissions by user
     const allSubmissions = await db
       .select({

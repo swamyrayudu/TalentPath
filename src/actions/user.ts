@@ -2,6 +2,7 @@
 
 import { auth } from '../lib/auth';
 import { db } from '@/lib/db';
+import { isLockedFor } from '@/lib/private-accounts';
 import { users } from '@/lib/db/schema';
 import { eq } from 'drizzle-orm';
 import { revalidatePath } from 'next/cache';
@@ -43,7 +44,12 @@ export async function getAllUsers() {
     orderBy: (users, { desc }) => [desc(users.createdAt)],
   });
 
-  return allUsers;
+  // A private account stays in the list, without its activity.
+  return allUsers.map((user) =>
+    isLockedFor(user.email, session.user?.email)
+      ? { ...user, lastLoginAt: null, lastActiveAt: null, lastLogoutAt: null, locked: true }
+      : { ...user, locked: false }
+  );
 }
 
 export async function updateUserRole(userId: string, newRole: 'user' | 'admin') {

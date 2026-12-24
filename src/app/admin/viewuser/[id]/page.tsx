@@ -5,7 +5,8 @@ import { getUserDetailsById } from '@/actions/admin-user-details';
 import { UserDetailsView } from '@/components/admin/user-details-view';
 import { tryPrepRows } from '@/lib/db/prep-progress';
 import { recentExamItems, summariseExams } from '@/lib/exam-progress';
-import { ArrowLeft } from 'lucide-react';
+import { NoAccessError } from '@/lib/private-accounts';
+import { ArrowLeft, Lock } from 'lucide-react';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 
@@ -36,6 +37,7 @@ export default async function UserDetailsPage({ params }: { params: Promise<{ id
   try {
     userDetails = await getUserDetailsById(id);
   } catch (error) {
+    const noAccess = error instanceof NoAccessError;
     return (
       <div className="container mx-auto p-8">
         <div className="mb-6">
@@ -47,9 +49,16 @@ export default async function UserDetailsPage({ params }: { params: Promise<{ id
           </Button>
         </div>
         <div className="text-center py-12">
-          <h1 className="text-2xl font-bold text-destructive">User Not Found</h1>
+          {noAccess && <Lock className="mx-auto mb-4 h-10 w-10 text-muted-foreground" />}
+          <h1 className={`text-2xl font-bold ${noAccess ? '' : 'text-destructive'}`}>
+            {noAccess ? 'No access' : 'User Not Found'}
+          </h1>
           <p className="text-muted-foreground mt-2">
-            {error instanceof Error ? error.message : 'The requested user could not be found.'}
+            {noAccess
+              ? 'This account is private. Only its owner can see this page.'
+              : error instanceof Error
+                ? error.message
+                : 'The requested user could not be found.'}
           </p>
         </div>
       </div>
