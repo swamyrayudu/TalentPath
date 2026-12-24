@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 
+import { auth } from '@/lib/auth';
 import { formatCode } from '@/lib/format-code';
 import { getQuestion } from '@/lib/infosys';
 import { DailyLimitError, MAX_CODE, canJudge, runSamples } from '@/lib/infosys/judge';
@@ -11,6 +12,9 @@ export const maxDuration = 60;
  * limit here on purpose. The compiler service still has its own daily limit.
  */
 export async function POST(request: NextRequest) {
+  const session = await auth();
+  if (!session?.user) return NextResponse.json({ error: 'login' }, { status: 401 });
+
   const { slug, language, code } = (await request.json().catch(() => null)) ?? {};
   const question = typeof slug === 'string' ? getQuestion(slug) : undefined;
   if (!question || typeof language !== 'string' || typeof code !== 'string' || code.length > MAX_CODE || !canJudge(slug, language)) {

@@ -69,7 +69,9 @@ export function QuestionCard({
                 : 'opacity-70'
             : isChosen
               ? 'border-primary bg-primary/10'
-              : 'hover:border-primary/40';
+              : onChoose
+                ? 'hover:border-primary/40'
+                : 'cursor-not-allowed opacity-70';
 
           return (
             <button

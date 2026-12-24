@@ -13,12 +13,9 @@ export const maxDuration = 60;
  */
 export async function POST(request: NextRequest) {
   const session = await auth();
-  const limit = await limitCompile(
-    session?.user?.id ||
-      request.headers.get('x-forwarded-for')?.split(',')[0]?.trim() ||
-      request.headers.get('x-real-ip') ||
-      'anonymous'
-  );
+  if (!session?.user) return NextResponse.json({ error: 'login' }, { status: 401 });
+
+  const limit = await limitCompile(session.user.id || session.user.email || 'unknown');
   if (limit && !limit.success) {
     const wait = Math.max(1, Math.ceil((limit.reset - Date.now()) / 1000));
     return NextResponse.json({ error: 'busy' }, { status: 429, headers: { 'Retry-After': String(wait) } });

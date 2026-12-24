@@ -5,6 +5,7 @@ import { Check, Eye, RotateCcw } from 'lucide-react';
 
 import { Button } from '@/components/ui/button';
 import { Textarea } from '@/components/ui/textarea';
+import { LoginNote, useLogin } from '@/components/tcs-nqt/login';
 import { useSheetProgress } from '@/components/dsa/use-sheet-progress';
 import type { WritingTask } from '@/lib/tcs-nqt/types';
 
@@ -207,6 +208,7 @@ function EmailTask({ task, onDone }: { task: Email; onDone: () => void }) {
 
 export function WritingPractice({ tasks, progressKey }: { tasks: WritingTask[]; progressKey: string }) {
   const { progress, setStatus } = useSheetProgress();
+  const { signedIn } = useLogin();
   const [done, setDone] = useState<Record<string, boolean>>({});
 
   const finish = (id: string) => {
@@ -223,7 +225,8 @@ export function WritingPractice({ tasks, progressKey }: { tasks: WritingTask[]; 
         Finish all {tasks.length} to mark this topic done. TCS does not publish how these are scored or timed, so
         use the checks here as a guide.
       </p>
-      <div className="mt-4 space-y-3">
+      <LoginNote className="mt-4">Sign in to do the writing practice.</LoginNote>
+      <fieldset disabled={!signedIn} className="mt-4 min-w-0 space-y-3">
         {tasks.map((task) =>
           task.kind === 'recall' ? (
             <RecallTask key={task.id} task={task} onDone={() => finish(task.id)} />
@@ -231,7 +234,7 @@ export function WritingPractice({ tasks, progressKey }: { tasks: WritingTask[]; 
             <EmailTask key={task.id} task={task} onDone={() => finish(task.id)} />
           )
         )}
-      </div>
+      </fieldset>
     </div>
   );
 }

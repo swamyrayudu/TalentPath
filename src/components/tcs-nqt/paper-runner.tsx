@@ -6,6 +6,7 @@ import { Clock, Code2, RotateCcw } from 'lucide-react';
 
 import { Button } from '@/components/ui/button';
 import { CodingWorkspace, clearDrafts, type HiddenTests, type Starters } from '@/components/tcs-nqt/coding-workspace';
+import { LoginNote, useLogin } from '@/components/tcs-nqt/login';
 import { ProblemText } from '@/components/tcs-nqt/problem-text';
 import { QuestionCard, sharesContext } from '@/components/tcs-nqt/question-card';
 import { FIT_SCREEN, SplitView } from '@/components/tcs-nqt/split-view';
@@ -78,6 +79,7 @@ export function PaperRunner({
   codingMinutes: number;
   exam?: PaperExam;
 }) {
+  const { signedIn, signedOut } = useLogin();
   const [attempt, setAttempt] = useState<Attempt | null>(null);
   const [loaded, setLoaded] = useState(false);
   const [now, setNow] = useState(() => Date.now());
@@ -191,9 +193,13 @@ export function PaperRunner({
             <li key={rule}>{rule}</li>
           ))}
         </ul>
-        <Button className="mt-6" onClick={start}>
-          Start paper
-        </Button>
+        {signedOut ? (
+          <LoginNote className="mt-6">Sign in to start this paper.</LoginNote>
+        ) : (
+          <Button className="mt-6" disabled={!signedIn} onClick={start}>
+            Start paper
+          </Button>
+        )}
       </section>
     );
   }
@@ -303,6 +309,8 @@ export function PaperRunner({
     );
   }
 
+  if (signedOut) return <LoginNote>Sign in to go on with this paper. Its clock is still running.</LoginNote>;
+
   // ── Running ────────────────────────────────────────────────
   const inCoding = attempt.stage >= sections.length;
   const section = inCoding ? null : sections[attempt.stage];
@@ -337,11 +345,14 @@ export function PaperRunner({
             number={attempt.question + 1}
             chosen={attempt.answers[section.questions[attempt.question].id]}
             reveal={false}
-            onChoose={(option) =>
-              setAttempt({
-                ...attempt,
-                answers: { ...attempt.answers, [section.questions[attempt.question].id]: option },
-              })
+            onChoose={
+              signedIn
+                ? (option) =>
+                    setAttempt({
+                      ...attempt,
+                      answers: { ...attempt.answers, [section.questions[attempt.question].id]: option },
+                    })
+                : undefined
             }
           />
           <div className="mt-4 flex justify-end">

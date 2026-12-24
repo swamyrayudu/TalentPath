@@ -4,6 +4,7 @@ import React, { Fragment, useState } from 'react';
 import { RotateCcw } from 'lucide-react';
 
 import { Button } from '@/components/ui/button';
+import { LoginNote, useLogin } from '@/components/tcs-nqt/login';
 import { QuestionCard, sharesContext } from '@/components/tcs-nqt/question-card';
 import { useSheetProgress } from '@/components/dsa/use-sheet-progress';
 import type { NqtQuestion } from '@/lib/tcs-nqt/types';
@@ -30,6 +31,7 @@ export function TopicQuiz({
   progressKey: string;
 }) {
   const { progress, setStatus } = useSheetProgress();
+  const { signedIn } = useLogin();
   const [answers, setAnswers] = useState<Record<string, number>>({});
 
   const answered = questions.filter((q) => answers[q.id] !== undefined).length;
@@ -64,6 +66,9 @@ export function TopicQuiz({
         </p>
       </div>
 
+      {/* Stays in view, because formula pages link to questions further down. */}
+      <LoginNote className="sticky top-20 z-10 mt-4">Sign in to answer these questions.</LoginNote>
+
       <div className="mt-4 space-y-3">
         {questions.map((q, i) => (
           <Fragment key={q.id}>
@@ -71,7 +76,7 @@ export function TopicQuiz({
               <LevelHeading exam={q.level === 'exam'} />
             )}
             {/* Formula pages link to single questions. */}
-            <div id={`question-${i + 1}`} className="scroll-mt-24">
+            <div id={`question-${i + 1}`} className={signedIn ? 'scroll-mt-24' : 'scroll-mt-40'}>
               <QuestionCard
                 question={q}
                 number={i + 1}
@@ -79,7 +84,7 @@ export function TopicQuiz({
                 reveal={answers[q.id] !== undefined}
                 showContext={!sharesContext(questions, i)}
                 hint
-                onChoose={(option) => choose(q, option)}
+                onChoose={signedIn ? (option) => choose(q, option) : undefined}
               />
             </div>
           </Fragment>

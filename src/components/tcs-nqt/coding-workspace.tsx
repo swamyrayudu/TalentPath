@@ -13,6 +13,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from '@/components/ui/select';
+import { LoginNote, useLogin } from '@/components/tcs-nqt/login';
 import { useSheetProgress } from '@/components/dsa/use-sheet-progress';
 import { runPython, type PythonResult } from '@/lib/browser-python';
 import { formatCode } from '@/lib/format-code';
@@ -87,6 +88,9 @@ const normalise = (text: string) =>
 /** The compiler service has a daily limit for the whole site. Waiting a minute does not help. */
 class DailyLimitError extends Error {}
 
+/** The login ended while the page was open. */
+class LoginError extends Error {}
+
 const sleep = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
 
 export function CodingWorkspace({
@@ -109,6 +113,7 @@ export function CodingWorkspace({
 }) {
   const { resolvedTheme } = useTheme();
   const { progress, setStatus } = useSheetProgress();
+  const { signedIn, signedOut, leaving, login } = useLogin();
 
   const starterFor = (lang: string) => starters?.[lang] ?? generalStarter(lang);
 
@@ -157,6 +162,8 @@ export function CodingWorkspace({
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ language, code, ...body }),
       });
+
+      if (res.status === 401) throw new LoginError();
 
       if (res.status === 429 && attempt < 2) {
         const wait = Number(res.headers.get('Retry-After')) || 10;
@@ -254,12 +261,18 @@ export function CodingWorkspace({
     score((data.verdicts ?? []).filter((v: Verdict) => v === 'passed').length, count);
   };
 
-  const execute = async (kind: 'run' | 'submit') => {
-    setBusy(kind);
+  /** Empty the results box, which also closes it. */
+  const clearResults = () => {
     setResults([]);
     setVerdicts([]);
     setCompileError('');
     setMessage('');
+  };
+
+  const execute = async (kind: 'run' | 'submit') => {
+    if (signedOut) return login();
+    setBusy(kind);
+    clearResults();
 
     try {
       if (kind === 'run') {
@@ -281,7 +294,9 @@ export function CodingWorkspace({
     } catch (error) {
       setResults([]);
       setMessage(
-        error instanceof DailyLimitError
+        error instanceof LoginError
+          ? 'Your login has ended. Your code is saved. Refresh the page and sign in again.'
+          : error instanceof DailyLimitError
           ? kind === 'run'
             ? 'The compiler for this language has reached its limit for today. Your code is saved. Samples in Python have no limit.'
             : 'The compiler has reached its limit for today, so this was not scored. Your code is saved. Try again tomorrow.'
@@ -329,16 +344,18 @@ export function CodingWorkspace({
           <RotateCcw className="size-4" />
         </Button>
         <div className="ml-auto flex gap-2">
-          <Button variant="outline" size="sm" className="gap-2" disabled={!!busy} onClick={() => execute('run')}>
-            {busy === 'run' ? <Loader2 className="size-4 animate-spin" /> : <Play className="size-4" />}
+          <Button variant="outline" size="sm" className="gap-2" disabled={!!busy || leaving || !(signedIn || signedOut)} onClick={() => execute('run')}>
+            {busy === 'run' ? <Loader2 className="size-4 animate-spin" /> : signedOut ? <Lock className="size-4" /> : <Play className="size-4" />}
             {hidden && tests.length > 1 ? 'Run samples' : 'Run sample'}
           </Button>
-          <Button size="sm" className="gap-2" disabled={!!busy} onClick={() => execute('submit')}>
-            {busy === 'submit' ? <Loader2 className="size-4 animate-spin" /> : <Send className="size-4" />}
+          <Button size="sm" className="gap-2" disabled={!!busy || leaving || !(signedIn || signedOut)} onClick={() => execute('submit')}>
+            {busy === 'submit' ? <Loader2 className="size-4 animate-spin" /> : signedOut ? <Lock className="size-4" /> : <Send className="size-4" />}
             Submit
           </Button>
         </div>
       </div>
+
+      <LoginNote className="m-3">Sign in to run and submit. Your code stays saved.</LoginNote>
 
       <div className="h-[360px] lg:h-auto lg:min-h-0 lg:flex-1">
         <Editor
@@ -363,10 +380,21 @@ export function CodingWorkspace({
       </div>
 
       {(results.length > 0 || verdicts.length > 0 || compileError || message || busy) && (
-        <div
-          className="space-y-2 border-t p-4 lg:max-h-[45%] lg:shrink-0 lg:overflow-y-auto lg:overscroll-contain lg:pb-20"
-          aria-live="polite"
-        >
+        <div className="border-t lg:flex lg:max-h-[45%] lg:shrink-0 lg:flex-col">
+          {/* Outside the scrolling part, so Close is always in view. */}
+          <div className="flex h-11 shrink-0 items-center justify-between gap-3 pl-4 pr-2">
+            <h2 className="text-xs font-medium text-muted-foreground">Test results</h2>
+            {!busy && (
+              <Button variant="ghost" size="sm" className="gap-1.5" onClick={clearResults}>
+                <X className="size-4" />
+                Close
+              </Button>
+            )}
+          </div>
+          <div
+            className="space-y-2 px-4 pb-4 lg:min-h-0 lg:overflow-y-auto lg:overscroll-contain lg:pb-20"
+            aria-live="polite"
+          >
           {message && <p className="text-sm text-muted-foreground">{message}</p>}
           {busy === null && results.length > 1 && (
             <p className="text-sm font-semibold">
@@ -429,6 +457,7 @@ export function CodingWorkspace({
           {busy && !message && <p className="text-sm text-muted-foreground">
               {hidden && busy === 'submit' ? `Checking ${hidden.count} hidden test cases. This can take up to a minute.` : 'Running…'}
             </p>}
+          </div>
         </div>
       )}
     </div>
