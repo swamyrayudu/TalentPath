@@ -733,3 +733,18 @@ export type DailyChallenge = typeof dailyChallenges.$inferSelect;
 export type DailyChallengeInsert = typeof dailyChallenges.$inferInsert;
 export type DailyChallengeCompletion = typeof dailyChallengeCompletions.$inferSelect;
 export type DailyChallengeCompletionInsert = typeof dailyChallengeCompletions.$inferInsert;
+
+// ============================================
+// EXAM PREPARATION PROGRESS
+// ============================================
+
+// Items of the TCS NQT, Infosys and DSA sheet pages. They live in code, not in
+// `problems`, so `item_key` is a name such as `tcs-nqt:code:night-charging`.
+export const prepProgress = pgTable('prep_progress', {
+  userId: text('user_id').notNull().references(() => users.id, { onDelete: 'cascade' }),
+  itemKey: text('item_key').notNull(),
+  status: text('status').$type<'solved' | 'attempted'>().notNull(),
+  updatedAt: timestamp('updated_at', { withTimezone: true }).defaultNow().notNull(),
+}, (table) => ({
+  pk: primaryKey({ columns: [table.userId, table.itemKey] }),
+}));

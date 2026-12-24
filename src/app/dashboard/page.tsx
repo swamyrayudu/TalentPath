@@ -17,6 +17,10 @@ import Link from 'next/link';
 import { CORE_TOPICS } from '@/lib/ai-suggestions';
 import type { LearnerProfile } from '@/lib/ai-suggestions';
 import { AiSuggestionsClient } from '@/components/dashboard/ai-suggestions-client';
+import { ExamProgressCard } from '@/components/dashboard/exam-progress-card';
+import { ProgressSync } from '@/components/dsa/progress-sync';
+import { tryPrepRows } from '@/lib/db/prep-progress';
+import { summariseExams } from '@/lib/exam-progress';
 import { DashboardTabs } from '@/components/dashboard/dashboard-tabs';
 import { ProgressWithProblem } from '@/components/dashboard/recently-solved-paginated';
 
@@ -65,7 +69,10 @@ export default async function Dashboard() {
   let contestOverview = { uniqueSolved: 0, totalAccepted: 0, totalSubmissions: 0 };
   let aptitudeOverview = { totalTests: 0, avgScore: 0, bestScore: 0 };
 
-  const cachedData = (await getCachedDashboardData(userId)) as DashboardCacheData | null;
+  // Exam progress is not in the cache: it changes with every answer.
+  const [cached, prepRows] = await Promise.all([getCachedDashboardData(userId), tryPrepRows(userId)]);
+  const cachedData = cached as DashboardCacheData | null;
+  const exams = prepRows && summariseExams(prepRows);
 
   if (cachedData && cachedData.userProgressData) {
     userProgressData = cachedData.userProgressData;
@@ -260,7 +267,8 @@ export default async function Dashboard() {
   const hasAnyActivity =
     dsaStats.totalSolved > 0 ||
     contestOverview.totalSubmissions > 0 ||
-    aptitudeOverview.totalTests > 0;
+    aptitudeOverview.totalTests > 0 ||
+    !!exams?.some((e) => e.done + e.started > 0);
 
   const firstName = session.user.name?.split(' ')[0] || 'there';
 
@@ -374,6 +382,19 @@ export default async function Dashboard() {
             icon={Target}
           />
         </div>
+
+        {/* ── Exam preparation ─────────────────────────────────── */}
+        <ProgressSync refresh />
+        {exams && (
+          <section className="mt-8">
+            <h2 className="text-base font-semibold tracking-tight">Exam preparation</h2>
+            <div className="mt-3 grid gap-3 lg:grid-cols-2">
+              {exams.map((exam) => (
+                <ExamProgressCard key={exam.slug} exam={exam} />
+              ))}
+            </div>
+          </section>
+        )}
 
         {/* ── Personalised suggestions ─────────────────────────── */}
         <div className="mt-8">

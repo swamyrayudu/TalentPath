@@ -4,6 +4,8 @@ import React from 'react';
 import { redirect } from 'next/navigation';
 import { auth } from '@/lib/auth';
 import { getAllUsers } from '@/actions/user';
+import { tryPrepCounts } from '@/lib/db/prep-progress';
+import { examTotal } from '@/lib/exam-progress';
 import { UserTable } from '@/components/admin/user-table';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Shield, Users, UserCheck, UserX, Activity } from 'lucide-react';
@@ -33,7 +35,11 @@ export default async function Viewusers() {
   // Admin role check removed — allow any logged-in user to view this page.
 
   // Fetch all users
-  const users = await getAllUsers();
+  const [users, prepCounts] = await Promise.all([getAllUsers(), tryPrepCounts()]);
+  const prep = prepCounts && {
+    done: Object.fromEntries(prepCounts),
+    total: { tcs: examTotal('tcs-nqt'), infosys: examTotal('infosys') },
+  };
 
   // Calculate statistics
   const totalUsers = users.length;
@@ -130,7 +136,7 @@ export default async function Viewusers() {
           </CardDescription>
         </CardHeader>
         <CardContent>
-          <UserTable users={users} currentUserId={session.user.id as string} />
+          <UserTable users={users} currentUserId={session.user.id as string} prep={prep} />
         </CardContent>
       </Card>
     </div>

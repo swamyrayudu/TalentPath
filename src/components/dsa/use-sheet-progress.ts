@@ -8,10 +8,10 @@ export type SheetProgressMap = Record<string, SheetStatus>;
 const STORAGE_KEY = 'talentpath:sheet-progress';
 
 /**
- * Curated-sheet progress lives in the browser: `user_progress.problem_id` is a
- * foreign key into our own `problems` table, and sheet problems are external
- * (LeetCode etc.), so they have no row to point at. Everything reads and writes
- * through this one store, so moving it server-side later is a change in one file.
+ * Sheet and exam progress. The browser keeps a copy, so pages react at once and
+ * work signed out. For a signed-in user, `progress-sync` also saves each change
+ * to their account (table `prep_progress`). It is not in `user_progress`, whose
+ * `problem_id` must point at our own `problems` table.
  */
 let cache: SheetProgressMap = {};
 let cacheRaw: string | null = null;
@@ -35,7 +35,18 @@ function read(): SheetProgressMap {
   return cache;
 }
 
-function write(next: SheetProgressMap) {
+type ChangeListener = (changes: Record<string, SheetStatus | null>) => void;
+let onChange: ChangeListener | null = null;
+
+/** `progress-sync` listens here for changes made on this page. */
+export const setChangeListener = (fn: ChangeListener) => {
+  onChange = fn;
+};
+
+export const readProgress = read;
+
+/** Replace the browser copy without reporting a change. */
+export function replaceProgress(next: SheetProgressMap) {
   cache = next;
   try {
     cacheRaw = JSON.stringify(next);
@@ -44,6 +55,16 @@ function write(next: SheetProgressMap) {
     // Private mode or a full quota — keep the in-memory value for this session.
   }
   listeners.forEach((fn) => fn());
+}
+
+function write(next: SheetProgressMap) {
+  const before = read();
+  const changes: Record<string, SheetStatus | null> = {};
+  for (const key of new Set([...Object.keys(before), ...Object.keys(next)])) {
+    if (before[key] !== next[key]) changes[key] = next[key] ?? null;
+  }
+  replaceProgress(next);
+  if (Object.keys(changes).length > 0) onChange?.(changes);
 }
 
 function subscribe(fn: () => void) {

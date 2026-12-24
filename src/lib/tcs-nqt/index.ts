@@ -11,7 +11,7 @@ import { VERBAL } from './verbal';
 export * from './types';
 export { CODING_PROBLEMS, getCodingProblem } from './coding';
 export { CODING_SHEET } from './coding-sheet';
-export { codingKey, sheetKey, topicKey } from './keys';
+export { codingKey, paperKey, sheetKey, topicKey } from './keys';
 
 export const NQT_BASE = '/dsasheet/tcs-nqt';
 

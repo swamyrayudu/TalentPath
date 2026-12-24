@@ -49,7 +49,36 @@ type UserType = {
   lastLogoutAt: Date | null;
 };
 
-export function UserTable({ users, currentUserId }: { users: UserType[]; currentUserId: string }) {
+/** Finished exam items by user, and how many each exam has. */
+type PrepOverview = {
+  done: Record<string, { tcs: number; infosys: number }>;
+  total: { tcs: number; infosys: number };
+};
+
+function PrepCell({ done, total }: { done: number; total: number }) {
+  if (done === 0) return <span className="text-sm text-muted-foreground">Not started</span>;
+  return (
+    <div className="w-24">
+      <span className="text-sm tabular-nums">
+        {done} of {total}
+      </span>
+      <div className="mt-1 h-1.5 overflow-hidden rounded-full bg-muted">
+        <div className="h-full rounded-full bg-primary" style={{ width: `${Math.min(100, (done / total) * 100)}%` }} />
+      </div>
+    </div>
+  );
+}
+
+export function UserTable({
+  users,
+  currentUserId,
+  prep,
+}: {
+  users: UserType[];
+  currentUserId: string;
+  /** Null when the exam progress could not be read. */
+  prep: PrepOverview | null;
+}) {
   const router = useRouter();
   const [isLoading, setIsLoading] = useState<string | null>(null);
   const [deleteDialogOpen, setDeleteDialogOpen] = useState(false);
@@ -225,6 +254,8 @@ export function UserTable({ users, currentUserId }: { users: UserType[]; current
               <TableHead>Email</TableHead>
               <TableHead>Role</TableHead>
               <TableHead>Verified</TableHead>
+              {prep && <TableHead>TCS NQT</TableHead>}
+              {prep && <TableHead>Infosys</TableHead>}
               <TableHead>Joined</TableHead>
               <TableHead>Last Login</TableHead>
               <TableHead>Last Active</TableHead>
@@ -235,7 +266,7 @@ export function UserTable({ users, currentUserId }: { users: UserType[]; current
           <TableBody>
             {users.length === 0 ? (
               <TableRow>
-                <TableCell colSpan={9} className="text-center text-muted-foreground">
+                <TableCell colSpan={prep ? 11 : 9} className="text-center text-muted-foreground">
                   No users found
                 </TableCell>
               </TableRow>
@@ -285,6 +316,16 @@ export function UserTable({ users, currentUserId }: { users: UserType[]; current
                       <span className="text-muted-foreground text-sm">Not verified</span>
                     )}
                   </TableCell>
+                  {prep && (
+                    <>
+                      <TableCell>
+                        <PrepCell done={prep.done[user.id]?.tcs ?? 0} total={prep.total.tcs} />
+                      </TableCell>
+                      <TableCell>
+                        <PrepCell done={prep.done[user.id]?.infosys ?? 0} total={prep.total.infosys} />
+                      </TableCell>
+                    </>
+                  )}
                   <TableCell>{formatDate(user.createdAt)}</TableCell>
                   <TableCell>
                     <div className="flex items-center gap-1.5">

@@ -3,6 +3,8 @@ import { redirect } from 'next/navigation';
 import { auth } from '@/lib/auth';
 import { getUserDetailsById } from '@/actions/admin-user-details';
 import { UserDetailsView } from '@/components/admin/user-details-view';
+import { tryPrepRows } from '@/lib/db/prep-progress';
+import { recentExamItems, summariseExams } from '@/lib/exam-progress';
 import { ArrowLeft } from 'lucide-react';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
@@ -54,6 +56,9 @@ export default async function UserDetailsPage({ params }: { params: Promise<{ id
     );
   }
 
+  const prepRows = await tryPrepRows(id);
+  const prep = prepRows && { exams: summariseExams(prepRows), recent: recentExamItems(prepRows) };
+
   return (
     <div className="container mx-auto p-8">
       <div className="mb-6">
@@ -65,7 +70,7 @@ export default async function UserDetailsPage({ params }: { params: Promise<{ id
         </Button>
       </div>
       
-      <UserDetailsView data={userDetails} />
+      <UserDetailsView data={userDetails} prep={prep} />
     </div>
   );
 }

@@ -7,6 +7,8 @@ export const INFY = { label: 'Infosys SP and DSE', href: INFY_BASE };
 /** Keys into the shared browser progress store (see use-sheet-progress). */
 export const codeKey = (slug: string) => `infosys:code:${slug}`;
 export const sheetKey = (id: string) => `infosys:sheet:${id}`;
+/** A timed test, done once it is finished. */
+export const testKey = (slug: string) => `infosys:test:${slug}`;
 
 export const TEST_MINUTES = 180;
 

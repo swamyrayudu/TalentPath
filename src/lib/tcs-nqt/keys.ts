@@ -6,3 +6,5 @@ export const topicKey = (section: SectionSlug, topic: string) => `tcs-nqt:topic:
 export const codingKey = (slug: string) => `tcs-nqt:code:${slug}`;
 /** A problem on another platform, from the Coding sheet. */
 export const sheetKey = (id: string) => `tcs-nqt:sheet:${id}`;
+/** A timed paper, done once it is finished. */
+export const paperKey = (slug: string) => `tcs-nqt:paper:${slug}`;

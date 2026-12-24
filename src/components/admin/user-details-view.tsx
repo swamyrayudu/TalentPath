@@ -37,7 +37,10 @@ import {
   Users,
   ChevronRight,
   Timer,
+  GraduationCap,
 } from 'lucide-react';
+import { ExamProgressCard } from '@/components/dashboard/exam-progress-card';
+import type { ExamSummary } from '@/lib/exam-progress';
 import { getChatMessagesForConversation } from '@/actions/admin-user-details';
 
 interface UserDetailsData {
@@ -161,7 +164,13 @@ interface ChatMessage {
   createdAt: Date;
 }
 
-export function UserDetailsView({ data }: { data: UserDetailsData }) {
+/** TCS NQT and Infosys progress. */
+interface PrepData {
+  exams: ExamSummary[];
+  recent: { key: string; title: string; exam: string; group: string; status: string; updatedAt: Date | string }[];
+}
+
+export function UserDetailsView({ data, prep }: { data: UserDetailsData; prep: PrepData | null }) {
   const { user, timeSpent, dsaSummary, dsaProgress, aptitudeSummary, aptitudeResults, roadmapProgress, 
           contestSummary, leaderboardEntries, chatHistory, interviews } = data;
   
@@ -360,10 +369,14 @@ export function UserDetailsView({ data }: { data: UserDetailsData }) {
 
       {/* Detailed Tabs */}
       <Tabs defaultValue="dsa" className="w-full">
-        <TabsList className="grid w-full grid-cols-6">
+        <TabsList className="grid w-full grid-cols-7">
           <TabsTrigger value="dsa" className="flex items-center gap-1">
             <Code2 className="h-4 w-4" />
             <span className="hidden sm:inline">DSA</span>
+          </TabsTrigger>
+          <TabsTrigger value="exams" className="flex items-center gap-1">
+            <GraduationCap className="h-4 w-4" />
+            <span className="hidden sm:inline">Exams</span>
           </TabsTrigger>
           <TabsTrigger value="aptitude" className="flex items-center gap-1">
             <Brain className="h-4 w-4" />
@@ -455,6 +468,61 @@ export function UserDetailsView({ data }: { data: UserDetailsData }) {
               </Table>
             </CardContent>
           </Card>
+        </TabsContent>
+
+        {/* TCS NQT and Infosys Tab */}
+        <TabsContent value="exams" className="space-y-4">
+          {!prep ? (
+            <p className="py-8 text-center text-muted-foreground">Exam progress could not be loaded.</p>
+          ) : (
+            <>
+              <div className="grid gap-4 lg:grid-cols-2">
+                {prep.exams.map((exam) => (
+                  <ExamProgressCard key={exam.slug} exam={exam} links={false} />
+                ))}
+              </div>
+              <Card>
+                <CardHeader>
+                  <CardTitle>Latest activity</CardTitle>
+                  <CardDescription>The last 50 exam items this user worked on</CardDescription>
+                </CardHeader>
+                <CardContent>
+                  <Table>
+                    <TableHeader>
+                      <TableRow>
+                        <TableHead>Item</TableHead>
+                        <TableHead>Exam</TableHead>
+                        <TableHead>Part</TableHead>
+                        <TableHead>Status</TableHead>
+                        <TableHead>Date</TableHead>
+                      </TableRow>
+                    </TableHeader>
+                    <TableBody>
+                      {prep.recent.length === 0 ? (
+                        <TableRow>
+                          <TableCell colSpan={5} className="text-center text-muted-foreground">
+                            No exam practice yet
+                          </TableCell>
+                        </TableRow>
+                      ) : (
+                        prep.recent.map((item) => (
+                          <TableRow key={item.key}>
+                            <TableCell className="font-medium">{item.title}</TableCell>
+                            <TableCell>{item.exam}</TableCell>
+                            <TableCell>{item.group}</TableCell>
+                            <TableCell>
+                              <Badge variant="outline">{item.status === 'solved' ? 'Done' : 'In progress'}</Badge>
+                            </TableCell>
+                            <TableCell>{formatDateTime(new Date(item.updatedAt))}</TableCell>
+                          </TableRow>
+                        ))
+                      )}
+                    </TableBody>
+                  </Table>
+                </CardContent>
+              </Card>
+            </>
+          )}
         </TabsContent>
 
         {/* Aptitude Tab */}

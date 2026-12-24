@@ -4,7 +4,7 @@ import { notFound } from 'next/navigation';
 
 import { PaperRunner } from '@/components/tcs-nqt/paper-runner';
 import { NqtShell } from '@/components/tcs-nqt/shell';
-import { NQT_BASE, PAPERS, getCodingProblem, paperSections } from '@/lib/tcs-nqt';
+import { NQT_BASE, PAPERS, getCodingProblem, paperKey, paperSections } from '@/lib/tcs-nqt';
 
 type Params = { params: Promise<{ paper: string }> };
 
@@ -42,6 +42,7 @@ export default async function NqtPaperPage({ params }: Params) {
       <PaperRunner
         key={paper.slug}
         slug={paper.slug}
+        progressKey={paperKey(paper.slug)}
         title={paper.title}
         sections={paperSections(paper)}
         problems={problems}

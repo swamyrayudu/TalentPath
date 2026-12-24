@@ -1,11 +1,12 @@
 'use client';
 
-import React, { useCallback, useEffect, useMemo, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { Clock, Code2, RotateCcw } from 'lucide-react';
 
 import { Button } from '@/components/ui/button';
 import { CodingWorkspace, clearDrafts, type HiddenTests, type Starters } from '@/components/tcs-nqt/coding-workspace';
+import { useSheetProgress } from '@/components/dsa/use-sheet-progress';
 import { LoginNote, useLogin } from '@/components/tcs-nqt/login';
 import { ProblemText } from '@/components/tcs-nqt/problem-text';
 import { QuestionCard, sharesContext } from '@/components/tcs-nqt/question-card';
@@ -57,7 +58,7 @@ const TCS_NQT: PaperExam = {
   programBase: `${BASE}/papers/coding`,
   keyPrefix: 'tcs-nqt:code:',
 };
-const paperKey = (slug: string) => `talentpath:nqt-paper:${slug}`;
+const attemptKey = (slug: string) => `talentpath:nqt-paper:${slug}`;
 
 const clock = (ms: number) => {
   const s = Math.max(0, Math.ceil(ms / 1000));
@@ -66,6 +67,7 @@ const clock = (ms: number) => {
 
 export function PaperRunner({
   slug,
+  progressKey,
   title,
   sections,
   problems,
@@ -73,6 +75,8 @@ export function PaperRunner({
   exam = TCS_NQT,
 }: {
   slug: string;
+  /** Marked done when the paper is finished. */
+  progressKey: string;
   title: string;
   sections: PaperSection[];
   problems: PaperProblem[];
@@ -80,6 +84,7 @@ export function PaperRunner({
   exam?: PaperExam;
 }) {
   const { signedIn, signedOut } = useLogin();
+  const { setStatus } = useSheetProgress();
   const [attempt, setAttempt] = useState<Attempt | null>(null);
   const [loaded, setLoaded] = useState(false);
   const [now, setNow] = useState(() => Date.now());
@@ -88,7 +93,7 @@ export function PaperRunner({
   // A refresh in the middle of a paper must not lose it.
   useEffect(() => {
     try {
-      const raw = localStorage.getItem(paperKey(slug));
+      const raw = localStorage.getItem(attemptKey(slug));
       if (raw) setAttempt(JSON.parse(raw) as Attempt);
     } catch {
       // Unreadable or blocked storage: begin fresh.
@@ -99,14 +104,22 @@ export function PaperRunner({
   useEffect(() => {
     if (!loaded) return;
     try {
-      if (attempt) localStorage.setItem(paperKey(slug), JSON.stringify(attempt));
-      else localStorage.removeItem(paperKey(slug));
+      if (attempt) localStorage.setItem(attemptKey(slug), JSON.stringify(attempt));
+      else localStorage.removeItem(attemptKey(slug));
     } catch {
       // The attempt still works in memory.
     }
   }, [attempt, loaded, slug]);
 
   const running = !!attempt && !attempt.finished;
+  const finished = !!attempt?.finished;
+
+  // Only when it ends here: a finished attempt found in the browser may be another user's.
+  const wasRunning = useRef(false);
+  useEffect(() => {
+    if (finished && wasRunning.current) setStatus(progressKey, 'solved');
+    wasRunning.current = running;
+  }, [running, finished, progressKey, setStatus]);
 
   useEffect(() => {
     if (!running) return;
