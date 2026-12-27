@@ -271,3 +271,34 @@ export function Reveal({ title, children }: { title: string; children: React.Rea
     </details>
   );
 }
+
+/** One of a few choices, as buttons in one bar. */
+export function Choice<T extends string>({
+  label,
+  options,
+  value,
+  onChange,
+}: {
+  label: string;
+  options: { value: T; label: string }[];
+  value: T;
+  onChange: (value: T) => void;
+}) {
+  return (
+    <div role="group" aria-label={label} className="inline-flex max-w-full overflow-x-auto rounded-full border bg-card p-1">
+      {options.map((o) => (
+        <button
+          key={o.value}
+          type="button"
+          aria-pressed={value === o.value}
+          onClick={() => onChange(o.value)}
+          className={`shrink-0 rounded-full px-4 py-1.5 text-sm transition-colors ${
+            value === o.value ? 'bg-muted font-medium' : 'text-muted-foreground hover:text-foreground'
+          }`}
+        >
+          {o.label}
+        </button>
+      ))}
+    </div>
+  );
+}

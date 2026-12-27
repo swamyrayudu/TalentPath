@@ -6,6 +6,7 @@ import type { InfyQuestion } from './types';
 
 export { INFY_SHEET } from './practice-sheet';
 export { INFY, INFY_BASE, SLOTS, codeKey, sheetKey } from './exam';
+export { RATINGS } from './ratings';
 export type { InfyQuestion, InfySheetGroup, InfySlot } from './types';
 
 /** All questions that run here, from the easiest slot to the hardest. */

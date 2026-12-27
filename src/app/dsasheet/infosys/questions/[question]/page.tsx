@@ -5,12 +5,13 @@ import { notFound } from 'next/navigation';
 import { ArrowRight } from 'lucide-react';
 
 import { AskedReports } from '@/components/infosys/asked-reports';
+import { StarRating } from '@/components/tcs-nqt/bits';
 import { CodingWorkspace } from '@/components/tcs-nqt/coding-workspace';
 import { ProblemText } from '@/components/tcs-nqt/problem-text';
 import { NqtShell } from '@/components/tcs-nqt/shell';
 import { SolutionPanel } from '@/components/tcs-nqt/solution-panel';
 import { FIT_SCREEN, SplitView } from '@/components/tcs-nqt/split-view';
-import { INFY, INFY_BASE, QUESTIONS, SLOTS, codeKey, getQuestion } from '@/lib/infosys';
+import { INFY, INFY_BASE, QUESTIONS, RATINGS, SLOTS, codeKey, getQuestion } from '@/lib/infosys';
 import { HIDDEN_TESTS } from '@/lib/infosys/exam';
 import { functionSpec, startersFor } from '@/lib/infosys/starter-code';
 
@@ -59,6 +60,9 @@ export default async function InfosysQuestionPage({ params }: Params) {
                   <p className="mt-1 text-xs text-muted-foreground">
                     {slot.title}. Try to finish in {slot.minutes} minutes. Submit checks {HIDDEN_TESTS.count} hidden
                     test cases.
+                  </p>
+                  <p className="mt-2 flex items-center gap-2 text-xs text-muted-foreground">
+                    Importance <StarRating stars={RATINGS[question.slug]} />
                   </p>
                 </div>
                 <ProblemText problem={question} fn={functionSpec(question)} />
