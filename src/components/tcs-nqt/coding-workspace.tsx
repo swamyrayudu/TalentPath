@@ -15,7 +15,7 @@ import {
 } from '@/components/ui/select';
 import { LoginNote, useLogin } from '@/components/tcs-nqt/login';
 import { useSheetProgress } from '@/components/dsa/use-sheet-progress';
-import { runPython, type PythonResult } from '@/lib/browser-python';
+import { runHiddenTests, runPython, type PythonResult } from '@/lib/browser-python';
 import { formatCode } from '@/lib/format-code';
 
 const Editor = dynamic(() => import('@monaco-editor/react'), {
@@ -46,8 +46,17 @@ const LANGUAGES = [
 type Test = { input: string; output: string };
 type Result = { ok: boolean; output: string; error?: string };
 
-/** Tests that stay on the server. The browser only learns how each one ended. */
-export type HiddenTests = { url: string; samplesUrl: string; slug: string; count: number };
+/** Tests that the student cannot see. The page only shows how each one ended. */
+export type HiddenTests = {
+  /** Runs all of them on the compiler service. */
+  url: string;
+  samplesUrl: string;
+  /** Python runs in the browser: the inputs come from here, and the answers are compared there. */
+  inputsUrl: string;
+  checkUrl: string;
+  slug: string;
+  count: number;
+};
 type Verdict = 'passed' | 'wrong' | 'slow' | 'crashed';
 
 const VERDICTS: Record<Verdict, string> = {
@@ -87,6 +96,9 @@ const normalise = (text: string) =>
 
 /** The compiler service has a daily limit for the whole site. Waiting a minute does not help. */
 class DailyLimitError extends Error {}
+
+/** A browser could not decide about this code, and the compiler service has reached its limit. */
+class TooDeepError extends Error {}
 
 /** The login ended while the page was open. */
 class LoginError extends Error {}
@@ -189,6 +201,18 @@ export function CodingWorkspace({
     throw new Error('Compiler busy');
   };
 
+  /** Ask our own server, which has no limit. */
+  const ask = async (url: string, body: object) => {
+    const res = await fetch(url, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(body),
+    });
+    if (res.status === 401) throw new LoginError();
+    if (!res.ok) throw new Error(`Server returned ${res.status}`);
+    return res.json();
+  };
+
   /** One visible test through the shared compiler API. */
   const runOne = async (test: Test): Promise<Result> => {
     const data = await post('/api/compile', { stdin: test.input + '\n' }, true);
@@ -252,9 +276,30 @@ export function CodingWorkspace({
     onScore?.(passed, total);
   };
 
-  /** All hidden tests in one call. */
-  const submitHidden = async ({ url, slug, count }: HiddenTests) => {
-    const data = await post(url, { slug }, false);
+  /** The hidden tests in this browser, without any limit. Null or `unsure` means that the service should decide. */
+  const submitHere = async ({ inputsUrl, checkUrl, slug, count }: HiddenTests) => {
+    const { data } = await ask(inputsUrl, { slug });
+    setMessage('Getting Python ready…');
+    const run = await runHiddenTests(formatCode(code, 'python'), data, count, (n) =>
+      setMessage(`Checking hidden test case ${n} of ${count}…`)
+    ).catch(() => null);
+    setMessage('');
+    return run && 'answers' in run ? ask(checkUrl, { slug, answers: run.answers }) : run;
+  };
+
+  /** All hidden tests on the compiler service, in one call. */
+  const submitThere = async ({ url, slug }: HiddenTests, unsure: boolean) => {
+    try {
+      return await post(url, { slug }, false);
+    } catch (error) {
+      throw unsure && error instanceof DailyLimitError ? new TooDeepError() : error;
+    }
+  };
+
+  const submitHidden = async (tests: HiddenTests) => {
+    const { count } = tests;
+    const here = language === 'python' ? await submitHere(tests) : null;
+    const data = here && !here.unsure ? here : await submitThere(tests, !!here?.unsure);
     if (data.compileError) setCompileError(data.compileError);
     else if (Array.isArray(data.verdicts)) setVerdicts(data.verdicts);
     else throw new Error('The code was not accepted');
@@ -288,7 +333,9 @@ export function CodingWorkspace({
       } else if (hidden) {
         await submitHidden(hidden);
       } else {
-        const all = await runThere(tests);
+        const local = language === 'python' ? await runHere(tests) : null;
+        if (local?.sure) setResults(local.results);
+        const all = local?.sure ? local.results : await runThere(tests);
         score(all.filter((r) => r.ok).length, tests.length);
       }
     } catch (error) {
@@ -296,10 +343,12 @@ export function CodingWorkspace({
       setMessage(
         error instanceof LoginError
           ? 'Your login has ended. Your code is saved. Refresh the page and sign in again.'
+          : error instanceof TooDeepError
+          ? 'This code calls itself too deep for a browser, and the online compiler has reached its limit for today, so this was not scored. Your code is saved. Use a loop with a list instead of recursion, or try again tomorrow.'
           : error instanceof DailyLimitError
           ? kind === 'run'
             ? 'The compiler for this language has reached its limit for today. Your code is saved. Samples in Python have no limit.'
-            : 'The compiler has reached its limit for today, so this was not scored. Your code is saved. Try again tomorrow.'
+            : 'The compiler for this language has reached its limit for today, so this was not scored. Your code is saved. Submit in Python has no limit.'
           : 'The compiler is not available right now, so this was not scored. Your code is saved. Try again in a minute.'
       );
     } finally {

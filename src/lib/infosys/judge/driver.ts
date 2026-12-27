@@ -1,3 +1,5 @@
+import { MAKE } from './make';
+
 /**
  * Runs inside the Judge0 sandbox. It gets the hidden tests through its own
  * input, so the student's program and the compile step never see them as files.
@@ -9,26 +11,7 @@ export const DRIVER = String.raw`import base64, hashlib, json, random, resource,
 spec = json.loads(base64.b64decode(sys.stdin.buffer.read()))
 cmd = open('cmd').read().split()
 
-def make(code, seed, k):
-    r = random.Random(seed * 100 + k); out = []; R = r.randint
-    def p(*a): out.append(' '.join(map(str, a)))
-    def l(s): out.extend(map(str, s))
-    def sh(s):
-        s = list(s) if not isinstance(s, (set, frozenset)) else sorted(s); r.shuffle(s); return s
-    g = {'random': random, 'r': r, 'k': k, 'R': R, 'p': p, 'l': l, 'sh': sh, 'ch': lambda s: r.choice(s),
-         'rl': lambda a, b, n: [R(a, b) for _ in range(n)], 'z': lambda a, b: a if k < 2 else b, 'pick': lambda *f: f[k]()}
-    exec(code, g)
-    return '\n'.join(out) + '\n'
-
-def big(code):
-    out = []
-    def pr(*a, **k): out.append(k.get('sep', ' ').join(map(str, a)) + k.get('end', '\n'))
-    exec(code, {'print': pr, 'random': random, '__name__': '__main__'})
-    return ''.join(out).strip('\n') + '\n'
-
-def norm(b):
-    return '\n'.join(x.rstrip() for x in b.decode('utf-8', 'replace').replace('\r', '').split('\n')).strip()
-
+${MAKE}
 for t in spec['tests']:
     text = t['text'] if 'text' in t else big(spec['big']) if t.get('big') else make(spec['gen'], spec['seed'], t['k'])
     cpu = spec['small'] if 'text' in t else spec['heavy']

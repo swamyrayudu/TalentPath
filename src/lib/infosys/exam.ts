@@ -12,8 +12,17 @@ export const testKey = (slug: string) => `infosys:test:${slug}`;
 
 export const TEST_MINUTES = 180;
 
-/** Submit runs these on the server. The browser gets a verdict for each, never an input or output. */
-export const HIDDEN_TESTS = { url: '/api/infosys/submit', samplesUrl: '/api/infosys/samples', count: 12 };
+/**
+ * The student sees only a verdict for each hidden test. Python runs them in the browser with `inputsUrl` and
+ * `checkUrl`, without any limit. Other languages use `url`, the compiler service.
+ */
+export const HIDDEN_TESTS = {
+  url: '/api/infosys/submit',
+  samplesUrl: '/api/infosys/samples',
+  inputsUrl: '/api/infosys/inputs',
+  checkUrl: '/api/infosys/check',
+  count: 12,
+};
 export const CHECKED_ON = '22 December 2026';
 
 /** `minutes` is our own suggestion: the real test has one clock for everything. */

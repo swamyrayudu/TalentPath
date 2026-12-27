@@ -5,9 +5,10 @@ import hiddenTests from './hidden-tests.json';
 import { zip } from './zip';
 
 /**
- * Hidden tests for one question. Nothing in here may reach the browser.
- * Tests 1–6 are stored as text. The larger ones are made by a small Python
- * program inside the sandbox, and `in` proves that it made the right input.
+ * Hidden tests for one question. Tests 1–6 are stored as text. The larger ones
+ * are made by a small Python program where the code runs, and `in` proves that
+ * it made the right input. Python runs in the student's browser, so the inputs
+ * go there. `out` must never leave the server.
  */
 interface Hidden {
   seed: number;
@@ -19,7 +20,7 @@ interface Hidden {
   big: string;
   /** MD5 of every input. */
   in: string[];
-  /** MD5 of every right answer. The answers never enter the sandbox. */
+  /** MD5 of every right answer. The answers never leave the server. */
   out: string[];
 }
 
@@ -78,6 +79,21 @@ async function call(path: string, init?: RequestInit) {
 
 const testSpec = (hidden: Hidden, n: number) =>
   n <= 6 ? { n, text: hidden.texts[n - 1] } : n === 9 ? { n, big: true } : { n, k: n < 9 ? n - 7 : n - 8 };
+
+/** Everything that a browser needs to run the hidden tests. The right answers are not in it. */
+export function hiddenInputs(slug: string) {
+  const { seed, texts, gen, big, in: hashes } = HIDDEN[slug];
+  // Encoded only so that the inputs are not readable at a glance. It is no protection.
+  return encode(JSON.stringify({ seed, texts, gen, big, in: hashes }));
+}
+
+/** Verdicts for a run in the browser. Each answer is the MD5 of an output, or how the test ended. */
+export const checkAnswers = (slug: string, answers: string[]): Verdict[] =>
+  HIDDEN[slug].out.map((right, i) => {
+    const answer = answers[i];
+    if (answer === 'slow' || answer === 'crashed') return answer;
+    return answer === right ? 'passed' : 'wrong';
+  });
 
 type Run = { status_id: number; stdout: string | null; compile_output: string | null };
 
