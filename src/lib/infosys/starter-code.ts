@@ -205,10 +205,10 @@ const INPUTS: Record<string, string[]> = {
   // Complex, questions 26 to 50
   'the-ledger-of-the-deep-mine': ['N', 'mothers[N - 1]', 'Q', 'slips[Q]:(KIND, X, V)'],
   'fees-of-the-coral-islands': ['N', 'fees[N]', 'bridges[N - 1]:(U, V)', 'Q', 'diary[Q]:(KIND, X, Y)'],
-  'the-lamp-boat': ['N', 'K', 'distances[N]', 'rope_fees[N]'],
-  'sealed-batteries': ['D', 'S', 'N', 'sheds[N]:(P, C)'],
+  'a-rope-for-the-lit-caves': ['N Q', 'lit[N]', 'tunnels[N - 1]:(U, V, L)', 'lines[Q]'],
+  'the-map-cut-in-two': ['N M', 'roads[M]:(U, V, L)'],
   'backdrops-of-the-night-play': ['N', 'K', 'backdrops[N]'],
-  'two-moods-of-the-dial': ['long N', 'M', 'G', 'L'],
+  'painted-stones-in-the-river': ['N Q', 'stones[N]', 'book[Q]:(P, F)'],
   'three-friends-in-the-forest': ['N', 'paths[N - 1]:(U, V, W)', 'Q', 'days[Q]:(A, B, C)'],
   'short-trees-on-the-ridge': ['N', 'heights[N]', 'Q', 'days[Q]:(L, R, X)'],
   'the-tape-of-the-silent-star': ['tape:str', 'K', 'M'],
@@ -232,6 +232,7 @@ const INPUTS: Record<string, string[]> = {
 
 /** Questions whose answer is not one whole number: text, or a list with this many numbers. */
 const RETURNS: Partial<Record<string, 'text' | '2' | 'K'>> = {
+  'painted-stones-in-the-river': '2',
   'horn-signals-of-the-quarry': 'text',
   'pressed-blocks-of-the-quarry': '2',
   'oil-for-the-last-lighthouse': 'text',
@@ -264,6 +265,9 @@ const RETURNS: Partial<Record<string, 'text' | '2' | 'K'>> = {
 
 /** Descriptions of values that the input text names without explaining. */
 const ABOUT: Record<string, Record<string, string>> = {
+  'a-rope-for-the-lit-caves': { N: 'The number of caves.', Q: 'The number of lines in the list.' },
+  'the-map-cut-in-two': { N: 'The number of towns.', M: 'The number of roads.' },
+  'painted-stones-in-the-river': { N: 'The number of stones.', Q: 'The number of lines in the book.' },
   'horn-signals-of-the-quarry': { PA: 'The units for the tone A.', PB: 'The units for the tone B.', PC: 'The units for the tone C.' },
   'buses-for-the-fan-clubs': { N: 'The number of clubs.', B: 'The number of buses.' },
   'boats-past-dark-lighthouses': { N: 'The number of lighthouses.', M: 'The number of lanes.', Q: 'The number of trips.' },

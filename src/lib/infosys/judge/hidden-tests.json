@@ -2213,88 +2213,6 @@
    "0edf7d1a8d2fe1c1e65e44be9b02bf71"
   ]
  },
- "the-lamp-boat": {
-  "seed": 288,
-  "texts": [
-   "1\n3\n7\n9\n",
-   "3\n1\n0\n250000\n500000\n0\n0\n1000000000\n",
-   "8\n4\n17\n18\n20\n29\n33\n40\n43\n56\n267\n820\n141\n460\n99\n353\n94\n413\n",
-   "9\n2\n6\n12\n16\n22\n33\n34\n46\n47\n57\n0\n0\n0\n0\n0\n0\n0\n0\n0\n",
-   "5\n8\n23\n24\n28\n30\n34\n512\n74\n241\n557\n396\n",
-   "40\n6\n0\n26\n54\n84\n116\n131\n167\n186\n207\n230\n255\n282\n311\n342\n356\n391\n409\n429\n451\n475\n501\n529\n559\n591\n606\n642\n661\n682\n705\n730\n757\n786\n817\n831\n866\n884\n904\n926\n950\n976\n0\n37\n148\n333\n592\n925\n1332\n1813\n2368\n2997\n3700\n4477\n328\n1253\n2252\n3325\n4472\n693\n1988\n3357\n4800\n1317\n2908\n4573\n1312\n3125\n12\n1973\n4008\n1117\n3300\n557\n2888\n293\n2772\n325\n2952\n653\n3428\n1277\n"
-  ],
-  "gen": "n=z(1000,20000);p(n);p((1,9,20,20,20)[k]);l(pick(lambda:range(n),lambda:sorted(r.sample(range(9999),n)),lambda:range(0,25*n,25),lambda:sorted(r.sample(range(500001),n)),lambda:[*range(n//2),*range(500001-n//2,500001)]));l(pick(lambda:[0]*n,lambda:rl(0,10**6,n),lambda:[0]*n,lambda:rl(0,10**9,n),lambda:[10**9-i*49999 for i in range(n)]))",
-  "big": "import random\nr = random.Random(1)\nn = 20000\nprint(n)\nprint(20)\nprint('\\n'.join(map(str, sorted(r.sample(range(500001), n)))))\nprint('\\n'.join(str(r.randint(0, 10 ** 9)) for _ in range(n)))",
-  "in": [
-   "c06b82fa378363c22555534bdfa46b58",
-   "4dabc90a542442e909cc69c364c6dfc2",
-   "5090a961b9d59243caa2d243920b55ca",
-   "c1b8e4ca0ceede5b20c0063037f21a13",
-   "adba3d9aec0733f840688fb45bd61ccb",
-   "3ca22bdeedafd7fe2026a34e7e16583b",
-   "b270ff6660880efffc8ea011d33adac3",
-   "9eb87be0f33db732de8f854e3611bc58",
-   "eaf49ea1c857fb5c167ac0f0924cc70b",
-   "f312946e4212b37838182e93d6339b61",
-   "7f602ceebaf51771dfe32eee058f5a79",
-   "c052566148c84921d9048ba44976ccef"
-  ],
-  "out": [
-   "cfcd208495d565ef66e7dff9f98764da",
-   "dae0ac9d6539d2e43e2ffc403ae87326",
-   "54a367d629152b720749e187b3eaa11b",
-   "fd5c905bcd8c3348ad1b35d7231ee2b1",
-   "26dd0dbc6e3f4c8043749885523d6a25",
-   "4e68ae5ebbbd63f3aefd05d0f7cf9599",
-   "da54645703615095e680473d30bd7470",
-   "32f7aa9911e15888b0e565c02b9daf3a",
-   "498328ab0d97c19d5159c8cf016027b6",
-   "2360358da4e236a780c0525c6ea9883c",
-   "633471dd114a84923610b3e7bb072e05",
-   "a55bdbeae43c598d4d288524cd642314"
-  ]
- },
- "sealed-batteries": {
-  "seed": 289,
-  "texts": [
-   "5\n5\n0\n",
-   "9\n2\n2\n3 100\n5 100\n",
-   "19\n8\n8\n2 1\n5 3\n6 3\n7 2\n12 7\n15 3\n17 3\n18 5\n",
-   "15\n12\n8\n1 2\n2 2\n4 1\n5 1\n6 2\n8 2\n9 1\n11 2\n",
-   "19\n1\n8\n4 1\n6 4\n7 7\n8 1\n10 6\n13 6\n17 6\n18 3\n",
-   "400\n15\n36\n3 6\n15 13\n29 17\n40 18\n48 16\n58 11\n70 20\n84 9\n95 12\n103 12\n113 9\n125 20\n139 11\n150 16\n158 18\n168 17\n180 13\n194 6\n205 13\n213 17\n223 18\n235 16\n249 11\n260 20\n268 9\n278 12\n290 12\n304 9\n315 20\n323 11\n333 16\n345 18\n359 17\n370 13\n378 6\n388 13\n"
-  ],
-  "gen": "n=z(1500,100000);D=(n+1)*(10 if k<2 else 9999);p(D);p((10,40,9999,10**9 if D<9 else 9999,60000)[k]);p(n)\nfor i in range(1,n+1):p(*pick(lambda:(i*10,10),lambda:(i*10-R(0,8),R(1,45)),lambda:(i*9999,9999 if i!=n//2 else 5000),lambda:(i*9999,9999 if i not in(n//2,n//2+1,n-5) else 1),lambda:(i*9999-R(0,9000),R(1,60000) if i%9 else 10**5)))",
-  "big": "import random\nr = random.Random(1)\nn = 100000\nout = ['1000000000', '30000', str(n)]\nfor i in range(1, n + 1):\n    out.append('%d %d' % (i * 9990 + r.randint(0, 9000), r.randint(1, 90000)))\nprint('\\n'.join(out))",
-  "in": [
-   "665587c6d56a4b6117f153329d55787a",
-   "0050fcca13b5e81451b06763173e5ab1",
-   "11cc11709b324f3c87e2dea176004818",
-   "a152b60947b143200750a9b87139985c",
-   "bca27899a1e47e98bfa6993c188ff09d",
-   "2672b3a67b80551d6c857bdbc2c6ee46",
-   "0d8de706ba4601290ed335e9cff6fe56",
-   "e1458d3dc4d618f86ece84ced6d63e91",
-   "d37d5d0422b32c56784964feb631fd5c",
-   "139517ebf75494793a870262d683ca0f",
-   "dcecbe813235681ec67089a340cb7308",
-   "e1deb7e5c2b9c5a621bfc9830ed8fb36"
-  ],
-  "out": [
-   "cfcd208495d565ef66e7dff9f98764da",
-   "6bb61e3b7bce0931da574d19d1d82c88",
-   "c81e728d9d4c2f636f067f89cc14862c",
-   "c4ca4238a0b923820dcc509a6f75849b",
-   "6bb61e3b7bce0931da574d19d1d82c88",
-   "6bb61e3b7bce0931da574d19d1d82c88",
-   "6490791e7abf6b29a381288cc23a8223",
-   "6bb61e3b7bce0931da574d19d1d82c88",
-   "6bb61e3b7bce0931da574d19d1d82c88",
-   "d3eb9a9233e52948740d7eb8c3062d14",
-   "6bb61e3b7bce0931da574d19d1d82c88",
-   "b0baee9d279d34fa1dfd71aadb908c3f"
-  ]
- },
  "backdrops-of-the-night-play": {
   "seed": 290,
   "texts": [
@@ -2334,47 +2252,6 @@
    "fc146be0b230d7e0a92e66a6114b840d",
    "144fdd8be8005ab7206deaaedc515e71",
    "0afd55b841c5542b0f137b628c8c6c34"
-  ]
- },
- "two-moods-of-the-dial": {
-  "seed": 291,
-  "texts": [
-   "1\n7\n10\n1\n",
-   "2\n10\n10\n100\n",
-   "2\n10\n0\n100\n",
-   "2\n10\n1\n23\n",
-   "10\n1\n3\n38\n",
-   "                                                                                                                                                      987654321987654321\n10\n1\n25\n"
-  ],
-  "gen": "p(*(40,1001,10**18,10**18,999999999999999999)[k:k+1]);p((3,6,10,9,10)[k]);p((0,1,0,1,2)[k]);p((7,13,100,31,61)[k])",
-  "big": "print(999999999999999999)\nprint(10)\nprint(1)\nprint(31)",
-  "in": [
-   "506b1babeefa58b56e8bb29175a158fb",
-   "d6f8af461c1d48db98e5e870abcd07c2",
-   "10523d7bf1c4a2d65abba87c45b4c86f",
-   "53e24606bde93972c42d12029c732571",
-   "6b6ca920c917e84b9bbb46f6261979a0",
-   "e16c3884cfc40670b80ecff04ea7946d",
-   "ac09b84da3131d2976688de30397b061",
-   "8fac7748adc3b688142670177b5a3fc1",
-   "3aa038606afd8b6e1c80cb8a32d761b5",
-   "d7274f305daba8234bdc0d9a98d7727f",
-   "f7d51a87c8f2ee2b42ba3770d652b50d",
-   "90c8eaebd5b609f573d0b1c74c77aa2a"
-  ],
-  "out": [
-   "8f14e45fceea167a5a36dedd4bea2543",
-   "cfcd208495d565ef66e7dff9f98764da",
-   "f899139df5e1059396431415e770c6dd",
-   "a5bfc9e07964f8dddeb95fc584cd965d",
-   "cfcd208495d565ef66e7dff9f98764da",
-   "2222422364ab50d3a4ddfceb4b826131",
-   "4bc941b7103838962a377aa07a95940c",
-   "7608fbe057a26b02da8620b8f664826c",
-   "30365e8510d14d8fcb3caf0d59473d68",
-   "959ef477884b6ac2241b19ee4fb776ae",
-   "8ab474670f093be9b6c699369cc7a39d",
-   "02ae9b7ef963b6ce5df6bbbb9dab78ea"
   ]
  },
  "three-friends-in-the-forest": {
@@ -8197,6 +8074,129 @@
    "f23b3df742bb9fbf6bbf30a05150ac19",
    "65b9eea6e1cc6bb9f0cd2a47751a186f",
    "6bb61e3b7bce0931da574d19d1d82c88"
+  ]
+ },
+ "a-rope-for-the-lit-caves": {
+  "seed": 528,
+  "texts": [
+   "1 4\n1\n0\n1\n0\n0\n",
+   "3 2\n1\n1\n1\n1 2 5\n3 2 5\n1\n2\n",
+   "6 5\n0\n1\n1\n1\n1\n1\n4 5 1\n6 4 3\n4 3 1\n1 5 5\n4 2 2\n0\n2\n0\n2\n0\n",
+   "10 11\n1\n1\n0\n1\n0\n1\n1\n1\n1\n1\n8 1 1\n8 4 1\n9 8 1\n9 7 1\n9 10 1\n4 5 1\n5 3 1\n7 2 1\n8 6 1\n1\n9\n0\n8\n3\n0\n7\n0\n0\n5\n10\n",
+   "10 10\n1\n1\n1\n0\n1\n1\n1\n1\n0\n0\n4 8 3\n10 4 4\n5 4 4\n3 8 5\n4 9 5\n6 9 3\n1 9 4\n4 7 3\n2 8 2\n0\n0\n6\n6\n4\n0\n10\n0\n0\n0\n",
+   "60 70\n1\n1\n0\n1\n1\n0\n1\n1\n1\n0\n1\n1\n0\n1\n1\n1\n0\n1\n1\n0\n1\n1\n1\n0\n1\n1\n0\n1\n1\n1\n0\n1\n1\n0\n1\n1\n1\n0\n1\n1\n0\n1\n1\n1\n0\n1\n1\n0\n1\n1\n1\n0\n1\n1\n0\n1\n1\n1\n0\n1\n2 1 75\n3 1 22\n4 3 59\n5 3 6\n6 5 43\n7 5 80\n8 7 27\n9 7 64\n10 9 11\n11 9 48\n12 11 85\n13 11 32\n14 13 69\n15 13 16\n16 15 53\n17 15 90\n18 17 37\n19 17 74\n20 19 21\n21 19 58\n22 21 5\n23 21 42\n24 23 79\n25 23 26\n26 25 63\n27 25 10\n28 27 47\n29 27 84\n30 29 31\n31 29 68\n32 31 15\n33 31 52\n34 33 89\n35 33 36\n36 35 73\n37 35 20\n38 37 57\n39 37 4\n40 39 41\n41 39 78\n42 41 25\n43 41 62\n44 43 9\n45 43 46\n46 45 83\n47 45 30\n48 47 67\n49 47 14\n50 49 51\n51 49 88\n52 51 35\n53 51 72\n54 53 19\n55 53 56\n56 55 3\n57 55 40\n58 57 77\n59 57 24\n60 59 61\n0\n24\n47\n0\n33\n56\n0\n42\n5\n0\n51\n14\n0\n60\n23\n0\n9\n32\n0\n18\n41\n0\n27\n50\n0\n36\n59\n0\n45\n8\n0\n54\n17\n0\n3\n26\n0\n12\n35\n0\n21\n44\n0\n30\n53\n0\n39\n2\n0\n48\n11\n0\n57\n20\n0\n6\n29\n0\n15\n38\n0\n24\n47\n0\n33\n56\n0\n42\n5\n0\n"
+  ],
+  "gen": "n=z(1500,60000);q=z(1500,60000);p(n,q);v=sh(range(1,n+1));h=n//2\nl(pick(lambda:rl(0,1,n),lambda:[0]*n,lambda:[1]*n,lambda:[1]*n,lambda:rl(0,1,n)))\nfor i in range(1,n):p(v[i],v[pick(lambda:R(max(0,i-4),i-1),lambda:R(0,i-1),lambda:i-1,lambda:max(0,i-2),lambda:i-1 if i<h else i-h)],R(1,(50,10**6)[k>0]) if k!=2 else 10**6)\nfor i in range(q):\n    if k<2:p(R(1,n) if i%2 else 0)\n    if k==2:p(0 if i%2 else v[i//4] if i%4 else v[n-1-i//4])\n    if k==3:p(0 if i%4==3 else v[n-1-i+i//4])\n    if k==4:p(0 if i%9==8 else v[h-1-i%5] if i%2 else v[n-1-R(0,900)])",
+  "big": "import random\nr = random.Random(28)\nn = 60000\nout = ['%d %d' % (n, n)]\nfor i in range(n):\n    out.append(str(r.randint(0, 1)))\nnames = list(range(1, n + 1))\nr.shuffle(names)\nfor i in range(1, n):\n    out.append('%d %d %d' % (names[i], names[r.randint(max(0, i - 5), i - 1)], r.randint(1, 1000000)))\nfor i in range(n):\n    out.append(str(r.randint(1, n) if i % 8 else 0))\nprint('\\n'.join(out))",
+  "in": [
+   "a2080ab7d9c7d81ca213dc8d3620f085",
+   "f11946874edd97ddb3e3cb24a6c9e771",
+   "c29fefb3505468053b0d50be7dc9f46d",
+   "20482a2199bd5c48430365c706430ac4",
+   "17083efdae4612ef92a7ecf757594986",
+   "398ded0a20e502e575289bf8f7074865",
+   "74a4485504dc78693caf72e53ab241be",
+   "69f7778bde98d77f82dc528a5760f443",
+   "59e20be120880e8119aeaba1ce49b747",
+   "09511f7981f80647a336bd8d7cf66d9e",
+   "1a2c00f65e291745661bc9a048f770f6",
+   "d5f4b3f564bbe90fc7fb38d5421be1f7"
+  ],
+  "out": [
+   "5d7b9adcbe1c629ec722529dd12e5129",
+   "cfcd208495d565ef66e7dff9f98764da",
+   "aab3238922bcc25a6f606eb525ffdc56",
+   "b6d767d2f8ed5d21a44b0e5886680cb9",
+   "ec8956637a99787bd197eacd77acce5e",
+   "a1b29f925bd5e96d2bb4853e5b015115",
+   "6c432ac01d1dc54e419701394e2bf9d2",
+   "7dc298bdfd70def128f07290613e05c8",
+   "6a0aeb2ad8a4c064c914fe6de1e1695b",
+   "9b1259801c0f3a259e97531ead8a3f4c",
+   "24709875f2f50485b956e1bb119c5ef3",
+   "6cc8c05c91f46fff40c4b58c2e742fae"
+  ]
+ },
+ "the-map-cut-in-two": {
+  "seed": 529,
+  "texts": [
+   "2 3\n1 2 9\n2 1 4\n1 2 7\n",
+   "5 6\n1 2 1\n1 3 2\n2 3 1\n3 4 3\n4 5 1\n3 5 5\n",
+   "6 8\n2 6 3\n4 5 9\n3 2 6\n1 5 9\n3 1 1\n5 3 2\n5 2 1\n2 4 2\n",
+   "4 1\n2 4 1\n",
+   "5 9\n3 1 2\n1 5 23\n5 1 26\n2 5 12\n5 2 6\n3 2 14\n5 2 24\n4 5 7\n5 4 30\n",
+   "40 100\n1 2 2\n2 3 3\n3 4 1\n4 5 2\n5 6 3\n6 7 1\n7 8 2\n8 9 3\n9 10 1\n10 11 2\n11 12 3\n12 13 1\n13 14 2\n14 15 3\n15 16 1\n16 17 2\n17 18 3\n18 19 1\n19 20 2\n20 21 3\n21 22 1\n22 23 2\n23 24 3\n24 25 1\n25 26 2\n26 27 3\n27 28 1\n28 29 2\n29 30 3\n30 31 1\n31 32 2\n32 33 3\n33 34 1\n34 35 2\n35 36 3\n36 37 1\n37 38 2\n38 39 3\n39 40 1\n3 1 6\n4 2 8\n5 3 5\n6 4 7\n7 5 4\n8 6 6\n9 7 8\n10 8 5\n11 9 7\n12 10 4\n13 11 6\n14 12 8\n15 13 5\n16 14 7\n17 15 4\n18 16 6\n19 17 8\n20 18 5\n21 19 7\n22 20 4\n23 21 6\n24 22 8\n25 23 5\n26 24 7\n27 25 4\n28 26 6\n29 27 8\n30 28 5\n31 29 7\n32 30 4\n33 31 6\n34 32 8\n35 33 5\n36 34 7\n37 35 4\n38 36 6\n39 37 8\n40 38 5\n1 4 30\n12 16 43\n23 28 56\n34 40 69\n5 12 42\n16 24 55\n27 36 68\n38 8 41\n9 20 54\n20 32 67\n31 4 40\n2 16 53\n13 28 66\n24 40 39\n35 12 52\n6 24 65\n17 36 38\n28 31 51\n39 3 64\n10 15 37\n21 27 50\n32 39 63\n3 11 36\n"
+  ],
+  "gen": "n,m=((60,150),(1600,4700),(10000,30000),(10000,30000),(10000,19997))[k];G=10**6;p(n,m);v=[1]+(sh(range(2,n)) if k in(0,2,3) else list(range(2,n)))+[n];s=(0,40,0,0,0)[k];h=n//2;c=0\ndef e(a,b,w):\n    a,b=(a,b) if R(0,1) else (b,a);p(v[a],v[b],w)\nif s:\n    for i in range(n):\n        if i%s<s-1:e(i,i+1,R(1,G));c+=1\n        if i+s<n:e(i,i+s,R(1,G));c+=1\nelif k in(2,4):\n    for i in range(n-1):e(i,i+1,R(1,9))\n    for i in range(n-2):e(i,i+2,R(19,99) if k==2 else G-R(0,9))\n    c=2*n-3\nelif k==3:e(h-1,h,7);c=1\nwhile c<m:\n    c+=1;a,b=r.sample(range(n),2)\n    if k==2:b=min(n-1,a+R(3,9));a=min(a,b-3);w=R(900,G)\n    elif k==3:o=h*(c%2);a,b=r.sample(range(o,o+h),2);w=R(1,G)\n    else:w=R(1,G)\n    e(a,b,w)",
+  "big": "import random\nr = random.Random(29)\nn, m = 10000, 30000\nout = ['%d %d' % (n, m)]\nrow = list(range(2, n))\nr.shuffle(row)\nrow = [1] + row + [n]\nfor i in range(m):\n    a = i % n\n    b = min(n - 1, a + r.randint(1, 60))\n    if a == b:\n        a = r.randint(0, n - 2)\n    out.append('%d %d %d' % (row[a], row[b], r.randint(1, 1000000)))\nprint('\\n'.join(out))",
+  "in": [
+   "2b65a1d0d68d1749a91efa8a3b4a32e1",
+   "0653800dbd74e9212ef0a5b367730d8e",
+   "8142a0c3e548bd96ef32abb547dd2f05",
+   "abcc5ca0654ab576aee46f9db73f9133",
+   "402c9e0917882c41f51dca44033ca58e",
+   "8a25111d08e049ab43237b2e47002827",
+   "b266be5960f884bfc1525c31e6bea377",
+   "7d62507640089fb36b8d66eeb93d75dc",
+   "fa26c893517235c572a76cee2ddd9322",
+   "c2e7ed6d7eb030abe57023b628b60a8c",
+   "6d12e7d04cc5f8cacbcb877a6783c864",
+   "319b17808f8bcececa34c79ca15a955e"
+  ],
+  "out": [
+   "6512bd43d9caa6e02c990b0a82652dca",
+   "c51ce410c124a10e0db5e4b97fc2af39",
+   "6bb61e3b7bce0931da574d19d1d82c88",
+   "6bb61e3b7bce0931da574d19d1d82c88",
+   "6c8349cc7260ae62e3b1396831a8398f",
+   "ec5decca5ed3d6b8079e2e7e7bacc9f2",
+   "ec96e6093ac9374ccf9c35917142f279",
+   "40ef2101cf2d53f793702db3780159ac",
+   "1802af368f2c951e3e81253d4363a1c7",
+   "ca04935b58299f5ca823408dab225afb",
+   "6bb61e3b7bce0931da574d19d1d82c88",
+   "4d3e771929af59f979cdd63eec155f96"
+  ]
+ },
+ "painted-stones-in-the-river": {
+  "seed": 531,
+  "texts": [
+   "1 3\n100000\n1 0\n1 1\n1 0\n",
+   "3 2\n1\n2\n1\n2 1\n3 4\n",
+   "26 10\n1\n1\n2\n3\n2\n4\n4\n2\n3\n2\n4\n4\n4\n1\n1\n1\n2\n2\n2\n3\n2\n3\n2\n4\n3\n2\n22 0\n22 4\n1 0\n7 1\n15 0\n13 1\n24 0\n17 4\n1 2\n1 0\n",
+   "26 6\n12\n11\n5\n6\n11\n8\n9\n11\n5\n7\n5\n3\n8\n2\n6\n2\n7\n11\n8\n9\n7\n12\n3\n1\n7\n7\n20 9\n13 10\n14 1\n16 0\n1 0\n11 0\n",
+   "26 7\n2\n1\n5\n9\n3\n8\n4\n5\n8\n6\n2\n7\n5\n10\n4\n3\n2\n5\n5\n9\n9\n10\n12\n4\n12\n8\n17 0\n13 3\n6 5\n6 0\n15 2\n2 0\n8 5\n",
+   "60 70\n1\n2\n5\n5\n2\n1\n2\n5\n5\n2\n1\n2\n5\n5\n2\n1\n2\n5\n5\n2\n1\n2\n5\n5\n2\n1\n2\n5\n5\n2\n1\n2\n5\n5\n2\n1\n2\n5\n5\n2\n1\n2\n5\n5\n2\n1\n2\n5\n5\n2\n1\n2\n5\n5\n2\n1\n2\n5\n5\n2\n1 0\n18 2\n5 0\n8 0\n9 1\n12 0\n15 0\n60 4\n19 0\n2 0\n51 3\n6 0\n9 0\n42 2\n13 0\n16 0\n33 1\n20 0\n3 0\n24 4\n7 0\n10 0\n15 3\n14 0\n17 0\n6 2\n1 0\n4 0\n57 1\n8 0\n11 0\n48 4\n15 0\n18 0\n39 3\n2 0\n5 0\n30 2\n9 0\n12 0\n21 1\n16 0\n19 0\n12 4\n3 0\n6 0\n3 3\n10 0\n13 0\n54 2\n17 0\n20 0\n45 1\n4 0\n7 0\n36 4\n11 0\n14 0\n27 3\n18 0\n1 0\n18 2\n5 0\n8 0\n9 1\n12 0\n15 0\n60 4\n19 0\n2 0\n"
+  ],
+  "gen": "n=z(1500,100000);q=z(1500,100000);p(n,q);s=int(n**0.5)\nl(pick(lambda:rl(1,5,n),lambda:[1]*n,lambda:[1]*n,lambda:[s+i%2 for i in range(n)],lambda:[1 if R(0,99) else R(1,300) for i in range(n)]))\nfor i in range(q):\n    if k<2:p(R(1,n),0 if i%2 else R(1,(6,2)[k]))\n    if k==2:p(*((1+i%7,0) if i%2 else (n-R(0,s),R(1,2)) if i%4 else (R(1,n),R(1,2))))\n    if k==3:p(*((R(1,s),0) if i%5 else (R(1,n),R(s-3,s+3))))\n    if k==4:p(*((R(1,n//9),0) if i%3==2 else (R(1,n),1 if i%2 else R(1,9))))",
+  "big": "import random\nr = random.Random(31)\nn = 100000\nprint(n, n)\nfor _ in range(n):\n    print(r.randint(1, 3))\nfor i in range(n):\n    if i % 2:\n        print(r.randint(1, 100), 0)\n    else:\n        print(r.randint(1, n), r.randint(1, 3))",
+  "in": [
+   "9b38b4470a4b31ba367c1b947f0a6217",
+   "160a0ea2160bb6b8966d1d87b0f5c1bf",
+   "e6c4ff641efb3737c68ae10649014f3c",
+   "19edb8f8ab70762c6fb885d1ee11ad5a",
+   "745dc92e7a705a804105cdfb52c5f30e",
+   "5eb314e9a49ff8e685c88f87f5c0cccf",
+   "789047938783524700aef935a0013925",
+   "897b7947f58224d702bc8b8ce166d59c",
+   "5ddce1059dde433fcce7e0290864cd1a",
+   "f205a10313307f11316ea5b539c46257",
+   "4daf7b1da53dcb4199e5cafff5856ba6",
+   "68c6cb86add2b02898a61d6a4a08b3f3"
+  ],
+  "out": [
+   "0b82639fb43ddb7a8708225fa9c50c9a",
+   "c686fcb6378af86c90d67e929da5c081",
+   "a989f60a28caae2c0843433eb75fa035",
+   "9431c8214a6bab1d4e36b60901fdea75",
+   "5967e3822229f188c66de732fcf16d2e",
+   "982ebfdd202b51dd03849d6957dc2be9",
+   "20b85f9727c8c4d9f9489913c038fcc5",
+   "bca501a3fc84fcd4cdeb2589df5be6ad",
+   "b0ca55855b19acc6312b7c7a6a5af124",
+   "87c157b9ab62f83e508af77e51971cbd",
+   "0caa8ac8678a87c4c8b06915295f6dce",
+   "7d723368a7b399d441effd990125e154"
   ]
  }
 }
