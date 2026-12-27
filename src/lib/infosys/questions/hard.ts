@@ -949,5 +949,899 @@ export const HARD: InfyQuestion[] = [
    "python": "import sys\nfrom collections import deque\n\n\ndef main():\n    data = list(map(int, sys.stdin.read().split()))\n    n, k = data[0], data[1]\n    a = data[2:2 + n]\n    best = []\n    line = deque()\n    for i, x in enumerate(a):\n        if i >= 2:\n            v = best[i - 2]\n            while line and best[line[-1]] <= v:\n                line.pop()\n            line.append(i - 2)\n        if line and line[0] < i - k:\n            line.popleft()\n        if line and best[line[0]] > 0:\n            x += best[line[0]]\n        best.append(x)\n    print(max(best))\n\n\nmain()",
    "java": "import java.io.*;\n\npublic class Main {\n    public static void main(String[] args) throws IOException {\n        StreamTokenizer in = new StreamTokenizer(new BufferedInputStream(System.in));\n        in.nextToken();\n        int n = (int) in.nval;\n        in.nextToken();\n        int k = (int) in.nval;\n        long[] best = new long[n];\n        int[] line = new int[n + 1];\n        int front = 0, back = 0;\n        long ans = Long.MIN_VALUE;\n        for (int i = 0; i < n; i++) {\n            in.nextToken();\n            long x = (long) in.nval;\n            if (i >= 2) {\n                while (back > front && best[line[back - 1]] <= best[i - 2]) back--;\n                line[back++] = i - 2;\n            }\n            if (back > front && line[front] < i - k) front++;\n            if (back > front && best[line[front]] > 0) x += best[line[front]];\n            best[i] = x;\n            ans = Math.max(ans, x);\n        }\n        System.out.println(ans);\n    }\n}"
   }
+ },
+ {
+  "slug": "the-one-digit-scoreboard",
+  "title": "The one digit scoreboard",
+  "slot": "hard",
+  "topic": "Number bases and divisors",
+  "statement": "The old stadium at Nellore has a scoreboard on which numbers are hung with wooden plates. Tonight N numbers must be shown, and Zubin has to hang them. The plates are heavy and the ladder is weak, but his real problem is another one: the store room keeps the plates in boxes, and each box holds only one kind of plate.\n\nZubin may write a number in any base K, where K is a whole number and K is at least 2. In base K there are K kinds of plates, for the digits 0, 1, 2 and so on up to K - 1. Every digit is one plate, even if the digit is 10 or more. The last plate counts ones, the plate before it counts groups of K, the plate before that counts groups of K × K, and so on. The first plate is never 0. For example, the number 23 in base 11 needs two plates, 2 and 1, because 23 = 2 × 11 + 1.\n\nA base K is called EASY for a number if all the plates of that number in base K show the same digit. If the number needs only one plate in base K, then K is also EASY for it. The digit itself does not matter.\n\nA number can have many EASY bases. The COMFORT of a number is the smallest base that is EASY for it. Zubin finds the COMFORT of each number alone, so different numbers may use different bases. The same number can be shown twice, and then it is counted twice. Find the sum of the COMFORT of all N numbers.",
+  "plain": "You get N numbers. For each number find the smallest base K (2 or more) in which all its digits are the same. A number with one digit is fine too. Add the N bases you found and print the sum.",
+  "note": "The digit does not have to be 1. The number 10 is 22 in base 4, so 4 is good for it. And trying every base up to the number itself is far too slow.",
+  "input": "Line 1: N, how many numbers are shown.\nNext N lines: one integer each, a number M.",
+  "output": "One integer, the sum of the COMFORT of all N numbers.",
+  "constraints": "1 ≤ N ≤ 20\n1 ≤ M ≤ 1000000000000",
+  "explain": "21 is 10101 in base 2, 210 in base 3 and 111 in base 4, so its COMFORT is 4.\n10 is 1010 in base 2, 101 in base 3 and 22 in base 4, so its COMFORT is 4.\n6 is 110 in base 2, 20 in base 3, 12 in base 4 and 11 in base 5, so its COMFORT is 5.\n2 is 10 in base 2 and only one plate in base 3, so its COMFORT is 3.\nThe sum is 4 + 4 + 5 + 3 = 16.",
+  "tests": [
+   {
+    "input": "4\n21\n10\n6\n2",
+    "output": "16"
+   },
+   {
+    "input": "1\n1",
+    "output": "2"
+   }
+  ],
+  "approach": [
+   "If all plates of M show the digit d, then M = d × (1 + K + K × K + ...). So d divides M, and d is smaller than K.",
+   "The part in brackets is larger than d, so d is at most the square root of M. That gives at most 1000000 values to try for d.",
+   "For each d that divides M, let q = M / d. For 2 plates K is q - 1. For more plates, K must be the whole part of a root of q: the square root for 3 plates, the cube root for 4 plates, and so on. Check if the sum is exactly q.",
+   "More plates mean a smaller K, so stop as soon as K is not larger than d.",
+   "Keep the smallest K found. The numbers 1 and 2 are special: they need one plate, in base 2 and base 3."
+  ],
+  "complexity": "O(N · √M) time, O(1) extra space",
+  "solution": {
+   "python": "import sys\n\n\ndef comfort(m):\n    if m <= 2:\n        return m + 1\n    best = m - 1\n    top = int(m ** 0.5) + 1\n    for d in [x for x in range(1, top + 1) if m % x == 0]:\n        q = m // d\n        if q - 1 > d and q - 1 < best:\n            best = q - 1\n        power = 2                      # three plates: 1 + K + K^2\n        while True:\n            k = int(q ** (1.0 / power)) + 1\n            while k ** power > q:\n                k -= 1\n            if k <= d or k < 2:\n                break\n            total = 1\n            for _ in range(power):\n                total = total * k + 1\n            if total == q and k < best:\n                best = k\n            power += 1\n    return best\n\n\ndef main():\n    data = list(map(int, sys.stdin.read().split()))\n    print(sum(comfort(m) for m in data[1:data[0] + 1]))\n\n\nmain()",
+   "java": "import java.util.*;\n\npublic class Main {\n    static long repeat(long k, int power, long limit) {\n        long total = 1;\n        for (int i = 0; i < power; i++) {\n            total = total * k + 1;\n            if (total > limit) return limit + 1;\n        }\n        return total;\n    }\n\n    static boolean powerAbove(long k, int power, long q) {\n        long v = 1;\n        for (int i = 0; i < power; i++) {\n            v *= k;\n            if (v > q) return true;\n        }\n        return false;\n    }\n\n    static long comfort(long m) {\n        if (m <= 2) return m + 1;\n        long best = m - 1;\n        for (long d = 1; d * d <= m; d++) {\n            if (m % d != 0) continue;\n            long q = m / d;\n            if (q - 1 > d) best = Math.min(best, q - 1);\n            for (int power = 2; ; power++) {\n                long k = (long) Math.pow(q, 1.0 / power) + 1;\n                while (powerAbove(k, power, q)) k--;\n                if (k <= d || k < 2) break;\n                if (repeat(k, power, q) == q) best = Math.min(best, k);\n            }\n        }\n        return best;\n    }\n\n    public static void main(String[] args) {\n        Scanner in = new Scanner(System.in);\n        int n = in.nextInt();\n        long sum = 0;\n        for (int i = 0; i < n; i++) sum += comfort(in.nextLong());\n        System.out.println(sum);\n    }\n}"
+  }
+ },
+ {
+  "slug": "clearing-the-berth",
+  "title": "Clearing the berth",
+  "slot": "hard",
+  "topic": "DP with a stack of heights",
+  "statement": "At the port of Tuticorin, N stacks of boxes stand in one straight line on the berth. A new ship comes tomorrow, so all boxes must be gone tonight. Some stacks may already be empty. A stack never changes its place, and an empty stack stays in the line as an empty place.\n\nPonni can order two machines. The LONG ARM works on a run of stacks. A run is one or more stacks that stand next to each other in the line, with no place left out between them. The LONG ARM takes exactly one box from the top of every stack of the run. It cannot work if even one stack of the run is empty. One use of the LONG ARM costs X rupees, and the price is the same for a short run and a long run.\n\nThe SHORT ARM works on one single stack. It takes away all the boxes that are in this stack at that moment. One use of the SHORT ARM costs Y rupees, and it does not matter how many boxes were in the stack.\n\nPonni can use both machines as many times as she likes, in any order. She may choose a new run for every use of the LONG ARM. She may also use the SHORT ARM on a stack from which the LONG ARM has already taken some boxes. The boxes have different colours, but the ship company does not care. The WAGE of the night is the sum of the prices of all uses. Find the smallest possible WAGE after which every stack is empty.",
+  "plain": "You have a row of N numbers and want all of them to become 0. Move one: choose neighbours that are all above 0 and subtract 1 from each of them, for X rupees. Move two: make one single number 0 at once, for Y rupees. Print the least total money.",
+  "note": "The two machines can share one stack. It is often best to let the long arm go over a high stack a few times, and to clear only its rest with the short arm at the end. If you clear the high stack first, it becomes a hole and the long arm cannot pass over it.",
+  "input": "Line 1: N, the number of stacks.\nLine 2: X, the price of one use of the LONG ARM.\nLine 3: Y, the price of one use of the SHORT ARM.\nNext N lines: one integer each, the number of boxes in a stack, in the order of the line.",
+  "output": "One integer, the smallest possible WAGE.",
+  "constraints": "1 ≤ N ≤ 100000\n1 ≤ X, Y ≤ 1000000\n0 ≤ number of boxes in a stack ≤ 1000000000",
+  "explain": "The stacks have 3, 9, 3, 0 and 1 boxes. The LONG ARM costs 2 and the SHORT ARM costs 5.\nUse the LONG ARM 3 times on stacks 1, 2 and 3. This costs 6 and leaves 0, 6, 0, 0, 1.\nUse the SHORT ARM on stack 2. This costs 5. The LONG ARM would need 6 more uses, which costs 12.\nUse the LONG ARM once on stack 5. This costs 2. The WAGE is 6 + 5 + 2 = 13.",
+  "tests": [
+   {
+    "input": "5\n2\n5\n3\n9\n3\n0\n1",
+    "output": "13"
+   },
+   {
+    "input": "3\n1\n100\n2\n1\n2",
+    "output": "3"
+   }
+  ],
+  "approach": [
+   "The order can be changed so that all short arm uses come last. Then for each stack only one thing matters: how many times the long arm goes over it. Call this the level of the stack.",
+   "Without the short arm the level must be equal to the number of boxes. With the short arm (pay Y) it may be any smaller number too. Going from left to right, each step up of the level costs X, and a step down is free.",
+   "Keep a list of pairs (level, least cost so far). For a new stack with A boxes and the short arm: every level above A falls to A, and all costs grow by Y. The growth can be kept in one common variable.",
+   "For the new stack without the short arm: the level is A, and the cost is the smallest of (old cost + X × (A - old level)) for levels up to A, or just the old cost for levels above A.",
+   "The levels in the list always go up, so only the end of the list changes. Store with each pair the smallest value of cost - X × level up to there, and each stack is quick. The answer is the smallest cost in the list at the end."
+  ],
+  "complexity": "O(N) time, O(N) space",
+  "solution": {
+   "python": "import sys\n\n\ndef main():\n    data = list(map(int, sys.stdin.buffer.read().split()))\n    n, x, y = data[0], data[1], data[2]\n    level = [0]\n    cost = [0]          # real cost = cost + add\n    low = [0]           # smallest cost - x * level up to this pair\n    add = 0\n    for a in data[3:3 + n]:\n        above = None\n        while level and level[-1] > a:\n            c = cost.pop()\n            level.pop()\n            low.pop()\n            if above is None or c < above:\n                above = c\n        keep = None\n        if low:\n            keep = low[-1] + x * a\n        if above is not None and (keep is None or above < keep):\n            keep = above\n        keep += add\n        # with the short arm all old pairs grow by y\n        add += y\n        here = keep - add\n        if above is not None and above < here:\n            here = above\n        if level and level[-1] == a:\n            c = cost.pop()\n            level.pop()\n            low.pop()\n            if c < here:\n                here = c\n        v = here - x * a\n        if low and low[-1] < v:\n            v = low[-1]\n        level.append(a)\n        cost.append(here)\n        low.append(v)\n    print(min(cost) + add)\n\n\nmain()",
+   "java": "import java.io.*;\n\npublic class Main {\n    static StreamTokenizer in = new StreamTokenizer(new BufferedInputStream(System.in));\n\n    static long next() throws IOException {\n        in.nextToken();\n        return (long) in.nval;\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = (int) next();\n        long x = next(), y = next();\n        long[] level = new long[n + 2], cost = new long[n + 2], low = new long[n + 2];\n        int size = 1;\n        long add = 0, none = Long.MAX_VALUE;\n        for (int i = 0; i < n; i++) {\n            long a = next();\n            long above = none;\n            while (size > 0 && level[size - 1] > a) {\n                above = Math.min(above, cost[size - 1]);\n                size--;\n            }\n            long keep = above;\n            if (size > 0) keep = Math.min(keep, low[size - 1] + x * a);\n            keep += add;\n            add += y;\n            long here = Math.min(keep - add, above);\n            if (size > 0 && level[size - 1] == a) {\n                here = Math.min(here, cost[size - 1]);\n                size--;\n            }\n            long v = here - x * a;\n            if (size > 0) v = Math.min(v, low[size - 1]);\n            level[size] = a;\n            cost[size] = here;\n            low[size] = v;\n            size++;\n        }\n        long best = none;\n        for (int i = 0; i < size; i++) best = Math.min(best, cost[i]);\n        System.out.println(best + add);\n    }\n}"
+  }
+ },
+ {
+  "slug": "scenes-before-the-interval",
+  "title": "Scenes before the interval",
+  "slot": "hard",
+  "topic": "Split point with two heaps",
+  "statement": "Latika has finished shooting a comedy film in Belagavi. She has 3 × N scenes, and they are already in the order of the story. For every scene a small test audience has given LAUGH points. A sad scene can have very few points, but never less than 1.\n\nThe film is too long. Exactly N scenes must be cut out and thrown away. Latika can choose any N scenes for this. They do not have to stand next to each other. The scenes that stay are called the PRINT. So the PRINT always has 2 × N scenes. They keep the order of the story, because nobody would understand the film in another order.\n\nEvery cinema stops the film once for tea. This is the interval, and it always comes exactly in the middle of the PRINT. The first N scenes of the PRINT are shown before the interval, and the other N scenes are shown after it. The scenes do not all have the same length, but the interval is fixed by the count of scenes and not by the minutes.\n\nThe producer has a strange belief. People should come to the tea stall in a good mood, and later they should go home and think. So he defines the LIFT of a PRINT: the sum of LAUGH points of all scenes before the interval, minus the sum of LAUGH points of all scenes after the interval. The LIFT can be below 0, and even then he wants the best one. Latika can choose which N scenes she cuts. Find the largest possible LIFT.",
+  "plain": "You have 3N numbers in a fixed order. Remove exactly N of them, any you like. Of the 2N numbers that stay, add the first N and subtract the last N. Print the largest result you can get. It may be negative.",
+  "note": "You cannot simply throw away the N smallest scenes. A small number is bad in the first half but good in the second half, and the middle of the film moves when you cut other scenes.",
+  "input": "Line 1: N.\nNext 3 × N lines: one integer each, the LAUGH points of a scene, in the order of the story.",
+  "output": "One integer, the largest possible LIFT.",
+  "constraints": "1 ≤ N ≤ 50000\n1 ≤ LAUGH points ≤ 1000000000",
+  "explain": "N is 2, so there are 6 scenes with points 5, 1, 8, 2, 9, 3, and 2 of them are cut.\nCut the scene with 1 and the scene with 9. The PRINT is 5, 8, 2, 3.\nBefore the interval there are 5 + 8 = 13 points, after it 2 + 3 = 5 points. The LIFT is 13 - 5 = 8.\nIf the two smallest scenes, 1 and 2, are cut, the PRINT is 5, 8, 9, 3 and the LIFT is only 1.\nNo other choice gives more than 8.",
+  "tests": [
+   {
+    "input": "2\n5\n1\n8\n2\n9\n3",
+    "output": "8"
+   },
+   {
+    "input": "1\n1\n5\n9",
+    "output": "-4"
+   }
+  ],
+  "approach": [
+   "Think of a border in the story: all scenes used before the interval stand left of the border, and all scenes used after it stand right of it. The border can be after scene N, N + 1, up to 2N.",
+   "For a fixed border, take the N largest numbers on its left side and the N smallest numbers on its right side.",
+   "Go from left to right and keep the N largest numbers seen so far in a min-heap. When a new number comes in, the smallest one goes out. Store the sum for every border.",
+   "Go from right to left in the same way with the N smallest numbers.",
+   "The answer is the largest (left sum - right sum) over all borders."
+  ],
+  "complexity": "O(N log N) time, O(N) space",
+  "solution": {
+   "python": "import sys\nfrom heapq import heapify, heappushpop\n\n\ndef main():\n    data = list(map(int, sys.stdin.buffer.read().split()))\n    n = data[0]\n    a = data[1:3 * n + 1]\n    left = a[:n]\n    heapify(left)\n    s = sum(left)\n    big = [s]                       # border after n, n+1, ..., 2n scenes\n    for v in a[n:2 * n]:\n        s += v - heappushpop(left, v)\n        big.append(s)\n    right = [-v for v in a[2 * n:]]\n    heapify(right)\n    s = -sum(right)\n    best = big[n] - s\n    for i in range(n - 1, -1, -1):\n        v = a[n + i]\n        s += v + heappushpop(right, -v)\n        if big[i] - s > best:\n            best = big[i] - s\n    print(best)\n\n\nmain()",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static StreamTokenizer in = new StreamTokenizer(new BufferedInputStream(System.in));\n\n    static int next() throws IOException {\n        in.nextToken();\n        return (int) in.nval;\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next();\n        int[] a = new int[3 * n];\n        for (int i = 0; i < 3 * n; i++) a[i] = next();\n        long[] big = new long[n + 1];\n        PriorityQueue<Integer> left = new PriorityQueue<>();\n        long s = 0;\n        for (int i = 0; i < 2 * n; i++) {\n            left.add(a[i]);\n            s += a[i];\n            if (left.size() > n) s -= left.poll();\n            if (i >= n - 1) big[i - n + 1] = s;\n        }\n        PriorityQueue<Integer> right = new PriorityQueue<>(Collections.reverseOrder());\n        s = 0;\n        long best = Long.MIN_VALUE;\n        for (int i = 3 * n - 1; i >= n; i--) {\n            right.add(a[i]);\n            s += a[i];\n            if (right.size() > n) s -= right.poll();\n            if (i <= 2 * n) best = Math.max(best, big[i - n] - s);\n        }\n        System.out.println(best);\n    }\n}"
+  }
+ },
+ {
+  "slug": "one-run-for-the-truck",
+  "title": "One run for the truck",
+  "slot": "hard",
+  "topic": "Try every run, swap worst with best",
+  "statement": "In the yard of a courier firm at Jamnagar, N crates stand in one straight row. Bhavesh knows the VALUE of every crate, a whole number of rupees. The firm earns money with some crates. Other crates hold old goods that nobody wants, and the firm must pay to get rid of them, so the VALUE of a crate can also be below 0.\n\nA truck will take away some of the crates. It has one long fork, and the fork can lift only a RUN. A RUN is one or more crates that stand next to each other in the row, without leaving out a crate between them. The truck comes only once and takes exactly one RUN. The RUN may be short or it may be the whole row. The truck is strong, so the weight is never a problem.\n\nBefore the truck comes, Bhavesh may use the crane. One use of the crane exchanges the places of two crates. The two crates can be anywhere in the row, near or far from each other. The other crates do not move. The crane can be used at most K times, and it is also fine to use it fewer times or not at all. The same crate may be moved more than once. After the truck has come, the crane is locked.\n\nThe HAUL is the sum of the VALUES of all crates in the RUN that the truck takes. Bhavesh decides how to use the crane, and he also decides which RUN the truck takes. The truck can never leave with nothing, even if the HAUL is then below 0. Find the largest possible HAUL.",
+  "plain": "You have a row of N numbers, some of them negative. You may exchange any two numbers, at most K times. After that choose one part of the row, with at least one number and without gaps. Make the sum of this part as large as possible and print it.",
+  "note": "Do not first look for the best part in the old row and then improve it. A part that is weak now can become the best one after the exchanges. And you must take at least one number, so the answer can be negative.",
+  "input": "Line 1: N, the number of crates.\nLine 2: K, the largest number of times the crane can be used.\nNext N lines: one integer each, the VALUE of a crate, in the order of the row.",
+  "output": "One integer, the largest possible HAUL.",
+  "constraints": "1 ≤ N ≤ 300\n0 ≤ K ≤ 300\n-1000000 ≤ VALUE ≤ 1000000",
+  "explain": "The row is 6, -4, 5, -9, 7, 1 and the crane can be used once.\nWithout the crane the best RUN is the last two crates with 7 + 1 = 8.\nExchange -4 and 7: the row becomes 6, 7, 5, -9, -4, 1, and the first three crates give 18.\nExchange 6 and -9: the row becomes -9, -4, 5, 6, 7, 1, and the last four crates give 5 + 6 + 7 + 1 = 19.\nNothing gives more than 19.",
+  "tests": [
+   {
+    "input": "6\n1\n6\n-4\n5\n-9\n7\n1",
+    "output": "19"
+   },
+   {
+    "input": "3\n2\n-4\n-2\n-7",
+    "output": "-2"
+   }
+  ],
+  "approach": [
+   "Fix the places of the RUN first: a start and an end. There are only about N²/2 choices.",
+   "For a fixed RUN an exchange helps only if it brings a crate from outside in, and a worse crate from inside out.",
+   "So put the inside values in order from small to large, and the outside values from large to small. Exchange the first with the first, the second with the second, and so on, while the outside value is larger and at most K times.",
+   "When the end moves one place to the right, one value goes from the outside list to the inside list. Both lists can be kept in order all the time, so there is no need to sort again.",
+   "Print the best sum over all starts and ends."
+  ],
+  "complexity": "O(N³) time in the worst case with a small constant, O(N) space",
+  "solution": {
+   "python": "import sys\nfrom bisect import insort, bisect_left\n\n\ndef main():\n    data = list(map(int, sys.stdin.read().split()))\n    n, k = data[0], data[1]\n    a = data[2:2 + n]\n    order = sorted(a)\n    best = max(a)\n    for i in range(n):\n        inside = []\n        outside = order[:]\n        total = 0\n        for j in range(i, n):\n            v = a[j]\n            insort(inside, v)\n            del outside[bisect_left(outside, v)]\n            total += v\n            s = total\n            left = k\n            for small, large in zip(inside, reversed(outside)):\n                if left == 0 or large <= small:\n                    break\n                s += large - small\n                left -= 1\n            if s > best:\n                best = s\n    print(best)\n\n\nmain()",
+   "java": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner in = new Scanner(System.in);\n        int n = in.nextInt(), k = in.nextInt();\n        int[] a = new int[n];\n        for (int i = 0; i < n; i++) a[i] = in.nextInt();\n        int[] order = a.clone();\n        Arrays.sort(order);\n        long best = Long.MIN_VALUE;\n        for (int i = 0; i < n; i++) {\n            int[] inside = new int[n], outside = order.clone();\n            int size = 0, rest = n;\n            long total = 0;\n            for (int j = i; j < n; j++) {\n                int v = a[j];\n                total += v;\n                int p = size++;\n                while (p > 0 && inside[p - 1] > v) {\n                    inside[p] = inside[p - 1];\n                    p--;\n                }\n                inside[p] = v;\n                int q = 0;\n                while (outside[q] != v) q++;\n                rest--;\n                for (; q < rest; q++) outside[q] = outside[q + 1];\n                long s = total;\n                for (int t = 0; t < k && t < size && t < rest; t++) {\n                    int gain = outside[rest - 1 - t] - inside[t];\n                    if (gain <= 0) break;\n                    s += gain;\n                }\n                best = Math.max(best, s);\n            }\n        }\n        System.out.println(best);\n    }\n}"
+  }
+ },
+ {
+  "slug": "the-vaccine-van",
+  "title": "The vaccine van",
+  "slot": "hard",
+  "topic": "Shortest path with a budget",
+  "statement": "A hospital in Palakkad must send a box of vaccine to a small health centre in the hills. There are N towns, numbered from 1 to N. The hospital is in town 1 and the health centre is in town N. Between the towns there are M roads. Each road joins two different towns and can be used in both directions.\n\nThe box is packed in ice, and ice does not wait. For every road the driver Irfan knows the TIME in minutes, which is the same in both directions. The van does not stop in the towns, so the time of a trip is the sum of the TIME of all roads it uses.\n\nEvery road also has a TOLL in rupees, and on some roads the TOLL is 0. The TOLL must be paid each time the van enters the road, again the same in both directions. The accounts office has given Irfan B rupees for the trip and not one rupee more. He may spend all of it. The fuel is already in the tank and costs him nothing.\n\nA trip is a way from town 1 to town N along the roads. A trip is ALLOWED if the sum of the TOLLS it pays is not more than B. An ALLOWED trip is called FRESH if no other ALLOWED trip takes less time. There can be several FRESH trips, and they do not always cost the same. The accounts office wants its money back, so Irfan takes a FRESH trip with the smallest sum of TOLLS.\n\nFind the time and the sum of TOLLS of the trip that Irfan takes. If no trip is ALLOWED, print -1.",
+  "plain": "Towns are joined by two-way roads, and each road has a time and a price. Go from town 1 to town N and pay at most B in total. Among such trips take the least total time. If several trips have this same least time, take the cheapest of them. Print its time and its price, or -1 if you cannot arrive with B rupees.",
+  "note": "The quickest way to a town in the middle is not always the right one. It may have used so much money that the rest of the trip cannot be paid.",
+  "input": "Line 1: N, the number of towns.\nLine 2: M, the number of roads.\nLine 3: B, the money for the trip.\nNext M lines: four integers U, V, TIME and TOLL for a road that joins the towns U and V. Two towns can be joined by more than one road.",
+  "output": "One line with two integers, the time and the sum of TOLLS, or only -1 if no trip is ALLOWED.",
+  "constraints": "2 ≤ N ≤ 300, 1 ≤ M ≤ 1000, 0 ≤ B ≤ 500\n1 ≤ TIME ≤ 1000000, 0 ≤ TOLL ≤ 500",
+  "explain": "There are 4 towns and B is 9.\nThe trip 1, 2, 4 takes only 4 minutes, but its TOLLS are 5 + 5 = 10. This is more than 9, so it is not ALLOWED.\nThe road from 1 straight to 4 takes 6 minutes and costs 7. The trip 1, 3, 4 also takes 3 + 3 = 6 minutes and costs 2 + 3 = 5.\nThe trips 1, 2, 3, 4 and 1, 3, 2, 4 take 6 minutes too, and they cost 9 and 8.\nNo ALLOWED trip is quicker than 6 minutes, so all four are FRESH. The cheapest one costs 5, and the answer is 6 5.",
+  "tests": [
+   {
+    "input": "4\n6\n9\n1 2 2 5\n2 4 2 5\n1 3 3 2\n3 4 3 3\n1 4 6 7\n2 3 1 1",
+    "output": "6 5"
+   },
+   {
+    "input": "3\n2\n4\n1 2 1 3\n2 3 1 2",
+    "output": "-1"
+   }
+  ],
+  "approach": [
+   "Only the place is not enough to describe the van. Describe it by (town, money already paid). There are at most N × (B + 1) such states.",
+   "Keep the states in a heap, ordered by time first and then by money. Always take out the smallest one.",
+   "When a town is taken out again with the same or more money than before, throw this state away: it is later and not cheaper, so it can never be better.",
+   "From a state go over every road of the town, if the money still fits into B.",
+   "The first time town N comes out of the heap, its time and money are the answer. If the heap gets empty before that, print -1."
+  ],
+  "complexity": "O(M · B · log(M · B)) time, O(M · B) space",
+  "solution": {
+   "python": "import sys\nfrom heapq import heappush, heappop\n\n\ndef main():\n    data = list(map(int, sys.stdin.read().split()))\n    n, m, b = data[0], data[1], data[2]\n    roads = [[] for _ in range(n + 1)]\n    p = 3\n    for _ in range(m):\n        u, v, t, c = data[p:p + 4]\n        p += 4\n        roads[u].append((v, t, c))\n        roads[v].append((u, t, c))\n    paid = [b + 1] * (n + 1)       # least money with which a town came out\n    best = [[None] * (b + 1) for _ in range(n + 1)]\n    heap = [(0, 0, 1)]\n    while heap:\n        time, money, u = heappop(heap)\n        if money >= paid[u]:\n            continue\n        if u == n:\n            print(time, money)\n            return\n        paid[u] = money\n        for v, t, c in roads[u]:\n            c += money\n            if c < paid[v]:\n                t += time\n                old = best[v][c]\n                if old is None or t < old:\n                    best[v][c] = t\n                    heappush(heap, (t, c, v))\n    print(-1)\n\n\nmain()",
+   "java": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner in = new Scanner(System.in);\n        int n = in.nextInt(), m = in.nextInt(), b = in.nextInt();\n        List<List<int[]>> roads = new ArrayList<>();\n        for (int i = 0; i <= n; i++) roads.add(new ArrayList<>());\n        for (int i = 0; i < m; i++) {\n            int u = in.nextInt(), v = in.nextInt(), t = in.nextInt(), c = in.nextInt();\n            roads.get(u).add(new int[]{v, t, c});\n            roads.get(v).add(new int[]{u, t, c});\n        }\n        int[] paid = new int[n + 1];\n        Arrays.fill(paid, b + 1);\n        long[][] best = new long[n + 1][b + 1];\n        for (long[] row : best) Arrays.fill(row, Long.MAX_VALUE);\n        PriorityQueue<long[]> heap = new PriorityQueue<>(\n            (x, y) -> x[0] != y[0] ? Long.compare(x[0], y[0]) : Long.compare(x[1], y[1]));\n        heap.add(new long[]{0, 0, 1});\n        while (!heap.isEmpty()) {\n            long[] s = heap.poll();\n            int money = (int) s[1], u = (int) s[2];\n            if (money >= paid[u]) continue;\n            if (u == n) {\n                System.out.println(s[0] + \" \" + money);\n                return;\n            }\n            paid[u] = money;\n            for (int[] e : roads.get(u)) {\n                int c = money + e[2];\n                long t = s[0] + e[1];\n                if (c < paid[e[0]] && t < best[e[0]][c]) {\n                    best[e[0]][c] = t;\n                    heap.add(new long[]{t, c, e[0]});\n                }\n            }\n        }\n        System.out.println(-1);\n    }\n}"
+  }
+ },
+ {
+  "slug": "the-register-of-lost-letters",
+  "title": "The register of lost letters",
+  "slot": "hard",
+  "topic": "Topological order, smallest first",
+  "statement": "A library in Dharwad has found an old register with N words, one word on each line. The writer used the same small letters a to z that we use today. But the words look mixed up, and the visitors laugh at the poor man. Mridula does not laugh. She thinks that he had his own alphabet, in which the letters stood in another order.\n\nAn ORDER is a row of letters. It has every letter that is somewhere in the register, each of them exactly once, and no other letters. Some letters that we know may be missing in the register, and then they are missing in the ORDER too.\n\nTake two different words and an ORDER. Read both words from the left and find the first place where they have different letters. The word whose letter stands earlier in the ORDER is the EARLIER word. If one word ends before any different letter is found, then the shorter word is the EARLIER word.\n\nAn ORDER is called FAITHFUL if for every two words on neighbouring lines of the register one of these is true: the two words are equal, or the word on the upper line is the EARLIER word. The register is very dusty and some lines are written in red ink, but the colour has no meaning.\n\nSometimes many ORDERS are FAITHFUL. Then Mridula takes the one that would come first in our own dictionary, which uses the usual a to z. Sometimes no ORDER is FAITHFUL, and then the writer simply made a mistake. Find the ORDER that Mridula takes, or print IMPOSSIBLE if no ORDER is FAITHFUL.",
+  "plain": "The words are sorted, but by an unknown alphabet. Find this alphabet, using only the letters that appear in the words. If several alphabets fit, print the one that is first in our normal a to z order. If none fits, print IMPOSSIBLE.",
+  "note": "Two neighbour words give only one fact, from the first place where they differ. All later letters say nothing. And a longer word that stands directly above its own beginning makes everything impossible.",
+  "input": "Line 1: N, the number of words.\nNext N lines: one word each, small letters a to z only, from the top line to the bottom line.",
+  "output": "One line: the letters of the ORDER written together without spaces, or the word IMPOSSIBLE.",
+  "constraints": "1 ≤ N ≤ 10000\n1 ≤ length of a word ≤ 20",
+  "explain": "The words are cb, cbd, ab and ad. The letters in use are a, b, c and d.\ncb and cbd: the first word ends, and it is the shorter one, so this is fine for every ORDER.\ncbd and ab: the first place is different, so c must stand before a.\nab and ad: the second place is different, so b must stand before d.\nOf all rows with c before a and b before d, the first one in our dictionary is bcad.",
+  "tests": [
+   {
+    "input": "4\ncb\ncbd\nab\nad",
+    "output": "bcad"
+   },
+   {
+    "input": "2\nrama\nram",
+    "output": "IMPOSSIBLE"
+   }
+  ],
+  "approach": [
+   "Look at each pair of neighbour words. Find the first place with different letters x and y, and write down the fact: x stands before y.",
+   "If there is no such place and the upper word is longer, the answer is IMPOSSIBLE.",
+   "For every letter count how many different letters must stand before it.",
+   "Now build the row. In each step take the smallest letter in a to z order that is not used yet and has count 0. Write it down and lower the counts of the letters that must come after it.",
+   "If letters are left but none of them has count 0, the facts run in a circle, so print IMPOSSIBLE."
+  ],
+  "complexity": "O(total number of letters) time, O(1) extra space for the 26 letters",
+  "solution": {
+   "python": "import sys\n\n\ndef main():\n    words = sys.stdin.read().split()[1:]\n    letters = sorted(set(''.join(words)))\n    after = {c: set() for c in letters}\n    before = {c: 0 for c in letters}\n    for a, b in zip(words, words[1:]):\n        for x, y in zip(a, b):\n            if x != y:\n                if y not in after[x]:\n                    after[x].add(y)\n                    before[y] += 1\n                break\n        else:\n            if len(a) > len(b):\n                print('IMPOSSIBLE')\n                return\n    row = []\n    while letters:\n        for c in letters:\n            if before[c] == 0:\n                break\n        else:\n            print('IMPOSSIBLE')\n            return\n        letters.remove(c)\n        row.append(c)\n        for y in after[c]:\n            before[y] -= 1\n    print(''.join(row))\n\n\nmain()",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    public static void main(String[] args) throws IOException {\n        BufferedReader in = new BufferedReader(new InputStreamReader(System.in));\n        int n = Integer.parseInt(in.readLine().trim());\n        boolean[] used = new boolean[26];\n        boolean[][] after = new boolean[26][26];\n        String up = \"\";\n        boolean ok = true;\n        for (int i = 0; i < n; i++) {\n            String w = in.readLine().trim();\n            for (char c : w.toCharArray()) used[c - 'a'] = true;\n            int p = 0;\n            while (p < up.length() && p < w.length() && up.charAt(p) == w.charAt(p)) p++;\n            if (p < up.length()) {\n                if (p == w.length()) ok = false;\n                else after[up.charAt(p) - 'a'][w.charAt(p) - 'a'] = true;\n            }\n            up = w;\n        }\n        int total = 0;\n        for (boolean u : used) if (u) total++;\n        StringBuilder row = new StringBuilder();\n        while (ok && row.length() < total) {\n            int pick = -1;\n            for (int c = 0; c < 26 && pick < 0; c++) {\n                if (!used[c]) continue;\n                boolean free = true;\n                for (int b = 0; b < 26; b++) if (used[b] && after[b][c]) free = false;\n                if (free) pick = c;\n            }\n            if (pick < 0) ok = false;\n            else {\n                used[pick] = false;\n                row.append((char) ('a' + pick));\n            }\n        }\n        System.out.println(ok ? row.toString() : \"IMPOSSIBLE\");\n    }\n}"
+  }
+ },
+ {
+  "slug": "chains-of-the-weather-office",
+  "title": "Chains of the weather office",
+  "slot": "hard",
+  "topic": "Prefix sums on a tree",
+  "statement": "The weather office has N stations, numbered from 1 to N. Station 1 is the main station in Bikaner. Every other station has exactly one HEAD, which is another station, and it sends its report only to its HEAD. If you go from any station to its HEAD, then to the HEAD of that one, and so on, you always reach station 1 in the end. One station can be the HEAD of many stations or of none.\n\nEvery morning each station measures how much the temperature has changed since yesterday. This number is called the CHANGE of the station. It is above 0 on a warmer day, below 0 on a colder day, and it can also be 0.\n\nVasudha studies how the weather moves through the office. She starts at any station she likes. From there she may step to a station whose HEAD is the station where she stands now, and from there again in the same way. She can stop at any time. The stations she has visited, from the first to the last, form a CHAIN. A CHAIN with only one station is also fine, and a CHAIN does not have to start at station 1. She never steps up to a HEAD, and she never steps sideways. The rain gauges of the stations are of three different makes, which does not matter today.\n\nThe DRIFT of a CHAIN is the sum of the CHANGES of all stations in it. A CHAIN is called PERFECT if its DRIFT is exactly S. Two CHAINS are different if they start at different stations or end at different stations. Find the number of PERFECT CHAINS.",
+  "plain": "You have a tree with a number on every place. Place 1 is the top. Take any way that only goes down, from any place to any place below it, or just one single place. Count the ways whose numbers add up to exactly S.",
+  "note": "Numbers can be 0 or negative. So you may not stop going down when the sum reaches S or becomes larger than S. A longer way can come back to S again.",
+  "input": "Line 1: N, the number of stations.\nLine 2: S.\nNext N lines: one integer each, the CHANGE of station 1, station 2, and so on up to station N.\nNext N - 1 lines: one integer each, the HEAD of station 2, the HEAD of station 3, and so on up to station N.",
+  "output": "One integer, the number of PERFECT CHAINS.",
+  "constraints": "1 ≤ N ≤ 100000\n-1000000000 ≤ S ≤ 1000000000\n-1000000000 ≤ CHANGE ≤ 1000000000",
+  "explain": "S is 3. Station 1 is the HEAD of 2 and 5, station 2 is the HEAD of 3 and 4, and station 3 is the HEAD of 6.\nThe CHANGES of stations 1 to 6 are 3, -1, 1, 4, 0, 3.\nStation 1 alone has DRIFT 3, and so has station 6 alone.\nThe CHAIN 1, 5 has 3 + 0 = 3. The CHAIN 1, 2, 3 has 3 - 1 + 1 = 3. The CHAIN 2, 4 has -1 + 4 = 3. The CHAIN 2, 3, 6 has -1 + 1 + 3 = 3.\nThese are all, so the answer is 6.",
+  "tests": [
+   {
+    "input": "6\n3\n3\n-1\n1\n4\n0\n3\n1\n2\n2\n1\n3",
+    "output": "6"
+   },
+   {
+    "input": "3\n5\n2\n2\n2\n1\n1",
+    "output": "0"
+   }
+  ],
+  "approach": [
+   "For each station let T be the sum of all CHANGES from station 1 down to this station.",
+   "A CHAIN from station A down to station B has the DRIFT T(B) - T(HEAD of A). For A = 1 the second part is 0.",
+   "So for each station B count the stations above it, and the 0 at the very top, whose T is equal to T(B) - S.",
+   "Walk through the tree and keep a table: how often does each value of T appear on the way from the top to the station where we are now. Add a value when you go in, and take it out when you leave the station.",
+   "Walk with your own list of open stations and not with a function that calls itself, because the tree can be 100000 stations deep."
+  ],
+  "complexity": "O(N) time, O(N) space",
+  "solution": {
+   "python": "import sys\n\n\ndef main():\n    data = list(map(int, sys.stdin.buffer.read().split()))\n    n, s = data[0], data[1]\n    change = [0] + data[2:2 + n]\n    under = [[] for _ in range(n + 1)]\n    for i, h in enumerate(data[2 + n:2 * n + 1], 2):\n        under[h].append(i)\n    total = [0] * (n + 1)\n    seen = {0: 1}\n    total[1] = change[1]\n    answer = 0\n    todo = [1]\n    while todo:\n        u = todo.pop()\n        if u < 0:                      # leave station -u\n            seen[total[-u]] -= 1\n            continue\n        t = total[u]\n        answer += seen.get(t - s, 0)\n        seen[t] = seen.get(t, 0) + 1\n        todo.append(-u)\n        for v in under[u]:\n            total[v] = t + change[v]\n            todo.append(v)\n    print(answer)\n\n\nmain()",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static StreamTokenizer in = new StreamTokenizer(new BufferedInputStream(System.in));\n\n    static int next() throws IOException {\n        in.nextToken();\n        return (int) in.nval;\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next();\n        long s = next();\n        long[] total = new long[n + 1];\n        for (int i = 1; i <= n; i++) total[i] = next();\n        int[] first = new int[n + 1], nxt = new int[n + 1];\n        for (int i = 2; i <= n; i++) {\n            int h = next();\n            nxt[i] = first[h];\n            first[h] = i;\n        }\n        Map<Long, Integer> seen = new HashMap<>();\n        seen.put(0L, 1);\n        long answer = 0;\n        int[] todo = new int[2 * n + 2];\n        int size = 0;\n        todo[size++] = 1;\n        while (size > 0) {\n            int u = todo[--size];\n            if (u < 0) {\n                seen.merge(total[-u], -1, Integer::sum);\n                continue;\n            }\n            answer += seen.getOrDefault(total[u] - s, 0);\n            seen.merge(total[u], 1, Integer::sum);\n            todo[size++] = -u;\n            for (int v = first[u]; v != 0; v = nxt[v]) {\n                total[v] += total[u];\n                todo[size++] = v;\n            }\n        }\n        System.out.println(answer);\n    }\n}"
+  }
+ },
+ {
+  "slug": "the-longest-equal-piece",
+  "title": "The longest equal piece",
+  "slot": "hard",
+  "topic": "Counting by multiples, exact divisor",
+  "statement": "A sports club in Karimnagar has N old wooden poles in its shed. The length of every pole is a whole number of centimetres. Two poles can have the same length, but they are still two different poles.\n\nThe coach Kishore wants to make small sticks for a children’s game. First he chooses a BUNDLE. A BUNDLE is one or more of the poles from the shed. It does not matter in which order he takes them out. Two BUNDLES are different if there is at least one pole that is in one of them and not in the other. The poles are painted in different colours, but the saw does not care about that.\n\nThen he saws every pole of the BUNDLE into sticks. There are two rules. All sticks that come from the BUNDLE must have the same length, and this length must be a whole number of centimetres. And no wood may be left over, so every pole of the BUNDLE must be used up completely. A pole that already has the right length is not sawn at all, and it counts as one stick.\n\nFor most BUNDLES more than one stick length follows these rules. The REACH of a BUNDLE is the longest stick length that follows them. For example, a BUNDLE with only one pole has a REACH equal to the length of this pole.\n\nThe rules of the game say that a stick must be exactly G centimetres long. So a BUNDLE is called FAIR if its REACH is exactly G. It is not enough that sticks of G centimetres are possible. Find the number of FAIR BUNDLES. This number can be huge, so print the remainder when it is divided by 1000000007.",
+  "plain": "You have N numbers. Choose one or more of them. For each choice look at the largest whole number that divides all the chosen numbers. Count the choices where this number is exactly G. Equal numbers at different places count as different. Print the count modulo 1000000007.",
+  "note": "If G divides every chosen number, the choice can still be wrong. The poles 4 and 8 can be cut into sticks of 2, but their REACH is 4 and not 2.",
+  "input": "Line 1: N, the number of poles.\nLine 2: G.\nNext N lines: one integer each, the length of a pole.",
+  "output": "One integer, the number of FAIR BUNDLES modulo 1000000007.",
+  "constraints": "1 ≤ N ≤ 100000\n1 ≤ G ≤ 300000, 1 ≤ length of a pole ≤ 300000",
+  "explain": "G is 2. The poles have the lengths 4, 6, 8, 6 and 3.\nThe pole with 3 can never be used, because 3 cannot be cut into sticks of 2.\nWith 4 and 6 the REACH is 2, and with 6 and 8 too. With 4 and 8 the REACH is 4. With the two poles of 6 it is 6.\nA FAIR BUNDLE needs at least one pole of 6, and at least one of 4 and 8. The poles of 6 can be chosen in 3 ways, and 4 and 8 also in 3 ways.\nSo there are 3 × 3 = 9 FAIR BUNDLES.",
+  "tests": [
+   {
+    "input": "5\n2\n4\n6\n8\n6\n3",
+    "output": "9"
+   },
+   {
+    "input": "3\n5\n10\n20\n30",
+    "output": "0"
+   }
+  ],
+  "approach": [
+   "For a number D, let C(D) be how many poles have a length that D divides. From these poles we can make 2^C(D) - 1 choices, and in each of them D divides everything.",
+   "But the largest common divisor can then be D, 2D, 3D and so on. So exact(D) = 2^C(D) - 1 - exact(2D) - exact(3D) - ...",
+   "Start with the largest multiple of G and go down to G. Then all larger values are already known.",
+   "Only the multiples of G are needed. Going over all multiples of all these numbers is quick, because the steps get longer and longer.",
+   "Take the remainder after every step and print exact(G)."
+  ],
+  "complexity": "O(N + V log V) time, O(N + V) space, V = largest length",
+  "solution": {
+   "python": "import sys\n\n\ndef main():\n    data = list(map(int, sys.stdin.buffer.read().split()))\n    n, g = data[0], data[1]\n    mod = 10 ** 9 + 7\n    # divide everything by g, then the exact value must be 1\n    a = [x // g for x in data[2:2 + n] if x % g == 0]\n    if not a:\n        print(0)\n        return\n    top = max(a)\n    count = [0] * (top + 1)\n    for x in a:\n        count[x] += 1\n    power = [1] * (n + 1)\n    for i in range(1, n + 1):\n        power[i] = power[i - 1] * 2 % mod\n    exact = [0] * (top + 1)\n    for d in range(top, 0, -1):\n        c = sum(count[d::d])\n        if c:\n            exact[d] = (power[c] - 1 - sum(exact[2 * d::d])) % mod\n    print(exact[1])\n\n\nmain()",
+   "java": "import java.io.*;\n\npublic class Main {\n    static StreamTokenizer in = new StreamTokenizer(new BufferedInputStream(System.in));\n\n    static int next() throws IOException {\n        in.nextToken();\n        return (int) in.nval;\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next(), g = next(), top = 300000;\n        long mod = 1000000007L;\n        int[] count = new int[top + 1];\n        for (int i = 0; i < n; i++) count[next()]++;\n        long[] power = new long[n + 1];\n        power[0] = 1;\n        for (int i = 1; i <= n; i++) power[i] = power[i - 1] * 2 % mod;\n        long[] exact = new long[top + 1];\n        for (int d = top / g * g; d >= g; d -= g) {\n            int c = 0;\n            long s = 0;\n            for (int m = d; m <= top; m += d) {\n                c += count[m];\n                s += exact[m];\n            }\n            exact[d] = ((power[c] - 1 - s) % mod + mod) % mod;\n        }\n        System.out.println(exact[g]);\n    }\n}"
+  }
+ },
+ {
+  "slug": "keys-on-one-ring",
+  "title": "Keys on one ring",
+  "slot": "hard",
+  "topic": "Longest chain through prime factors",
+  "statement": "A big hotel in Ajmer has a wooden board with N hooks in one line. On every hook hangs one key, and a number is cut into every key. The numbers are not room numbers. An old locksmith made them long ago, and two keys can have the same number.\n\nTwo keys are called FRIENDS if there is a whole number larger than 1 that divides both of their numbers. For example, 10 and 15 are FRIENDS because of 5, but 8 and 9 are not FRIENDS. Two keys with the same number are FRIENDS too, unless that number is 1, because no number larger than 1 divides 1.\n\nThe night manager Gauri has to put some of the keys on a long metal ring. She walks along the board once, from the first hook to the last, and she never walks back. At each hook she either takes the key or leaves it there. A key that she takes goes onto the ring behind the key she took before it. The keys she leaves on the board do not matter at all, and there can be many of them between two keys that she takes.\n\nThe ring makes a terrible noise if two keys that are next to each other on it do not fit together. So the ring is called SILENT if every key on it, except the first one, is a FRIEND of the key that was put on just before it. Keys that are not next to each other on the ring do not have to be FRIENDS. The ring is open, so the last key does not touch the first key. A ring with only one key is always SILENT, whatever its number is.\n\nFind the largest number of keys that a SILENT ring can have.",
+  "plain": "You have a row of N numbers. Choose some of them and keep their order. Every chosen number and the chosen number just before it must have a common divisor larger than 1. Print how many numbers you can choose at most.",
+  "note": "Not all chosen numbers need the same common divisor. In 6, 10, 15 the pairs use 2 and then 5, and there is no single number above 1 that divides all three.",
+  "input": "Line 1: N, the number of keys.\nNext N lines: one integer each, the number on a key, from the first hook to the last.",
+  "output": "One integer, the largest number of keys on a SILENT ring.",
+  "constraints": "1 ≤ N ≤ 100000\n1 ≤ number on a key ≤ 1000000",
+  "explain": "The keys are 6, 10, 7, 15, 1 and 9.\nTake 6, 10, 15 and 9. 6 and 10 are both divided by 2, 10 and 15 by 5, and 15 and 9 by 3. The ring is SILENT with 4 keys.\nThe key 7 has no FRIEND here, and the key 1 can never have one. So 5 keys are not possible.\nThe answer is 4.",
+  "tests": [
+   {
+    "input": "6\n6\n10\n7\n15\n1\n9",
+    "output": "4"
+   },
+   {
+    "input": "3\n1\n1\n1",
+    "output": "1"
+   }
+  ],
+  "approach": [
+   "Two numbers have a common divisor above 1 exactly when some prime number divides both.",
+   "For each prime P keep best[P]: the largest ring so far whose last key is divided by P.",
+   "For a new key with the primes P1, P2 and so on, the longest ring that ends with it has 1 + the largest of best[P1], best[P2], ... keys. Then store this length for all of its primes.",
+   "A key with the number 1 has no primes, so its ring has only 1 key.",
+   "To find the primes quickly, prepare once a table with the smallest prime that divides each number up to 1000000. Then divide again and again by the prime from the table."
+  ],
+  "complexity": "O(V log log V + N log V) time, O(V) space, V = largest number",
+  "solution": {
+   "python": "import sys\n\n\ndef main():\n    data = list(map(int, sys.stdin.buffer.read().split()))\n    a = data[1:data[0] + 1]\n    top = max(a)\n    small = list(range(top + 1))        # smallest prime that divides x\n    root = int(top ** 0.5) + 1\n    for i in range(root, 1, -1):\n        if i * i <= top and all(i % j for j in range(2, int(i ** 0.5) + 1)):\n            small[i * i::i] = [i] * len(range(i * i, top + 1, i))\n    best = [0] * (top + 1)\n    answer = 1\n    for x in a:\n        primes = []\n        while x > 1:\n            q = small[x]\n            primes.append(q)\n            while x % q == 0:\n                x //= q\n        if primes:\n            length = 1 + max([best[q] for q in primes])\n            for q in primes:\n                best[q] = length\n            if length > answer:\n                answer = length\n    print(answer)\n\n\nmain()",
+   "java": "import java.io.*;\n\npublic class Main {\n    static StreamTokenizer in = new StreamTokenizer(new BufferedInputStream(System.in));\n\n    static int next() throws IOException {\n        in.nextToken();\n        return (int) in.nval;\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next(), top = 1000000;\n        int[] small = new int[top + 1];\n        for (int i = 2; i <= top; i++) {\n            if (small[i] != 0) continue;\n            for (int j = i; j <= top; j += i) if (small[j] == 0) small[j] = i;\n        }\n        int[] best = new int[top + 1];\n        int answer = 1;\n        for (int i = 0; i < n; i++) {\n            int x = next(), length = 0;\n            for (int y = x; y > 1; y /= small[y]) length = Math.max(length, best[small[y]]);\n            length++;\n            for (int y = x; y > 1; y /= small[y]) best[small[y]] = length;\n            answer = Math.max(answer, length);\n        }\n        System.out.println(answer);\n    }\n}"
+  }
+ },
+ {
+  "slug": "shots-from-the-helicopter",
+  "title": "Shots from the helicopter",
+  "slot": "hard",
+  "topic": "BFS and visiting order with bitmask DP",
+  "statement": "A film crew works in the hills near Siliguri. On the map there are N villages, numbered from 1 to N, and M footpaths. Each footpath joins two different villages and can be walked in both directions. The director has marked K of the villages, because she wants one shot in each of them. The other villages are not marked, but the crew may walk through them.\n\nA helicopter brings the crew in the morning. It can put them down in any village, marked or not, and flying costs nothing. After that the crew has only its feet. In the evening the helicopter picks them up from the village where they are at that moment, and this can also be any village. It flies only these two times.\n\nSohail carries the camera, and he counts the STAGES. One STAGE is one walk along one footpath, from one end to the other. All footpaths count the same, even if one is steep and another one is flat. If the crew walks along the same footpath again, in the same or in the other direction, it is a new STAGE. The crew may also come to the same village many times.\n\nA shot in a marked village can be taken as soon as the crew is there. The village where the helicopter puts them down counts as visited too. The shots can be taken in any order, because the film is cut later in the studio.\n\nA TOUR is a choice of the first village and of all the walks after it, so that every marked village is visited at least once. Find the smallest number of STAGES in a TOUR. If no TOUR exists, print -1.",
+  "plain": "You have places and two-way paths, and K places are marked. Start in any place you like and walk until you have been in every marked place. You can stop anywhere. Each use of a path costs 1. Print the smallest cost, or -1 if the marked places cannot all be reached in one walk.",
+  "note": "You do not have to start in village 1, and you do not have to come back at the end. Also, always going to the nearest marked village next can give a longer walk than needed.",
+  "input": "Line 1: N, the number of villages.\nLine 2: M, the number of footpaths.\nLine 3: K, the number of marked villages.\nNext K lines: one integer each, the number of a marked village. All K numbers are different.\nNext M lines: two integers U and V, the villages joined by a footpath. The same two villages can be joined by more than one footpath.",
+  "output": "One integer, the smallest number of STAGES in a TOUR, or -1.",
+  "constraints": "1 ≤ N ≤ 10000, 0 ≤ M ≤ 20000\n1 ≤ K ≤ 12, K ≤ N",
+  "explain": "The marked villages are 2, 5 and 6. The footpaths are 1-2, 2-3, 3-4, 4-5 and 3-6.\nStart in village 2 and walk 2, 3, 6, 3, 4, 5. All marked villages are visited, and these are 5 STAGES.\nFrom 2 first to 5 and then to 6 would be 3 + 3 = 6 STAGES. A start in village 1 only adds one more.\nNo TOUR has fewer than 5 STAGES.",
+  "tests": [
+   {
+    "input": "6\n5\n3\n2\n5\n6\n1 2\n2 3\n3 4\n4 5\n3 6",
+    "output": "5"
+   },
+   {
+    "input": "4\n2\n2\n1\n4\n1 2\n3 4",
+    "output": "-1"
+   }
+  ],
+  "approach": [
+   "A best walk starts in a marked village and ends in a marked village. Everything before the first and after the last one is useless.",
+   "Between two marked villages the crew takes a shortest way. So start one search from each marked village, step by step in rings, and note the distance to all other marked villages.",
+   "Now only the order of the K villages is left. Let best[done][last] be the fewest STAGES when the set of villages in done is visited and the crew stands in last.",
+   "To go on, add each village that is not in done, and add its distance from last. There are only 4096 sets for 12 villages.",
+   "Print the smallest best value for the full set. If some marked village cannot be reached from another one, print -1."
+  ],
+  "complexity": "O(K · (N + M) + 2^K · K²) time, O(N + M + 2^K · K) space",
+  "solution": {
+   "python": "import sys\n\n\ndef main():\n    data = list(map(int, sys.stdin.buffer.read().split()))\n    n, m, k = data[0], data[1], data[2]\n    marked = data[3:3 + k]\n    near = [[] for _ in range(n + 1)]\n    p = 3 + k\n    for _ in range(m):\n        u, v = data[p], data[p + 1]\n        p += 2\n        near[u].append(v)\n        near[v].append(u)\n    far = []\n    for s in marked:\n        dist = [-1] * (n + 1)\n        dist[s] = 0\n        order = [s]\n        for u in order:\n            d = dist[u] + 1\n            for v in near[u]:\n                if dist[v] < 0:\n                    dist[v] = d\n                    order.append(v)\n        row = [dist[t] for t in marked]\n        if min(row) < 0:\n            print(-1)\n            return\n        far.append(row)\n    none = 10 ** 9\n    full = (1 << k) - 1\n    best = [[none] * k for _ in range(full + 1)]\n    for i in range(k):\n        best[1 << i][i] = 0\n    for done in range(1, full):\n        for last in range(k):\n            c = best[done][last]\n            if c == none:\n                continue\n            row = far[last]\n            for t in range(k):\n                if not done >> t & 1:\n                    new = done | 1 << t\n                    if c + row[t] < best[new][t]:\n                        best[new][t] = c + row[t]\n    print(min(best[full]))\n\n\nmain()",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static StreamTokenizer in = new StreamTokenizer(new BufferedInputStream(System.in));\n\n    static int next() throws IOException {\n        in.nextToken();\n        return (int) in.nval;\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next(), m = next(), k = next();\n        int[] marked = new int[k];\n        for (int i = 0; i < k; i++) marked[i] = next();\n        List<List<Integer>> near = new ArrayList<>();\n        for (int i = 0; i <= n; i++) near.add(new ArrayList<>());\n        for (int i = 0; i < m; i++) {\n            int u = next(), v = next();\n            near.get(u).add(v);\n            near.get(v).add(u);\n        }\n        int[][] far = new int[k][k];\n        for (int i = 0; i < k; i++) {\n            int[] dist = new int[n + 1];\n            Arrays.fill(dist, -1);\n            ArrayDeque<Integer> queue = new ArrayDeque<>();\n            dist[marked[i]] = 0;\n            queue.add(marked[i]);\n            while (!queue.isEmpty()) {\n                int u = queue.poll();\n                for (int v : near.get(u)) {\n                    if (dist[v] < 0) {\n                        dist[v] = dist[u] + 1;\n                        queue.add(v);\n                    }\n                }\n            }\n            for (int j = 0; j < k; j++) {\n                far[i][j] = dist[marked[j]];\n                if (far[i][j] < 0) {\n                    System.out.println(-1);\n                    return;\n                }\n            }\n        }\n        int full = (1 << k) - 1, none = 1000000000;\n        int[][] best = new int[full + 1][k];\n        for (int[] row : best) Arrays.fill(row, none);\n        for (int i = 0; i < k; i++) best[1 << i][i] = 0;\n        for (int done = 1; done < full; done++)\n            for (int last = 0; last < k; last++) {\n                if (best[done][last] == none) continue;\n                for (int t = 0; t < k; t++) {\n                    if ((done >> t & 1) == 1) continue;\n                    int to = done | 1 << t;\n                    best[to][t] = Math.min(best[to][t], best[done][last] + far[last][t]);\n                }\n            }\n        int answer = none;\n        for (int v : best[full]) answer = Math.min(answer, v);\n        System.out.println(answer);\n    }\n}"
+  }
+ },
+ {
+  "slug": "two-lighthouse-tapes",
+  "title": "Two lighthouse tapes",
+  "slot": "hard",
+  "topic": "LCS with a third state for changes",
+  "reported": {
+   "when": "5 May 2026",
+   "source": "GeeksforGeeks, interview experience",
+   "url": "https://www.geeksforgeeks.org/interview-experiences/infosys-interview-experience-specialist-programmer-sp-digital-specialist-engineer-dse-2026/"
+  },
+  "statement": "Two lighthouses near the port of Kakinada listen to the same ship at night. Every sound is written down as one small letter from a to z on a paper tape. In the morning the harbour office has two tapes, the NORTH tape and the SOUTH tape. They should tell the same story, but the wind was strong, so both tapes have extra letters and wrong letters. The tapes can also have different lengths.\n\nHamid must compare them. A TRACE of a tape is what remains when some letters of the tape are removed and the others stay in their order without any change. He may remove no letter, some letters or all letters. For example, the word son is a TRACE of season, but the word nose is not.\n\nBefore he looks for TRACES, Hamid may repair the NORTH tape. In one repair he takes one letter of the NORTH tape and replaces it by any other small letter he likes. The letter stays at the same place, so the length of the tape does not change. He may do at most K repairs, and he may also do fewer or none. The SOUTH tape hangs behind glass, and nobody can repair it. The two tapes are of different makes, but the letters on both are easy to read.\n\nA word is called a COMMON TRACE if it is a TRACE of the NORTH tape after all repairs, and also a TRACE of the SOUTH tape. The PROOF of the night is the number of letters in the longest COMMON TRACE. If only the empty word is common, the PROOF is 0. Hamid chooses the repairs. Find the largest possible PROOF.",
+  "plain": "You have two words. You may change at most K letters of the first word into any letters. Then delete letters from both words until the same word is left in both. The order of the letters may not change. Make this common word as long as possible and print its length.",
+  "note": "The answer is not always the common length without repairs plus K. A repair can only help if there is a free letter at a fitting place in both tapes.",
+  "input": "Line 1: the NORTH tape, a word of small letters.\nLine 2: the SOUTH tape, a word of small letters.\nLine 3: K, the largest number of repairs.",
+  "output": "One integer, the largest possible PROOF.",
+  "constraints": "1 ≤ length of each tape ≤ 200\n0 ≤ K ≤ 20",
+  "explain": "The NORTH tape is stone, the SOUTH tape is shore, and one repair is allowed.\nWithout a repair the longest COMMON TRACE is soe, with 3 letters.\nRepair n to r: the NORTH tape is now store. Then sore is a TRACE of store and of shore, and it has 4 letters.\nFor 5 letters both tapes would have to be equal, and this needs two repairs. So the answer is 4.",
+  "tests": [
+   {
+    "input": "stone\nshore\n1",
+    "output": "4"
+   },
+   {
+    "input": "rain\nrain\n3",
+    "output": "4"
+   }
+  ],
+  "approach": [
+   "Compare the beginnings of the two tapes. Let best[c][i][j] be the longest COMMON TRACE of the first i letters of NORTH and the first j letters of SOUTH with at most c repairs.",
+   "One choice is to remove the last letter of one beginning: best[c][i-1][j] or best[c][i][j-1].",
+   "If the two last letters are equal, they can be used together: best[c][i-1][j-1] + 1.",
+   "If they are different and c is at least 1, repair the NORTH letter and use both: best[c-1][i-1][j-1] + 1.",
+   "Take the largest of these values. The answer is best[K] for the two full tapes."
+  ],
+  "complexity": "O(A · B · K) time, O(B · K) space, A and B = lengths of the tapes",
+  "solution": {
+   "python": "import sys\n\n\ndef main():\n    a, b, k = sys.stdin.read().split()\n    k = int(k)\n    m = len(b)\n    # best[c][j] for the letters of a used so far\n    best = [[0] * (m + 1) for _ in range(k + 1)]\n    for x in a:\n        old_less = None                # old row for one repair less\n        for c in range(k + 1):\n            old = best[c]\n            row = [0]\n            v = 0\n            for j in range(m):\n                if old[j + 1] > v:\n                    v = old[j + 1]\n                if b[j] == x:\n                    w = old[j] + 1\n                elif c:\n                    w = old_less[j] + 1\n                else:\n                    w = 0\n                if w > v:\n                    v = w\n                row.append(v)\n            best[c] = row\n            old_less = old\n    print(best[k][m])\n\n\nmain()",
+   "java": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner in = new Scanner(System.in);\n        String a = in.next(), b = in.next();\n        int k = in.nextInt(), n = a.length(), m = b.length();\n        int[][][] best = new int[n + 1][m + 1][k + 1];\n        for (int i = 1; i <= n; i++)\n            for (int j = 1; j <= m; j++)\n                for (int c = 0; c <= k; c++) {\n                    int v = Math.max(best[i - 1][j][c], best[i][j - 1][c]);\n                    if (a.charAt(i - 1) == b.charAt(j - 1)) v = Math.max(v, best[i - 1][j - 1][c] + 1);\n                    else if (c > 0) v = Math.max(v, best[i - 1][j - 1][c - 1] + 1);\n                    best[i][j][c] = v;\n                }\n        System.out.println(best[n][m][k]);\n    }\n}"
+  }
+ },
+ {
+  "slug": "painters-in-fixed-order",
+  "title": "Painters in fixed order",
+  "slot": "hard",
+  "topic": "DP over rooms and sources",
+  "reported": {
+   "when": "6 December 2026",
+   "source": "FastPrep, reported by a candidate",
+   "url": "https://www.fastprep.io/experience/infosys-oa-2026-494j1ukabk"
+  },
+  "statement": "A hotel in Nanded has N rooms along one corridor, numbered from 1 to N. All of them get new paint. The owner has decided on one WISH for every room. The WISH is a colour, written as a whole number.\n\nS painters have come and wait in a line outside. Each painter has brought paint of one colour only. Painters are of two kinds. A PLAIN painter can paint a room only if the WISH of the room is his own colour. A MASTER painter can also paint rooms with another WISH, because he knows how to mix paint. But then he asks P rupees extra for each room whose WISH is not his own colour. For a room with his own colour he asks nothing extra. The daily pay is fixed and is not part of our problem.\n\nThe corridor is narrow, so the work has strict rules. The rooms are painted in the order 1, 2, 3 up to N. Pravin calls the painters one by one in the order of the line. A painter who is called is either sent home without work, or he paints the next rooms that are not painted yet. If he works, he paints at least 1 room and at most M rooms, one after another without leaving out a room. Then he goes home and never comes back. Only after that is the next painter called. As soon as all rooms are painted, the painters who are still waiting go home without work.\n\nA PLAN tells for each painter whether he works, and how many rooms he paints. A PLAN is GOOD if every room gets painted. The LOSS of a PLAN is the sum of all extra rupees. Find the smallest LOSS of a GOOD PLAN, or print -1 if no PLAN is GOOD.",
+  "plain": "You have a row of N wanted colours and a line of S painters. Go through the painters in order. Each painter is skipped or paints the next 1 to M rooms. A painter with flag 0 may only paint rooms that want his colour. A painter with flag 1 may paint any room, but each room with another wanted colour costs P. Paint all rooms as cheaply as possible and print the cost, or -1.",
+  "note": "Do not let each painter paint as many rooms as he can. A painter who stops early can leave a room for a later painter who has exactly the right colour.",
+  "input": "Line 1: N, the number of rooms.\nLine 2: S, the number of painters.\nLine 3: M, the largest number of rooms for one painter.\nLine 4: P, the extra rupees for one room.\nNext N lines: one integer each, the WISH of room 1, room 2, and so on up to room N.\nNext S lines: two integers C and F for one painter, in the order of the line. C is his colour. F is 0 for a PLAIN painter and 1 for a MASTER painter.",
+  "output": "One integer, the smallest LOSS, or -1.",
+  "constraints": "1 ≤ N, S ≤ 1000\n1 ≤ M ≤ N, 1 ≤ P ≤ 1000000\n1 ≤ WISH, C ≤ 1000000000",
+  "explain": "The WISHES are 4, 4, 7, 4, 9. A painter can paint at most 3 rooms, and P is 10.\nPainter 1 is a MASTER with colour 4. He paints rooms 1 and 2 and stops. This costs nothing extra.\nPainter 2 is PLAIN with colour 7. He paints room 3.\nPainter 3 is a MASTER with colour 4. He paints rooms 4 and 5. Room 5 wants 9, so this costs 10.\nPainter 4 is PLAIN with colour 7 and is not needed. Nobody has colour 9, so room 5 always costs 10. The answer is 10.",
+  "tests": [
+   {
+    "input": "5\n4\n3\n10\n4\n4\n7\n4\n9\n4 1\n7 0\n4 1\n7 0",
+    "output": "10"
+   },
+   {
+    "input": "4\n2\n2\n5\n1\n1\n1\n2\n1 0\n1 0",
+    "output": "-1"
+   }
+  ],
+  "approach": [
+   "Let best[i] be the least LOSS when exactly the first i rooms are painted by the painters called so far. At the start best[0] = 0 and all others are impossible.",
+   "A new painter can be sent home, so every best[i] can stay as it is. Or he paints the last L rooms of the first i, with L from 1 to M. Then the value is the old best[i - L] plus his cost for these rooms.",
+   "For a MASTER with the colour C, let W[i] be how many of the first i rooms want another colour. His cost is P × (W[i] - W[i - L]). So we need the smallest old best[j] - P × W[j] for the last M values of j.",
+   "A list that keeps only useful values of j, in growing order of this number, gives the smallest one at once for each i.",
+   "For a PLAIN painter do the same with cost 0, but empty the list at each room that wants another colour. Print best[N] after the last painter."
+  ],
+  "complexity": "O(N · S) time, O(N) space",
+  "solution": {
+   "python": "import sys\nfrom collections import deque\n\n\ndef main():\n    data = list(map(int, sys.stdin.read().split()))\n    n, s, m, extra = data[:4]\n    wish = data[4:4 + n]\n    none = 10 ** 15\n    best = [0] + [none] * n\n    p = 4 + n\n    for _ in range(s):\n        colour, master = data[p], data[p + 1]\n        p += 2\n        if not master and colour not in wish:\n            continue\n        new = [0]\n        line = deque()             # pairs (value, place), values grow\n        off = 0                    # extra rupees for all rooms up to here\n        for i in range(n):\n            v = best[i]\n            if v < none:\n                v -= off\n                while line and line[-1][0] >= v:\n                    line.pop()\n                line.append((v, i))\n            if wish[i] != colour:\n                if master:\n                    off += extra\n                else:\n                    line.clear()\n            if line and line[0][1] < i + 1 - m:\n                line.popleft()\n            v = best[i + 1]\n            if line and line[0][0] + off < v:\n                v = line[0][0] + off\n            new.append(v)\n        best = new\n    print(best[n] if best[n] < none else -1)\n\n\nmain()",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static StreamTokenizer in = new StreamTokenizer(new BufferedInputStream(System.in));\n\n    static int next() throws IOException {\n        in.nextToken();\n        return (int) in.nval;\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next(), s = next(), m = next();\n        long extra = next(), none = 1000000000000000L;\n        int[] wish = new int[n];\n        for (int i = 0; i < n; i++) wish[i] = next();\n        long[] best = new long[n + 1];\n        Arrays.fill(best, none);\n        best[0] = 0;\n        long[] value = new long[n];\n        int[] place = new int[n];\n        for (int q = 0; q < s; q++) {\n            int colour = next();\n            boolean master = next() == 1;\n            long[] now = best.clone();\n            int from = 0, to = 0;\n            long off = 0;\n            for (int i = 0; i < n; i++) {\n                if (best[i] < none) {\n                    long v = best[i] - off;\n                    while (to > from && value[to - 1] >= v) to--;\n                    value[to] = v;\n                    place[to++] = i;\n                }\n                if (wish[i] != colour) {\n                    if (master) off += extra;\n                    else from = to = 0;\n                }\n                if (to > from && place[from] < i + 1 - m) from++;\n                if (to > from) now[i + 1] = Math.min(now[i + 1], value[from] + off);\n            }\n            best = now;\n        }\n        System.out.println(best[n] < none ? best[n] : -1);\n    }\n}"
+  }
+ },
+ {
+  "slug": "sensors-along-the-runway",
+  "title": "Sensors along the runway",
+  "slot": "hard",
+  "topic": "Layered DP with range maximum",
+  "reported": {
+   "when": "6 December 2026",
+   "source": "FastPrep, reported by a candidate",
+   "url": "https://www.fastprep.io/experience/infosys-oa-2026-494j1ukabk"
+  },
+  "statement": "The weather station at Bhavnagar has N old posts along the runway. They stand in one line, exactly one metre apart, and are numbered from 1 to N. So the distance between post 3 and post 7 is 4 metres. On every post the wind has its own STRENGTH, which was measured last winter.\n\nNandini has exactly K wind sensors and must put up all of them. One post can hold only one sensor. The posts she uses are called ACTIVE. She has long thought about the colour of the sensors, but in the end all of them are white.\n\nTwo ACTIVE posts are called PARTNERS if there is no other ACTIVE post between them. There may be posts without a sensor between them. A sensor makes the air behind it turn round and round, so sensors must not be too near to each other: the distance between two PARTNERS must be at least G metres.\n\nThere is also a rule about the wind itself. PARTNERS send their STRENGTHS to each other, and the radio gets confused if these are too different. So the STRENGTH of two PARTNERS may differ by at most D. This holds in both directions, if the STRENGTH goes up from one to the other and also if it goes down. Two ACTIVE posts that are not PARTNERS may differ by any amount.\n\nA choice of K posts that follows all these rules is called STEADY. If K is 1, there are no PARTNERS, and every choice is STEADY. The POWER of a choice is the sum of the STRENGTHS of its ACTIVE posts. Find the largest POWER of a STEADY choice, or print -1 if there is no STEADY choice.",
+  "plain": "You have a row of N numbers. Choose exactly K of them. The places of two chosen numbers that follow each other must differ by at least G, and their values must differ by at most D. Make the sum as large as possible and print it. Print -1 if it cannot be done.",
+  "note": "The rule with D is only for chosen posts that follow each other. The first and the last chosen post can be very different. So a chosen post with a middle value can be a bridge between a low one and a high one.",
+  "input": "Line 1: N, the number of posts.\nLine 2: K, the number of sensors.\nLine 3: G, the smallest distance in metres.\nLine 4: D, the largest difference in STRENGTH.\nNext N lines: one integer each, the STRENGTH at post 1, post 2, and so on up to post N.",
+  "output": "One integer, the largest POWER, or -1.",
+  "constraints": "1 ≤ N ≤ 5000, 1 ≤ K ≤ 10, K ≤ N\n1 ≤ G ≤ 5000, 0 ≤ D ≤ 1000000000\n1 ≤ STRENGTH ≤ 1000000000",
+  "explain": "K is 3, G is 2 and D is 4. The STRENGTHS are 3, 6, 7, 10, 12, 9, 11.\nThe three largest STRENGTHS are at the posts 4, 5 and 7, but the posts 4 and 5 are only 1 metre apart.\nThe posts 3, 5 and 7 have 7, 12 and 11. This is not STEADY, because 7 and 12 differ by 5.\nThe posts 2, 4 and 7 have 6, 10 and 11. The distances are 2 and 3, the differences are 4 and 1, so this is STEADY. Posts 2 and 7 differ by 5, but they are not PARTNERS.\nThe POWER is 6 + 10 + 11 = 27, and no STEADY choice has more.",
+  "tests": [
+   {
+    "input": "7\n3\n2\n4\n3\n6\n7\n10\n12\n9\n11",
+    "output": "27"
+   },
+   {
+    "input": "4\n2\n2\n1\n1\n5\n9\n5",
+    "output": "10"
+   }
+  ],
+  "approach": [
+   "Let best[c][i] be the largest sum of c chosen posts when post i is the last one. For c = 1 it is just the STRENGTH of post i.",
+   "For more posts, best[c][i] is the STRENGTH of i plus the largest best[c-1][j], where j is at most i - G and the STRENGTH of j is between A - D and A + D. Here A is the STRENGTH of i.",
+   "Trying all j is slow. Go through i from left to right, and before you handle i, put in the value of post i - G. Then the distance rule is always true.",
+   "Put the values in at the position of their STRENGTH in sorted order, in a tree that quickly gives the largest value between two positions. Then the rule with D is just one question to the tree.",
+   "Do this for c = 2 up to K, each time with an empty tree. Print the largest best[K][i], or -1 if there is none."
+  ],
+  "complexity": "O(K · N log N) time, O(N) space",
+  "solution": {
+   "python": "import sys\nfrom bisect import bisect_left, bisect_right\n\n\ndef main():\n    data = list(map(int, sys.stdin.read().split()))\n    n, k, g, d = data[:4]\n    a = data[4:4 + n]\n    order = sorted(set(a))\n    size = len(order)\n    where = {v: i + size for i, v in enumerate(order)}\n    pos = [where[v] for v in a]\n    lo = [bisect_left(order, v - d) + size for v in a]\n    hi = [bisect_right(order, v + d) + size for v in a]\n    best = a[:]                       # 0 means impossible\n    for _ in range(k - 1):\n        tree = [0] * (2 * size)\n        new = [0] * n\n        for i in range(g, n):\n            v = best[i - g]\n            p = pos[i - g]\n            while p and tree[p] < v:\n                tree[p] = v\n                p >>= 1\n            x, y, top = lo[i], hi[i], 0\n            while x < y:\n                if x & 1:\n                    if tree[x] > top:\n                        top = tree[x]\n                    x += 1\n                if y & 1:\n                    y -= 1\n                    if tree[y] > top:\n                        top = tree[y]\n                x >>= 1\n                y >>= 1\n            if top:\n                new[i] = top + a[i]\n        best = new\n    print(max(best) or -1)\n\n\nmain()",
+   "java": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner in = new Scanner(System.in);\n        int n = in.nextInt(), k = in.nextInt(), g = in.nextInt();\n        long d = in.nextLong();\n        long[] a = new long[n];\n        for (int i = 0; i < n; i++) a[i] = in.nextLong();\n        long[] order = a.clone();\n        Arrays.sort(order);\n        int[] pos = new int[n], lo = new int[n], hi = new int[n];\n        for (int i = 0; i < n; i++) {\n            pos[i] = below(order, a[i]) + n;\n            lo[i] = below(order, a[i] - d) + n;\n            hi[i] = below(order, a[i] + d + 1) + n;\n        }\n        long[] best = a.clone();\n        for (int c = 1; c < k; c++) {\n            long[] tree = new long[2 * n], now = new long[n];\n            for (int i = g; i < n; i++) {\n                long v = best[i - g];\n                for (int p = pos[i - g]; p > 0; p >>= 1) tree[p] = Math.max(tree[p], v);\n                long top = 0;\n                for (int x = lo[i], y = hi[i]; x < y; x >>= 1, y >>= 1) {\n                    if ((x & 1) == 1) top = Math.max(top, tree[x++]);\n                    if ((y & 1) == 1) top = Math.max(top, tree[--y]);\n                }\n                if (top > 0) now[i] = top + a[i];\n            }\n            best = now;\n        }\n        long answer = 0;\n        for (long v : best) answer = Math.max(answer, v);\n        System.out.println(answer > 0 ? answer : -1);\n    }\n\n    static int below(long[] s, long v) {\n        int x = 0, y = s.length;\n        while (x < y) {\n            int m = (x + y) / 2;\n            if (s[m] < v) x = m + 1;\n            else y = m;\n        }\n        return x;\n    }\n}"
+  }
+ },
+ {
+  "slug": "two-hotels-for-the-crew",
+  "title": "Two hotels for the crew",
+  "slot": "hard",
+  "topic": "Group joining, then knapsack over group sizes",
+  "reported": {
+   "when": "2 August 2026",
+   "source": "Let’s Code, reported by candidates",
+   "url": "https://www.lets-code.co.in/previousyearcodingquestion/infosys-sp-and-dse-previous-year-coding-questions/"
+  },
+  "statement": "A film unit of N people goes to Ujjain for one month of shooting. The people have the numbers 1 to N. Rooms are booked in two hotels, the Marigold and the Lotus. The Lotus has the better garden, and everybody talks about it.\n\nMany people brought their relatives. So the office keeps a list of M TIES. A TIE names two people who must sleep in the same hotel. TIES pass on: if person 1 is tied to person 2, and person 2 is tied to person 3, then all three must sleep in the same hotel, even if no TIE between 1 and 3 is written. This goes on through any number of people. A person who is in no TIE can be sent to either hotel.\n\nThe Marigold has signed a paper with the unit. It must get exactly H people, not one more and not one less. All the others go to the Lotus, which can take any number of people, even 0.\n\nThe price is not the same for all, because some people want a big room and some want a quiet one. For every person the office knows two prices: the price of his stay if he sleeps in the Marigold, and the price of his stay if he sleeps in the Lotus. Only one of the two is paid.\n\nA DIVISION sends every person to one of the two hotels. It is called PROPER if the Marigold gets exactly H people and no TIE is broken. The BILL of a DIVISION is the sum of the prices that are paid for all N people. Find the smallest BILL of a PROPER DIVISION, or -1 if there is no PROPER DIVISION.",
+  "plain": "Send each of N people to hotel one or hotel two. People who are linked, directly or through other people, must go to the same hotel. Hotel one must get exactly H people. Each person has one price for hotel one and one price for hotel two. Make the sum of the paid prices as small as possible. Print -1 if exactly H people is not possible.",
+  "note": "Do not decide person by person. A whole family moves together, so its size and its two price sums count. Taking the families with the best saving first can also be wrong, because the sizes must add up to exactly H.",
+  "input": "Line 1: N, the number of people.\nLine 2: M, the number of TIES.\nLine 3: H, the number of people the Marigold must get.\nNext N lines: two integers each, the price in the Marigold and the price in the Lotus, for person 1, person 2 and so on.\nNext M lines: two different integers A and B, the two people of a TIE. The same TIE can be written more than once.",
+  "output": "One integer, the smallest BILL of a PROPER DIVISION, or -1.",
+  "constraints": "1 ≤ N ≤ 2000, 0 ≤ M ≤ 5000, 0 ≤ H ≤ N\n0 ≤ price ≤ 1000000",
+  "explain": "The TIES 1-2 and 2-4 keep persons 1, 2 and 4 together. Persons 3, 5 and 6 are free.\nThe Marigold needs exactly 3 people. So it gets either 1, 2, 4 or it gets 3, 5, 6.\nWith 1, 2, 4 in the Marigold the BILL is (4 + 8 + 7) + (6 + 9 + 8) = 42.\nWith 3, 5, 6 in the Marigold the BILL is (5 + 6 + 2) + (9 + 3 + 2) = 27.\nThe smaller one is 27.",
+  "tests": [
+   {
+    "input": "6\n2\n3\n4 9\n8 3\n5 6\n7 2\n6 9\n2 8\n1 2\n2 4",
+    "output": "27"
+   },
+   {
+    "input": "3\n2\n2\n5 1\n5 1\n5 1\n1 3\n3 2",
+    "output": "-1"
+   }
+  ],
+  "approach": [
+   "Join all people who are linked by TIES into families. For each family find its size, its sum of Marigold prices and its sum of Lotus prices.",
+   "Let best[j] be the least BILL for the families seen so far when exactly j people are in the Marigold. At the start best[0] = 0 and all others are impossible.",
+   "For a family of size s there are two choices. In the Lotus: best[j] + Lotus sum. In the Marigold: best[j - s] + Marigold sum. Keep the smaller one.",
+   "After all families print best[H], or -1 if it is still impossible."
+  ],
+  "complexity": "O(N · H + M) time, O(N + M) space",
+  "solution": {
+   "python": "import sys\n\n\ndef main():\n    data = list(map(int, sys.stdin.buffer.read().split()))\n    n, m, h = data[0], data[1], data[2]\n    a = data[3:3 + 2 * n:2]\n    b = data[4:3 + 2 * n:2]\n    boss = list(range(n))\n\n    def find(x):\n        while boss[x] != x:\n            boss[x] = boss[boss[x]]\n            x = boss[x]\n        return x\n\n    p = 3 + 2 * n\n    for i in range(p, p + 2 * m, 2):\n        x, y = find(data[i] - 1), find(data[i + 1] - 1)\n        if x != y:\n            boss[x] = y\n    size = [0] * n\n    gold = [0] * n\n    lotus = [0] * n\n    for i in range(n):\n        x = find(i)\n        size[x] += 1\n        gold[x] += a[i]\n        lotus[x] += b[i]\n    big = 10 ** 15\n    best = [0] + [big] * h\n    for x in range(n):\n        s = size[x]\n        if s == 0:\n            continue\n        g, c = gold[x], lotus[x]\n        stay = [v + c for v in best]\n        move = [v + g for v in best[:max(0, h + 1 - s)]]\n        best = stay[:s] + list(map(min, stay[s:], move))\n    print(best[h] if best[h] < big else -1)\n\n\nmain()",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static StreamTokenizer in = new StreamTokenizer(new BufferedInputStream(System.in));\n    static int[] boss;\n\n    static int next() throws IOException {\n        in.nextToken();\n        return (int) in.nval;\n    }\n\n    static int find(int x) {\n        while (boss[x] != x) {\n            boss[x] = boss[boss[x]];\n            x = boss[x];\n        }\n        return x;\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next(), m = next(), h = next();\n        long[] a = new long[n], b = new long[n];\n        for (int i = 0; i < n; i++) {\n            a[i] = next();\n            b[i] = next();\n        }\n        boss = new int[n];\n        for (int i = 0; i < n; i++) boss[i] = i;\n        for (int i = 0; i < m; i++) {\n            int x = find(next() - 1), y = find(next() - 1);\n            boss[x] = y;\n        }\n        int[] size = new int[n];\n        long[] gold = new long[n], lotus = new long[n];\n        for (int i = 0; i < n; i++) {\n            int x = find(i);\n            size[x]++;\n            gold[x] += a[i];\n            lotus[x] += b[i];\n        }\n        long big = 1000000000000000L;\n        long[] best = new long[h + 1];\n        Arrays.fill(best, big);\n        best[0] = 0;\n        for (int x = 0; x < n; x++) {\n            int s = size[x];\n            if (s == 0) continue;\n            for (int j = h; j >= 0; j--) {\n                long v = best[j] + lotus[x];\n                if (j >= s) v = Math.min(v, best[j - s] + gold[x]);\n                best[j] = Math.min(v, big);\n            }\n        }\n        System.out.println(best[h] < big ? best[h] : -1);\n    }\n}"
+  }
+ },
+ {
+  "slug": "the-rain-roll",
+  "title": "The rain roll",
+  "slot": "hard",
+  "topic": "Counting DP over the last piece",
+  "statement": "The weather station at Mawsynram has an old rain meter. It never goes back to zero. After every shower it types one number on a paper roll: the TOTAL, which is all the rain since the first day of the season, in millimetres. A shower always brings at least one millimetre. So every TOTAL is larger than the TOTAL typed just before it. The first shower also brought rain, so no TOTAL is zero.\n\nThe meter types a number in the normal way, which means that the first digit of a number is never 0. But this year the space key was broken. All the numbers were typed one after the other with nothing between them. On the roll there is only one long row of digits now, and nobody wrote down how many showers there were. The roll is yellow and smells of the store room.\n\nDamodar has to write a clean copy. A READING of the roll cuts the row of digits into one or more numbers. Every digit belongs to exactly one number, and the digits keep their order. A READING with no cut at all is also a READING, because maybe there was only one big shower. Two READINGS are different if there is a place where one of them has a cut and the other has none.\n\nA READING is called HONEST if the meter could really have typed it, that is, if it follows all the rules above about the numbers. For some rolls no READING is HONEST, and then the count is 0. The numbers can be very long, and Damodar does not find that strange. Find how many different HONEST READINGS the roll has. The count can be huge, so print it modulo 1000000007.",
+  "plain": "You get a row of digits. Cut it into one or more numbers. No number may begin with the digit 0, so the number 0 alone is also not allowed. Every number must be larger than the number just before it. Count in how many ways this can be done, modulo 1000000007.",
+  "note": "Compare the pieces as numbers, not as words: 9 is smaller than 10. And equal neighbours are not allowed, because each shower adds something.",
+  "input": "One line: the row of digits on the roll, without spaces.",
+  "output": "One integer, the number of HONEST READINGS modulo 1000000007.",
+  "constraints": "1 ≤ number of digits ≤ 300",
+  "explain": "The roll shows 12130.\nHONEST with one or two numbers: 12130, then 1 and 2130, then 12 and 130.\nHONEST with three numbers: 1, 2, 130 and also 1, 21, 30.\n121 and 30 is not HONEST because 30 is smaller. 1213 and 0 is not HONEST because a number cannot begin with 0.\nSo there are 5 HONEST READINGS.",
+  "tests": [
+   {
+    "input": "12130",
+    "output": "5"
+   },
+   {
+    "input": "9101",
+    "output": "2"
+   }
+  ],
+  "approach": [
+   "Let ways(i, e) be the number of good ways to cut the first e digits when the last number starts at place i and ends at place e. It is 0 if the digit at i is 0.",
+   "The number before it ends at place i. It must be smaller. If it has fewer digits it is always smaller, because no number starts with 0. If it has the same number of digits, compare the two pieces of text. If it has more digits it is larger.",
+   "For each end place keep running sums of ways by length. Then all shorter numbers are added in one step and only the one with equal length is checked alone.",
+   "If the last number starts at the very beginning, there is exactly 1 way.",
+   "The answer is the sum of ways(i, end of the row) over all i."
+  ],
+  "complexity": "O(L²) pairs, each with one comparison of text; O(L²) space",
+  "solution": {
+   "python": "def main():\n    s = input().strip()\n    n = len(s)\n    mod = 10 ** 9 + 7\n    # upto[e][q] = ways for the first e digits when the last number has at most q digits\n    upto = [[0] * (e + 1) for e in range(n + 1)]\n    for e in range(1, n + 1):\n        row = upto[e]\n        for q in range(1, e + 1):\n            i = e - q\n            w = 0\n            if s[i] != '0':\n                if i == 0:\n                    w = 1\n                else:\n                    before = upto[i]\n                    w = before[min(q - 1, i)]\n                    if q <= i and s[i - q:i] < s[i:e]:\n                        w += before[q] - before[q - 1]\n            row[q] = (row[q - 1] + w) % mod\n    print(upto[n][n] % mod)\n\n\nmain()",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    public static void main(String[] args) throws IOException {\n        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));\n        String s = br.readLine().trim();\n        int n = s.length();\n        long mod = 1000000007L;\n        long[][] upto = new long[n + 1][];\n        upto[0] = new long[1];\n        for (int e = 1; e <= n; e++) {\n            upto[e] = new long[e + 1];\n            for (int q = 1; q <= e; q++) {\n                int i = e - q;\n                long w = 0;\n                if (s.charAt(i) != '0') {\n                    if (i == 0) {\n                        w = 1;\n                    } else {\n                        w = upto[i][Math.min(q - 1, i)];\n                        if (q <= i && s.substring(i - q, i).compareTo(s.substring(i, e)) < 0)\n                            w += upto[i][q] - upto[i][q - 1] + mod;\n                    }\n                }\n                upto[e][q] = (upto[e][q - 1] + w) % mod;\n            }\n        }\n        System.out.println(upto[n][n]);\n    }\n}"
+  }
+ },
+ {
+  "slug": "the-silent-days-of-the-trader",
+  "title": "The silent days of the trader",
+  "slot": "hard",
+  "topic": "DP over days and number of deals",
+  "statement": "Falguni trades in cumin at the port of Kandla. She has seen the price list of the next N days, numbered 1 to N. On each day there is one price for a full container, and on that day it is the same for buying and for selling.\n\nA DEAL is made of two steps: she buys one container on some day, and she sells it on a later day. The GAIN of a DEAL is the selling price minus the buying price. She has place for only one container. So she must sell the container she has before she can buy the next one. A container that was bought must be sold on day N or before.\n\nThe port has a rule of its own. When a container is sold, the seller’s papers go to the customs office on the second floor. They stay there during the D days that come right after the day of the sale. These days are SILENT for her: she cannot buy on a SILENT day. On the day of the sale itself she cannot buy again either. For example, if D is 2 and she sells on day 5, then days 6 and 7 are SILENT, and day 8 is the first day on which she can buy again.\n\nThe customs officer does not like to see the same face too often. In all the N days together he allows her at most K DEALS. She can also make fewer DEALS, or none at all. Money is not a problem, because her brother in Barmer will lend her any amount without interest.\n\nThe PROFIT of a plan is the sum of the GAINS of all its DEALS, and it is 0 for a plan without DEALS. Find the largest possible PROFIT.",
+  "plain": "You know the price of one item on each of N days. Buy on one day and sell on a later day, at most K times. You can hold only one item at a time. After you sell, you must wait D full days before you can buy again. Make the total profit as large as possible. Doing nothing gives 0.",
+  "note": "The rest days count only after a sale, not after a buy. She can sell one day after she bought. And with a sale on day T the next buy is on day T + D + 1, not on day T + D.",
+  "input": "Line 1: N, the number of days.\nLine 2: K, the largest number of DEALS.\nLine 3: D, the number of SILENT days after each sale.\nNext N lines: one integer each, the price on day 1, day 2 and so on.",
+  "output": "One integer, the largest possible PROFIT.",
+  "constraints": "1 ≤ N ≤ 10000, 1 ≤ K ≤ 100, 0 ≤ D ≤ N\n1 ≤ price ≤ 1000000000",
+  "explain": "The prices are 3, 8, 2, 9, 4, 10. At most 2 DEALS are allowed and there is 1 SILENT day after a sale.\nBuy on day 1 for 3 and sell on day 2 for 8. The GAIN is 5. Day 3 is SILENT.\nBuy on day 5 for 4 and sell on day 6 for 10. The GAIN is 6. The PROFIT is 11.\nSelling on day 2 and buying on day 3 for 2 would be better, but day 3 is SILENT.\nOne DEAL from day 3 to day 6 gives only 8. So the answer is 11.",
+  "tests": [
+   {
+    "input": "6\n2\n1\n3\n8\n2\n9\n4\n10",
+    "output": "11"
+   },
+   {
+    "input": "4\n3\n0\n9\n7\n7\n2",
+    "output": "0"
+   }
+  ],
+  "approach": [
+   "Let f[k][i] be the largest PROFIT with at most k DEALS when all sales are on day i or before. f[0][i] is 0.",
+   "If the last DEAL buys on day b, then the sale before it was on day b - D - 1 or before. So all DEALS before it give f[k-1][b - D - 1], or 0 if that day does not exist.",
+   "If the last DEAL sells on day i, the best is price[i] plus the largest value of f[k-1][b - D - 1] - price[b] over all b before i. Keep this largest value while i moves forward.",
+   "f[k][i] is the larger one of f[k][i-1] (no sale on day i) and that value.",
+   "Do this for k = 1 to K and print f[K][N]."
+  ],
+  "complexity": "O(N · K) time, O(N) space",
+  "solution": {
+   "python": "import sys\n\n\ndef main():\n    data = list(map(int, sys.stdin.buffer.read().split()))\n    n, k, d = data[0], data[1], data[2]\n    price = data[3:3 + n]\n    old = [0] * n\n    for _ in range(k):\n        # before[i] = best profit of the earlier deals if she buys on day i\n        before = ([0] * (d + 1) + old)[:n]\n        hold = -10 ** 18\n        top = 0\n        new = []\n        for x, y in zip(price, before):\n            if hold + x > top:\n                top = hold + x\n            new.append(top)\n            if y - x > hold:\n                hold = y - x\n        if new == old:\n            break\n        old = new\n    print(old[-1])\n\n\nmain()",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static StreamTokenizer in = new StreamTokenizer(new BufferedInputStream(System.in));\n\n    static int next() throws IOException {\n        in.nextToken();\n        return (int) in.nval;\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next(), k = next(), d = next();\n        long[] price = new long[n];\n        for (int i = 0; i < n; i++) price[i] = next();\n        long[] old = new long[n];\n        for (int t = 0; t < k; t++) {\n            long[] now = new long[n];\n            long hold = Long.MIN_VALUE / 2, top = 0;\n            for (int i = 0; i < n; i++) {\n                top = Math.max(top, hold + price[i]);\n                now[i] = top;\n                long before = i - d - 1 >= 0 ? old[i - d - 1] : 0;\n                hold = Math.max(hold, before - price[i]);\n            }\n            old = now;\n        }\n        System.out.println(old[n - 1]);\n    }\n}"
+  }
+ },
+ {
+  "slug": "two-riders-one-row",
+  "title": "Two riders, one row",
+  "slot": "hard",
+  "topic": "Game DP on intervals",
+  "statement": "At the courier office in Gwalior the last N parcels of the day lie in one row on the floor. Two riders, Kalyan and Wasim, will share them. Every parcel has a TIP written on it in rupees. A TIP can be negative, because some customers complain every time and the rider then has to pay from his own pocket.\n\nThe riders take turns, and Kalyan begins. In his turn a rider first picks one end of the row, the left end or the right end. Then he takes one parcel or two parcels from that end. If he takes two, they are the outer one and its neighbour, so both come from the same end. He may never take one parcel from the left end and one from the right end in the same turn. If only one parcel is left, he takes that one. No rider may skip his turn, even if every parcel he can reach has a bad TIP. The turns go on until no parcel is left on the floor.\n\nThe PURSE of a rider is the sum of the TIPS on all parcels he took. The LEAD is the PURSE of Kalyan minus the PURSE of Wasim. It can be negative too.\n\nBoth riders see all the TIPS from the beginning, and both think perfectly. They do not work together. Kalyan plays so that the LEAD becomes as large as possible, and Wasim plays so that the LEAD becomes as small as possible. It does not matter to them who takes more parcels, and the parcels have nearly the same weight. Find the LEAD at the end when both riders play in the best way.",
+  "plain": "There is a row of N numbers, some may be negative. Two players take turns. In one turn a player takes 1 or 2 numbers from the left end, or 1 or 2 numbers from the right end. He must take something. Each wants his own sum minus the other sum to be as large as possible. Print the sum of the first player minus the sum of the second player when both play perfectly.",
+  "note": "Taking the biggest sum now can be bad, because it opens the row for the other rider. And two parcels in one turn must come from the same end.",
+  "input": "Line 1: N, the number of parcels.\nNext N lines: one integer each, the TIPS in the row from left to right.",
+  "output": "One integer, the LEAD at the end.",
+  "constraints": "1 ≤ N ≤ 1000\n-1000000 ≤ TIP ≤ 1000000",
+  "explain": "The TIPS are 7, -3, 6, 2.\nIf Kalyan takes 6 and 2, he has 8. Then Wasim takes only the 7 and leaves -3 for Kalyan. The LEAD is 5 - 7 = -2.\nIf Kalyan takes only the 2, the row is 7, -3, 6. If Wasim now takes 7, Kalyan takes 6 and Wasim must take -3. The LEAD is 8 - 4 = 4.\nIf Wasim takes 7 and -3 instead, Kalyan takes 6 and the LEAD is again 4. Other moves are worse for Wasim.\nIf Kalyan starts at the left end, the LEAD is -4. So the answer is 4.",
+  "tests": [
+   {
+    "input": "4\n7\n-3\n6\n2",
+    "output": "4"
+   },
+   {
+    "input": "3\n5\n9\n4",
+    "output": "10"
+   }
+  ],
+  "approach": [
+   "Look at any part of the row that can be left, from place i to place j. Let d(i, j) be the best result for the rider whose turn it is: his later sum minus the later sum of the other rider.",
+   "He has up to four moves: one or two from the left, one or two from the right. After his move the other rider is in the same situation with a shorter part.",
+   "So d(i, j) is the maximum over the moves of (sum he takes) minus (d of the part that is left). For an empty part d is 0.",
+   "Compute all parts of length 1, then length 2, and so on. Only the last two lengths are needed.",
+   "The answer is d of the whole row."
+  ],
+  "complexity": "O(N²) time, O(N) space",
+  "solution": {
+   "python": "import sys\n\n\ndef main():\n    data = list(map(int, sys.stdin.read().split()))\n    n = data[0]\n    a = data[1:1 + n]\n    two = [x + y for x, y in zip(a, a[1:])]\n    older = [0] * (n + 1)     # parts of length 0\n    old = a[:]                # parts of length 1\n    for size in range(2, n + 1):\n        new = []\n        for x, dx, y, dy, xx, dxx, yy, dyy in zip(\n                a, old[1:], a[size - 1:], old,\n                two, older[2:], two[size - 2:], older):\n            best = x - dx\n            v = y - dy\n            if v > best:\n                best = v\n            v = xx - dxx\n            if v > best:\n                best = v\n            v = yy - dyy\n            if v > best:\n                best = v\n            new.append(best)\n        older, old = old, new\n    print(old[0])\n\n\nmain()",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static StreamTokenizer in = new StreamTokenizer(new BufferedInputStream(System.in));\n\n    static int next() throws IOException {\n        in.nextToken();\n        return (int) in.nval;\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next();\n        long[] a = new long[n];\n        for (int i = 0; i < n; i++) a[i] = next();\n        long[][] d = new long[n + 1][];\n        d[0] = new long[n + 1];\n        d[1] = a.clone();\n        for (int len = 2; len <= n; len++) {\n            d[len] = new long[n - len + 1];\n            for (int i = 0; i + len <= n; i++) {\n                int j = i + len - 1;\n                long best = Math.max(a[i] - d[len - 1][i + 1], a[j] - d[len - 1][i]);\n                best = Math.max(best, a[i] + a[i + 1] - d[len - 2][i + 2]);\n                best = Math.max(best, a[j] + a[j - 1] - d[len - 2][i]);\n                d[len][i] = best;\n            }\n        }\n        System.out.println(d[n][0]);\n    }\n}"
+  }
+ },
+ {
+  "slug": "names-from-the-torn-strip",
+  "title": "Names from the torn strip",
+  "slot": "hard",
+  "topic": "Counting different subsequences of fixed length",
+  "statement": "The public library of Tezpur is getting a new shelf, and the shelf needs a name. The old librarian, Nilima, does not want to paint new letters. In her cupboard she found a long paper strip from an old board. On the strip there is one row of small letters without any space.\n\nShe makes a NAME from the strip in this way. She chooses exactly K letters of the strip and removes all the other letters. Then she pushes the K letters together. She never changes their order and never turns the strip around. The chosen letters do not have to be neighbours on the strip, and it does not matter if the NAME means anything.\n\nThe shelf is for small children who sing the name every morning. So Nilima has one more wish. A NAME is called SINGABLE if its last letter is one of the five letters a, e, i, o, u. The other letters of the NAME can be anything. A NAME that ends in another letter is hard to sing, and she throws it away.\n\nOften the same word can be cut out of the strip in several ways, because a letter can stand in many places. The children only hear the word. So two NAMES that read the same are ONE NAME, even if they were cut from different places of the strip. The strip is a little torn at the left side, but all its letters can be read well.\n\nFind how many different SINGABLE NAMES Nilima can make. The count can be huge, so print it modulo 1000000007. If she can make none, the count is 0.",
+  "plain": "You get a word and a number K. Keep exactly K letters of the word in their order and delete the rest. Count how many different results are possible whose last letter is a, e, i, o or u. The same result made in two ways counts once. Print the count modulo 1000000007.",
+  "note": "Counting the ways to choose places gives too much. Only different words count, and only those that end in a, e, i, o or u.",
+  "input": "Line 1: the letters on the strip, small letters a to z, without spaces.\nLine 2: K, the number of letters in a NAME.",
+  "output": "One integer, the number of different SINGABLE NAMES modulo 1000000007.",
+  "constraints": "1 ≤ number of letters on the strip ≤ 3000\n1 ≤ K ≤ 1000\nK can be larger than the number of letters on the strip.",
+  "explain": "The strip is noone and K is 2.\nThe different words with 2 letters are no, nn, ne, oo, on, oe.\nnn and on are not SINGABLE, because they end in n.\nThe word no can be cut in two ways, with the first o or with the second o. It counts once.\nSo the SINGABLE NAMES are no, ne, oo, oe. The answer is 4.",
+  "tests": [
+   {
+    "input": "noone\n2",
+    "output": "4"
+   },
+   {
+    "input": "rhythm\n2",
+    "output": "0"
+   }
+  ],
+  "approach": [
+   "Read the strip from left to right. Let T[j] be the number of different words with j letters that can be made from the part read so far. T[0] is 1, the empty word.",
+   "For each letter c also remember E[c][j], the number of different words with j letters that end in c.",
+   "When the next letter is c, every word with j - 1 letters can get c at its end. This gives all words that end in c, old ones too. So the new E[c][j] is T[j-1], and it replaces the old value. It is not added to it.",
+   "Then T[j] grows by the new E[c][j] minus the old E[c][j]. Use the old T for all j of one step.",
+   "At the end add E[c][K] for the five letters a, e, i, o, u."
+  ],
+  "complexity": "O(L · K) time, O(K) space for each letter",
+  "solution": {
+   "python": "def main():\n    s = input().strip()\n    k = int(input())\n    mod = 10 ** 9 + 7\n    if k > len(s):\n        print(0)\n        return\n    total = [1] + [0] * k\n    ends = {}\n    zero = [0] * (k + 1)\n    for c in s:\n        old = ends.get(c, zero)\n        new = [0] + total[:-1]\n        ends[c] = new\n        total = [(t + x - y) % mod for t, x, y in zip(total, new, old)]\n    print(sum(ends[c][k] for c in 'aeiou' if c in ends) % mod)\n\n\nmain()",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    public static void main(String[] args) throws IOException {\n        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));\n        String s = br.readLine().trim();\n        int k = Integer.parseInt(br.readLine().trim());\n        long mod = 1000000007L;\n        long[] total = new long[k + 1];\n        total[0] = 1;\n        long[][] ends = new long[26][k + 1];\n        for (int i = 0; i < s.length(); i++) {\n            long[] e = ends[s.charAt(i) - 'a'];\n            for (int j = k; j >= 1; j--) {\n                long now = total[j - 1];\n                total[j] = (total[j] + now - e[j] + mod) % mod;\n                e[j] = now;\n            }\n        }\n        long ans = 0;\n        for (char c : \"aeiou\".toCharArray()) ans += ends[c - 'a'][k];\n        System.out.println(ans % mod);\n    }\n}"
+  }
+ },
+ {
+  "slug": "one-firm-in-the-yard",
+  "title": "One firm in the yard",
+  "slot": "hard",
+  "topic": "Largest rectangle row by row with a stack",
+  "statement": "The container yard of the port of Paradip is a big rectangle of slots with R rows and C columns. In every slot stands exactly one container. Each container belongs to a firm, and the firm is shown by one capital letter that is painted on the roof. Two containers with the same letter belong to the same firm. The yard has a tea stall at the gate, but it takes no slot.\n\nA new crane was bought. It can lift many containers in one single move, but only if they form a BLOCK. A BLOCK is made like this: choose some rows that follow one another without a gap, and some columns that follow one another without a gap, and take all the slots where these rows and columns meet. A BLOCK is always full, with no slot left out in the middle. One single row or one single column is allowed too, and so is one single slot.\n\nThe crane driver, Mohanan, knows two more rules from the crane book. First, a BLOCK is PURE if all its containers belong to one firm. The crane never lifts a BLOCK that is not PURE, because the customs papers are made for each firm alone. Second, a small load swings too much in the sea wind. So a BLOCK is STEADY only if it has at least T rows and also at least W columns. The crane is fixed to its rails and cannot be turned. So T always counts rows and W always counts columns.\n\nOnly one move is planned for today, and the yard is not changed before it. The LOAD is the number of containers in the BLOCK that is lifted. Find the largest possible LOAD of a BLOCK that is PURE and also STEADY. If there is no such BLOCK, the answer is 0.",
+  "plain": "You get a table of letters. Find the largest full rectangle in which all letters are the same. It must have at least T rows and at least W columns. Print how many cells it has, or 0 if there is no such rectangle.",
+  "note": "The largest rectangle of one letter may be too narrow or too low. Then it does not count at all, and a smaller one with a good shape can be the answer. T and W must not be exchanged.",
+  "input": "Line 1: R, the number of rows.\nLine 2: C, the number of columns.\nLine 3: T, the least number of rows.\nLine 4: W, the least number of columns.\nNext R lines: C capital letters each, without spaces.",
+  "output": "One integer, the largest LOAD, or 0.",
+  "constraints": "1 ≤ R ≤ 500, 1 ≤ C ≤ 500\n1 ≤ T ≤ R, 1 ≤ W ≤ C",
+  "explain": "The BLOCK must have at least 2 rows and at least 3 columns.\nLetter A fills 4 rows and 2 columns. That is 8 containers, but 2 columns are too few.\nLetter B fills rows 1 and 2 in columns 3 to 5. That is 2 rows and 3 columns, so it is STEADY with 6 containers.\nLetter B also fills rows 1 to 3 in columns 4 and 5, but this has only 2 columns.\nLetter C fills columns 3 to 5 only in row 4. So the answer is 6.",
+  "tests": [
+   {
+    "input": "4\n5\n2\n3\nAABBB\nAABBB\nAACBB\nAACCC",
+    "output": "6"
+   },
+   {
+    "input": "2\n3\n2\n2\nABA\nBAB",
+    "output": "0"
+   }
+  ],
+  "approach": [
+   "For each slot count how many containers with the same letter stand one above the other and end in this slot. Call it the height. It is 1 if the slot above has another letter.",
+   "Take one row as the lowest row of the BLOCK. A BLOCK then covers some neighbouring columns with the same letter, and its number of rows is the smallest height among them.",
+   "Go through the row from left to right and keep the open heights in growing order. When a lower height comes, the higher ones are closed. For each closed one its width is now known.",
+   "When the letter changes or the row ends, close everything.",
+   "Each closed BLOCK is as high and as wide as possible. Count it only if it has at least T rows and at least W columns. Keep the largest."
+  ],
+  "complexity": "O(R · C) time, O(C) space",
+  "solution": {
+   "python": "import sys\n\n\ndef main():\n    data = sys.stdin.read().split()\n    rows, cols, t, w = map(int, data[:4])\n    yard = data[4:4 + rows]\n    high = [0] * cols\n    above = ' ' * cols\n    best = 0\n    for line in yard:\n        high = [h + 1 if a == b else 1 for h, a, b in zip(high, above, line)]\n        above = line\n        start = []       # first column of each open height\n        tall = []        # open heights, growing\n        last = ' '\n        for c in range(cols + 1):\n            if c < cols:\n                h = high[c]\n                x = line[c]\n            else:\n                h = 0\n                x = ' '\n            left = c\n            limit = h if x == last else 0\n            while tall and tall[-1] >= limit:\n                q = tall.pop()\n                left = start.pop()\n                if q >= t and c - left >= w and q * (c - left) > best:\n                    best = q * (c - left)\n            if x != last:\n                left = c\n                last = x\n            tall.append(h)\n            start.append(left)\n    print(best)\n\n\nmain()",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    public static void main(String[] args) throws IOException {\n        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));\n        int rows = Integer.parseInt(br.readLine().trim());\n        int cols = Integer.parseInt(br.readLine().trim());\n        int t = Integer.parseInt(br.readLine().trim());\n        int w = Integer.parseInt(br.readLine().trim());\n        int[] high = new int[cols];\n        char[] above = new char[cols];\n        int[] start = new int[cols + 2], tall = new int[cols + 2];\n        int best = 0;\n        for (int r = 0; r < rows; r++) {\n            char[] line = br.readLine().trim().toCharArray();\n            for (int c = 0; c < cols; c++) high[c] = line[c] == above[c] ? high[c] + 1 : 1;\n            above = line;\n            int size = 0;\n            for (int c = 0; c <= cols; c++) {\n                boolean same = c > 0 && c < cols && line[c] == line[c - 1];\n                int limit = same ? high[c] : 0;\n                int left = c;\n                while (size > 0 && tall[size - 1] >= limit) {\n                    size--;\n                    int q = tall[size], wide = c - start[size];\n                    if (same) left = start[size];\n                    if (q >= t && wide >= w) best = Math.max(best, q * wide);\n                }\n                if (c < cols) {\n                    tall[size] = high[c];\n                    start[size++] = left;\n                }\n            }\n        }\n        System.out.println(best);\n    }\n}"
+  }
+ },
+ {
+  "slug": "the-middle-of-the-heat",
+  "title": "The middle of the heat",
+  "slot": "hard",
+  "topic": "Sliding window in sorted order",
+  "statement": "The weather station of Jaisalmer has written down one READING on each of N days. A READING is a whole number that shows the heat in very small units of the instrument. It can also be negative, because the nights in the desert are cold. The days are kept in the order of the calendar.\n\nThe office in the capital does not want single days. It wants REPORTS. A REPORT is made for every K days that follow one another without a gap. So the first REPORT covers days 1 to K, the second one covers days 2 to K + 1, and the last one ends on day N. One day can be part of many REPORTS. No REPORT is made for fewer than K days.\n\nEach REPORT has one number, the HEART. To find it, the clerk Ujwala writes the K READINGS of the REPORT again in a new line, from the smallest to the largest. If the same READING comes on several days, she writes it as many times as it comes. If K is odd, exactly one READING stands in the middle of the new line, with the same number of READINGS on its left and on its right. That one is the HEART. If K is even, two READINGS stand in the middle together. Then the HEART is the smaller one of these two, which stands more to the left. Nothing is divided by two.\n\nUjwala’s chief once took the average of all READINGS instead, and he got a letter from the capital for it. So she is careful. At the end of the year only one number is sent by telephone, and it is called the YEAR SUM. It is the sum of the HEARTS of all REPORTS. If two REPORTS have the same HEART, it is added two times. Find the YEAR SUM.",
+  "plain": "You have N numbers in a row. Look at every group of K neighbours. Sort the group and take the middle number. When K is even there are two middle numbers, so take the smaller one. Add up these middle numbers for all groups and print the sum.",
+  "note": "The middle means the middle after sorting, not the middle day. For an even K take the left one of the two, not their average.",
+  "input": "Line 1: N, the number of days.\nLine 2: K, the number of days in one REPORT.\nNext N lines: one integer each, the READINGS in the order of the days.",
+  "output": "One integer, the YEAR SUM.",
+  "constraints": "1 ≤ N ≤ 100000, 1 ≤ K ≤ 5000, K ≤ N\n-1000000000 ≤ READING ≤ 1000000000",
+  "explain": "There are 6 days and K is 4, so there are 3 REPORTS.\nDays 1 to 4 have 5, -2, 8, 5. In order this is -2, 5, 5, 8. The HEART is 5.\nDays 2 to 5 have -2, 8, 5, 1. In order this is -2, 1, 5, 8. The two in the middle are 1 and 5, so the HEART is 1.\nDays 3 to 6 have 8, 5, 1, 9. In order this is 1, 5, 8, 9. The HEART is 5.\nThe YEAR SUM is 5 + 1 + 5 = 11.",
+  "tests": [
+   {
+    "input": "6\n4\n5\n-2\n8\n5\n1\n9",
+    "output": "11"
+   },
+   {
+    "input": "4\n3\n3\n1\n2\n10",
+    "output": "4"
+   }
+  ],
+  "approach": [
+   "Sorting every REPORT again is too slow. Two neighbouring REPORTS differ by only one old day and one new day.",
+   "Keep the READINGS of the present REPORT in sorted order. For the next REPORT take out one copy of the old day and put the new day into its right place.",
+   "Finding the place is quick, because the line is sorted and can be halved again and again.",
+   "The HEART is always at the same place of the sorted line: place (K + 1) / 2, rounded down, counted from 1. For K = 4 this is place 2, for K = 5 it is place 3.",
+   "In Java use a counting tree over the sorted different values, which can add, remove and find the place in log N steps."
+  ],
+  "complexity": "O(N log N) with a counting tree; the sorted list in Python also moves up to K items per day, but this is a very quick memory copy",
+  "solution": {
+   "python": "import sys\nfrom bisect import bisect_left, insort\n\n\ndef main():\n    data = list(map(int, sys.stdin.buffer.read().split()))\n    n, k = data[0], data[1]\n    a = data[2:2 + n]\n    line = sorted(a[:k])\n    mid = (k - 1) // 2\n    total = line[mid]\n    for i in range(k, n):\n        if a[i] != a[i - k]:\n            del line[bisect_left(line, a[i - k])]\n            insort(line, a[i])\n        total += line[mid]\n    print(total)\n\n\nmain()",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static StreamTokenizer in = new StreamTokenizer(new BufferedInputStream(System.in));\n\n    static int next() throws IOException {\n        in.nextToken();\n        return (int) in.nval;\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next(), k = next();\n        int[] a = new int[n];\n        for (int i = 0; i < n; i++) a[i] = next();\n        int[] s = a.clone();\n        Arrays.sort(s);\n        int m = 0;\n        for (int i = 0; i < n; i++) if (i == 0 || s[i] != s[i - 1]) s[m++] = s[i];\n        int[] tree = new int[m + 1];\n        int top = Integer.highestOneBit(m);\n        int[] place = new int[n];\n        for (int i = 0; i < n; i++) place[i] = Arrays.binarySearch(s, 0, m, a[i]) + 1;\n        long total = 0;\n        int need = (k + 1) / 2;\n        for (int i = 0; i < n; i++) {\n            for (int x = place[i]; x <= m; x += x & -x) tree[x]++;\n            if (i >= k) for (int x = place[i - k]; x <= m; x += x & -x) tree[x]--;\n            if (i >= k - 1) {\n                int pos = 0, left = need;\n                for (int b = top; b > 0; b >>= 1) {\n                    if (pos + b <= m && tree[pos + b] < left) {\n                        pos += b;\n                        left -= tree[pos];\n                    }\n                }\n                total += s[pos];\n            }\n        }\n        System.out.println(total);\n    }\n}"
+  }
+ },
+ {
+  "slug": "the-tension-list",
+  "title": "The tension list",
+  "slot": "hard",
+  "topic": "Binary search on the answer with two pointers",
+  "statement": "Two kabaddi clubs, one from Silchar and one from Kannur, meet for a friendly day. The Silchar club brings N players and the Kannur club brings M players. Every player has a STRENGTH, a whole number that the league has measured with a machine. Different players can have the same STRENGTH.\n\nOn this day every player of Silchar has one BOUT with every player of Kannur. Two players of the same club never have a BOUT with each other. So there are N × M BOUTS in all, and each of them takes place exactly one time.\n\nThe people on the benches like a BOUT best if both players are nearly equal. So the league has a measure for it. The TENSION of a BOUT is the larger STRENGTH minus the smaller STRENGTH of its two players. If both are equal, the TENSION is 0. It is a strange word for it, because a small TENSION makes the better show, but the league has used it for twenty years.\n\nThe organiser, Eknath, wants to show only one BOUT on the big screen. He imagines a long list with the TENSIONS of all N × M BOUTS, from the smallest to the largest. If several BOUTS have the same TENSION, then this number stands in the list several times, once for each of these BOUTS. The first number in the list has place 1. He has got a lucky number K from his daughter, and he will take the BOUT at place K. The list would be far too long for his notebook, so he needs your help. Find the TENSION that stands at place K of the list.",
+  "plain": "You have two lists of numbers. Take every pair with one number from the first list and one number from the second list, and write down their distance (larger minus smaller). Sort all distances from small to large and keep equal ones. Print the one at place K.",
+  "note": "Only pairs from two different clubs count. Equal TENSIONS are not merged, each BOUT has its own place in the list. And N × M can be 2500000000, which is too big for an int and for a list.",
+  "input": "Line 1: N, the number of players from Silchar.\nLine 2: M, the number of players from Kannur.\nLine 3: K, the place in the list.\nNext N lines: one integer each, the STRENGTHS of the Silchar players.\nNext M lines: one integer each, the STRENGTHS of the Kannur players.",
+  "output": "One integer, the TENSION at place K.",
+  "constraints": "1 ≤ N, M ≤ 50000, 1 ≤ K ≤ N × M\n0 ≤ STRENGTH ≤ 1000000000",
+  "explain": "Silchar has 3, 8, 10 and Kannur has 5, 9, 9. There are 9 BOUTS.\nPlayer 3 has the TENSIONS 2, 6, 6. Player 8 has 3, 1, 1. Player 10 has 5, 1, 1.\nThe full list is 1, 1, 1, 1, 2, 3, 5, 6, 6.\nAt place 5 stands the number 2.",
+  "tests": [
+   {
+    "input": "3\n3\n5\n3\n8\n10\n5\n9\n9",
+    "output": "2"
+   },
+   {
+    "input": "1\n3\n2\n7\n7\n2\n12",
+    "output": "5"
+   }
+  ],
+  "approach": [
+   "Sort both clubs by STRENGTH.",
+   "Ask an easier question first: how many BOUTS have a TENSION of at most X? For one player with STRENGTH s these are all players of the other club from s - X to s + X.",
+   "When s grows, both ends of this range only move to the right. So one walk through both sorted lists counts all BOUTS.",
+   "If the count is at least K, the answer is X or smaller. If it is less than K, the answer is larger.",
+   "Halve the range of X from 0 to the largest possible TENSION until one number is left. About 30 rounds are enough."
+  ],
+  "complexity": "O((N + M) log(largest STRENGTH) + N log N + M log M) time, O(N + M) space",
+  "solution": {
+   "python": "import sys\n\n\ndef main():\n    data = list(map(int, sys.stdin.buffer.read().split()))\n    n, m, k = data[0], data[1], data[2]\n    a = sorted(data[3:3 + n])\n    b = sorted(data[3 + n:3 + n + m])\n    end = b + [10 ** 18]\n    lo, hi = 0, max(a[-1] - b[0], b[-1] - a[0], 0)\n    while lo < hi:\n        x = (lo + hi) // 2\n        i = j = 0\n        cnt = 0\n        for s in a:\n            low = s - x\n            top = s + x\n            while end[i] < low:\n                i += 1\n            while end[j] <= top:\n                j += 1\n            cnt += j - i\n        if cnt >= k:\n            hi = x\n        else:\n            lo = x + 1\n    print(lo)\n\n\nmain()",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static StreamTokenizer in = new StreamTokenizer(new BufferedInputStream(System.in));\n\n    static long next() throws IOException {\n        in.nextToken();\n        return (long) in.nval;\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = (int) next(), m = (int) next();\n        long k = next();\n        long[] a = new long[n], b = new long[m];\n        for (int i = 0; i < n; i++) a[i] = next();\n        for (int i = 0; i < m; i++) b[i] = next();\n        Arrays.sort(a);\n        Arrays.sort(b);\n        long lo = 0, hi = 1000000000L;\n        while (lo < hi) {\n            long x = (lo + hi) / 2, cnt = 0;\n            int i = 0, j = 0;\n            for (long s : a) {\n                while (i < m && b[i] < s - x) i++;\n                while (j < m && b[j] <= s + x) j++;\n                cnt += j - i;\n            }\n            if (cnt >= k) hi = x;\n            else lo = x + 1;\n        }\n        System.out.println(lo);\n    }\n}"
+  }
+ },
+ {
+  "slug": "radars-on-the-cable",
+  "title": "Radars on the cable",
+  "slot": "hard",
+  "topic": "Tree DP with two goals",
+  "statement": "The weather department looks after N stations in the hills around Pithoragarh. The stations have the numbers 1 to N. They are joined by N - 1 cables. Each cable joins two stations directly, and from any station a message can reach any other station by going along the cables. The cables were laid by the army many years ago and they are still good.\n\nNow new radars have come. A station gets one radar or no radar. For every station the engineer Sumathi has computed a GAIN: how much better the forecast becomes if this station gets a radar. The GAIN is never negative, but for some stations in a deep valley it is 0.\n\nThe new radars have a fault. If two stations are joined directly by one cable and both of them have a radar, the two radars disturb each other and both show only noise. So a PLAN, which is a set of stations that get a radar, is called CLEAN if no cable has a radar at both of its ends. Stations that are joined only through other stations do not disturb each other. The empty PLAN, with no radar at all, is CLEAN too.\n\nThe POWER of a PLAN is the sum of the GAINS of its stations. A CLEAN PLAN is called STRONG if no other CLEAN PLAN has a larger POWER. The minister wants a STRONG PLAN and nothing less. But there can be many STRONG PLANS, and they do not always use the same number of radars. Every radar must be guarded day and night, so among all STRONG PLANS Sumathi takes one with the fewest radars. Find the POWER of a STRONG PLAN, and the number of radars in a STRONG PLAN that has the fewest radars.",
+  "plain": "N places are joined like a tree, and each place has a value of 0 or more. Choose some places so that no two chosen places are joined directly. First make the sum of the chosen values as large as possible. Then, among all choices with this largest sum, use as few places as possible. Print the sum and the number of places.",
+  "note": "The number of radars matters only when the POWER is equal. A smaller number of radars never makes up for a lost GAIN. And a station with GAIN 0 only costs a radar and gives nothing.",
+  "input": "Line 1: N, the number of stations.\nNext N lines: one integer each, the GAIN of station 1, station 2 and so on.\nNext N - 1 lines: two integers U and V, the two stations joined by a cable.",
+  "output": "One line with two integers: the POWER of a STRONG PLAN and the fewest radars in a STRONG PLAN.",
+  "constraints": "1 ≤ N ≤ 100000\n0 ≤ GAIN ≤ 1000000000",
+  "explain": "The stations stand in one line 1-2-3-4-5 and have the GAINS 3, 5, 2, 4, 4.\nStations 1, 3 and 5 give 3 + 2 + 4 = 9 with 3 radars.\nStations 2 and 4 give 5 + 4 = 9 with 2 radars. Stations 2 and 5 also give 9 with 2 radars.\nNo CLEAN PLAN has a POWER above 9, and one radar alone gives at most 5.\nSo the answer is 9 with 2 radars.",
+  "tests": [
+   {
+    "input": "5\n3\n5\n2\n4\n4\n1 2\n2 3\n3 4\n4 5",
+    "output": "9 2"
+   },
+   {
+    "input": "3\n0\n0\n0\n1 2\n1 3",
+    "output": "0 0"
+   }
+  ],
+  "approach": [
+   "Hang the tree on station 1. For each station think only about the part below it, and keep two results: the best result if this station has a radar, and the best result if it has none.",
+   "A result is a pair: the POWER, and the number of radars. A pair is better if its POWER is larger, or if the POWER is equal and the number of radars is smaller.",
+   "With a radar here, all stations directly below must have none. So add up their \"none\" results and add the own GAIN and one radar.",
+   "With no radar here, each station directly below is free. So add up the better one of its two results.",
+   "Go from the outer ends to station 1. The better one of the two results of station 1 is the answer."
+  ],
+  "complexity": "O(N) time, O(N) space",
+  "solution": {
+   "python": "import sys\n\n\ndef main():\n    data = list(map(int, sys.stdin.buffer.read().split()))\n    n = data[0]\n    big = 1 << 20\n    # one number for the pair: gain * big - radars\n    take = [0] + [g * big - 1 for g in data[1:n + 1]]\n    skip = [0] * (n + 1)\n    near = [[] for _ in range(n + 1)]\n    for i in range(n + 1, n + 1 + 2 * (n - 1), 2):\n        u, v = data[i], data[i + 1]\n        near[u].append(v)\n        near[v].append(u)\n    parent = [0] * (n + 1)\n    order = [1]\n    for u in order:\n        for v in near[u]:\n            if v != parent[u]:\n                parent[v] = u\n                order.append(v)\n    for u in reversed(order):\n        q = parent[u]\n        t, s = take[u], skip[u]\n        take[q] += s\n        skip[q] += t if t > s else s\n    best = max(take[1], skip[1])\n    power = (best + big - 1) // big\n    print(power, power * big - best)\n\n\nmain()",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static StreamTokenizer in = new StreamTokenizer(new BufferedInputStream(System.in));\n\n    static int next() throws IOException {\n        in.nextToken();\n        return (int) in.nval;\n    }\n\n    static boolean better(long g1, int c1, long g2, int c2) {\n        return g1 > g2 || g1 == g2 && c1 < c2;\n    }\n\n    public static void main(String[] args) throws IOException {\n        int n = next();\n        long[] take = new long[n + 1], skip = new long[n + 1];\n        int[] takeC = new int[n + 1], skipC = new int[n + 1];\n        for (int i = 1; i <= n; i++) {\n            take[i] = next();\n            takeC[i] = 1;\n        }\n        int[] head = new int[n + 1], nxt = new int[2 * n], to = new int[2 * n];\n        Arrays.fill(head, -1);\n        int cnt = 0;\n        for (int i = 0; i < n - 1; i++) {\n            int u = next(), v = next();\n            to[cnt] = v; nxt[cnt] = head[u]; head[u] = cnt++;\n            to[cnt] = u; nxt[cnt] = head[v]; head[v] = cnt++;\n        }\n        int[] parent = new int[n + 1], order = new int[n];\n        int size = 1;\n        order[0] = 1;\n        for (int i = 0; i < size; i++) {\n            int u = order[i];\n            for (int e = head[u]; e >= 0; e = nxt[e]) {\n                if (to[e] != parent[u]) {\n                    parent[to[e]] = u;\n                    order[size++] = to[e];\n                }\n            }\n        }\n        for (int i = n - 1; i > 0; i--) {\n            int u = order[i], q = parent[u];\n            take[q] += skip[u];\n            takeC[q] += skipC[u];\n            if (better(take[u], takeC[u], skip[u], skipC[u])) {\n                skip[q] += take[u];\n                skipC[q] += takeC[u];\n            } else {\n                skip[q] += skip[u];\n                skipC[q] += skipC[u];\n            }\n        }\n        if (better(take[1], takeC[1], skip[1], skipC[1])) System.out.println(take[1] + \" \" + takeC[1]);\n        else System.out.println(skip[1] + \" \" + skipC[1]);\n    }\n}"
+  }
+ },
+ {
+  "slug": "the-smoke-scenes",
+  "title": "The smoke scenes",
+  "slot": "hard",
+  "topic": "DP over sets of finished tasks",
+  "statement": "A film crew works in the hills near Tawang and still has N scenes to shoot. The scenes have the numbers 1 to N. The work is planned by whole weeks. A scene is shot completely inside one week, and no scene is shot two times. The crew has a very good cook, so nobody is in a hurry except the producer.\n\nThe light in the hills is short. So at most M scenes can be shot in one week. The order of the scenes inside one week is not important to anybody.\n\nSome scenes are SMOKE scenes. They need the big smoke machine, and the crew has only one. After one SMOKE scene the machine must cool down until the week is over. So in one week at most one SMOKE scene can be shot. It counts as one of the M scenes of this week.\n\nThen there is the list of the director, Urmila. It has E lines, and each line names two scenes A and B. It means that scene B can be shot only in a week that comes later than the week of scene A. The same week is not enough, because the clothes from scene A must first be washed for scene B. A scene can stand in many lines, on the left side or on the right side.\n\nA CALENDAR gives a week to each of the N scenes. It is called LEGAL if it keeps all the rules above. The weeks are counted 1, 2, 3 and so on, and the LENGTH of a CALENDAR is the number of its last week in which a scene is shot. The producer pays the hotel until that week. Find the smallest LENGTH of a LEGAL CALENDAR, or -1 if there is no LEGAL CALENDAR, because the list of the director can also contradict itself.",
+  "plain": "There are N tasks. In one week you can do at most M tasks, and at most one of them may be a smoke task. A line A B means that task A must be done in an earlier week than task B. Find the least number of weeks to do all tasks. Print -1 if the lines go around in a circle, so that no plan is possible.",
+  "note": "B cannot be shot in the same week as A, even if there is place. And taking any free scenes first can be bad: a scene that many others wait for must come early.",
+  "input": "Line 1: N, the number of scenes.\nLine 2: M, the largest number of scenes in one week.\nLine 3: E, the number of lines in the list of the director.\nNext N lines: 1 if this scene is a SMOKE scene, 0 if it is not, for scene 1, scene 2 and so on.\nNext E lines: two different integers A and B. Scene B needs a later week than scene A. The same line can come more than once.",
+  "output": "One integer, the smallest LENGTH of a LEGAL CALENDAR, or -1.",
+  "constraints": "1 ≤ N ≤ 14, 1 ≤ M ≤ N, 0 ≤ E ≤ 100",
+  "explain": "There are 5 scenes, at most 3 in one week. Scenes 1 and 2 are SMOKE scenes. Scene 3 must come after scene 1, and scene 4 after scene 2.\nScenes 1 and 2 cannot be in the same week, because there is one smoke machine.\nSo one of them is in week 2 or later, and the scene that waits for it is in week 3 or later.\nThree weeks are enough: week 1 has scenes 1 and 5, week 2 has scenes 2 and 3, week 3 has scene 4.\nThe answer is 3.",
+  "tests": [
+   {
+    "input": "5\n3\n2\n1\n1\n0\n0\n0\n1 3\n2 4",
+    "output": "3"
+   },
+   {
+    "input": "2\n2\n2\n0\n0\n1 2\n2 1",
+    "output": "-1"
+   }
+  ],
+  "approach": [
+   "What matters after some weeks is only the set of scenes that are finished. There are at most 2 to the power 14 such sets, that is 16384.",
+   "Start with the empty set. For a set, find the scenes that are not finished but whose earlier scenes are all in the set. These are the scenes that can be shot next week.",
+   "Choose the scenes of the next week from them: at most M, with at most one SMOKE scene. It never hurts to take one more allowed scene, so try only choices that are as large as possible.",
+   "Go week by week: from all sets that are reached after w weeks, find all new sets that are reached after w + 1 weeks. The first week in which the full set is reached is the answer.",
+   "If no new set can be reached before the set is full, the list goes in a circle and the answer is -1."
+  ],
+  "complexity": "About 3 to the power N steps in the worst case, O(2^N) space",
+  "solution": {
+   "python": "import sys\nfrom itertools import combinations\n\n\ndef main():\n    data = list(map(int, sys.stdin.read().split()))\n    n, m, e = data[0], data[1], data[2]\n    smoke = data[3:3 + n]\n    need = [0] * n\n    p = 3 + n\n    for _ in range(e):\n        a, b = data[p] - 1, data[p + 1] - 1\n        p += 2\n        need[b] |= 1 << a\n    full = (1 << n) - 1\n    seen = [False] * (full + 1)\n    seen[0] = True\n    level = [0]\n    weeks = 0\n    while level:\n        if seen[full]:\n            print(weeks)\n            return\n        weeks += 1\n        after = []\n        for done in level:\n            plain = []\n            hot = []\n            for i in range(n):\n                if not done >> i & 1 and need[i] & done == need[i]:\n                    if smoke[i]:\n                        hot.append(1 << i)\n                    else:\n                        plain.append(1 << i)\n            picks = []\n            size = min(m, len(plain) + (1 if hot else 0))\n            if size == 0:\n                continue\n            if len(plain) >= size:\n                picks = [sum(c) for c in combinations(plain, size)]\n            if hot:\n                for c in combinations(plain, size - 1):\n                    t = sum(c)\n                    for h in hot:\n                        picks.append(t + h)\n            for t in picks:\n                t += done\n                if not seen[t]:\n                    seen[t] = True\n                    after.append(t)\n        level = after\n    print(-1)\n\n\nmain()",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    public static void main(String[] args) throws IOException {\n        Scanner in = new Scanner(System.in);\n        int n = in.nextInt(), m = in.nextInt(), e = in.nextInt();\n        int smoke = 0;\n        for (int i = 0; i < n; i++) if (in.nextInt() == 1) smoke |= 1 << i;\n        int[] need = new int[n];\n        for (int i = 0; i < e; i++) {\n            int a = in.nextInt() - 1, b = in.nextInt() - 1;\n            need[b] |= 1 << a;\n        }\n        int full = (1 << n) - 1;\n        int[] weeks = new int[full + 1];\n        Arrays.fill(weeks, 100);\n        weeks[0] = 0;\n        for (int done = 0; done < full; done++) {\n            if (weeks[done] == 100) continue;\n            int can = 0;\n            for (int i = 0; i < n; i++)\n                if ((done >> i & 1) == 0 && (need[i] & done) == need[i]) can |= 1 << i;\n            for (int t = can; t > 0; t = (t - 1) & can) {\n                if (Integer.bitCount(t) > m || Integer.bitCount(t & smoke) > 1) continue;\n                weeks[done | t] = Math.min(weeks[done | t], weeks[done] + 1);\n            }\n        }\n        System.out.println(weeks[full] == 100 ? -1 : weeks[full]);\n    }\n}"
+  }
+ },
+ {
+  "slug": "cards-eaten-by-termites",
+  "title": "Cards eaten by termites",
+  "slot": "hard",
+  "topic": "Pattern matching DP with a limited wildcard",
+  "statement": "In the old library of Bundi every book had a card with its name. The names were written in small letters without any space between the words. After the rains the termites came into the wooden drawer, and now many cards are damaged. Devendra, the new librarian, has a book in his hand. Its name is complete, and he calls it the TITLE. He wants to know which of the cards could belong to this book.\n\nHe has typed all Q cards into a file. Letters that are still there were typed as they are. For the damage he used two marks. The mark # stands for one spot where exactly one letter was eaten, and nobody knows which one. The mark @ stands for a HOLE. A HOLE is a place where a group of neighbouring letters may be missing. Devendra measured the largest HOLE and found that no HOLE can hide more than G letters. A HOLE can also hide fewer letters, and it can hide no letter at all, because sometimes the termites ate only the empty paper between two letters. Two HOLES of one card do not have to hide the same number of letters.\n\nTo REPAIR a card means to put one small letter in place of each # and to put 0 to G small letters in place of each @. Different marks can get different letters. The letters that are still there are not changed, and nothing is added in any other place.\n\nA card is a SUSPECT if it can be REPAIRED so that it reads exactly like the TITLE, from the first letter to the last letter. It is not enough if only a part of the TITLE appears on the card. The drawer also has cards for the same book from different years, so the same typed line can come more than once. Then each of these cards is counted. Find the number of SUSPECTS.",
+  "plain": "You get one word and Q patterns. In a pattern, # stands for exactly one letter and @ stands for any 0 to G letters. All other signs are normal letters and stand for themselves. A pattern fits if it can become exactly the whole word. Count the patterns that fit.",
+  "note": "A HOLE has a limit of G letters, so it is not always right to match the next letter at the first place where it fits. And the pattern must cover the whole TITLE, not only a part.",
+  "input": "Line 1: the TITLE, small letters a to z.\nLine 2: G, the largest number of letters in one HOLE.\nLine 3: Q, the number of cards.\nNext Q lines: one card each, made of small letters, # and @, without spaces.",
+  "output": "One integer, the number of SUSPECTS.",
+  "constraints": "1 ≤ length of the TITLE ≤ 1000, 0 ≤ G ≤ 1000, 1 ≤ Q ≤ 1000\nEach card has at least 1 sign. All cards together have at most 5000 signs.",
+  "explain": "The TITLE is malabar and a HOLE hides at most 2 letters.\nm@bar: the HOLE would have to hide ala, which is 3 letters. This is no SUSPECT.\nm@a@r: the first HOLE hides al and the second one hides ba. This is a SUSPECT.\nmalabar@: the HOLE hides no letter. This is a SUSPECT.\nmalaba has no r at the end, and ##bar has only 5 letters. So the answer is 2.",
+  "tests": [
+   {
+    "input": "malabar\n2\n5\nm@bar\nm@a@r\nmalabar@\nmalaba\n##bar",
+    "output": "2"
+   },
+   {
+    "input": "aa\n0\n2\n@a@a@\n#",
+    "output": "1"
+   }
+  ],
+  "approach": [
+   "Read a card sign by sign and remember which beginnings of the TITLE can be made so far. At the start only the beginning with 0 letters is possible.",
+   "For a letter: a beginning of length i becomes i + 1 if the next letter of the TITLE is this letter. For # it always becomes i + 1, as long as the TITLE is not finished.",
+   "For @: length i can become i, i + 1, up to i + G. Going from left to right, it is enough to remember the last possible length and to test if it is at most G behind.",
+   "After the last sign the card is a SUSPECT if the full length of the TITLE is possible.",
+   "In Python all possible lengths can be kept as the bits of one large number. Then one sign needs only a few operations."
+  ],
+  "complexity": "O(length of the TITLE · all signs on the cards) time, O(length of the TITLE) space",
+  "solution": {
+   "python": "import sys\n\n\ndef main():\n    data = sys.stdin.read().split()\n    title = data[0]\n    g = int(data[1])\n    q = int(data[2])\n    n = len(title)\n    full = (1 << (n + 1)) - 1\n    here = {}\n    for i, c in enumerate(title):\n        here[c] = here.get(c, 0) | 1 << i\n    count = 0\n    for card in data[3:3 + q]:\n        can = 1               # bit i: the first i letters can be made\n        for c in card:\n            if c == '#':\n                can = can << 1 & full\n            elif c == '@':\n                have = 1\n                while have < g + 1:\n                    step = min(have, g + 1 - have)\n                    can |= can << step\n                    have += step\n                can &= full\n            else:\n                can = (can & here.get(c, 0)) << 1\n            if not can:\n                break\n        count += can >> n & 1\n    print(count)\n\n\nmain()",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    public static void main(String[] args) throws IOException {\n        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));\n        String title = br.readLine().trim();\n        int g = Integer.parseInt(br.readLine().trim());\n        int q = Integer.parseInt(br.readLine().trim());\n        int n = title.length(), count = 0;\n        for (int t = 0; t < q; t++) {\n            String card = br.readLine().trim();\n            boolean[] can = new boolean[n + 1];\n            can[0] = true;\n            for (int k = 0; k < card.length(); k++) {\n                char c = card.charAt(k);\n                boolean[] now = new boolean[n + 1];\n                if (c == '@') {\n                    int last = -5000;\n                    for (int i = 0; i <= n; i++) {\n                        if (can[i]) last = i;\n                        now[i] = i - last <= g;\n                    }\n                } else {\n                    for (int i = 0; i < n; i++)\n                        now[i + 1] = can[i] && (c == '#' || c == title.charAt(i));\n                }\n                can = now;\n            }\n            if (can[n]) count++;\n        }\n        System.out.println(count);\n    }\n}"
+  }
+ },
+ {
+  "slug": "the-roof-after-the-storm",
+  "title": "The roof after the storm",
+  "slot": "hard",
+  "topic": "Water levels with a heap, from the edge to the inside",
+  "statement": "The hotel Backwater View in Alappuzha has a flat roof that is not really flat. It is made of square tiles in R rows and C columns. Over the years the builders have changed many tiles, so every tile has its own HEIGHT in centimetres. The top of one tile is level everywhere.\n\nOne night there is a very strong storm. So much rain falls on every tile that all the places which can hold water become full. Then the rain stops and the water has a lot of time to run. Water runs from a tile to a tile that shares a side with it, if it can get lower in this way. It never runs over a corner, where two tiles only touch in one point. All around the roof there is only the street, far below. So water that comes to the outer side of a tile at the edge of the roof can fall down to the street, and it does not come back.\n\nThere are also P PIPES in the roof. A PIPE is a hole in the middle of one tile, and it opens exactly at the top of this tile. It swallows all the water that comes to its tile, at once and without any limit. So no water can stand on a tile with a PIPE. The HEIGHT of this tile stays as it is, and higher tiles still keep the water away from the PIPE.\n\nIn the morning the manager, Rohini, walks over the roof in rubber boots. The water on a tile now stands still and does not run any more. If it stands D centimetres high above the top of the tile, the tile holds D BUCKETS. No water has dried up or gone into the tiles. The guests may not use the roof until it is dry. Find how many BUCKETS of water stand on the whole roof in the morning.",
+  "plain": "You have a table of heights. It rains until everything is full, and then the water runs off. Water moves up, down, left and right to lower places, and it falls off at the edge of the table. Some cells have a pipe that swallows all water that reaches the cell. Add up the depth of the water that stays on all cells.",
+  "note": "It is not enough to look for higher tiles in the same row and the same column. The water can go around corners step by step and leave through a low tile far away. And a PIPE also empties the tiles around it, down to the lowest step on the way to it.",
+  "input": "Line 1: R, the number of rows.\nLine 2: C, the number of columns.\nLine 3: P, the number of PIPES.\nNext R lines: C integers each, the HEIGHTS of the tiles in one row.\nNext P lines: two integers each, the row and the column of a tile with a PIPE. Rows and columns are counted from 1. No tile has two PIPES.",
+  "output": "One integer, the number of BUCKETS that stand on the roof in the morning.",
+  "constraints": "1 ≤ R ≤ 300, 1 ≤ C ≤ 300, 0 ≤ P ≤ 100, P ≤ R × C\n0 ≤ HEIGHT ≤ 1000000",
+  "explain": "Inside the high edge there are three tiles in row 2 with the HEIGHTS 2, 6, 3. The tile with 3 has a PIPE.\nOn the tile with the PIPE no water stands. On the tile with 6 no water stands either, because it runs down to the PIPE.\nThe tile with 2 keeps water up to the HEIGHT 6 of its neighbour. Above 6 the water runs to the PIPE. So 6 - 2 = 4 BUCKETS stay.\nThe low corner tile with HEIGHT 1 touches the tile with 2 only in one point, so no water leaves there.\nThe answer is 4.",
+  "tests": [
+   {
+    "input": "3\n5\n1\n1 8 8 8 8\n8 2 6 3 8\n8 8 8 8 8\n2 4",
+    "output": "4"
+   },
+   {
+    "input": "3\n3\n0\n5 5 5\n5 1 3\n5 5 5",
+    "output": "2"
+   }
+  ],
+  "approach": [
+   "For each tile think of its final water level. It is the tile’s own HEIGHT if the tile is dry. Water leaves a tile on the best way to the street or to a PIPE, and the highest tile on this way decides how high the water can stand.",
+   "On a tile at the edge the level is its own HEIGHT, because water falls off. On a tile with a PIPE the level is also its own HEIGHT. Start with all these tiles.",
+   "Always take the tile with the lowest level that is not used yet, and look at its neighbours that have no level. The level of such a neighbour is the larger one of its own HEIGHT and the level of the tile you took.",
+   "Because you always take the lowest level first, a level is never changed later.",
+   "Add up level minus HEIGHT for all tiles."
+  ],
+  "complexity": "O(R · C · log(R · C)) time, O(R · C) space",
+  "solution": {
+   "python": "import sys\nfrom heapq import heapify, heappush, heappop\n\n\ndef main():\n    data = list(map(int, sys.stdin.buffer.read().split()))\n    rows, cols, pipes = data[0], data[1], data[2]\n    # a border of finished cells stands around the roof\n    wide = cols + 2\n    high = [0] * (wide * (rows + 2))\n    done = [True] * (wide * (rows + 2))\n    p = 3\n    for i in range(1, rows + 1):\n        high[i * wide + 1:i * wide + 1 + cols] = data[p:p + cols]\n        done[i * wide + 1:i * wide + 1 + cols] = [False] * cols\n        p += cols\n    start = set()\n    for i in range(1, rows + 1):\n        start.add(i * wide + 1)\n        start.add(i * wide + cols)\n    for j in range(1, cols + 1):\n        start.add(wide + j)\n        start.add(rows * wide + j)\n    for _ in range(pipes):\n        start.add(data[p] * wide + data[p + 1])\n        p += 2\n    heap = [(high[c], c) for c in start]\n    for c in start:\n        done[c] = True\n    heapify(heap)\n    total = 0\n    while heap:\n        level, c = heappop(heap)\n        for x in (c - 1, c + 1, c - wide, c + wide):\n            if not done[x]:\n                done[x] = True\n                h = high[x]\n                if h < level:\n                    total += level - h\n                    h = level\n                heappush(heap, (h, x))\n    print(total)\n\n\nmain()",
+   "java": "import java.io.*;\nimport java.util.*;\n\npublic class Main {\n    static StreamTokenizer in = new StreamTokenizer(new BufferedInputStream(System.in));\n\n    static int next() throws IOException {\n        in.nextToken();\n        return (int) in.nval;\n    }\n\n    public static void main(String[] args) throws IOException {\n        int rows = next(), cols = next(), pipes = next();\n        int[] high = new int[rows * cols];\n        for (int i = 0; i < rows * cols; i++) high[i] = next();\n        boolean[] done = new boolean[rows * cols];\n        // one number for level and place: level * 100000 + place\n        PriorityQueue<Long> heap = new PriorityQueue<>();\n        for (int i = 0; i < rows; i++)\n            for (int j = 0; j < cols; j++)\n                if (i == 0 || j == 0 || i == rows - 1 || j == cols - 1) {\n                    done[i * cols + j] = true;\n                    heap.add(high[i * cols + j] * 100000L + i * cols + j);\n                }\n        for (int i = 0; i < pipes; i++) {\n            int c = (next() - 1) * cols;\n            c += next() - 1;\n            if (!done[c]) {\n                done[c] = true;\n                heap.add(high[c] * 100000L + c);\n            }\n        }\n        int[] dx = {0, 0, 1, -1}, dy = {1, -1, 0, 0};\n        long total = 0;\n        while (!heap.isEmpty()) {\n            long top = heap.poll();\n            int c = (int) (top % 100000), level = (int) (top / 100000);\n            for (int d = 0; d < 4; d++) {\n                int x = c / cols + dx[d], y = c % cols + dy[d];\n                if (x < 0 || y < 0 || x >= rows || y >= cols || done[x * cols + y]) continue;\n                int e = x * cols + y;\n                done[e] = true;\n                int h = Math.max(high[e], level);\n                total += h - high[e];\n                heap.add(h * 100000L + e);\n            }\n        }\n        System.out.println(total);\n    }\n}"
+  }
  }
 ];

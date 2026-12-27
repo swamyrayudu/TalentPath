@@ -22,7 +22,7 @@ import {
 
 export const metadata: Metadata = {
   title: 'Infosys SP and DSE preparation | TalentPath',
-  description: 'Infosys Specialist Programmer and DSE exam pattern, 150 questions to run here, a practice sheet and timed tests.',
+  description: 'Infosys Specialist Programmer and DSE exam pattern, 200 questions to run here, a practice sheet and timed tests.',
 };
 
 const RULE_ICONS = [Timer, PencilLine, BookOpen, Code2];

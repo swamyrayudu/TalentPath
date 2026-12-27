@@ -150,6 +150,33 @@ const INPUTS: Record<string, string[]> = {
   'the-uneasy-shelves': ['N', 'C', 'temperatures[N]'],
   'the-night-watch': ['N', 'K', 'scores[N]'],
 
+  // Hard, questions 26 to 50
+  'the-one-digit-scoreboard': ['N', 'long shown[N]'],
+  'clearing-the-berth': ['N', 'X', 'Y', 'boxes[N]'],
+  'scenes-before-the-interval': ['N', 'laughs[3 * N]'],
+  'one-run-for-the-truck': ['N', 'K', 'values[N]'],
+  'the-vaccine-van': ['N', 'M', 'B', 'roads[M]:(U, V, TIME, TOLL)'],
+  'the-register-of-lost-letters': ['N', 'words[N]:str'],
+  'chains-of-the-weather-office': ['N', 'S', 'changes[N]', 'heads[N - 1]'],
+  'the-longest-equal-piece': ['N', 'G', 'poles[N]'],
+  'keys-on-one-ring': ['N', 'keys[N]'],
+  'shots-from-the-helicopter': ['N', 'M', 'K', 'marked[K]', 'paths[M]:(U, V)'],
+  'two-lighthouse-tapes': ['north:str', 'south:str', 'K'],
+  'painters-in-fixed-order': ['N', 'S', 'M', 'P', 'wishes[N]', 'painters[S]:(C, F)'],
+  'sensors-along-the-runway': ['N', 'K', 'G', 'D', 'strengths[N]'],
+  'two-hotels-for-the-crew': ['N', 'M', 'H', 'prices[N]:(MARIGOLD, LOTUS)', 'ties[M]:(A, B)'],
+  'the-rain-roll': ['digits:str'],
+  'the-silent-days-of-the-trader': ['N', 'K', 'D', 'prices[N]'],
+  'two-riders-one-row': ['N', 'tips[N]'],
+  'names-from-the-torn-strip': ['strip:str', 'K'],
+  'one-firm-in-the-yard': ['R', 'C', 'T', 'W', 'yard[R]:str'],
+  'the-middle-of-the-heat': ['N', 'K', 'readings[N]'],
+  'the-tension-list': ['N', 'M', 'long K', 'silchar[N]', 'kannur[M]'],
+  'radars-on-the-cable': ['N', 'gains[N]', 'cables[N - 1]:(U, V)'],
+  'the-smoke-scenes': ['N', 'M', 'E', 'smoke[N]', 'order[E]:(A, B)'],
+  'cards-eaten-by-termites': ['title:str', 'G', 'Q', 'cards[Q]:str'],
+  'the-roof-after-the-storm': ['R', 'C', 'P', 'heights[R][C]', 'pipes[P]:(ROW, COLUMN)'],
+
   // Complex
   'lanterns-of-suryagarh': ['N', 'burning[N]', 'walls[N - 1]:(U, V)'],
   'one-kitchen-for-the-town': ['N', 'residents[N]', 'roads[N - 1]:(U, V, L)'],
@@ -176,6 +203,33 @@ const INPUTS: Record<string, string[]> = {
   'coins-in-equal-packets': ['N', 'G', 'coins[N]'],
   'boxes-inside-boxes': ['N', 'stamps[N]', 'homes[N - 1]', 'Q', 'asked[Q]'],
   'days-of-the-tunnel-machine': ['N', 'K', 'F', 'gain[N]'],
+
+  // Complex, questions 26 to 50
+  'the-ledger-of-the-deep-mine': ['N', 'mothers[N - 1]', 'Q', 'slips[Q]:(KIND, X, V)'],
+  'fees-of-the-coral-islands': ['N', 'fees[N]', 'bridges[N - 1]:(U, V)', 'Q', 'diary[Q]:(KIND, X, Y)'],
+  'the-lamp-boat': ['N', 'K', 'distances[N]', 'rope_fees[N]'],
+  'sealed-batteries': ['D', 'S', 'N', 'sheds[N]:(P, C)'],
+  'backdrops-of-the-night-play': ['N', 'K', 'backdrops[N]'],
+  'two-moods-of-the-dial': ['long N', 'M', 'G', 'L'],
+  'three-friends-in-the-forest': ['N', 'paths[N - 1]:(U, V, W)', 'Q', 'days[Q]:(A, B, C)'],
+  'short-trees-on-the-ridge': ['N', 'heights[N]', 'Q', 'days[Q]:(L, R, X)'],
+  'the-tape-of-the-silent-star': ['tape:str', 'K', 'M'],
+  'the-ministers-cable-plan': ['N', 'M', 'offers[M]:(U, V, W)'],
+  'the-medicine-boat': ['N', 'islands[N]:(T_i, C_i)', 'minutes[N + 1][N + 1]'],
+  'toolkits-of-the-turbine-hall': ['N', 'codes[N]'],
+  'the-day-one-station-sleeps': ['N', 'M', 'lines[M]:(U, V)'],
+  'the-captains-second-wish': ['N', 'M', 'rest[N]', 'lanes[M]:(A, B, T)'],
+  'the-belt-inspector': ['N', 'M', 'belts[M]:(A, B)'],
+  'darkness-in-the-forest': ['W H', 'N', 'cameras[N]:(X, Y, P, Q)'],
+  'the-panel-in-the-mine': ['N', 'S', 'tunnels[N - 1]:(U, V, C)'],
+  'old-and-new-stations': ['N', 'stations[N]:(C, T)', 'cables[N - 1]:(U, V)'],
+  'lamp-or-fan': ['N', 'M', 'slips[M]:(A, X, B, Y)'],
+  'diesel-for-the-tanks': ['N', 'R', 'M', 'tanks[N]:(F, C)'],
+  'boats-in-the-narrow-gate': ['N', 'K', 'P Q'],
+  'plans-of-the-stone-company': ['N', 'M', 'prices[M]', 'values[N]', 'needs[N][M]'],
+  'the-old-telescope': ['N', 'D', 'stars[N]:(B, G)'],
+  'posters-on-the-theatre-wall': ['N', 'posters[N]:(L, R)'],
+  'huts-with-a-well': ['N', 'K', 'wet[N]', 'paths[N - 1]:(U, V, W)'],
 };
 
 /** Questions whose answer is not one whole number: text, or a list with this many numbers. */
@@ -200,6 +254,15 @@ const RETURNS: Partial<Record<string, 'text' | '2' | 'K'>> = {
   'the-next-lucky-number': 'text',
   'the-shelf-behind-the-counter': '2',
   'one-exchange-on-the-letter-round': '2',
+  'the-vaccine-van': 'text',
+  'the-register-of-lost-letters': 'text',
+  'radars-on-the-cable': '2',
+  'the-ministers-cable-plan': '2',
+  'the-medicine-boat': '2',
+  'the-day-one-station-sleeps': '2',
+  'the-captains-second-wish': '2',
+  'the-belt-inspector': 'text',
+  'plans-of-the-stone-company': '2',
 };
 
 /** Descriptions of values that the input text names without explaining. */
@@ -213,6 +276,9 @@ const ABOUT: Record<string, Record<string, string>> = {
   'signals-far-apart': { D: 'The smallest distance between the places of two CLEAN SIGNALS.' },
   'coins-in-equal-packets': { G: 'The PACKET SIZE of the machine.' },
   'ships-in-the-open-sea': { picture: 'The rows of the picture, C characters 0 or 1 each.' },
+  'chains-of-the-weather-office': { S: 'The sum that a PERFECT CHAIN has.' },
+  'the-longest-equal-piece': { G: 'The REACH of a FAIR BUNDLE.' },
+  'darkness-in-the-forest': { W: 'The size of the forest from west to east, in metres.', H: 'The size of the forest from south to north, in metres.' },
 };
 
 type Part = { long: boolean } & (
@@ -230,7 +296,7 @@ function parse(entry: string): Part {
   const pairs = spec.match(/^(\w+)\+(\w+)\[(.+)\]$/);
   if (pairs) return { kind: 'pairs', name: pairs[1], second: pairs[2], count: pairs[3], long };
 
-  const list = spec.match(/^(\w+)\[(.+?)\](?:\[(\w+)\]|:\((.+)\)|(:str))?$/);
+  const list = spec.match(/^(\w+)\[(.+?)\](?:\[(.+)\]|:\((.+)\)|(:str))?$/);
   if (list) {
     const [, name, count, width, columns, text] = list;
     if (width) return { kind: 'table', name, count, width, long };

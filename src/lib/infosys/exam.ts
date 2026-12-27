@@ -43,8 +43,8 @@ export const PLAN = [
   { when: 'Week 2', focus: 'Question 2, first half', tasks: ['Medium questions 1 to 12 here', 'Practice sheet: Subarrays, Greedy, Guess the answer', 'One of the Easy questions 26 to 50 a day against the clock, 25 minutes'] },
   { when: 'Week 3', focus: 'Question 2, second half', tasks: ['Medium questions 13 to 25 here. If you have more time, go on with 26 to 50', 'Practice sheet: Dynamic programming basics, Hashing and design', 'Timed test 1 at the end of the week'] },
   { when: 'Week 4', focus: 'Question 3, first half', tasks: ['Hard questions 1 to 12 here', 'Practice sheet: Strings with dynamic programming, Best choice under a limit', 'Timed test 2'] },
-  { when: 'Week 5', focus: 'Question 3, second half', tasks: ['Hard questions 13 to 25 here', 'Practice sheet: Graphs, Count pairs fast', 'Timed test 3'] },
-  { when: 'Week 6', focus: 'Question 4 and full tests', tasks: ['Complex questions, as many as you can. Write a slow solution for the ones you cannot finish', 'Timed tests 4 and 5', 'Revise the interview topics in the last two days'] },
+  { when: 'Week 5', focus: 'Question 3, second half', tasks: ['Hard questions 13 to 25 here. If you have more time, go on with 26 to 50', 'Practice sheet: Graphs, Count pairs fast', 'Timed test 3'] },
+  { when: 'Week 6', focus: 'Question 4 and full tests', tasks: ['Complex questions, as many of the 50 as you can. Write a slow solution for the ones you cannot finish', 'Timed tests 4 and 5', 'Revise the interview topics in the last two days'] },
 ];
 
 export const ELIGIBILITY = [
