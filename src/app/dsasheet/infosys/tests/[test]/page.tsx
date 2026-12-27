@@ -49,7 +49,7 @@ export default async function InfosysTestPage({ params }: Params) {
         problems={problems}
         codingMinutes={TEST_MINUTES}
         exam={{
-          intro: 'Four questions, from Easy to Complex. No hints.',
+          intro: 'Four questions with one clock. No hints.',
           rules: [
             'One clock runs for all four questions. Move between them as you like.',
             `Submit checks ${HIDDEN_TESTS.count} hidden test cases. Submit a slow solution too: each one you pass counts.`,

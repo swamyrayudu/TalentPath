@@ -57,7 +57,7 @@ export default async function InfosysQuestionPage({ params }: Params) {
                 <div className="mb-4">
                   <h1 className="text-xl font-semibold tracking-tight">{question.title}</h1>
                   <p className="mt-1 text-xs text-muted-foreground">
-                    {slot.title}, {slot.name}. Try to finish in {slot.minutes} minutes. Submit checks {HIDDEN_TESTS.count} hidden
+                    {slot.title}. Try to finish in {slot.minutes} minutes. Submit checks {HIDDEN_TESTS.count} hidden
                     test cases.
                   </p>
                 </div>

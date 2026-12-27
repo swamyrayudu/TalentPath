@@ -63,7 +63,7 @@ export const EXAMS: Exam[] = [
     href: INFY_BASE,
     groups: [
       ...SLOTS.map((s) => ({
-        title: `${s.title}: ${s.name}`,
+        title: s.title,
         href: `${INFY_BASE}/questions#${s.slot}`,
         items: QUESTIONS.filter((q) => q.slot === s.slot).map((q) => ({ key: codeKey(q.slug), title: q.title })),
       })),

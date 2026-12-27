@@ -80,7 +80,7 @@ export default function InfosysPage() {
               </span>
               <span className="grid min-w-0 flex-1 gap-3 sm:grid-cols-[1fr_9.5rem_8rem] sm:items-center sm:gap-6">
                 <span>
-                  <span className="block text-base font-medium">{s.name}</span>
+                  <span className="block text-base font-medium">{s.title}</span>
                   <span className="mt-0.5 block text-sm leading-relaxed text-muted-foreground">{s.plain}</span>
                 </span>
                 <span className="text-sm tabular-nums text-muted-foreground">Plan {s.minutes} minutes</span>

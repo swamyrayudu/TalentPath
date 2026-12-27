@@ -11,7 +11,7 @@ export function InfosysShelf() {
   const cards = [
     ...SLOTS.map((s) => ({
       href: `${INFY_BASE}/questions#${s.slot}`,
-      title: `${s.title}: ${s.name}`,
+      title: s.title,
       detail: s.plain,
       keys: QUESTIONS.filter((q) => q.slot === s.slot).map((q) => codeKey(q.slug)),
       unit: 'questions, run here',
