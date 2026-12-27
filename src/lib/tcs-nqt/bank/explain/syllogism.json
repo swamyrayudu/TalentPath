@@ -1,0 +1,656 @@
+{
+ "syllogism-two-statements-1": {
+  "answer": "Only I follows",
+  "ask": "All keys are locks, and all locks are doors. We must see which conclusion is sure.",
+  "steps": [
+   "Draw a small circle for keys inside a bigger circle for locks.",
+   "Put the locks circle inside a doors circle.",
+   "So every key is inside doors. Conclusion I follows.",
+   "The doors circle can be bigger, with doors that are not keys. So II does not follow.",
+   "The answer is only I follows."
+  ],
+  "wrong": {
+   "Only II follows": "Only II follows turns “all keys are doors” backwards.",
+   "Both follow": "Both follow would need doors and keys to be the very same group.",
+   "Neither follows": "Neither follows misses the clear chain from keys to doors."
+  },
+  "tip": "“All A are B” cannot be turned into “All B are A”.",
+  "words": [
+   [
+    "follows",
+    "must be true from the statements"
+   ]
+  ]
+ },
+ "syllogism-two-statements-2": {
+  "answer": "Both follow",
+  "ask": "Some drivers are singers, and all singers are dancers. We must test both conclusions.",
+  "steps": [
+   "Draw drivers and singers overlapping.",
+   "Put the singers circle inside dancers.",
+   "The drivers who sing are also dancers, so I follows.",
+   "There is at least one singer, and every singer is a dancer. So some dancers are singers. II follows.",
+   "Both follow."
+  ],
+  "wrong": {
+   "Only I follows": "Only I follows forgets that “all singers are dancers” gives “some dancers are singers”.",
+   "Only II follows": "Only II follows misses the drivers who sing and therefore dance.",
+   "Neither follows": "Neither follows ignores the overlap given in the first statement."
+  },
+  "tip": "From “all A are B” you can safely say “some B are A”."
+ },
+ "syllogism-two-statements-3": {
+  "answer": "Only II follows",
+  "ask": "All rivers are lakes, and some lakes are ponds. We must test the conclusions.",
+  "steps": [
+   "Draw rivers inside lakes.",
+   "Draw ponds cutting into lakes.",
+   "The ponds may cut only the part of lakes that has no rivers. So I is not sure.",
+   "“Some lakes are ponds” can be turned round: some ponds are lakes. So II follows.",
+   "The answer is only II follows."
+  ],
+  "wrong": {
+   "Only I follows": "Only I follows assumes the ponds must touch the rivers.",
+   "Both follow": "Both follow accepts I, which is only possible, not certain.",
+   "Neither follows": "Neither follows misses that “some” can be reversed."
+  },
+  "tip": "From “All A are B” and “Some B are C”, nothing is certain about A and C."
+ },
+ "syllogism-two-statements-4": {
+  "answer": "Only I follows",
+  "ask": "All chairs are tables, and no table is a lamp. We must test the conclusions.",
+  "steps": [
+   "Draw chairs inside tables.",
+   "Draw lamps fully apart from tables.",
+   "Chairs are inside tables, so chairs cannot touch lamps. I follows.",
+   "II says some lamps are chairs. That would need the two to touch. It is false.",
+   "Only I follows."
+  ],
+  "wrong": {
+   "Only II follows": "Only II follows claims a link between lamps and chairs that cannot exist.",
+   "Both follow": "Both follow is impossible, since I and II say opposite things.",
+   "Neither follows": "Neither follows misses that the “no” passes down to chairs."
+  },
+  "tip": "All + No gives No."
+ },
+ "syllogism-two-statements-5": {
+  "answer": "Only II follows",
+  "ask": "Some coders are gamers, and no gamer is a painter. We must test the conclusions.",
+  "steps": [
+   "Draw coders and gamers overlapping.",
+   "Keep painters apart from gamers.",
+   "The coders who are gamers cannot be painters. So some coders are not painters: II follows.",
+   "The other coders, who do not game, may or may not be painters. So I is not certain.",
+   "Only II follows."
+  ],
+  "wrong": {
+   "Only I follows": "Only I follows says no coder at all paints, but we know only about the coders who game.",
+   "Both follow": "Both follow accepts I, which goes too far.",
+   "Neither follows": "Neither follows misses the coders who game."
+  },
+  "tip": "Some + No gives “some are not”, never “none”."
+ },
+ "syllogism-two-statements-6": {
+  "answer": "Some trainers are not interns",
+  "ask": "No intern is a manager, and some managers are trainers. We must pick the sure sentence.",
+  "steps": [
+   "Keep interns and managers apart.",
+   "Draw trainers overlapping managers.",
+   "The trainers in the overlap are managers.",
+   "A manager is never an intern. So these trainers are not interns.",
+   "The answer is: some trainers are not interns."
+  ],
+  "wrong": {
+   "Some interns are not trainers": "Some interns are not trainers is not sure, since all interns could be trainers who are not managers.",
+   "No trainer is an intern": "No trainer is an intern is too strong. Trainers outside managers may be interns.",
+   "Some interns are trainers": "Some interns are trainers may be true, but nothing forces it."
+  },
+  "tip": "Say “some ... not” about the group that touches the “some” statement."
+ },
+ "syllogism-two-statements-7": {
+  "answer": "No team leader comes by the company bus",
+  "ask": "Every team leader has a pass, and no pass holder uses the company bus. We must find what is sure. The pass colour and Kavita’s train are not needed.",
+  "steps": [
+   "Draw team leaders inside pass holders.",
+   "Draw bus users fully apart from pass holders.",
+   "Team leaders are inside pass holders, so they cannot touch bus users.",
+   "So no team leader comes by the company bus."
+  ],
+  "wrong": {
+   "Everyone with a parking pass is a team leader": "Everyone with a pass is a team leader reverses the first statement. Others may have passes.",
+   "Some team leaders come by the company bus": "Some team leaders come by the company bus would need a leader with a pass on the bus, which is ruled out.",
+   "Some people with a pass come by the company bus": "Some people with a pass come by the company bus directly breaks the second statement."
+  },
+  "tip": "Ignore the story details and keep only the “all” and “no” lines."
+ },
+ "syllogism-two-statements-8": {
+  "answer": "Neither follows",
+  "ask": "Only graduates are officers, and some graduates are writers. We must test the conclusions.",
+  "steps": [
+   "“Only graduates are officers” means every officer is a graduate.",
+   "So draw officers inside graduates.",
+   "Writers cut into graduates, but may miss the officers. So I is not sure.",
+   "Graduates can be bigger than officers. So II is not sure.",
+   "Neither follows."
+  ],
+  "wrong": {
+   "Only I follows": "Only I follows assumes the writers must be among the officers.",
+   "Only II follows": "Only II follows reads “only graduates are officers” backwards.",
+   "Both follow": "Both follow makes both of the mistakes above."
+  },
+  "tip": "“Only A are B” means “All B are A”."
+ },
+ "syllogism-two-statements-9": {
+  "answer": "Only II follows",
+  "ask": "No cup is a plate, and no plate is a spoon. We must test the conclusions.",
+  "steps": [
+   "Keep cups apart from plates.",
+   "Keep spoons apart from plates.",
+   "Cups and spoons may touch or not. Nothing decides it. So I is not sure.",
+   "“No plate is a spoon” also means no spoon is a plate.",
+   "So the spoons are not plates, and II follows. Only II follows."
+  ],
+  "wrong": {
+   "Only I follows": "Only I follows thinks two “no” lines give a third “no”. They do not.",
+   "Both follow": "Both follow accepts I, which is not certain.",
+   "Neither follows": "Neither follows misses that II comes straight from the second statement."
+  },
+  "tip": "Two negative statements give no link between the outer two groups."
+ },
+ "syllogism-two-statements-10": {
+  "answer": "Only I follows",
+  "ask": "All bankers are readers, and all bankers are swimmers. We must test the conclusions.",
+  "steps": [
+   "The bankers lie inside the readers circle.",
+   "They also lie inside the swimmers circle.",
+   "So readers and swimmers share at least the bankers. I follows.",
+   "There may be readers who are not bankers and cannot swim. So II is not sure.",
+   "Only I follows."
+  ],
+  "wrong": {
+   "Only II follows": "Only II follows claims every reader swims, which is too strong.",
+   "Both follow": "Both follow accepts II without proof.",
+   "Neither follows": "Neither follows misses that the bankers belong to both groups."
+  },
+  "tip": "Two “all” lines with the same first group give a “some” link."
+ },
+ "syllogism-three-statements-1": {
+  "answer": "Both follow",
+  "ask": "Only a few shirts are jackets, and all jackets are coats. We must test the conclusions.",
+  "steps": [
+   "“Only a few shirts are jackets” means two things.",
+   "Some shirts are jackets, and some shirts are not jackets. So I follows.",
+   "The shirts that are jackets are inside coats, because all jackets are coats.",
+   "So some shirts are coats, and II follows.",
+   "Both follow."
+  ],
+  "wrong": {
+   "Only I follows": "Only I follows forgets the shirts that are jackets and so are coats.",
+   "Only II follows": "Only II follows forgets the hidden “some are not” in “only a few”.",
+   "Neither follows": "Neither follows ignores both meanings."
+  },
+  "tip": "Read “only a few” as “some are, and some are not”."
+ },
+ "syllogism-three-statements-2": {
+  "answer": "Only I follows",
+  "ask": "All pens are pencils, all pencils are erasers, and all erasers are rulers. We must test the conclusions.",
+  "steps": [
+   "Draw circles one inside the other: pens, pencils, erasers, rulers.",
+   "Pens are inside rulers. So I follows.",
+   "II says all rulers are pencils. Rulers is the biggest circle.",
+   "It can hold things that are not pencils. So II does not follow.",
+   "Only I follows."
+  ],
+  "wrong": {
+   "Only II follows": "Only II follows reads the chain backwards.",
+   "Both follow": "Both follow would need the big circle to fit inside a small one.",
+   "Neither follows": "Neither follows misses the clear chain of “all”."
+  },
+  "tip": "With only “all” lines, you can move forward along the chain, never backward."
+ },
+ "syllogism-three-statements-3": {
+  "answer": "Only II follows",
+  "ask": "Some buses are trains, no train is a ship, and all ships are boats. We must test the conclusions.",
+  "steps": [
+   "Draw buses and trains overlapping.",
+   "Keep ships apart from trains, and put ships inside boats.",
+   "Boats outside the ships area may touch trains. So “no boat is a train” is not sure.",
+   "The buses that are trains cannot be ships. So II follows.",
+   "Only II follows."
+  ],
+  "wrong": {
+   "Only I follows": "Only I follows thinks boats and ships are the same group.",
+   "Both follow": "Both follow accepts I, which is not certain.",
+   "Neither follows": "Neither follows misses the buses that are trains."
+  },
+  "tip": "A “no” with ships does not pass up to the bigger group, boats."
+ },
+ "syllogism-three-statements-4": {
+  "answer": "Neither follows",
+  "ask": "Only a few doctors are poets, and no poet is a farmer. We must test the conclusions.",
+  "steps": [
+   "“Only a few” means some doctors are poets and some are not.",
+   "Poets and farmers never touch.",
+   "The doctors who are not poets may be farmers or may not. So I is not sure.",
+   "II says all doctors are poets, but some are not. So II is false.",
+   "Neither follows."
+  ],
+  "wrong": {
+   "Only I follows": "Only I follows assumes the other doctors must be farmers.",
+   "Only II follows": "Only II follows breaks the meaning of “only a few”.",
+   "Both follow": "Both follow accepts two claims that are not proved."
+  },
+  "tip": "If only a few A are B, then “All A are B” is always false."
+ },
+ "syllogism-three-statements-5": {
+  "answer": "Only II follows",
+  "ask": "All managers are graduates, only a few graduates are pilots, and no pilot is a cook. We must test the conclusions.",
+  "steps": [
+   "Put managers inside graduates.",
+   "Some graduates are pilots, but these need not be managers. So I is not sure.",
+   "The graduates who are pilots cannot be cooks.",
+   "So some graduates are not cooks, and II follows.",
+   "Only II follows."
+  ],
+  "wrong": {
+   "Only I follows": "Only I follows assumes the pilots must come from the managers.",
+   "Both follow": "Both follow accepts I without proof.",
+   "Neither follows": "Neither follows misses the graduates who fly."
+  },
+  "tip": "Some + No gives “some are not”."
+ },
+ "syllogism-three-statements-6": {
+  "answer": "Only I follows",
+  "ask": "Some files are folders, some folders are drawers, and no drawer is a cabinet. We must test the conclusions.",
+  "steps": [
+   "Files overlap folders, and folders overlap drawers.",
+   "The folders that are drawers cannot be cabinets. So I follows.",
+   "The drawer part of folders may not touch the files. So II is not sure.",
+   "Only I follows."
+  ],
+  "wrong": {
+   "Only II follows": "Only II follows links two “some” statements, which is not allowed.",
+   "Both follow": "Both follow accepts II, which is only possible.",
+   "Neither follows": "Neither follows misses the folders inside drawers."
+  },
+  "tip": "“Some” followed by “some” never gives a certain link."
+ },
+ "syllogism-three-statements-7": {
+  "answer": "Some dancers do not own a bike",
+  "ask": "Only a few dancers are singers, all singers live in the hostel, and no hostel person owns a bike. We must find the sure sentence. The second year detail is not needed.",
+  "steps": [
+   "Some dancers are singers.",
+   "These singers live in the hostel.",
+   "No one in the hostel owns a bike.",
+   "So those dancers do not own a bike.",
+   "The answer is: some dancers do not own a bike."
+  ],
+  "wrong": {
+   "Some dancers own a bike": "Some dancers own a bike may be true, but nothing tells us so.",
+   "No dancer owns a bike": "No dancer owns a bike is too strong. Dancers outside the hostel may own one.",
+   "All dancers in the hostel are singers": "All dancers in the hostel are singers is not given. A dancer may live there without singing."
+  },
+  "tip": "Follow the chain for the “some” group and speak only about them."
+ },
+ "syllogism-three-statements-8": {
+  "answer": "Only I and III follow",
+  "ask": "All apps are games, some games are tools, and all tools are gadgets. We must test three conclusions.",
+  "steps": [
+   "Apps are inside games. Tools overlap games. Tools are inside gadgets.",
+   "The games that are tools are gadgets, so I follows.",
+   "The tools may touch games only outside the apps, so II is not sure.",
+   "All tools are gadgets, so some gadgets are tools. III follows.",
+   "So only I and III follow."
+  ],
+  "wrong": {
+   "Only I and II follow": "Only I and II follow takes II as sure and drops III.",
+   "Only II and III follow": "Only II and III follow takes II as sure and drops I.",
+   "Only III follows": "Only III follows forgets the games that are tools."
+  },
+  "tip": "Drop any option that contains II as soon as you see II is weak."
+ },
+ "syllogism-three-statements-9": {
+  "answer": "Both follow",
+  "ask": "No novel is a magazine, all magazines are journals, and only a few journals are books. We must test the conclusions.",
+  "steps": [
+   "Magazines lie inside journals.",
+   "Those journals are magazines, so they are not novels. I follows.",
+   "“Only a few journals are books” means some journals are books and some are not.",
+   "So II follows.",
+   "Both follow."
+  ],
+  "wrong": {
+   "Only I follows": "Only I follows forgets the “some are not” hidden in “only a few”.",
+   "Only II follows": "Only II follows misses the journals that are magazines.",
+   "Neither follows": "Neither follows ignores both clear links."
+  },
+  "tip": "“Only a few A are B” directly gives “some A are not B”."
+ },
+ "syllogism-three-statements-10": {
+  "answer": "Only II follows",
+  "ask": "Only a few lawyers are actors, all actors are voters, and no voter is a minister. We must test the conclusions.",
+  "steps": [
+   "Some lawyers are actors, and some lawyers are not.",
+   "All actors may still be lawyers, so “some actors are not lawyers” is not sure.",
+   "The lawyers who are actors are voters.",
+   "No voter is a minister, so these lawyers are not ministers. II follows.",
+   "Only II follows."
+  ],
+  "wrong": {
+   "Only I follows": "Only I follows turns “some lawyers are not actors” round, which is not allowed.",
+   "Both follow": "Both follow accepts I without proof.",
+   "Neither follows": "Neither follows misses the chain from lawyers to voters."
+  },
+  "tip": "“Some A are not B” can never be reversed."
+ },
+ "syllogism-possibility-1": {
+  "answer": "Only I follows",
+  "ask": "Some cards are tickets and some tickets are coupons. We must test a possibility and a sure claim.",
+  "steps": [
+   "A possibility is true if one drawing allows it without breaking a statement.",
+   "We can draw all cards inside coupons and still keep both statements. So I follows.",
+   "II says some cards are coupons for sure.",
+   "We can also draw cards and coupons apart, so II is not sure.",
+   "Only I follows."
+  ],
+  "wrong": {
+   "Only II follows": "Only II follows treats a “maybe” link as certain.",
+   "Both follow": "Both follow accepts II, which can be false.",
+   "Either I or II follows": "Either I or II follows needs a matched pair of “some” and “no”, which these are not."
+  },
+  "tip": "For “possibility”, try to draw it. One good drawing is enough.",
+  "words": [
+   [
+    "possibility",
+    "it can happen"
+   ]
+  ]
+ },
+ "syllogism-possibility-2": {
+  "answer": "Either I or II follows",
+  "ask": "All guitars are drums, and some drums are flutes. We must test “some guitars are flutes” and “no guitar is a flute”.",
+  "steps": [
+   "Draw guitars inside drums.",
+   "Flutes cut into drums, and they may or may not touch guitars.",
+   "So neither conclusion is sure by itself.",
+   "But guitars and flutes either touch or do not touch.",
+   "So one of the two must be true: either I or II follows."
+  ],
+  "wrong": {
+   "Only I follows": "Only I follows forces the flutes to touch the guitars.",
+   "Only II follows": "Only II follows forces them apart.",
+   "Neither follows": "Neither follows forgets that “some” and “no” are exact opposites."
+  },
+  "tip": "Same pair, one “some” and one “no”, both unsure: it is either-or."
+ },
+ "syllogism-possibility-3": {
+  "answer": "Only II follows",
+  "ask": "No bag is a box, and all boxes are crates. We must test two conclusions about bags and crates.",
+  "steps": [
+   "Keep bags apart from boxes.",
+   "Put boxes inside crates.",
+   "Bags may lie inside crates or outside. So “some bags are crates” is not sure.",
+   "We can draw all bags inside crates, away from boxes. This breaks nothing.",
+   "So only II follows."
+  ],
+  "wrong": {
+   "Only I follows": "Only I follows takes a mere chance as certain.",
+   "Both follow": "Both follow accepts I without proof.",
+   "Either I or II follows": "Either I or II follows is for “some” and “no” pairs, not for a possibility."
+  },
+  "tip": "A “no” about boxes does not stop bags from being crates."
+ },
+ "syllogism-possibility-4": {
+  "answer": "Neither follows",
+  "ask": "No shop is a mall, and some malls are hotels. We must test two conclusions about hotels and shops.",
+  "steps": [
+   "Keep shops apart from malls.",
+   "Some hotels are malls, so those hotels can never be shops.",
+   "So “all hotels being shops” is impossible. I fails.",
+   "The other hotels may be shops, so “no hotel is a shop” is not sure. II fails.",
+   "Neither follows."
+  ],
+  "wrong": {
+   "Only I follows": "Only I follows ignores the hotels that are malls.",
+   "Only II follows": "Only II follows assumes all hotels are inside the mall area.",
+   "Either I or II follows": "Either I or II follows is wrong because these two are not exact opposites."
+  },
+  "tip": "“All are” and “none are” are not an either-or pair."
+ },
+ "syllogism-possibility-5": {
+  "answer": "Only II follows",
+  "ask": "Only a few teachers are writers, and all writers are speakers. We must test two possibilities.",
+  "steps": [
+   "“Only a few” means some teachers are not writers. This is fixed.",
+   "So all teachers can never be writers. I fails.",
+   "All teachers can still be drawn inside speakers, since speakers is a bigger group.",
+   "This breaks no statement, so II follows.",
+   "Only II follows."
+  ],
+  "wrong": {
+   "Only I follows": "Only I follows forgets that “only a few” blocks “all”.",
+   "Both follow": "Both follow accepts I, which clashes with the first statement.",
+   "Neither follows": "Neither follows misses the room left inside speakers."
+  },
+  "tip": "“Only a few A are B” kills “all A can be B”."
+ },
+ "syllogism-possibility-6": {
+  "answer": "Either I or II follows",
+  "ask": "All runners are players, some players are swimmers, and no swimmer is a wrestler. We must test two opposite claims.",
+  "steps": [
+   "The swimmers may or may not include runners.",
+   "So runners may or may not touch wrestlers.",
+   "“All runners are wrestlers” is not sure.",
+   "“Some runners are not wrestlers” is not sure either.",
+   "These two are exact opposites, so one must be true: either I or II follows."
+  ],
+  "wrong": {
+   "Only I follows": "Only I follows claims all runners wrestle, with no proof.",
+   "Only II follows": "Only II follows assumes some runners swim, which is not given.",
+   "Neither follows": "Neither follows forgets that “all” and “some not” cover every case."
+  },
+  "tip": "“All A are B” and “some A are not B” make an either-or pair."
+ },
+ "syllogism-possibility-7": {
+  "answer": "Only I follows",
+  "ask": "Some tables are desks, and all desks are benches. We must test “some tables are benches” and “no table is a bench”.",
+  "steps": [
+   "Draw tables cutting into desks.",
+   "Put desks inside benches.",
+   "The tables that are desks are benches. So I is certain.",
+   "II says no table is a bench, which is then false.",
+   "Only I follows."
+  ],
+  "wrong": {
+   "Only II follows": "Only II follows contradicts the tables that are desks.",
+   "Neither follows": "Neither follows misses the clear link through desks.",
+   "Either I or II follows": "Either I or II follows applies only when both are unsure. Here I is sure."
+  },
+  "tip": "Test each conclusion alone before you think of either-or."
+ },
+ "syllogism-possibility-8": {
+  "answer": "Some mess members are visitors",
+  "ask": "All mess members have a card, no visitor has a card, and some vegetarians have a card. We must find the impossible sentence. The ₹50 price is not needed.",
+  "steps": [
+   "A mess member always has a card.",
+   "A visitor never has a card.",
+   "So one person cannot be both a member and a visitor.",
+   "So “some mess members are visitors” is impossible."
+  ],
+  "wrong": {
+   "Some visitors are vegetarians": "Some visitors are vegetarians can happen with vegetarians who have no card.",
+   "All mess members are vegetarians": "All mess members are vegetarians breaks no statement.",
+   "All vegetarians have a mess card": "All vegetarians have a mess card can happen, since we know only that some do."
+  },
+  "tip": "Look for two groups that are forced apart by the same thing.",
+  "words": [
+   [
+    "impossible",
+    "can never happen"
+   ]
+  ]
+ },
+ "syllogism-possibility-9": {
+  "answer": "Neither follows",
+  "ask": "All clerks are members, some members are typists and some are cashiers. We must test the conclusions.",
+  "steps": [
+   "Clerks are inside members.",
+   "The typists part may or may not touch clerks. So I is not sure.",
+   "The cashiers part may or may not touch clerks. So II is not sure.",
+   "I is about typists and II about cashiers. They are not a pair.",
+   "Neither follows."
+  ],
+  "wrong": {
+   "Only I follows": "Only I follows assumes the typist members are clerks.",
+   "Only II follows": "Only II follows assumes no cashier is a clerk.",
+   "Either I or II follows": "Either I or II follows needs both lines to talk about the same two groups."
+  },
+  "tip": "Check the two groups in each line before you say either-or."
+ },
+ "syllogism-possibility-10": {
+  "answer": "Both follow",
+  "ask": "Only a few rings are chains, and no chain is a bracelet. We must test two conclusions.",
+  "steps": [
+   "Some rings are chains, and some rings are not.",
+   "Bracelets cannot touch chains.",
+   "But bracelets can sit inside the rings part that has no chains. So I is possible.",
+   "The rings that are chains can never be bracelets. So II follows.",
+   "Both follow."
+  ],
+  "wrong": {
+   "Only I follows": "Only I follows forgets the rings that are chains.",
+   "Only II follows": "Only II follows thinks bracelets cannot be rings at all, but they can.",
+   "Neither follows": "Neither follows misses both the drawing for I and the proof for II."
+  },
+  "tip": "For “all B being A is possible”, check that no statement forces some B to stay outside A."
+ },
+ "syllogism-1": {
+  "answer": "Only II follows",
+  "ask": "We are told that all roses are flowers and that some flowers are red. We must see which conclusion is surely true.",
+  "steps": [
+   "Picture a big circle for flowers. The rose circle sits fully inside it.",
+   "The red circle only has to cut into the flower circle somewhere. It may touch the rose part, or it may miss it completely.",
+   "Conclusion I says some roses are red. The red flowers could be only marigolds, with no red rose. So I is not certain.",
+   "Conclusion II says some flowers are roses. The rose circle is inside the flower circle, so those flowers are roses. II is certain.",
+   "So only II follows."
+  ],
+  "wrong": {
+   "Only I follows": "Saying only I follows trusts real life, where red roses exist. The statements never say any rose is red.",
+   "Both follow": "Both together would need I to be certain, but the red part can stay away from the roses.",
+   "Neither follows": "Saying neither follows forgets that “All roses are flowers” can be turned round as “Some flowers are roses”."
+  },
+  "tip": "Use only the statements, never real life. “All A are B” always gives “Some B are A”.",
+  "words": [
+   [
+    "conclusion",
+    "a result you draw from given facts"
+   ],
+   [
+    "follows",
+    "must be true if the statements are true"
+   ]
+  ]
+ },
+ "syllogism-2": {
+  "answer": "Both follow",
+  "ask": "All pens are books and all books are papers. We must check which conclusions are surely true.",
+  "steps": [
+   "Draw a small circle for pens inside a bigger circle for books.",
+   "Put the book circle inside a still bigger circle for papers.",
+   "Now the pen circle is also inside the paper circle. So all pens are papers. Conclusion I is true.",
+   "The pens are sitting inside papers, so at least those papers are pens. So some papers are pens. Conclusion II is true.",
+   "So both follow."
+  ],
+  "wrong": {
+   "Only I follows": "Taking only I forgets that “All pens are papers” also tells us some papers are pens.",
+   "Only II follows": "Taking only II misses the chain from pens to books to papers, which proves I directly.",
+   "Neither follows": "Saying neither follows may come from real life, where pens are not books. In this question we accept the statements as true."
+  },
+  "tip": "A chain of “All” statements passes straight through: all A are B and all B are C means all A are C.",
+  "words": [
+   [
+    "conclusion",
+    "a result you draw from given facts"
+   ]
+  ]
+ },
+ "syllogism-3": {
+  "answer": "Only I follows",
+  "ask": "No cat is a dog, and all dogs are animals. We must check what is surely true about animals and cats.",
+  "steps": [
+   "Draw the cat circle and the dog circle apart. They do not touch.",
+   "Draw the dog circle fully inside the animal circle.",
+   "The animals in the dog part are dogs, and no dog is a cat. So some animals are surely not cats. Conclusion I is true.",
+   "Conclusion II says no animal is a cat. The cat circle is free to overlap the animal circle outside the dog part. So II is not certain.",
+   "So only I follows."
+  ],
+  "wrong": {
+   "Only II follows": "Taking only II assumes cats and animals are kept fully apart. The statements keep cats apart from dogs only.",
+   "Both follow": "Both cannot be taken, because nothing stops a cat from being an animal.",
+   "Neither follows": "Saying neither follows misses that the dogs themselves are animals which are not cats."
+  },
+  "tip": "A “No” with one part of a group gives only “Some are not” for the whole group, never “No”."
+ },
+ "syllogism-4": {
+  "answer": "Either I or II follows",
+  "ask": "Some apples are fruits and some fruits are sweet. We must judge two conclusions about apples and sweetness.",
+  "steps": [
+   "The apple circle cuts into the fruit circle. The sweet circle also cuts into the fruit circle.",
+   "Nothing says whether the apple circle and the sweet circle touch each other.",
+   "So “Some apples are sweet” is not certain, and “No apple is sweet” is also not certain.",
+   "But look at the pair. Both talk about apples and sweet things. One says “Some” and the other says “No”.",
+   "In any picture, the two circles either touch or do not touch. So exactly one of the two must be true.",
+   "So the answer is “Either I or II follows”."
+  ],
+  "wrong": {
+   "Only I follows": "Taking only I assumes the two circles touch, and no statement forces that.",
+   "Only II follows": "Taking only II assumes the two circles stay apart, and no statement forces that either.",
+   "Both follow": "Both cannot be true at once, because some apples cannot be sweet while no apple is sweet."
+  },
+  "tip": "When both conclusions are doubtful, check for a “Some” and “No” pair with the same two words. That means “either-or”."
+ },
+ "syllogism-5": {
+  "answer": "Both follow",
+  "ask": "All engineers are graduates, and no graduate is illiterate (unable to read and write). We must test two conclusions.",
+  "steps": [
+   "Draw the engineer circle fully inside the graduate circle.",
+   "Draw the illiterate circle completely outside the graduate circle.",
+   "The engineers are inside the graduates, so they also cannot touch the illiterate circle. So no engineer is illiterate. I is true.",
+   "The engineers are a part of the graduates, so some graduates are engineers. II is true.",
+   "So both follow."
+  ],
+  "wrong": {
+   "Only I follows": "Taking only I forgets that “All engineers are graduates” can be turned round to “Some graduates are engineers”.",
+   "Only II follows": "Taking only II misses that the “No” rule on graduates passes to every engineer inside them.",
+   "Neither follows": "Saying neither follows does not fit, because both can be read straight from the two circles."
+  },
+  "tip": "If a big group is fully kept away from something, every small group inside it is kept away too.",
+  "words": [
+   [
+    "illiterate",
+    "cannot read or write"
+   ],
+   [
+    "graduate",
+    "a person who has finished a college degree"
+   ]
+  ]
+ },
+ "syllogism-6": {
+  "answer": "Only I follows",
+  "ask": "Some phones are laptops and all laptops are devices. We must see which conclusion is surely true.",
+  "steps": [
+   "Draw the laptop circle fully inside the device circle.",
+   "The phone circle cuts into the laptop circle, because some phones are laptops.",
+   "That common part is inside the device circle too. So some phones are devices. Conclusion I is true.",
+   "Conclusion II says all devices are laptops. The device circle can be much bigger than the laptop circle. A tablet could be a device. So II is not certain.",
+   "So only I follows."
+  ],
+  "wrong": {
+   "Only II follows": "Taking only II turns “All laptops are devices” the wrong way round.",
+   "Both follow": "Both cannot be taken, because devices other than laptops may exist.",
+   "Neither follows": "Saying neither follows misses that the phones which are laptops must also be devices."
+  },
+  "tip": "“All A are B” never means “All B are A”. This trap is used very often."
+ }
+}

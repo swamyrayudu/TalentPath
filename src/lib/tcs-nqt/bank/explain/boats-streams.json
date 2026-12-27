@@ -1,0 +1,811 @@
+{
+ "boats-streams-basics-1": {
+  "answer": "4 km/h",
+  "ask": "A boat goes 20 km/h with the stream and 12 km/h against it. We must find the stream speed.",
+  "steps": [
+   "Downstream = boat + stream = 20.",
+   "Upstream = boat − stream = 12.",
+   "The difference of the two has the stream twice: 20 − 12 = 8.",
+   "So stream = 8 ÷ 2 = 4 km/h."
+  ],
+  "wrong": {
+   "8 km/h": "8 is twice the stream speed. You must halve it.",
+   "6 km/h": "6 does not fit: with a stream of 6 the two speeds would differ by 12.",
+   "16 km/h": "16 is the speed of the boat in still water, the average of 20 and 12."
+  },
+  "tip": "Stream is half the difference. Boat is half the sum.",
+  "words": [
+   [
+    "downstream",
+    "with the flow of water"
+   ],
+   [
+    "upstream",
+    "against the flow of water"
+   ]
+  ]
+ },
+ "boats-streams-basics-2": {
+  "answer": "11 km/h",
+  "ask": "A boat does 15 km/h in still water and the stream flows at 4 km/h. We must find the speed upstream.",
+  "steps": [
+   "Upstream means going against the water.",
+   "The stream slows the boat.",
+   "Upstream speed = 15 − 4 = 11 km/h.",
+   "So the answer is 11 km/h."
+  ],
+  "wrong": {
+   "19 km/h": "19 is 15 + 4, which is the downstream speed.",
+   "15 km/h": "15 is the speed in still water. It ignores the stream.",
+   "13 km/h": "13 comes from taking away only half of the stream speed."
+  },
+  "tip": "Against the water: subtract. With the water: add.",
+  "words": [
+   [
+    "still water",
+    "water that does not flow"
+   ]
+  ]
+ },
+ "boats-streams-basics-3": {
+  "answer": "16 km/h",
+  "ask": "A boat goes 10 km/h upstream in a stream of 3 km/h. We must find its downstream speed.",
+  "steps": [
+   "Upstream = boat − stream, so boat = upstream + stream.",
+   "Boat in still water = 10 + 3 = 13 km/h.",
+   "Downstream = boat + stream = 13 + 3 = 16 km/h.",
+   "So the answer is 16 km/h."
+  ],
+  "wrong": {
+   "13 km/h": "13 is only the still water speed. The stream must be added once more.",
+   "14 km/h": "14 does not fit: it needs a gap of 4, but the gap is twice the stream, 6.",
+   "7 km/h": "7 comes from 10 − 3. That takes the stream away a second time."
+  },
+  "tip": "Downstream = upstream + 2 × stream. Here 10 + 6 = 16."
+ },
+ "boats-streams-basics-4": {
+  "answer": "10 km/h",
+  "ask": "A boat goes 36 km downstream in 3 hours and 24 km upstream in 3 hours. We must find its speed in still water.",
+  "steps": [
+   "Downstream speed = 36 ÷ 3 = 12 km/h.",
+   "Upstream speed = 24 ÷ 3 = 8 km/h.",
+   "Still water speed is the average of these two.",
+   "(12 + 8) ÷ 2 = 10 km/h."
+  ],
+  "wrong": {
+   "2 km/h": "2 is the speed of the stream, (12 − 8) ÷ 2.",
+   "12 km/h": "12 is the downstream speed.",
+   "20 km/h": "20 is the sum of the two speeds. It must be halved."
+  },
+  "tip": "Find both speeds first, then take half of the sum."
+ },
+ "boats-streams-basics-5": {
+  "answer": "24 km",
+  "ask": "The stream is one fifth of the boat speed. Downstream the boat covers 36 km in an hour. We must find the distance upstream in an hour.",
+  "steps": [
+   "Let the boat be 5 parts. Then the stream is 1 part.",
+   "Downstream = 5 + 1 = 6 parts.",
+   "6 parts = 36 km/h, so 1 part = 6 km/h.",
+   "Upstream = 5 − 1 = 4 parts = 24 km/h.",
+   "In one hour it goes 24 km."
+  ],
+  "wrong": {
+   "30 km": "30 is the speed in still water, 5 parts.",
+   "28 km": "28 would mean the stream is only 2 km/h, because 30 − 28 = 2. But the stream is 6 km/h.",
+   "18 km": "18 comes from halving 36. There is no half in this problem."
+  },
+  "tip": "Ratio of upstream to downstream is 4 : 6. So 36 × 4 ÷ 6 = 24."
+ },
+ "boats-streams-basics-6": {
+  "answer": "2.1 km/h",
+  "ask": "A swimmer covers 100 m in 2 minutes with the current and in 5 minutes against it. We must find his still water speed in km/h.",
+  "steps": [
+   "With the current: 100 m in 2 minutes is 50 m a minute. That is 3,000 m an hour, or 3 km/h.",
+   "Against it: 100 m in 5 minutes is 20 m a minute. That is 1,200 m an hour, or 1.2 km/h.",
+   "Still water speed = half of the sum.",
+   "(3 + 1.2) ÷ 2 = 2.1 km/h."
+  ],
+  "wrong": {
+   "0.9 km/h": "0.9 is the speed of the current, (3 − 1.2) ÷ 2.",
+   "3 km/h": "3 is the speed with the current.",
+   "1.7 km/h": "1.7 comes from 200 m in 7 minutes. That is the average speed of the two swims, not the still water speed."
+  },
+  "tip": "Change to km/h first: metres per minute × 0.06.",
+  "words": [
+   [
+    "current",
+    "the flow of water"
+   ]
+  ]
+ },
+ "boats-streams-basics-7": {
+  "answer": "90 km/h",
+  "ask": "A plane flies 540 km with the wind in 45 minutes and back in 1 hour. We must find the wind speed.",
+  "steps": [
+   "45 minutes is 3/4 hour.",
+   "Speed with the wind = 540 ÷ 0.75 = 720 km/h.",
+   "Speed against the wind = 540 ÷ 1 = 540 km/h.",
+   "Wind = half of the difference = (720 − 540) ÷ 2 = 90 km/h."
+  ],
+  "wrong": {
+   "180 km/h": "180 is the full difference. It must be halved.",
+   "630 km/h": "630 is the speed of the plane in still air, not the wind.",
+   "100 km/h": "100 would give speeds that differ by 200, but they differ by 180."
+  },
+  "tip": "A wind works like a stream: same rules as boats."
+ },
+ "boats-streams-basics-8": {
+  "answer": "15 km/h",
+  "ask": "With the engine off a boat drifts 6 km in 2 hours. With it on, it goes upstream at 9 km/h. We must find the downstream speed.",
+  "steps": [
+   "With no engine the boat moves only with the stream.",
+   "Stream = 6 ÷ 2 = 3 km/h.",
+   "Still water speed = upstream + stream = 9 + 3 = 12 km/h.",
+   "Downstream = 12 + 3 = 15 km/h."
+  ],
+  "wrong": {
+   "12 km/h": "12 is the still water speed. Add the stream once more.",
+   "18 km/h": "18 comes from adding the full drift of 6 km to 12, but the stream is 3.",
+   "21 km/h": "21 comes from adding 6 twice to 9."
+  },
+  "tip": "Downstream = upstream + twice the stream: 9 + 6 = 15.",
+  "words": [
+   [
+    "drifts",
+    "floats along with the water"
+   ]
+  ]
+ },
+ "boats-streams-basics-9": {
+  "answer": "6 : 1",
+  "ask": "Downstream speed is 40% more than upstream speed. We must find boat speed : stream speed.",
+  "steps": [
+   "Take upstream as 10 units. Then downstream is 10 + 4 = 14 units.",
+   "Boat = (14 + 10) ÷ 2 = 12 units.",
+   "Stream = (14 − 10) ÷ 2 = 2 units.",
+   "Ratio 12 : 2 = 6 : 1."
+  ],
+  "wrong": {
+   "7 : 5": "7 : 5 is downstream to upstream, 14 : 10.",
+   "5 : 1": "5 : 1 comes from a downstream speed 50% more than upstream, not 40%.",
+   "12 : 5": "12 : 5 has the right boat speed of 12 units but the wrong stream. The stream is half of 4, which is 2 and not 5."
+  },
+  "tip": "Ratio = (sum) : (difference) = 24 : 4 = 6 : 1."
+ },
+ "boats-streams-basics-10": {
+  "answer": "3 km/h",
+  "ask": "A boat does 15 km/h in still water. Upstream speed is 2/3 of downstream speed. We must find the stream speed.",
+  "steps": [
+   "Downstream : upstream = 3 : 2.",
+   "Their sum is twice the still water speed: 2 × 15 = 30.",
+   "5 parts = 30, so 1 part = 6.",
+   "Downstream = 18 and upstream = 12.",
+   "Stream = (18 − 12) ÷ 2 = 3 km/h."
+  ],
+  "wrong": {
+   "5 km/h": "5 is one third of 15, which gives speeds 20 and 10, a ratio of 1 : 2.",
+   "6 km/h": "6 is the full difference. It must be halved.",
+   "2 km/h": "2 gives speeds 17 and 13, and 13 is not two thirds of 17."
+  },
+  "tip": "With ratio 3 : 2, stream : boat = 1 : 5. So 15 ÷ 5 = 3."
+ },
+ "boats-streams-time-distance-1": {
+  "answer": "4 hours",
+  "ask": "A boat does 13 km/h in still water in a 4 km/h stream. We must find the time for 68 km downstream.",
+  "steps": [
+   "Downstream speed = 13 + 4 = 17 km/h.",
+   "Time = distance ÷ speed.",
+   "Time = 68 ÷ 17 = 4 hours."
+  ],
+  "wrong": {
+   "3 hours": "In 3 hours the boat covers only 51 km.",
+   "5 hours": "In 5 hours it would cover 85 km, more than 68.",
+   "6 hours": "In 6 hours it would cover 102 km, far past the place."
+  },
+  "tip": "68 is 4 × 17. Look for such neat divisions."
+ },
+ "boats-streams-time-distance-2": {
+  "answer": "7 hours",
+  "ask": "A boat does 9 km/h in still water in a 3 km/h stream. We must find the time for 42 km upstream.",
+  "steps": [
+   "Upstream speed = 9 − 3 = 6 km/h.",
+   "Time = 42 ÷ 6.",
+   "Time = 7 hours."
+  ],
+  "wrong": {
+   "5 hours": "5 hours covers only 30 km at 6 km/h.",
+   "6 hours": "6 hours covers only 36 km, so 6 km are left.",
+   "8 hours": "8 hours covers 48 km, which is too far."
+  },
+  "tip": "If you used 9 + 3 = 12 you would get 3.5 hours. Upstream always takes the minus."
+ },
+ "boats-streams-time-distance-3": {
+  "answer": "5 km",
+  "ask": "A boat does 16 km/h in still water in a 4 km/h stream. We must find the distance downstream in 15 minutes.",
+  "steps": [
+   "Downstream speed = 16 + 4 = 20 km/h.",
+   "15 minutes = 15 ÷ 60 = 0.25 hour.",
+   "Distance = 20 × 0.25 = 5 km."
+  ],
+  "wrong": {
+   "3 km": "3 km is what you get with the upstream speed 12, not downstream.",
+   "4 km": "4 km uses the still water speed 16 and forgets the stream.",
+   "6 km": "6 km would need a speed of 24 km/h."
+  },
+  "tip": "15 minutes is a quarter hour, so just divide the speed by 4."
+ },
+ "boats-streams-time-distance-4": {
+  "answer": "3 hours",
+  "ask": "A boat goes 30 km upstream in 5 hours with a 2 km/h stream. We must find the return time.",
+  "steps": [
+   "Upstream speed = 30 ÷ 5 = 6 km/h.",
+   "Still water speed = 6 + 2 = 8 km/h.",
+   "Downstream speed = 8 + 2 = 10 km/h.",
+   "Return time = 30 ÷ 10 = 3 hours."
+  ],
+  "wrong": {
+   "4 hours": "4 hours comes from using 7.5 km/h, which is not the downstream speed.",
+   "2 hours": "2 hours would need 15 km/h.",
+   "5 hours": "5 hours is the upstream time. The return is faster."
+  },
+  "tip": "Downstream = upstream + 2 × stream = 6 + 4 = 10."
+ },
+ "boats-streams-time-distance-5": {
+  "answer": "5 km/h",
+  "ask": "A man rows 3/4 km against the stream in 11 1/4 minutes and back in 7 1/2 minutes. We must find his still water speed.",
+  "steps": [
+   "11 1/4 minutes is 11.25 ÷ 60 = 0.1875 hour.",
+   "Upstream speed = 0.75 ÷ 0.1875 = 4 km/h.",
+   "7 1/2 minutes is 7.5 ÷ 60 = 0.125 hour.",
+   "Downstream speed = 0.75 ÷ 0.125 = 6 km/h.",
+   "Still water speed = (4 + 6) ÷ 2 = 5 km/h."
+  ],
+  "wrong": {
+   "4 km/h": "4 is the upstream speed only.",
+   "6 km/h": "6 is the downstream speed only.",
+   "1 km/h": "1 is the stream speed, (6 − 4) ÷ 2."
+  },
+  "tip": "3/4 km in 7.5 minutes means 6 km in 60 minutes, because 7.5 × 8 = 60.",
+  "words": [
+   [
+    "rows",
+    "moves a boat with oars"
+   ]
+  ]
+ },
+ "boats-streams-time-distance-6": {
+  "answer": "2 km/h",
+  "ask": "A man rows upstream, and his hat falls at a bridge. After 15 minutes he turns back and gets the hat 1 km below the bridge. We must find the stream speed.",
+  "steps": [
+   "Think as if you sit on the water. Then the hat does not move.",
+   "The man rows away for 15 minutes at his rowing speed.",
+   "Coming back at the same rowing speed, he needs 15 minutes to reach the hat.",
+   "So the hat floated for 15 + 15 = 30 minutes.",
+   "In that time it moved 1 km on the river, only because of the stream.",
+   "Stream speed = 1 ÷ 0.5 = 2 km/h."
+  ],
+  "wrong": {
+   "1 km/h": "1 km/h would take the hat 1 full hour to move 1 km.",
+   "4 km/h": "4 comes from dividing 1 km by 15 minutes and forgets the return time.",
+   "3 km/h": "3 would mean 1 km in 20 minutes, which does not match 30 minutes."
+  },
+  "tip": "The boat speed does not matter. Time there = time back.",
+  "words": [
+   [
+    "notices",
+    "sees something has happened"
+   ]
+  ]
+ },
+ "boats-streams-time-distance-7": {
+  "answer": "4",
+  "ask": "Two boats of 10 km/h start from ports 80 km apart and move towards each other. The stream is 2 km/h. We must find when they meet.",
+  "steps": [
+   "One boat goes downstream at 10 + 2 = 12 km/h.",
+   "The other goes upstream at 10 − 2 = 8 km/h.",
+   "Moving towards each other, add speeds: 12 + 8 = 20 km/h.",
+   "Time = 80 ÷ 20 = 4 hours."
+  ],
+  "wrong": {
+   "5": "5 would need a closing speed of 16, which counts only the slow boat twice.",
+   "10": "10 comes from subtracting speeds wrongly, as in 80 ÷ 8.",
+   "3": "3 hours covers only 60 km, so they are still apart."
+  },
+  "tip": "The stream cancels. Just add the two still water speeds: 20 km/h.",
+  "words": [
+   [
+    "ports",
+    "places where boats stop"
+   ]
+  ]
+ },
+ "boats-streams-time-distance-8": {
+  "answer": "4:00 pm",
+  "ask": "A boat of 8 km/h in a 2 km/h river goes 30 km upstream from 7 am, waits 1 hour and returns. We must find the return time.",
+  "steps": [
+   "Upstream speed = 8 − 2 = 6 km/h. Time = 30 ÷ 6 = 5 hours.",
+   "It waits 1 hour.",
+   "Downstream speed = 8 + 2 = 10 km/h. Time = 30 ÷ 10 = 3 hours.",
+   "Total = 5 + 1 + 3 = 9 hours.",
+   "7:00 am + 9 hours = 4:00 pm."
+  ],
+  "wrong": {
+   "3:00 pm": "3:00 pm leaves out the 1 hour stop.",
+   "2:30 pm": "2:30 pm comes from using 8 km/h both ways, which gives 7.5 hours of travel without the stop.",
+   "5:00 pm": "5:00 pm would be 10 hours, one hour more than the journey."
+  },
+  "tip": "Add travel time and stop time, then move the clock."
+ },
+ "boats-streams-time-distance-9": {
+  "answer": "2",
+  "ask": "A boat of 10 km/h travels 48 km upstream. The river flows at 2 km/h normally and 4 km/h after rain. We must find the extra time.",
+  "steps": [
+   "Normal upstream speed = 10 − 2 = 8 km/h.",
+   "Normal time = 48 ÷ 8 = 6 hours.",
+   "After rain the speed is 10 − 4 = 6 km/h.",
+   "Time = 48 ÷ 6 = 8 hours.",
+   "Extra time = 8 − 6 = 2 hours."
+  ],
+  "wrong": {
+   "1": "1 hour is not the difference between 8 and 6 hours.",
+   "3": "3 hours would need a time of 9 hours after rain, but 48 km at 6 km/h takes 8.",
+   "4": "4 is the new river speed, not the extra time."
+  },
+  "tip": "Find both times separately. Do not use only the change of stream speed."
+ },
+ "boats-streams-time-distance-10": {
+  "answer": "4",
+  "ask": "A boat of 12 km/h goes upstream for 2 hours in a 4 km/h river. Then the engine fails and it floats back. We must find the floating time.",
+  "steps": [
+   "Upstream speed = 12 − 4 = 8 km/h.",
+   "Distance gone = 8 × 2 = 16 km.",
+   "With no engine, the boat moves at the stream speed, 4 km/h.",
+   "Time back = 16 ÷ 4 = 4 hours."
+  ],
+  "wrong": {
+   "2": "2 hours is the time going out. The drift is slower than the engine.",
+   "1": "1 hour would need a speed of 16 km/h.",
+   "3": "3 hours covers only 12 km of the 16."
+  },
+  "tip": "No engine means only the river moves the boat.",
+  "words": [
+   [
+    "fails",
+    "stops working"
+   ]
+  ]
+ },
+ "boats-streams-round-trip-1": {
+  "answer": "8 hours",
+  "ask": "A boat of 8 km/h in a 2 km/h stream goes 30 km and comes back. We must find the total time.",
+  "steps": [
+   "Downstream speed = 10 km/h and upstream speed = 6 km/h.",
+   "Going down takes 30 ÷ 10 = 3 hours.",
+   "Coming up takes 30 ÷ 6 = 5 hours.",
+   "Total = 3 + 5 = 8 hours."
+  ],
+  "wrong": {
+   "6 hours": "6 is twice the downstream time, but the return is against the stream.",
+   "7 hours": "7 hours would leave only 4 hours for the return after 3 hours going down, but the return needs 5.",
+   "10 hours": "10 is twice the upstream time, as if both ways were against the stream."
+  },
+  "tip": "Never use the still water speed for the whole trip. It gives too small a time."
+ },
+ "boats-streams-round-trip-2": {
+  "answer": "8 km",
+  "ask": "A boat of 6 km/h in a 2 km/h stream makes a round trip in 3 hours. We must find the distance to the place.",
+  "steps": [
+   "Downstream speed = 8 km/h and upstream speed = 4 km/h.",
+   "Let the distance be d. Time = d ÷ 8 + d ÷ 4.",
+   "This equals 3d ÷ 8.",
+   "So 3d ÷ 8 = 3, which gives d = 8 km."
+  ],
+  "wrong": {
+   "6 km": "For 6 km the time is 0.75 + 1.5 = 2.25 hours.",
+   "9 km": "9 km comes from 6 × 3 ÷ 2, using the still water speed. The real time would be 3.375 hours.",
+   "12 km": "For 12 km the time is 1.5 + 3 = 4.5 hours."
+  },
+  "tip": "Check an option: 8 km takes 1 hour down and 2 hours up."
+ },
+ "boats-streams-round-trip-3": {
+  "answer": "7.5 km/h",
+  "ask": "A boat of 10 km/h in a 5 km/h stream makes a round trip. We must find the average speed.",
+  "steps": [
+   "Downstream = 15 km/h and upstream = 5 km/h.",
+   "Take the distance one way as 15 km.",
+   "Down takes 1 hour. Up takes 3 hours.",
+   "Total distance 30 km in 4 hours.",
+   "Average = 30 ÷ 4 = 7.5 km/h."
+  ],
+  "wrong": {
+   "10 km/h": "10 is the still water speed. The slow return takes more time, so the average is less.",
+   "8 km/h": "8 would need 30 km in 3.75 hours, not 4.",
+   "8.5 km/h": "8.5 is too high for the same reason: the time is 4 hours."
+  },
+  "tip": "Average = (b² − s²) ÷ b = 75 ÷ 10 = 7.5."
+ },
+ "boats-streams-round-trip-4": {
+  "answer": "3 km/h",
+  "ask": "A boat of 12 km/h goes 45 km down and back in 8 hours. We must find the stream speed.",
+  "steps": [
+   "Try the option of 3 km/h.",
+   "Downstream speed = 15 km/h and upstream speed = 9 km/h.",
+   "Down takes 45 ÷ 15 = 3 hours.",
+   "Up takes 45 ÷ 9 = 5 hours.",
+   "Total is 8 hours, which matches. So the stream is 3 km/h."
+  ],
+  "wrong": {
+   "2 km/h": "At 2 km/h the time is about 3.21 + 4.5 = 7.71 hours.",
+   "4 km/h": "At 4 km/h the time is about 2.81 + 5.63 = 8.44 hours.",
+   "5 km/h": "At 5 km/h the time is about 2.65 + 6.43 = 9.08 hours."
+  },
+  "tip": "Choose the stream that makes 45 divide neatly by both speeds."
+ },
+ "boats-streams-round-trip-5": {
+  "answer": "180 km",
+  "ask": "A boat of 14 km/h in a 4 km/h stream goes from A to B and back to C, the middle point. It takes 19 hours. We must find AB.",
+  "steps": [
+   "Downstream = 18 km/h and upstream = 10 km/h.",
+   "Let AB = d. The return to C is only d ÷ 2.",
+   "Time down = d ÷ 18. Time back = (d ÷ 2) ÷ 10 = d ÷ 20.",
+   "Total: d ÷ 18 + d ÷ 20 = 19d ÷ 180.",
+   "19d ÷ 180 = 19, so d = 180 km."
+  ],
+  "wrong": {
+   "160 km": "For 160 km the time is about 8.89 + 8 = 16.89 hours.",
+   "190 km": "For 190 km the time is about 20.06 hours, more than 19.",
+   "200 km": "For 200 km the time is about 21.11 hours."
+  },
+  "tip": "Take the LCM of 18 and 20, which is 180, as a test distance. It gives 10 + 9 = 19 hours at once.",
+  "words": [
+   [
+    "halfway",
+    "in the middle"
+   ]
+  ]
+ },
+ "boats-streams-round-trip-6": {
+  "answer": "12",
+  "ask": "A boat of 10 km/h goes 24 km and back. We compare a river of 2 km/h with a still lake.",
+  "steps": [
+   "In the river, down takes 24 ÷ 12 = 2 hours.",
+   "Up takes 24 ÷ 8 = 3 hours. So the river trip is 5 hours.",
+   "On the lake, 48 km at 10 km/h takes 4.8 hours.",
+   "Difference = 5 − 4.8 = 0.2 hour.",
+   "0.2 × 60 = 12 minutes."
+  ],
+  "wrong": {
+   "0": "0 assumes the help going down equals the loss going up. More time is spent going up.",
+   "20": "20 comes from reading 0.2 hour as 20 minutes.",
+   "24": "24 is double the right gap. It is just the distance in the question."
+  },
+  "tip": "A stream always makes a round trip longer."
+ },
+ "boats-streams-round-trip-7": {
+  "answer": "4.8 km/h",
+  "ask": "A man rows up at 4 km/h and down at 6 km/h over the same way. We must find the average speed.",
+  "steps": [
+   "Take the one way distance as 12 km.",
+   "Up takes 3 hours and down takes 2 hours.",
+   "Total = 24 km in 5 hours.",
+   "Average = 24 ÷ 5 = 4.8 km/h."
+  ],
+  "wrong": {
+   "5 km/h": "5 is the simple average. He spends longer at 4 km/h, so the average is lower.",
+   "4.5 km/h": "4.5 is too low: 24 km would take about 5.33 hours.",
+   "5.2 km/h": "5.2 is above the simple average, but the slow part takes more time."
+  },
+  "tip": "Equal distances: 2 × 4 × 6 ÷ 10 = 4.8."
+ },
+ "boats-streams-round-trip-8": {
+  "answer": "10 km/h",
+  "ask": "A ferry goes 48 km down and back in 10 hours in a 2 km/h river. We must find its still water speed.",
+  "steps": [
+   "Try the option of 10 km/h.",
+   "Down speed = 12 and up speed = 8 km/h.",
+   "Down takes 48 ÷ 12 = 4 hours.",
+   "Up takes 48 ÷ 8 = 6 hours.",
+   "Total is 10 hours, so the speed is 10 km/h."
+  ],
+  "wrong": {
+   "8 km/h": "At 8 km/h the time is 4.8 + 8 = 12.8 hours.",
+   "12 km/h": "At 12 km/h the time is about 3.43 + 4.8 = 8.23 hours.",
+   "9 km/h": "At 9 km/h the time is about 4.36 + 6.86 = 11.22 hours."
+  },
+  "tip": "Start with the option that makes both speeds divide 48.",
+  "words": [
+   [
+    "ferry",
+    "a boat that carries people across water"
+   ]
+  ]
+ },
+ "boats-streams-round-trip-9": {
+  "answer": "4.5",
+  "ask": "A boat of 12 km/h goes 27 km up in a 3 km/h river and returns when the river flows at 6 km/h. We must find the travel time.",
+  "steps": [
+   "Upstream speed = 12 − 3 = 9 km/h.",
+   "Time up = 27 ÷ 9 = 3 hours.",
+   "On return the river is faster: 12 + 6 = 18 km/h.",
+   "Time down = 27 ÷ 18 = 1.5 hours.",
+   "Total = 4.5 hours."
+  ],
+  "wrong": {
+   "5": "5 hours would give 2 hours for the return. At 18 km/h it takes only 1.5.",
+   "4.8": "4.8 comes from using the 3 km/h river on the way back: 27 ÷ 15 = 1.8.",
+   "7.5": "7.5 is 4.5 + 3. It adds two upward times, 27 ÷ 6 and 27 ÷ 9. The return trip is downward."
+  },
+  "tip": "The river speed can change. Use the right one for each leg."
+ },
+ "boats-streams-round-trip-10": {
+  "answer": "320",
+  "ask": "A ferry of 12 km/h in a 4 km/h river makes 3 round trips over 8 km. It halts 10 minutes after each crossing but the last. We must find the total minutes.",
+  "steps": [
+   "Down speed = 16 km/h, so 8 km takes 30 minutes.",
+   "Up speed = 8 km/h, so 8 km takes 60 minutes.",
+   "One round trip = 90 minutes, and three take 270 minutes.",
+   "Three round trips are 6 crossings.",
+   "Halts are only between crossings, so there are 5 halts: 5 × 10 = 50 minutes.",
+   "Total = 270 + 50 = 320 minutes."
+  ],
+  "wrong": {
+   "270": "270 is travel time only and leaves out the halts.",
+   "330": "330 counts 6 halts, including one after the last crossing.",
+   "300": "300 counts only 3 halts, one per round trip."
+  },
+  "tip": "For n crossings there are n − 1 halts between them.",
+  "words": [
+   [
+    "halts",
+    "stops for a short time"
+   ]
+  ]
+ },
+ "boats-streams-ratios-1": {
+  "answer": "3 : 2",
+  "ask": "A boat takes 5 times as long going upstream as downstream. We must find boat speed : stream speed.",
+  "steps": [
+   "For the same distance, time and speed move opposite ways.",
+   "So downstream speed : upstream speed = 5 : 1.",
+   "Boat = (5 + 1) ÷ 2 = 3.",
+   "Stream = (5 − 1) ÷ 2 = 2.",
+   "The ratio is 3 : 2."
+  ],
+  "wrong": {
+   "5 : 1": "5 : 1 is downstream speed to upstream speed, not boat to stream.",
+   "2 : 1": "2 : 1 does not fit: speeds 3 and 1 make upstream take only 3 times as long.",
+   "5 : 4": "5 : 4 comes from using 5 and the difference 4 without finding the boat speed."
+  },
+  "tip": "If upstream takes k times as long, boat : stream = (k + 1) : (k − 1)."
+ },
+ "boats-streams-ratios-2": {
+  "answer": "9 km/h",
+  "ask": "A boat takes twice as long upstream as downstream. The stream is 3 km/h. We must find the boat speed in still water.",
+  "steps": [
+   "For the same distance, twice the time means half the speed. So downstream speed is twice upstream speed.",
+   "Let boat speed be b. Then b + 3 = 2 × (b − 3).",
+   "b + 3 = 2b − 6.",
+   "So b = 9 km/h."
+  ],
+  "wrong": {
+   "6 km/h": "With 6 km/h the speeds are 9 and 3, so upstream takes 3 times as long.",
+   "8 km/h": "With 8 km/h the speeds are 11 and 5, which is not double.",
+   "12 km/h": "With 12 km/h the speeds are 15 and 9, which is not double."
+  },
+  "tip": "If upstream takes k times as long, boat : stream = (k + 1) : (k − 1). Here 3 : 1."
+ },
+ "boats-streams-ratios-3": {
+  "answer": "10 km/h",
+  "ask": "Two trips are given: 24 km up and 28 km down in 6 hours, then 30 km up and 21 km down in 6 h 30 min. We must find the still water speed.",
+  "steps": [
+   "Let u be the upstream speed and v the downstream speed.",
+   "Try whole numbers that divide the distances: u = 6 and v = 14.",
+   "First trip: 24 ÷ 6 + 28 ÷ 14 = 4 + 2 = 6 hours. Correct.",
+   "Second trip: 30 ÷ 6 + 21 ÷ 14 = 5 + 1.5 = 6.5 hours. Correct.",
+   "Still water speed = (14 + 6) ÷ 2 = 10 km/h."
+  ],
+  "wrong": {
+   "4 km/h": "4 is the speed of the stream, (14 − 6) ÷ 2.",
+   "8 km/h": "8 does not fit: it would need speeds that add to 16, but the trips give 6 and 14.",
+   "14 km/h": "14 is the downstream speed only."
+  },
+  "tip": "Pick upstream speeds that divide 24 and 30, and downstream speeds that divide 28 and 21."
+ },
+ "boats-streams-ratios-4": {
+  "answer": "48 km",
+  "ask": "A boat covers one distance downstream in 4 hours and upstream in 6 hours. The stream is 2 km/h. We must find the distance.",
+  "steps": [
+   "Downstream speed = d ÷ 4 and upstream speed = d ÷ 6.",
+   "Their difference is twice the stream: 2 × 2 = 4.",
+   "So d ÷ 4 − d ÷ 6 = 4.",
+   "The left side is d ÷ 12.",
+   "So d = 4 × 12 = 48 km."
+  ],
+  "wrong": {
+   "24 km": "24 gives speeds 6 and 4, so the stream would be only 1 km/h.",
+   "40 km": "40 gives speeds 10 and about 6.67, a stream of about 1.67.",
+   "60 km": "60 gives speeds 15 and 10, a stream of 2.5."
+  },
+  "tip": "Distance = 4 × 4 × 6 ÷ (6 − 4) = 48."
+ },
+ "boats-streams-ratios-5": {
+  "answer": "3 km/h",
+  "ask": "Two trips are given: 30 km up and 44 km down in 10 hours, then 40 km up and 55 km down in 13 hours. We must find the stream speed.",
+  "steps": [
+   "Look for speeds that divide these distances. Try upstream 5 and downstream 11.",
+   "First trip: 30 ÷ 5 + 44 ÷ 11 = 6 + 4 = 10 hours. Correct.",
+   "Second trip: 40 ÷ 5 + 55 ÷ 11 = 8 + 5 = 13 hours. Correct.",
+   "Stream = half the difference: (11 − 5) ÷ 2 = 3 km/h."
+  ],
+  "wrong": {
+   "8 km/h": "8 is the still water speed, (11 + 5) ÷ 2.",
+   "5 km/h": "5 is the upstream speed.",
+   "4 km/h": "4 would need speeds that differ by 8, but they differ by 6."
+  },
+  "tip": "44 and 55 share the factor 11, so try 11 as the downstream speed first."
+ },
+ "boats-streams-ratios-6": {
+  "answer": "5 : 1",
+  "ask": "A boat takes 1 1/2 times as long going up as coming down. We must find boat speed : stream speed.",
+  "steps": [
+   "1 1/2 = 3/2, so time up : time down = 3 : 2.",
+   "Speeds are the reverse: downstream : upstream = 3 : 2.",
+   "Boat = (3 + 2) ÷ 2 = 2.5.",
+   "Stream = (3 − 2) ÷ 2 = 0.5.",
+   "Ratio = 2.5 : 0.5 = 5 : 1."
+  ],
+  "wrong": {
+   "3 : 2": "3 : 2 is the ratio of downstream to upstream speed.",
+   "3 : 1": "3 : 1 fits a trip where up takes 2 times as long, not 1 1/2 times.",
+   "6 : 1": "6 : 1 would give speeds 7 and 5, a time ratio of 1.4, not 1.5."
+  },
+  "tip": "Ratio = (sum) : (difference) = 5 : 1."
+ },
+ "boats-streams-ratios-7": {
+  "answer": "2 km/h",
+  "ask": "A boat of 10 km/h goes 36 km. Downstream takes 90 minutes less than upstream. We must find the stream speed.",
+  "steps": [
+   "90 minutes = 1.5 hours.",
+   "Try a stream of 2 km/h. Upstream = 8 and downstream = 12 km/h.",
+   "Upstream time = 36 ÷ 8 = 4.5 hours.",
+   "Downstream time = 36 ÷ 12 = 3 hours.",
+   "Difference = 1.5 hours, which matches. The stream is 2 km/h."
+  ],
+  "wrong": {
+   "1 km/h": "With 1 km/h the difference is 36 ÷ 9 − 36 ÷ 11, about 0.73 hour.",
+   "3 km/h": "With 3 km/h the difference is about 2.37 hours.",
+   "4 km/h": "With 4 km/h the difference is 36 ÷ 6 − 36 ÷ 14, about 3.4 hours."
+  },
+  "tip": "Test the option that makes both 36 ÷ speed neat numbers."
+ },
+ "boats-streams-ratios-8": {
+  "answer": "4 2/3",
+  "ask": "The boat speed is 8 times the stream speed. A trip upstream takes 6 hours. We must find the time downstream.",
+  "steps": [
+   "Let the stream be 1 part. Then the boat is 8 parts.",
+   "Upstream = 8 − 1 = 7 parts. Downstream = 8 + 1 = 9 parts.",
+   "For the same distance, time is inverse to speed.",
+   "Downstream time = 6 × 7 ÷ 9 = 4 2/3 hours."
+  ],
+  "wrong": {
+   "3/4": "3/4 comes from 6 ÷ 8. It uses the boat ratio as a time.",
+   "5": "5 comes from a rough guess of one hour less. The ratio is 7 to 9, giving 4 2/3.",
+   "7 5/7": "7 5/7 comes from 6 × 9 ÷ 7. That is the reverse, so downstream looks slower."
+  },
+  "tip": "Downstream must be quicker than 6 hours."
+ },
+ "boats-streams-ratios-9": {
+  "answer": "1 km/h",
+  "ask": "A man rows 48 km and back in 14 hours. He rows 4 km with the stream in the time of 3 km against it. We must find the stream speed.",
+  "steps": [
+   "Downstream speed : upstream speed = 4 : 3.",
+   "Let them be 4k and 3k.",
+   "Total time: 48 ÷ 4k + 48 ÷ 3k = 12 ÷ k + 16 ÷ k = 28 ÷ k.",
+   "So 28 ÷ k = 14 and k = 2.",
+   "Speeds are 8 and 6 km/h.",
+   "Stream = (8 − 6) ÷ 2 = 1 km/h."
+  ],
+  "wrong": {
+   "2 km/h": "2 is the value of k, or the difference of the speeds. The stream is half the difference.",
+   "1.5 km/h": "1.5 does not fit: speeds 4k and 3k must differ by twice the stream, which gives 2.",
+   "3.5 km/h": "3.5 is half of 7, the still water speed. The stream is half of the difference of the speeds."
+  },
+  "tip": "Halve the difference of the two speeds at the end."
+ },
+ "boats-streams-ratios-10": {
+  "answer": "2 km/h",
+  "ask": "A boat of 8 km/h takes 8 hours upstream. A new engine gives 10 km/h and the same trip takes 6 hours. We must find the stream speed.",
+  "steps": [
+   "Let the stream be s. The distance is the same both times.",
+   "Old: distance = 8 × (8 − s).",
+   "New: distance = 6 × (10 − s).",
+   "So 64 − 8s = 60 − 6s.",
+   "4 = 2s, so s = 2 km/h."
+  ],
+  "wrong": {
+   "1 km/h": "With 1 the distances are 56 and 54 km, which are not equal.",
+   "3 km/h": "With 3 the distances are 40 and 42 km, not equal.",
+   "4 km/h": "With 4 the distances are 32 and 36 km, not equal."
+  },
+  "tip": "Check an option: with 2, both distances are 48 km."
+ },
+ "boats-streams-1": {
+  "answer": "4 km/h",
+  "ask": "A boat goes 18 km/h downstream and 10 km/h upstream. We must find the stream speed.",
+  "steps": [
+   "Downstream = boat + stream. Upstream = boat − stream.",
+   "The difference is twice the stream: 18 − 10 = 8.",
+   "Stream = 8 ÷ 2 = 4 km/h."
+  ],
+  "wrong": {
+   "3 km/h": "With a stream of 3 the speeds would differ by 6, not 8.",
+   "6 km/h": "With a stream of 6 they would differ by 12.",
+   "8 km/h": "8 is twice the stream speed. You must divide by 2."
+  },
+  "tip": "Stream = half the difference. The boat speed here is 14."
+ },
+ "boats-streams-2": {
+  "answer": "5 h",
+  "ask": "A boat of 12 km/h in a 3 km/h stream goes 45 km upstream. We must find the time.",
+  "steps": [
+   "Upstream speed = 12 − 3 = 9 km/h.",
+   "Time = distance ÷ speed.",
+   "Time = 45 ÷ 9 = 5 h."
+  ],
+  "wrong": {
+   "3 h": "3 h is the time with speed 15, the downstream speed.",
+   "4 h": "4 h would cover only 36 km at 9 km/h.",
+   "6 h": "6 h would cover 54 km, more than 45."
+  },
+  "tip": "Upstream means subtract the stream first, then divide."
+ },
+ "boats-streams-3": {
+  "answer": "10 km/h",
+  "ask": "A person rows 24 km down in 2 hours and the same distance up in 3 hours. We must find the still water speed.",
+  "steps": [
+   "Downstream speed = 24 ÷ 2 = 12 km/h.",
+   "Upstream speed = 24 ÷ 3 = 8 km/h.",
+   "Still water speed = (12 + 8) ÷ 2 = 10 km/h."
+  ],
+  "wrong": {
+   "8 km/h": "8 is the upstream speed.",
+   "9 km/h": "9.6 is the average speed of the round trip, so 9 is near that and not the still water speed.",
+   "12 km/h": "12 is the downstream speed."
+  },
+  "tip": "Still water speed is the plain average of the two speeds."
+ },
+ "boats-streams-4": {
+  "answer": "5 km/h",
+  "ask": "A boat of 15 km/h goes 30 km down and back in 4 h 30 min. We must find the stream speed.",
+  "steps": [
+   "4 h 30 min = 4.5 hours.",
+   "Try a stream of 5. Downstream = 20 and upstream = 10 km/h.",
+   "Down takes 30 ÷ 20 = 1.5 hours.",
+   "Up takes 30 ÷ 10 = 3 hours.",
+   "Total 4.5 hours, so the stream is 5 km/h."
+  ],
+  "wrong": {
+   "3 km/h": "With 3 the time is about 1.67 + 2.5 = 4.17 hours.",
+   "4 km/h": "With 4 the time is about 1.58 + 2.73 = 4.31 hours.",
+   "6 km/h": "With 6 the time is about 1.43 + 3.33 = 4.76 hours."
+  },
+  "tip": "A bigger stream makes the round trip longer. Use this to pick the right side."
+ },
+ "boats-streams-5": {
+  "answer": "3 : 1",
+  "ask": "Going upstream takes twice as long as coming downstream. We must find boat speed : stream speed.",
+  "steps": [
+   "Twice the time means half the speed. So downstream = 2 × upstream.",
+   "b + s = 2 × (b − s).",
+   "b + s = 2b − 2s.",
+   "So b = 3s.",
+   "The ratio is 3 : 1."
+  ],
+  "wrong": {
+   "2 : 1": "2 : 1 is the ratio of downstream to upstream speed.",
+   "3 : 2": "3 : 2 gives speeds 5 and 1, so upstream takes 5 times as long.",
+   "4 : 1": "4 : 1 gives speeds 5 and 3, so upstream takes only 5/3 times as long."
+  },
+  "tip": "boat : stream = (2 + 1) : (2 − 1) = 3 : 1."
+ }
+}

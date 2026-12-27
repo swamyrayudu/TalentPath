@@ -41,8 +41,6 @@ export const ADVANCED: RawTopic[] = [
   {
     slug: 'number-theory',
     title: 'Advanced number theory',
-    priority: 'must',
-    perPaper: 2,
     summary: 'Last two digits, factorial remainders, digit counts and integer solutions.',
     formulas: [
       { label: 'Factorial sums', text: 'Terms that contain the divisor vanish. Add only the early ones' },
@@ -64,8 +62,6 @@ export const ADVANCED: RawTopic[] = [
   {
     slug: 'counting-probability',
     title: 'Advanced counting and probability',
-    priority: 'must',
-    perPaper: 3,
     summary: 'Identical items, derangements, grid paths and conditional probability.',
     formulas: [
       { label: 'n identical items, r people', text: 'Each gets ≥ 0: (n+r−1)C(r−1). Each gets ≥ 1: (n−1)C(r−1)' },
@@ -91,8 +87,6 @@ export const ADVANCED: RawTopic[] = [
   {
     slug: 'advanced-arithmetic',
     title: 'Advanced arithmetic',
-    priority: 'high',
-    perPaper: 2,
     summary: 'Circular tracks, alternate days, chase problems and multi-step profit.',
     formulas: [
       { label: 'Circular track, same direction', text: 'First meeting = length ÷ difference of speeds' },
@@ -114,8 +108,6 @@ export const ADVANCED: RawTopic[] = [
   {
     slug: 'advanced-di',
     title: 'Advanced data interpretation',
-    priority: 'must',
-    perPaper: 3,
     summary: 'Multi-step tables, weighted averages and missing values.',
     formulas: [
       { label: 'Weighted percentage', text: 'Total qualified ÷ total appeared, never the average of percentages' },
@@ -139,8 +131,6 @@ export const ADVANCED: RawTopic[] = [
   {
     slug: 'complex-arrangements',
     title: 'Complex arrangements',
-    priority: 'must',
-    perPaper: 3,
     summary: 'Longer clue sets with more than one property per person.',
     formulas: [
       { label: 'Grid method', text: 'One row per person, one column per property' },
@@ -164,8 +154,6 @@ export const ADVANCED: RawTopic[] = [
   {
     slug: 'cryptarithm-logic',
     title: 'Cryptarithmetic, pseudocode and logic',
-    priority: 'high',
-    perPaper: 2,
     summary: 'Letter sums, binary, code tracing and truth-teller puzzles.',
     formulas: [
       { label: 'Two-digit letters', text: 'AB + BA = 11 × (A + B)' },
@@ -183,5 +171,21 @@ export const ADVANCED: RawTopic[] = [
       mc('A says, “B is lying.” B says, “A and I both tell the truth.” Who is telling the truth?', ['Only A', 'Only B', 'Both', 'Neither'], 0, 'If B were truthful, A would be too, but A calls B a liar. So B lies and A is right.'),
       mc('Eight coins look the same, but one is heavier. What is the fewest weighings on a balance that will always find it?', ['1', '2', '3', '4'], 1, 'Weigh 3 against 3, then compare two coins from the heavier group.'),
     ],
+  },
+  {
+    slug: 'algebra-geometry',
+    title: 'Advanced algebra and geometry',
+    summary: 'Quadratics, logs, walls, solids and circles in two or three steps.',
+    formulas: [
+      { label: 'Compare all the roots', text: 'Solve both equations, then check every x against every y' },
+      { label: 'Two facts, two letters', text: 'Write both facts with the same two letters, then solve them together' },
+      { label: 'One base for all logs', text: 'log₄ x is half of log₂ x, because 4 = 2²' },
+      { label: 'Four walls', text: 'Area = 2 × (l + b) × h. Only the sum l + b and the height matter' },
+      { label: 'Same volume, new shape', text: 'Melting, pouring and collecting keep the volume. Write both volumes and make them equal' },
+      { label: 'Length, area, volume', text: 'All lengths × k: areas × k², volumes × k³' },
+    ],
+    tips: ['Write the two facts as equations before you calculate anything.', 'Draw the figure and mark every length you know.'],
+    // Its mixed practice is in bank/mixed.json.
+    questions: [],
   },
 ];

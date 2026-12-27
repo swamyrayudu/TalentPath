@@ -1,3 +1,4 @@
+import bankNotes from './bank/notes.json';
 import { FORMULA_NOTES } from './formula-notes';
 import { NQT_BASE, SECTIONS, topicParts } from './index';
 import type { FormulaNote, NqtFormula, NqtQuestion, NqtSection, NqtSubtopic, NqtTopic } from './types';
@@ -16,6 +17,7 @@ export interface FormulaPage {
   home: { title: string; href: string };
 }
 
+const NOTES: Record<string, FormulaNote> = { ...FORMULA_NOTES, ...bankNotes };
 const PREFIX = `${NQT_BASE}/formula/`;
 
 function pages(section: NqtSection, topic: NqtTopic, subtopic?: NqtSubtopic): FormulaPage[] {
@@ -23,8 +25,8 @@ function pages(section: NqtSection, topic: NqtTopic, subtopic?: NqtSubtopic): Fo
   const href = `${NQT_BASE}/${section.slug}/${topic.slug}${subtopic ? `/${subtopic.slug}` : ''}`;
   return formulas.map((formula) => {
     const path = formula.href.slice(PREFIX.length);
-    const note = FORMULA_NOTES[path];
-    if (!note) throw new Error(`No explanation in formula-notes.ts for: ${path}`);
+    const note = NOTES[path];
+    if (!note) throw new Error(`No explanation in formula-notes.ts or bank/notes.json for: ${path}`);
     const home = { title: (subtopic ?? topic).title, href };
     return { path, formula, note, section, topic, subtopic, siblings: formulas, home };
   });

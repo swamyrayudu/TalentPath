@@ -37,8 +37,6 @@ export const NUMERICAL: RawTopic[] = [
   {
     slug: 'number-system',
     title: 'Number system',
-    priority: 'must',
-    perPaper: 2,
     summary: 'Unit digits, remainders, factors, divisibility, trailing zeros and number bases.',
     formulas: [
       { label: 'Unit digit cycle', text: '2, 3, 7, 8 repeat every 4 powers; 4 and 9 every 2; 0, 1, 5, 6 never change' },
@@ -65,8 +63,6 @@ export const NUMERICAL: RawTopic[] = [
   {
     slug: 'hcf-lcm',
     title: 'HCF and LCM',
-    priority: 'high',
-    perPaper: 1,
     summary: 'Bells, tiles, equal remainders and the product rule.',
     formulas: [
       { label: 'Product rule', text: 'HCF × LCM = product of the two numbers (two numbers only)' },
@@ -90,8 +86,6 @@ export const NUMERICAL: RawTopic[] = [
   {
     slug: 'percentages',
     title: 'Percentages',
-    priority: 'must',
-    perPaper: 2,
     summary: 'The base for profit and loss, interest and data interpretation.',
     formulas: [
       { label: 'Successive change', text: 'a% then b% = a + b + ab/100 (use a minus sign for a decrease)' },
@@ -117,8 +111,6 @@ export const NUMERICAL: RawTopic[] = [
   {
     slug: 'profit-loss',
     title: 'Profit, loss and discount',
-    priority: 'must',
-    perPaper: 1,
     summary: 'Marked price, successive discounts, false weights and equal selling prices.',
     formulas: [
       { label: 'Profit %', text: '(SP − CP) ÷ CP × 100, always on cost price' },
@@ -140,8 +132,6 @@ export const NUMERICAL: RawTopic[] = [
   {
     slug: 'averages',
     title: 'Averages',
-    priority: 'must',
-    perPaper: 1,
     summary: 'Replacements, wrong entries, cricket averages and overlapping groups.',
     formulas: [
       { label: 'Average', text: 'Sum ÷ count, so sum = average × count' },
@@ -162,8 +152,6 @@ export const NUMERICAL: RawTopic[] = [
   {
     slug: 'ratio-ages',
     title: 'Ratio, proportion and ages',
-    priority: 'must',
-    perPaper: 1,
     summary: 'Combining ratios, sharing money, coins and age equations.',
     formulas: [
       { label: 'Combine ratios', text: 'a:b and c:d with a shared middle term → multiply to make the middle equal' },
@@ -184,8 +172,6 @@ export const NUMERICAL: RawTopic[] = [
   {
     slug: 'mixtures-alligation',
     title: 'Mixtures and alligation',
-    priority: 'high',
-    perPaper: 1,
     summary: 'Mixing two prices or strengths, and repeated replacement.',
     formulas: [
       { label: 'Alligation', text: 'Cheaper : Dearer = (dearer − mean) : (mean − cheaper)' },
@@ -205,8 +191,6 @@ export const NUMERICAL: RawTopic[] = [
   {
     slug: 'interest',
     title: 'Simple and compound interest',
-    priority: 'high',
-    perPaper: 1,
     summary: 'Growth over time, the CI–SI gap and doubling questions.',
     formulas: [
       { label: 'Simple interest', text: 'SI = P × R × T / 100' },
@@ -228,8 +212,6 @@ export const NUMERICAL: RawTopic[] = [
   {
     slug: 'time-work',
     title: 'Time and work',
-    priority: 'must',
-    perPaper: 1,
     summary: 'Combined rates, people leaving midway and the man-days rule.',
     formulas: [
       { label: 'Together', text: 'A in a days, B in b days → ab/(a + b) days' },
@@ -250,8 +232,6 @@ export const NUMERICAL: RawTopic[] = [
   {
     slug: 'pipes-cisterns',
     title: 'Pipes and cisterns',
-    priority: 'high',
-    perPaper: 1,
     summary: 'Time and work with a negative worker: the leak.',
     formulas: [
       { label: 'Net rate', text: 'Sum of filling rates − sum of emptying rates' },
@@ -271,8 +251,6 @@ export const NUMERICAL: RawTopic[] = [
   {
     slug: 'speed-distance-trains',
     title: 'Speed, distance and trains',
-    priority: 'must',
-    perPaper: 1,
     summary: 'Unit conversion, average speed, relative speed and crossing time.',
     formulas: [
       { label: 'Units', text: 'km/h × 5/18 = m/s; m/s × 18/5 = km/h' },
@@ -294,8 +272,6 @@ export const NUMERICAL: RawTopic[] = [
   {
     slug: 'boats-streams',
     title: 'Boats and streams',
-    priority: 'good',
-    perPaper: 1,
     summary: 'Upstream, downstream and still-water speed.',
     formulas: [
       { label: 'Downstream', text: 'Boat + stream' },
@@ -316,8 +292,6 @@ export const NUMERICAL: RawTopic[] = [
   {
     slug: 'permutation-combination',
     title: 'Permutation and combination',
-    priority: 'high',
-    perPaper: 1,
     summary: 'Arrangements, selections, circular seating and repeated letters.',
     formulas: [
       { label: 'Arrange', text: 'nPr = n!/(n − r)!' },
@@ -339,8 +313,6 @@ export const NUMERICAL: RawTopic[] = [
   {
     slug: 'probability',
     title: 'Probability',
-    priority: 'high',
-    perPaper: 1,
     summary: 'Dice, coins, cards, balls and independent events.',
     formulas: [
       { label: 'Probability', text: 'Favourable outcomes ÷ total outcomes' },
@@ -362,8 +334,6 @@ export const NUMERICAL: RawTopic[] = [
   {
     slug: 'geometry-mensuration',
     title: 'Geometry and mensuration',
-    priority: 'high',
-    perPaper: 1,
     summary: 'Areas, volumes and how they change when dimensions change.',
     formulas: [
       { label: 'Circle', text: 'Area = πr², circumference = 2πr' },
@@ -386,8 +356,6 @@ export const NUMERICAL: RawTopic[] = [
   {
     slug: 'algebra-progressions',
     title: 'Equations, progressions and logs',
-    priority: 'high',
-    perPaper: 1,
     summary: 'Linear equations, identities, AP, GP and digit counting with logs.',
     formulas: [
       { label: 'AP', text: 'nth term = a + (n − 1)d; sum = n/2 × [2a + (n − 1)d]' },
@@ -409,8 +377,6 @@ export const NUMERICAL: RawTopic[] = [
   {
     slug: 'data-interpretation',
     title: 'Data interpretation',
-    priority: 'must',
-    perPaper: 2,
     summary: 'Tables and charts read quickly and turned into ratios and percentages.',
     formulas: [
       { label: 'Share', text: 'Part ÷ total × 100' },
@@ -428,5 +394,38 @@ export const NUMERICAL: RawTopic[] = [
       mc('How much more does the family spend on food than on transport?', ['₹6,000', '₹9,000', '₹10,000', '₹15,000'], 1, 'The gap is 15% of 60,000 = 9,000.', { table: BUDGET }),
       mc('Rent goes up by 10% and the extra comes out of savings. What are the new monthly savings?', ['₹10,200', '₹10,800', '₹6,000', '₹9,600'], 0, 'Rent rises from 18,000 to 19,800. Savings fall from 12,000 to 10,200.', { table: BUDGET }),
     ],
+  },
+  {
+    slug: 'simplification',
+    title: 'Simplification and approximation',
+    summary: 'Order of operations, quick rounding, roots and repeating decimals.',
+    formulas: [
+      { label: 'BODMAS', text: 'Brackets, powers and “of”, then ÷ and ×, then + and −' },
+      { label: 'Same level, left to right', text: '÷ and × share one level, and + and − share one level' },
+      { label: 'Round to friendly numbers', text: 'Change each number to a near one that is easy, then work it out' },
+      { label: 'Percent as a fraction', text: '33.3% ≈ 1/3, 12.5% = 1/8, 16.7% ≈ 1/6, 25% = 1/4' },
+      { label: 'Recurring decimals', text: '0.363636… = 36/99, and 0.2777… = (27 − 2)/90' },
+      { label: 'Take out squares', text: '√72 = √(36 × 2) = 6√2' },
+    ],
+    tips: ['Look at the options first. If they are far apart, round off and save time.', 'Work inside the innermost bracket and go outwards.'],
+    // Its mixed practice is in bank/mixed.json.
+    questions: [],
+  },
+  {
+    slug: 'statistics',
+    title: 'Statistics: mean, median, mode',
+    summary: 'Averages of a list, how spread out it is, and what changes when the data changes.',
+    formulas: [
+      { label: 'Mean', text: 'Sum of all values ÷ number of values' },
+      { label: 'Median', text: 'Put in order, then take the middle. For an even count, take the mean of the two middle values' },
+      { label: 'Mode', text: 'The value that comes most often' },
+      { label: 'Range', text: 'Largest value − smallest value' },
+      { label: 'Population variance', text: 'Mean of the squared gaps from the mean. Standard deviation = √variance' },
+      { label: 'Add the same number', text: 'Mean, median and mode move by that number. Range and standard deviation stay the same' },
+      { label: 'Multiply by the same number', text: 'Mean, median, range and standard deviation × k, for a positive k. Variance × k²' },
+    ],
+    tips: ['Put the numbers in order before you look for the median.', 'Adding the same number to every value never changes the spread.'],
+    // Its mixed practice is in bank/mixed.json.
+    questions: [],
   },
 ];

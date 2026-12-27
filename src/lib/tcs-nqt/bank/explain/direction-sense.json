@@ -1,0 +1,643 @@
+{
+ "direction-sense-distance-1": {
+  "answer": "13 m",
+  "ask": "Ravi walks 12 m west, then 5 m north. We must find the straight distance from the start.",
+  "steps": [
+   "West and north are at a right angle, so the path makes a right triangle.",
+   "The straight distance is the slanting side.",
+   "Distance² = 12² + 5² = 144 + 25 = 169.",
+   "√169 = 13. So he is 13 m away."
+  ],
+  "wrong": {
+   "17 m": "17 m is 12 + 5, the distance he walked, not the straight distance.",
+   "7 m": "7 m is 12 − 5. You subtract only for opposite directions.",
+   "15 m": "15 m is a guess near the right value, but 15² = 225, not 169."
+  },
+  "tip": "Remember the set 5, 12, 13.",
+  "words": [
+   [
+    "straight distance",
+    "the shortest line between two points"
+   ]
+  ]
+ },
+ "direction-sense-distance-2": {
+  "answer": "5 km east of the start",
+  "ask": "Sita walks 9 km east, then 4 km west. We must say where she is now.",
+  "steps": [
+   "East and west are opposite directions.",
+   "So the second walk takes her back along the same road.",
+   "9 − 4 = 5 km.",
+   "The longer walk was to the east, so she is 5 km east of the start."
+  ],
+  "wrong": {
+   "13 km east of the start": "13 km east adds the two walks, but she walked back.",
+   "5 km west of the start": "5 km west has the right number but the wrong side. She walked more to the east.",
+   "4 km west of the start": "4 km west is only the second walk and forgets the first."
+  },
+  "tip": "Opposite moves cancel. Keep the direction of the bigger one."
+ },
+ "direction-sense-distance-3": {
+  "answer": "15 km",
+  "ask": "A cyclist rides 9 km south, turns left and rides 12 km. We must find her straight distance from the start.",
+  "steps": [
+   "Facing south, her left is east.",
+   "So she rides 12 km east. This makes a right angle.",
+   "Distance² = 9² + 12² = 81 + 144 = 225.",
+   "√225 = 15. The answer is 15 km."
+  ],
+  "wrong": {
+   "21 km": "21 km is 9 + 12, the road length.",
+   "18 km": "18 km comes from doubling 9. It has no link to the right triangle.",
+   "3 km": "3 km is 12 − 9. The roads are at a right angle, not opposite."
+  },
+  "tip": "9, 12, 15 is 3 times the set 3, 4, 5."
+ },
+ "direction-sense-distance-4": {
+  "answer": "10 m",
+  "ask": "Nisha walks 7 m north, 10 m east and 7 m south. We must find how far she is from the start.",
+  "steps": [
+   "North and south are opposite.",
+   "7 m north and 7 m south cancel each other.",
+   "Only the 10 m east is left.",
+   "So she is 10 m from the start."
+  ],
+  "wrong": {
+   "24 m": "24 m is 7 + 10 + 7, the total walk.",
+   "17 m": "17 m is 7 + 10, which forgets that she walked back south.",
+   "14 m": "14 m is 7 + 7, the two up-and-down walks that cancel."
+  },
+  "tip": "Cancel opposite moves before any squaring."
+ },
+ "direction-sense-distance-5": {
+  "answer": "17 km",
+  "ask": "A rider goes 10 km north, then right 6 km, right 2 km, then left 9 km. We must find the straight distance.",
+  "steps": [
+   "Start going north 10 km.",
+   "Right of north is east: 6 km east.",
+   "Right of east is south: 2 km south.",
+   "Left of south is east: 9 km east.",
+   "Net north = 10 − 2 = 8 km. Net east = 6 + 9 = 15 km.",
+   "Distance² = 8² + 15² = 64 + 225 = 289. √289 = 17 km."
+  ],
+  "wrong": {
+   "27 km": "27 km is 10 + 6 + 2 + 9, the whole ride.",
+   "23 km": "23 km is 8 + 15, which adds the two sides instead of squaring.",
+   "15 km": "15 km is only the east part."
+  },
+  "tip": "Remember 8, 15, 17."
+ },
+ "direction-sense-distance-6": {
+  "answer": "500 m",
+  "ask": "Fatima runs 300 m east, then left 500 m, left 700 m and left 200 m. We must find her straight distance from the flat. The time and water stop are not needed.",
+  "steps": [
+   "East 300 m. Left of east is north: 500 m.",
+   "Left of north is west: 700 m.",
+   "Left of west is south: 200 m.",
+   "West minus east = 700 − 300 = 400 m.",
+   "North minus south = 500 − 200 = 300 m.",
+   "300² + 400² = 90,000 + 1,60,000 = 2,50,000, and √2,50,000 = 500 m."
+  ],
+  "wrong": {
+   "1,700 m": "1,700 m is the total of all the runs.",
+   "700 m": "700 m is 400 + 300, which adds the sides without squaring.",
+   "900 m": "900 m is 700 + 200, only two of the four runs."
+  },
+  "tip": "300, 400, 500 is the 3, 4, 5 set."
+ },
+ "direction-sense-distance-7": {
+  "answer": "26 km",
+  "ask": "One bus goes 18 km east and 8 km north. The other goes 6 km west and 2 km south. We must find the gap between them.",
+  "steps": [
+   "Put the stand at the centre.",
+   "East and west: the buses are on opposite sides, so add: 18 + 6 = 24 km.",
+   "North and south: again opposite, so add: 8 + 2 = 10 km.",
+   "Distance² = 24² + 10² = 576 + 100 = 676.",
+   "√676 = 26 km."
+  ],
+  "wrong": {
+   "34 km": "34 km is 24 + 10, which adds the sides without squaring.",
+   "20 km": "20 km is too small, since even the east gap is 24 km.",
+   "24 km": "24 km is only the east-west gap."
+  },
+  "tip": "Points on opposite sides: add. Same side: subtract."
+ },
+ "direction-sense-distance-8": {
+  "answer": "5 m",
+  "ask": "A robot faces north and walks 1 m, 2 m, 3 m and so on, turning right after each part. We must find its distance after the 6 m part.",
+  "steps": [
+   "The directions are: 1 m north, 2 m east, 3 m south, 4 m west.",
+   "Then 5 m north and 6 m east.",
+   "North total = 1 − 3 + 5 = 3 m north.",
+   "East total = 2 − 4 + 6 = 4 m east.",
+   "3² + 4² = 25, so the distance is 5 m."
+  ],
+  "wrong": {
+   "21 m": "21 m is 1 + 2 + 3 + 4 + 5 + 6, the whole path.",
+   "7 m": "7 m is 3 + 4, which adds the sides without squaring.",
+   "6 m": "6 m is only the last part."
+  },
+  "tip": "Group north with south and east with west."
+ },
+ "direction-sense-distance-9": {
+  "answer": "16 km",
+  "ask": "The old road is 12 km north and 16 km east. A new straight road will open. We must find the saving for going and coming back. The petrol detail is not needed.",
+  "steps": [
+   "Old road one way = 12 + 16 = 28 km.",
+   "New road is the slanting side: 12² + 16² = 144 + 256 = 400.",
+   "√400 = 20 km.",
+   "Saving one way = 28 − 20 = 8 km.",
+   "Going and coming back = 8 × 2 = 16 km."
+  ],
+  "wrong": {
+   "8 km": "8 km is the saving one way only.",
+   "20 km": "20 km is the length of the new road.",
+   "40 km": "40 km is the new road both ways, not the saving."
+  },
+  "tip": "Read “and comes back” and double at the end."
+ },
+ "direction-sense-distance-10": {
+  "answer": "24 m",
+  "ask": "Raju walks 7 m west, turns right and walks on. Now he is 25 m from the start. We must find the second walk.",
+  "steps": [
+   "A right turn makes a right angle.",
+   "So 25 m is the slanting side, and 7 m is one short side.",
+   "The other side² = 25² − 7² = 625 − 49 = 576.",
+   "√576 = 24. He walked 24 m."
+  ],
+  "wrong": {
+   "18 m": "18 m is 25 − 7. You must subtract the squares, not the lengths.",
+   "32 m": "32 m is 25 + 7, longer than the slanting side, which is impossible.",
+   "26 m": "26 m is longer than 25 m, but a short side cannot beat the slanting side."
+  },
+  "tip": "Remember 7, 24, 25."
+ },
+ "direction-sense-turns-shadows-1": {
+  "answer": "West",
+  "ask": "Lata faces east and turns right twice. We must find where she faces now.",
+  "steps": [
+   "Picture the compass clockwise: north, east, south, west.",
+   "A right turn moves one step clockwise.",
+   "From east, the first right turn gives south.",
+   "The second right turn gives west."
+  ],
+  "wrong": {
+   "North": "North comes from turning left once.",
+   "South": "South is where she faces after only one turn.",
+   "East": "East would need four right turns or none."
+  },
+  "tip": "Two turns the same way simply turn you to the opposite direction."
+ },
+ "direction-sense-turns-shadows-2": {
+  "answer": "Behind him",
+  "ask": "It is evening and Omar walks facing the sun. We must say where his shadow falls.",
+  "steps": [
+   "A shadow is formed where his body blocks the light.",
+   "So it always falls on the side away from the sun.",
+   "The sun is in front of Omar.",
+   "So the shadow falls behind him."
+  ],
+  "wrong": {
+   "In front of him": "In front of him would need the sun to be behind him.",
+   "To his left": "To his left would need the sun to be on his right.",
+   "To his right": "To his right would need the sun to be on his left."
+  },
+  "tip": "Shadow is always opposite to the sun. The time does not even matter here.",
+  "words": [
+   [
+    "sunset",
+    "when the sun goes down"
+   ]
+  ]
+ },
+ "direction-sense-turns-shadows-3": {
+  "answer": "South-west",
+  "ask": "Dinesh faces south and turns 45° clockwise. We must find the new direction.",
+  "steps": [
+   "Clockwise from south the next main direction is west.",
+   "From south to west is a turn of 90°.",
+   "45° is half of this turn.",
+   "So he faces the middle of south and west: south-west."
+  ],
+  "wrong": {
+   "South-east": "South-east is a 45° turn the other way, anticlockwise.",
+   "North-west": "North-west is a turn of 135°, too big.",
+   "West": "West is a turn of 90°, twice the given angle."
+  },
+  "tip": "Draw an eight-point compass and count in steps of 45°.",
+  "words": [
+   [
+    "clockwise",
+    "the way clock hands move"
+   ]
+  ]
+ },
+ "direction-sense-turns-shadows-4": {
+  "answer": "North",
+  "ask": "In the morning Tina’s shadow falls to her left. We must find the way she faces.",
+  "steps": [
+   "In the morning the sun is in the east.",
+   "So shadows fall to the west.",
+   "So west is on Tina’s left.",
+   "When you face north, west is on your left.",
+   "So she faces north."
+  ],
+  "wrong": {
+   "South": "South would put west on her right.",
+   "East": "East would put the shadow behind her.",
+   "West": "West would put the shadow in front of her."
+  },
+  "tip": "Morning: shadow west. Evening: shadow east."
+ },
+ "direction-sense-turns-shadows-5": {
+  "answer": "South",
+  "ask": "A drone faces north-east. It turns 90° clockwise, then 135° anticlockwise, then 180°. We must find the last direction.",
+  "steps": [
+   "Count clockwise as plus and anticlockwise as minus.",
+   "90 − 135 + 180 = 135. So the net turn is 135° clockwise.",
+   "North-east is at 45° from north.",
+   "45 + 135 = 180°.",
+   "180° from north is south."
+  ],
+  "wrong": {
+   "North": "North comes from leaving out the last turn of 180°. It is opposite to the true answer.",
+   "South-west": "South-west would need a net turn of 180° from north-east. The net turn is only 135°.",
+   "South-east": "South-east is 135° from north. It forgets the starting 45°."
+  },
+  "tip": "Add all turns into one number first. A 180° turn is the same both ways.",
+  "words": [
+   [
+    "anticlockwise",
+    "opposite to the way clock hands move"
+   ]
+  ]
+ },
+ "direction-sense-turns-shadows-6": {
+  "answer": "South",
+  "ask": "In the evening Vikram and Salma face each other. Salma’s shadow is to Vikram’s right. We must find where Salma faces. The match time is not needed.",
+  "steps": [
+   "Evening sun is in the west, so shadows fall to the east.",
+   "So east is on Vikram’s right.",
+   "If east is on your right, you face north. So Vikram faces north.",
+   "Salma faces Vikram, so she faces the opposite way.",
+   "Salma faces south."
+  ],
+  "wrong": {
+   "North": "North is the way Vikram faces, not Salma.",
+   "East": "East is the way the shadow falls.",
+   "West": "West is where the sun is, not where she looks."
+  },
+  "tip": "Face to face means opposite directions."
+ },
+ "direction-sense-turns-shadows-7": {
+  "answer": "North-east",
+  "ask": "A signpost turns. Its East arm now points north-west. We must find where the South arm points.",
+  "steps": [
+   "The arms are fixed to one post, so their angles stay the same.",
+   "From East, South is 90° clockwise.",
+   "So the new South arm is 90° clockwise from north-west.",
+   "Turning 90° clockwise from north-west gives north-east."
+  ],
+  "wrong": {
+   "South-west": "South-west is 90° anticlockwise from north-west, the wrong way.",
+   "South-east": "South-east is the opposite of north-west. That is where the West arm points.",
+   "North-west": "North-west is where the East arm now points."
+  },
+  "tip": "Turn the whole compass as one piece. Keep the order N, E, S, W."
+ },
+ "direction-sense-turns-shadows-8": {
+  "answer": "North-east",
+  "ask": "A clock lies flat. At 12:00 the hands point west. We must find the hour hand direction at 4:30.",
+  "steps": [
+   "So the number 12 on the clock points west.",
+   "The hour hand moves 30° in one hour.",
+   "At 4:30 it has moved 4.5 × 30 = 135° clockwise from 12.",
+   "From west, 90° clockwise is north.",
+   "45° more gives north-east."
+  ],
+  "wrong": {
+   "South-east": "South-east is 225° from 12, past the 7 mark. The hour hand is only 135° from 12.",
+   "East": "East is where the minute hand points at 4:30.",
+   "North": "North is only 90° from west, which is the 3 o’clock place."
+  },
+  "tip": "The hour hand moves too: at 4:30 it is half way between 4 and 5."
+ },
+ "direction-sense-turns-shadows-9": {
+  "answer": "Behind him",
+  "ask": "In the morning Rao’s shadow is in front of him. He walks, turns left and turns left again. We must find where the shadow falls on the last part. The distances and time are not needed.",
+  "steps": [
+   "Morning shadows fall to the west.",
+   "The shadow is in front, so he first walks west.",
+   "Left of west is south.",
+   "Left of south is east, so he walks the last 50 m to the east.",
+   "The shadow still falls west, which is behind him."
+  ],
+  "wrong": {
+   "In front of him": "In front of him is true only on the first 200 m.",
+   "To his right": "To his right is true on the second part, when he walks south.",
+   "To his left": "To his left would need him to walk north."
+  },
+  "tip": "The shadow does not turn with you. Only your front changes."
+ },
+ "direction-sense-turns-shadows-10": {
+  "answer": "South",
+  "ask": "Geeta faces west and makes 7 right turns and 4 left turns of 90°. We must find her last direction.",
+  "steps": [
+   "A right turn and a left turn cancel each other.",
+   "4 rights cancel the 4 lefts.",
+   "7 − 4 = 3 right turns are left.",
+   "From west: first north, second east, third south.",
+   "She faces south."
+  ],
+  "wrong": {
+   "North": "North is where she would face after 1 right turn.",
+   "East": "East is where she would face after 2 right turns.",
+   "West": "West would need 4 net turns, not 3."
+  },
+  "tip": "Three right turns are the same as one left turn."
+ },
+ "direction-sense-map-points-1": {
+  "answer": "North-west",
+  "ask": "A bank is 2 km west of a school. A park is 2 km north of the bank. We must find the park’s direction from the school.",
+  "steps": [
+   "Put the school as a dot.",
+   "Draw the bank 2 km to its left, which is west.",
+   "Draw the park 2 km above the bank, which is north.",
+   "From the school, the park is up and to the left.",
+   "That is north-west."
+  ],
+  "wrong": {
+   "North-east": "North-east would put the park to the right of the school.",
+   "South-west": "South-west would put the park below the school.",
+   "South-east": "South-east is the direction of the school from the park."
+  },
+  "tip": "Stand at the place after the word “from”."
+ },
+ "direction-sense-map-points-2": {
+  "answer": "North",
+  "ask": "K is south of L. M is north of L. We must find M’s direction from K.",
+  "steps": [
+   "Put L in the middle.",
+   "K is below L and M is above L.",
+   "From the top the order is M, L, K, all in one line.",
+   "Stand at K and look at M. You look north."
+  ],
+  "wrong": {
+   "South": "South is the direction of K seen from M.",
+   "East": "East is not possible, because the three houses are in one straight up-down line.",
+   "West": "West is not possible for the same reason."
+  },
+  "tip": "When all clues are north or south, the answer is only north or south."
+ },
+ "direction-sense-map-points-3": {
+  "answer": "West",
+  "ask": "“X & Y” means X is east of Y. We must find U’s direction from T in “T & U”.",
+  "steps": [
+   "T & U means T is east of U.",
+   "Put U as a dot and put T to its right.",
+   "The question says “U from T”, so stand at T.",
+   "U is on the left of T, which is west."
+  ],
+  "wrong": {
+   "East": "East is the direction of T from U, the reverse.",
+   "North": "North has no link to the sign, which speaks only of east.",
+   "South": "South has no link either."
+  },
+  "tip": "“A is east of B” also means “B is west of A”."
+ },
+ "direction-sense-map-points-4": {
+  "answer": "13 km",
+  "ask": "A market is 5 km north of a station. A temple is 12 km east of the market. We must find the straight distance from the station to the temple.",
+  "steps": [
+   "Draw the station, then the market 5 km up.",
+   "Draw the temple 12 km to the right of the market.",
+   "The angle at the market is a right angle.",
+   "5² + 12² = 25 + 144 = 169.",
+   "√169 = 13. The distance is 13 km."
+  ],
+  "wrong": {
+   "17 km": "17 km is 5 + 12, the road way round.",
+   "7 km": "7 km is 12 − 5, which is only for opposite directions.",
+   "15 km": "15 km does not fit, since 15² = 225 and not 169."
+  },
+  "tip": "Remember 5, 12, 13."
+ },
+ "direction-sense-map-points-5": {
+  "answer": "50 m",
+  "ask": "The passage gives walks between campus places. We must find the straight distance from the gate to the lab.",
+  "steps": [
+   "Put the gate at the start. Library: 60 m north.",
+   "Canteen: 80 m east of the library. Hostel: 90 m south of the canteen.",
+   "So the hostel is 80 m east and 30 m south of the gate.",
+   "Lab: 120 m west of the hostel, so it is 40 m west and 30 m south of the gate.",
+   "30² + 40² = 2,500, so the distance is 50 m."
+  ],
+  "wrong": {
+   "70 m": "70 m is 30 + 40, which adds the sides without squaring.",
+   "90 m": "90 m is just the canteen to hostel length.",
+   "30 m": "30 m is only the south part."
+  },
+  "tip": "Keep two totals, one for east-west and one for north-south."
+ },
+ "direction-sense-map-points-6": {
+  "answer": "North-east",
+  "ask": "Using the same campus, we must find the direction of the library from the lab.",
+  "steps": [
+   "The lab is 40 m west and 30 m south of the gate.",
+   "The library is 60 m north of the gate.",
+   "From the lab to the library you go 40 m east.",
+   "You also go 30 + 60 = 90 m north.",
+   "So the library is north-east of the lab."
+  ],
+  "wrong": {
+   "South-west": "South-west is the direction of the lab from the library, the reverse.",
+   "North-west": "North-west would need the library to be left of the lab.",
+   "South-east": "South-east would need the library to be below the lab."
+  },
+  "tip": "Stand at the place after “from”, here the lab."
+ },
+ "direction-sense-map-points-7": {
+  "answer": "310 m",
+  "ask": "Ria walks straight from the gate to the canteen, then to the hostel, then to the lab. We must find the total walk.",
+  "steps": [
+   "The canteen is 80 m east and 60 m north of the gate.",
+   "The straight gate to canteen line: 60² + 80² = 10,000, so it is 100 m.",
+   "Canteen to hostel is 90 m.",
+   "Hostel to lab is 120 m.",
+   "Total = 100 + 90 + 120 = 310 m."
+  ],
+  "wrong": {
+   "350 m": "350 m walks by way of the library: 60 + 80 + 90 + 120.",
+   "210 m": "210 m is 90 + 120 and leaves out the first part.",
+   "230 m": "230 m is 60 + 80 + 90 and leaves out the last part to the lab."
+  },
+  "tip": "“Straight line” from gate to canteen means use the slanting side."
+ },
+ "direction-sense-map-points-8": {
+  "answer": "North-east",
+  "ask": "Signs stand for directions. We must find J’s direction from L in J $ K @ L.",
+  "steps": [
+   "J $ K means J is east of K.",
+   "K @ L means K is north of L.",
+   "Put L as a dot and K above it.",
+   "Put J to the right of K.",
+   "From L, J is up and right: north-east."
+  ],
+  "wrong": {
+   "South-west": "South-west is the direction of L from J.",
+   "North-west": "North-west would put J left of K, but $ means east.",
+   "South-east": "South-east would put K below L, but @ means north."
+  },
+  "tip": "Start drawing from the last letter."
+ },
+ "direction-sense-map-points-9": {
+  "answer": "Z # Y $ X",
+  "ask": "With the same signs, we must find which line puts Z south-east of X.",
+  "steps": [
+   "South-east of X means: go east from X, then south.",
+   "So Y must be east of X, which is Y $ X.",
+   "And Z must be south of Y, which is Z # Y.",
+   "Joined: Z # Y $ X."
+  ],
+  "wrong": {
+   "Z @ Y $ X": "Z @ Y $ X puts Z north of Y, so Z is north-east of X.",
+   "X # Y $ Z": "X # Y $ Z puts X south-east of Z, so Z is north-west of X.",
+   "Z # Y % X": "Z # Y % X puts Y west of X, so Z is south-west of X."
+  },
+  "tip": "Draw each line with X as your start. Z must end up below X and also to the right of X."
+ },
+ "direction-sense-map-points-10": {
+  "answer": "15 km to the south-east",
+  "ask": "Sameer rides 6 km south, 9 km west and 18 km north. We must say where the shop is from the last home, Mr Khan’s. The payment detail is not needed.",
+  "steps": [
+   "North total = 18 − 6 = 12 km north of the shop.",
+   "West total = 9 km west of the shop.",
+   "Distance² = 12² + 9² = 144 + 81 = 225, so it is 15 km.",
+   "Mr Khan is north-west of the shop.",
+   "So from his home the shop is south-east: 15 km to the south-east."
+  ],
+  "wrong": {
+   "15 km to the north-west": "15 km to the north-west is the home seen from the shop.",
+   "21 km to the south-east": "21 km to the south-east adds 12 + 9 instead of squaring.",
+   "21 km to the north-west": "21 km to the north-west makes both mistakes."
+  },
+  "tip": "“Shop from home” means stand at the home."
+ },
+ "direction-sense-1": {
+  "answer": "10 km",
+  "ask": "Asha walks 6 km north, turns right and walks 8 km. We must find the straight distance.",
+  "steps": [
+   "Facing north, right is east. So she walks 8 km east.",
+   "The two walks make a right angle.",
+   "6² + 8² = 36 + 64 = 100.",
+   "√100 = 10. She is 10 km away."
+  ],
+  "wrong": {
+   "8 km": "8 km is only the second walk.",
+   "12 km": "12 km is 6 doubled, which has no link to the triangle.",
+   "14 km": "14 km is 6 + 8, the distance she walked."
+  },
+  "tip": "6, 8, 10 is double of 3, 4, 5."
+ },
+ "direction-sense-2": {
+  "answer": "North-west",
+  "ask": "A man faces north. He turns 90° clockwise, 180° anticlockwise, then 45° clockwise. We must find his direction.",
+  "steps": [
+   "From north, 90° clockwise gives east.",
+   "From east, 180° turns him to the opposite side: west.",
+   "From west, 45° clockwise goes half way to north.",
+   "So he faces north-west."
+  ],
+  "wrong": {
+   "North-east": "North-east is 45° clockwise from north. The net turn is 45° the other way.",
+   "South-west": "South-west comes from turning the last 45° anticlockwise.",
+   "West": "West is where he is before the last 45° turn."
+  },
+  "tip": "Net turn: 90 − 180 + 45 = 45° anticlockwise from north, which is north-west.",
+  "rules": [
+   "direction-sense/turns-shadows/add-up-the-turns"
+  ]
+ },
+ "direction-sense-3": {
+  "answer": "South",
+  "ask": "In the morning a pole’s shadow falls to Kiran’s right. We must find where Kiran faces.",
+  "steps": [
+   "Morning sun is in the east.",
+   "So the shadow points west.",
+   "West is on Kiran’s right.",
+   "When you face south, west is on your right.",
+   "So Kiran faces south."
+  ],
+  "wrong": {
+   "North": "North would put west on the left.",
+   "East": "East would put the shadow behind Kiran.",
+   "West": "West would put the shadow in front."
+  },
+  "tip": "Turn your page or your body and check which side is west."
+ },
+ "direction-sense-4": {
+  "answer": "10 m east",
+  "ask": "Ram walks 10 m south, then left 5 m, left 10 m and right 5 m. We must find his place from the start.",
+  "steps": [
+   "Walk 10 m south.",
+   "Facing south, left is east: 5 m east.",
+   "Facing east, left is north: 10 m north.",
+   "Facing north, right is east: 5 m east.",
+   "South and north cancel. East = 5 + 5 = 10 m, so he is 10 m east."
+  ],
+  "wrong": {
+   "5 m east": "5 m east counts only one of the two eastward walks.",
+   "10 m west": "10 m west mixes up left and right.",
+   "5 m north": "5 m north is not possible, since the 10 m up and down cancel fully."
+  },
+  "tip": "Keep separate totals for north-south and east-west.",
+  "words": [
+   [
+    "relative to",
+    "as compared with"
+   ]
+  ],
+  "rules": [
+   "direction-sense/map-points/put-the-points-on-a-grid"
+  ]
+ },
+ "direction-sense-5": {
+  "answer": "North-east",
+  "ask": "A is 3 km north of B. C is 4 km east of A. We must find C’s direction from B.",
+  "steps": [
+   "Put B as a dot.",
+   "A is 3 km above B.",
+   "C is 4 km to the right of A.",
+   "From B, C is up and to the right.",
+   "So C is north-east of B."
+  ],
+  "wrong": {
+   "North": "North is where A is, not C.",
+   "East": "East forgets that C is also higher than B.",
+   "South-east": "South-east would put C below B."
+  },
+  "tip": "The distances only matter if the question asks how far.",
+  "rules": [
+   "direction-sense/map-points/put-the-points-on-a-grid"
+  ]
+ },
+ "direction-sense-6": {
+  "answer": "North",
+  "ask": "A clock at 3:00 lies flat with the minute hand pointing west. We must find the hour hand direction.",
+  "steps": [
+   "At 3:00 the minute hand is at 12.",
+   "So 12 points west.",
+   "The hour hand is at 3, which is 90° clockwise from 12.",
+   "90° clockwise from west is north."
+  ],
+  "wrong": {
+   "South": "South is 90° anticlockwise from west, the wrong way.",
+   "East": "East is opposite to the minute hand, 180° away.",
+   "West": "West is where the minute hand points."
+  },
+  "tip": "Draw the clock face and mark west at 12, then read 3.",
+  "rules": [
+   "direction-sense/turns-shadows/add-up-the-turns"
+  ]
+ }
+}

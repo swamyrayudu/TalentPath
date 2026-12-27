@@ -1,0 +1,1109 @@
+{
+ "hcf-lcm-finding-1": {
+  "answer": "42",
+  "ask": "We must find the HCF of 84 and 126, the biggest number that divides both.",
+  "steps": [
+   "Write both as primes: 84 = 2² × 3 × 7 and 126 = 2 × 3² × 7.",
+   "Take each common prime with its smaller power.",
+   "These are 2, 3 and 7.",
+   "Multiply: 2 × 3 × 7 = 42.",
+   "So the HCF is 42."
+  ],
+  "wrong": {
+   "14": "14 divides both, but 42 is a bigger common factor.",
+   "21": "21 divides both, but it forgets the common 2.",
+   "28": "28 divides 84 but not 126."
+  },
+  "tip": "The HCF can never be bigger than the difference 126 − 84 = 42. Test 42 first.",
+  "words": [
+   [
+    "HCF",
+    "highest common factor, the biggest number that divides all of them"
+   ]
+  ]
+ },
+ "hcf-lcm-finding-2": {
+  "answer": "120",
+  "ask": "We must find the LCM of 15, 20 and 24, the smallest number all three divide.",
+  "steps": [
+   "Write them as primes: 15 = 3 × 5, 20 = 2² × 5 and 24 = 2³ × 3.",
+   "For the LCM take every prime with its highest power.",
+   "These are 2³, 3 and 5.",
+   "Multiply: 8 × 3 × 5 = 120.",
+   "So the LCM is 120."
+  ],
+  "wrong": {
+   "60": "60 is divided by 15 and 20, but 24 does not divide it.",
+   "240": "240 is a common multiple, but it is not the smallest.",
+   "180": "180 is not divisible by 24."
+  },
+  "tip": "Check the options from small to big. The first one all three divide is the LCM.",
+  "words": [
+   [
+    "LCM",
+    "lowest common multiple"
+   ]
+  ]
+ },
+ "hcf-lcm-finding-3": {
+  "answer": "36",
+  "ask": "Two numbers are given as primes with powers. We must find their HCF.",
+  "steps": [
+   "The first number is 2³ × 3² × 5 and the second is 2² × 3³ × 7.",
+   "Only the primes 2 and 3 are in both.",
+   "For HCF take the smaller power: 2² and 3².",
+   "The 5 and 7 are not common, so leave them out.",
+   "HCF = 4 × 9 = 36."
+  ],
+  "wrong": {
+   "72": "72 is 8 × 9, which takes the bigger power of 2.",
+   "12": "12 is 4 × 3, which takes only one 3.",
+   "216": "216 is 8 × 27, which takes the highest powers. That is how you build an LCM."
+  },
+  "tip": "HCF uses low powers. LCM uses high powers.",
+  "words": [
+   [
+    "power",
+    "how many times a number is multiplied by itself"
+   ]
+  ]
+ },
+ "hcf-lcm-finding-4": {
+  "answer": "180",
+  "ask": "We must find the LCM of 12, 18 and 30.",
+  "steps": [
+   "12 = 2² × 3, 18 = 2 × 3² and 30 = 2 × 3 × 5.",
+   "Take the highest power of each prime: 2², 3² and 5.",
+   "Multiply: 4 × 9 × 5 = 180.",
+   "Check: 180 = 12 × 15 = 18 × 10 = 30 × 6. So the LCM is 180."
+  ],
+  "wrong": {
+   "90": "90 is not divisible by 12.",
+   "360": "360 is a common multiple, but it is twice the smallest one.",
+   "120": "120 is not divisible by 18."
+  },
+  "tip": "Start with the biggest number, 30, and list its multiples until all three divide one."
+ },
+ "hcf-lcm-finding-5": {
+  "answer": "72",
+  "ask": "Three numbers are in the ratio 1 : 2 : 3 and their HCF is 12. We must add them.",
+  "steps": [
+   "A ratio with no common factor means the numbers are H, 2H and 3H, where H is the HCF.",
+   "So the numbers are 12, 24 and 36.",
+   "Add them: 12 + 24 + 36 = 72.",
+   "So the sum is 72."
+  ],
+  "wrong": {
+   "36": "36 is only the biggest number, not the total.",
+   "48": "48 is 12 + 36. It leaves out the middle number.",
+   "144": "144 is twice the sum. It would come from an HCF of 24."
+  },
+  "tip": "Sum = HCF × (sum of ratio parts) = 12 × 6 = 72.",
+  "words": [
+   [
+    "ratio",
+    "how many times one amount compares with another"
+   ]
+  ]
+ },
+ "hcf-lcm-finding-6": {
+  "answer": "30",
+  "ask": "We know the HCF is 6 and the LCM is 90 for Sana’s number and 18. We must find her number.",
+  "steps": [
+   "For two numbers, number one × number two = HCF × LCM.",
+   "So her number × 18 = 6 × 90 = 540.",
+   "Her number = 540 ÷ 18 = 30.",
+   "Check: the HCF of 30 and 18 is 6, and their LCM is 90. So it is 30."
+  ],
+  "wrong": {
+   "24": "24 has HCF 6 with 18, but the LCM is 72.",
+   "45": "45 has HCF 9 with 18, not 6.",
+   "60": "60 has HCF 6 with 18, but the LCM is 180."
+  },
+  "tip": "Missing number = HCF × LCM ÷ known number."
+ },
+ "hcf-lcm-finding-7": {
+  "answer": "425",
+  "ask": "In the division method, the quotients are 1, 11 and 2, and the last divisor is 17. We must find the larger number.",
+  "steps": [
+   "The last step divides exactly, so the number divided there is 17 × 2 = 34.",
+   "In the step before, the divisor was 34 and the remainder 17. So the number is 34 × 11 + 17 = 391.",
+   "In the first step, the divisor was 391 and the remainder 34.",
+   "So the larger number is 391 × 1 + 34 = 425.",
+   "The other number is 391, and 425 is the larger one."
+  ],
+  "wrong": {
+   "391": "391 is the smaller number, found one step before the end.",
+   "408": "408 is 391 + 17. It adds the wrong remainder in the last step.",
+   "442": "442 is 425 + 17. It adds one extra divisor."
+  },
+  "tip": "Work backwards: number = divisor × quotient + remainder.",
+  "words": [
+   [
+    "repeated division",
+    "divide again and again, using the remainder"
+   ]
+  ]
+ },
+ "hcf-lcm-finding-8": {
+  "answer": "7",
+  "ask": "Houses are numbered 200 to 600. A house gets a letter if 4, 5 and 6 all divide its number.",
+  "steps": [
+   "Such a number is a multiple of the LCM of 4, 5 and 6.",
+   "The LCM is 60.",
+   "The first multiple of 60 from 200 is 240.",
+   "The last one up to 600 is 600.",
+   "Count: 600 = 60 × 10 and 240 = 60 × 4, so 10 − 4 + 1 = 7 houses."
+  ],
+  "wrong": {
+   "6": "6 forgets to count one of the end houses.",
+   "8": "8 adds 180 or 660, which are outside the range.",
+   "10": "10 is the number of multiples of 60 from 1 to 600, not from 200."
+  },
+  "tip": "Count = last multiple number − first multiple number + 1.",
+  "words": [
+   [
+    "divisible by",
+    "can be divided with no remainder"
+   ]
+  ]
+ },
+ "hcf-lcm-finding-9": {
+  "answer": "60",
+  "ask": "The HCF of two numbers is 8. We must find the value that can never be their LCM.",
+  "steps": [
+   "The HCF divides both numbers.",
+   "The LCM is a multiple of both numbers.",
+   "So the LCM must also be a multiple of the HCF, which is 8.",
+   "24 = 8 × 3, 48 = 8 × 6 and 56 = 8 × 7.",
+   "60 is not a multiple of 8, so it can never be the LCM."
+  ],
+  "wrong": {
+   "24": "24 is possible, for example with the numbers 8 and 24.",
+   "48": "48 is possible, for example with 8 and 48.",
+   "56": "56 is possible, for example with 8 and 56."
+  },
+  "tip": "Just test which option the HCF does not divide.",
+  "words": [
+   [
+    "never",
+    "not at any time"
+   ]
+  ]
+ },
+ "hcf-lcm-finding-10": {
+  "answer": "2,520",
+  "ask": "We want the smallest number that all numbers from 1 to 10 divide.",
+  "steps": [
+   "This is the LCM of 1 to 10.",
+   "Take the highest power of each prime up to 10: 2³ from 8, 3² from 9, then 5 and 7.",
+   "Multiply: 8 × 9 = 72.",
+   "72 × 35 = 2,520.",
+   "She needs 2,520 toffees."
+  ],
+  "wrong": {
+   "1,260": "1,260 is half of the answer, and 8 does not divide it.",
+   "5,040": "5,040 works, but it is twice the smallest number.",
+   "3,600": "3,600 is not divisible by 7."
+  },
+  "tip": "Remember that the LCM of 1 to 10 is 2,520.",
+  "words": [
+   [
+    "shared equally",
+    "each child gets the same number"
+   ]
+  ]
+ },
+ "hcf-lcm-product-rule-1": {
+  "answer": "180",
+  "ask": "Two numbers have product 2,160 and HCF 12. We must find their LCM.",
+  "steps": [
+   "For two numbers, HCF × LCM = product of the numbers.",
+   "So 12 × LCM = 2,160.",
+   "LCM = 2,160 ÷ 12.",
+   "12 × 180 = 2,160, so the LCM is 180."
+  ],
+  "wrong": {
+   "120": "120 gives 12 × 120 = 1,440, not 2,160.",
+   "160": "160 gives 12 × 160 = 1,920.",
+   "240": "240 gives 12 × 240 = 2,880."
+  },
+  "tip": "LCM = product ÷ HCF. It is one quick division.",
+  "words": [
+   [
+    "product",
+    "answer of a multiplication"
+   ]
+  ]
+ },
+ "hcf-lcm-product-rule-2": {
+  "answer": "40",
+  "ask": "Two numbers are in the ratio 2 : 3 and their LCM is 48. We must find their sum.",
+  "steps": [
+   "Let the numbers be 2H and 3H, where H is the HCF.",
+   "Their LCM is 2 × 3 × H = 6H.",
+   "So 6H = 48, and H = 8.",
+   "The numbers are 16 and 24.",
+   "Their sum is 40."
+  ],
+  "wrong": {
+   "24": "24 is only the bigger number.",
+   "28": "28 does not fit the ratio, since 2 + 3 = 5 parts must divide the sum.",
+   "48": "48 is the LCM, not the sum."
+  },
+  "tip": "The sum must be a multiple of 5. That leaves very few choices."
+ },
+ "hcf-lcm-product-rule-3": {
+  "answer": "111",
+  "ask": "The product of two numbers is 4,107 and their HCF is 37. We must find the larger number.",
+  "steps": [
+   "Both numbers are multiples of 37. Write them as 37a and 37b.",
+   "Then 37a × 37b = 4,107.",
+   "37 × 37 = 1,369, and 4,107 ÷ 1,369 = 3.",
+   "So a × b = 3, which means a = 1 and b = 3.",
+   "The numbers are 37 and 111. The larger is 111."
+  ],
+  "wrong": {
+   "74": "74 is 37 × 2, but a × b must be 3, not 2.",
+   "107": "107 is not a multiple of 37.",
+   "185": "185 is 37 × 5, but the other number would then not be whole."
+  },
+  "tip": "Divide the product by the HCF twice to get the product of the small parts."
+ },
+ "hcf-lcm-product-rule-4": {
+  "answer": "80",
+  "ask": "The LCM is 14 times the HCF, and they add to 600. One number is 280. We must find the other.",
+  "steps": [
+   "Let the HCF be H. Then the LCM is 14H.",
+   "H + 14H = 15H = 600, so H = 40.",
+   "LCM = 14 × 40 = 560.",
+   "Product rule: other number = HCF × LCM ÷ 280.",
+   "40 × 560 = 22,400, and 22,400 ÷ 280 = 80."
+  ],
+  "wrong": {
+   "40": "40 is the HCF, not the other number.",
+   "60": "60 is not a multiple of 40, but both numbers must be.",
+   "100": "100 is also not a multiple of 40."
+  },
+  "tip": "Both numbers must be multiples of the HCF, 40."
+ },
+ "hcf-lcm-product-rule-5": {
+  "answer": "4",
+  "ask": "Two numbers add to 528 and their HCF is 33. We must count the possible pairs.",
+  "steps": [
+   "Write them as 33a and 33b, where a and b share no factor.",
+   "33 × (a + b) = 528, so a + b = 16.",
+   "List pairs adding to 16: (1, 15), (2, 14), (3, 13), (4, 12), (5, 11), (6, 10), (7, 9), (8, 8).",
+   "Keep only pairs with no common factor: (1, 15), (3, 13), (5, 11) and (7, 9).",
+   "That is 4 pairs."
+  ],
+  "wrong": {
+   "3": "3 misses one pair, often (1, 15).",
+   "6": "6 includes some pairs like (2, 14), which share the factor 2.",
+   "8": "8 counts all pairs, even those with a common factor."
+  },
+  "tip": "When the sum is even, a and b must both be odd.",
+  "words": [
+   [
+    "pair",
+    "a set of two"
+   ]
+  ]
+ },
+ "hcf-lcm-product-rule-6": {
+  "answer": "10",
+  "ask": "Two numbers add to 100. Their HCF is 5 and their LCM is 495. We must find the gap between them.",
+  "steps": [
+   "Product = HCF × LCM = 5 × 495 = 2,475.",
+   "So we need two numbers that add to 100 and multiply to 2,475.",
+   "45 + 55 = 100 and 45 × 55 = 2,475.",
+   "Check: HCF of 45 and 55 is 5, and LCM is 495.",
+   "The difference is 55 − 45 = 10."
+  ],
+  "wrong": {
+   "5": "5 is the HCF, not the difference.",
+   "20": "20 would mean 40 and 60, with product 2,400.",
+   "30": "30 would mean 35 and 65, with product 2,275."
+  },
+  "tip": "Test each gap: numbers are 50 minus and plus half the gap."
+ },
+ "hcf-lcm-product-rule-7": {
+  "answer": "40",
+  "ask": "Three numbers are in the ratio 3 : 4 : 5 and their LCM is 2,400. We must find the HCF.",
+  "steps": [
+   "Write the numbers as 3H, 4H and 5H.",
+   "The LCM of 3, 4 and 5 is 60.",
+   "So the LCM of the numbers is 60H.",
+   "60H = 2,400.",
+   "H = 2,400 ÷ 60 = 40."
+  ],
+  "wrong": {
+   "60": "60 is the LCM of the ratio parts, not the HCF.",
+   "80": "80 gives an LCM of 4,800, which is double.",
+   "120": "120 gives an LCM of 7,200, which is three times too big."
+  },
+  "tip": "HCF = LCM of numbers ÷ LCM of ratio parts."
+ },
+ "hcf-lcm-product-rule-8": {
+  "answer": "70",
+  "ask": "Two numbers differ by 14, and 14 is also their HCF. Their LCM is 280. We must find the larger number.",
+  "steps": [
+   "Both numbers are multiples of 14, and they differ by 14.",
+   "So they are 14a and 14(a + 1).",
+   "a and a + 1 share no factor, so the LCM is 14 × a × (a + 1).",
+   "14 × a × (a + 1) = 280, so a × (a + 1) = 20.",
+   "4 × 5 = 20, so a = 4. The numbers are 56 and 70, and the larger is 70."
+  ],
+  "wrong": {
+   "56": "56 is the smaller number.",
+   "84": "84 is 14 × 6, but then the other is 70 and the LCM is 420.",
+   "140": "140 is 14 × 10, and the other would be 126 with a much bigger LCM."
+  },
+  "tip": "Numbers with a gap equal to their HCF are next multiples of the HCF."
+ },
+ "hcf-lcm-product-rule-9": {
+  "answer": "176",
+  "ask": "Two two-digit numbers have HCF 16 and LCM 480. We must find their sum.",
+  "steps": [
+   "Write them as 16a and 16b, with a and b sharing no factor.",
+   "LCM = 16ab = 480, so ab = 30.",
+   "Possible pairs are (1, 30), (2, 15), (3, 10) and (5, 6).",
+   "Each number must have two digits, so a and b must be 6 or less.",
+   "Only (5, 6) works: 80 and 96. Their sum is 176."
+  ],
+  "wrong": {
+   "208": "208 is 48 + 160 from the pair (3, 10), but 160 has three digits.",
+   "128": "128 is not the total of any pair with product 30.",
+   "192": "192 is 12 × 16, but no pair with ab = 30 adds to 12."
+  },
+  "tip": "Divide the LCM by the HCF first, here 30, then list factor pairs."
+ },
+ "hcf-lcm-product-rule-10": {
+  "answer": "144",
+  "ask": "Rahul thinks HCF × LCM equals the product for any count of numbers. We test 4, 6 and 8 and find the gap.",
+  "steps": [
+   "The product is 4 × 6 × 8 = 192.",
+   "The HCF of 4, 6 and 8 is 2.",
+   "The LCM of 4, 6 and 8 is 24.",
+   "HCF × LCM = 2 × 24 = 48.",
+   "The difference is 192 − 48 = 144."
+  ],
+  "wrong": {
+   "0": "0 believes the rule works for three numbers, but it works only for two.",
+   "48": "48 is HCF × LCM only, not the gap.",
+   "192": "192 is the product only, not the gap."
+  },
+  "tip": "The product rule is true for two numbers only.",
+  "words": [
+   [
+    "always",
+    "every time"
+   ]
+  ]
+ },
+ "hcf-lcm-same-remainder-1": {
+  "answer": "63",
+  "ask": "We want the smallest number above 3 that leaves 3 when divided by 4, by 5 and by 6.",
+  "steps": [
+   "Take away the remainder 3. What is left must divide by 4, 5 and 6 exactly.",
+   "So it is a multiple of the LCM.",
+   "The LCM of 4, 5 and 6 is 60.",
+   "Add the remainder back: 60 + 3 = 63.",
+   "We do not take 3 itself, because the question asks for a number above 3."
+  ],
+  "wrong": {
+   "33": "33 leaves 3 by 5 and by 6, but it leaves 1 by 4.",
+   "57": "57 leaves 1 by 4 and 2 by 5.",
+   "123": "123 does work, since it is 120 + 3, but it is not the smallest."
+  },
+  "tip": "Same remainder for all means LCM + remainder.",
+  "words": [
+   [
+    "leaves remainder",
+    "has this much left over"
+   ]
+  ]
+ },
+ "hcf-lcm-same-remainder-2": {
+  "answer": "58",
+  "ask": "We want the smallest number that leaves 10, 13 and 18 when divided by 12, 15 and 20.",
+  "steps": [
+   "Compare each divisor with its remainder: 12 − 10 = 2, 15 − 13 = 2 and 20 − 18 = 2.",
+   "Each time the number is 2 short of a full multiple.",
+   "So number + 2 divides by 12, 15 and 20.",
+   "The LCM of 12, 15 and 20 is 60.",
+   "The number is 60 − 2 = 58."
+  ],
+  "wrong": {
+   "62": "62 is 60 + 2. It adds the 2 instead of taking it away.",
+   "118": "118 is 120 − 2. It works, but it is not the smallest.",
+   "48": "48 is 60 − 12. It gives remainder 0 by 12, not 10."
+  },
+  "tip": "If divisor − remainder is the same each time, answer LCM minus that gap.",
+  "words": [
+   [
+    "greatest",
+    "biggest"
+   ]
+  ]
+ },
+ "hcf-lcm-same-remainder-3": {
+  "answer": "4",
+  "ask": "A number divides 43, 91 and 183 and leaves the same remainder each time. We want the biggest such number.",
+  "steps": [
+   "If two numbers leave the same remainder, their difference divides exactly.",
+   "The differences are 91 − 43 = 48, 183 − 91 = 92 and 183 − 43 = 140.",
+   "We need the HCF of 48, 92 and 140.",
+   "48 = 4 × 12, 92 = 4 × 23 and 140 = 4 × 35. The HCF is 4.",
+   "Check: 43, 91 and 183 all leave 3 when divided by 4."
+  ],
+  "wrong": {
+   "2": "2 works, but 4 is bigger.",
+   "8": "8 does not divide 92, so the remainders are not the same.",
+   "12": "12 divides 48 but not 92 or 140."
+  },
+  "tip": "Unknown but same remainder means HCF of the differences."
+ },
+ "hcf-lcm-same-remainder-4": {
+  "answer": "9,900",
+  "ask": "We want the biggest four-digit number that 12, 15 and 18 all divide.",
+  "steps": [
+   "It must be a multiple of the LCM of 12, 15 and 18.",
+   "The LCM is 180.",
+   "The largest four-digit number is 9,999.",
+   "180 × 55 = 9,900, and 9,999 − 9,900 = 99 is left.",
+   "So the answer is 9,900."
+  ],
+  "wrong": {
+   "9,990": "9,990 divides by 15 and 18, but not by 12.",
+   "9,720": "9,720 is a multiple of 180, but 9,900 is bigger.",
+   "9,960": "9,960 divides by 12 and 15, but not by 18."
+  },
+  "tip": "Divide 9,999 by the LCM and take away the remainder."
+ },
+ "hcf-lcm-same-remainder-5": {
+  "answer": "301",
+  "ask": "A farmer’s eggs leave 1 over in groups of 2, 3, 4, 5 and 6. In groups of 7 none are left. We want the smallest number.",
+  "steps": [
+   "Take away 1. What is left divides by 2, 3, 4, 5 and 6.",
+   "The LCM of these is 60.",
+   "So the number is 60 × k + 1: 61, 121, 181, 241, 301 and so on.",
+   "Test each for 7. 61, 121, 181 and 241 are not multiples of 7.",
+   "301 = 7 × 43. So the answer is 301."
+  ],
+  "wrong": {
+   "61": "61 leaves 1 by the small groups but leaves 5 by 7.",
+   "181": "181 leaves 1 correctly, but leaves 6 by 7.",
+   "121": "121 leaves 2 when divided by 7."
+  },
+  "tip": "In the exam, test which option 7 divides. Only 301 passes.",
+  "words": [
+   [
+    "none are left",
+    "the remainder is zero"
+   ]
+  ]
+ },
+ "hcf-lcm-same-remainder-6": {
+  "answer": "127",
+  "ask": "A number divides 1,657 leaving 6 and divides 2,037 leaving 5. We want the biggest such number.",
+  "steps": [
+   "Take each remainder away. 1,657 − 6 = 1,651 and 2,037 − 5 = 2,032.",
+   "The number must divide both results exactly.",
+   "So we need their HCF.",
+   "The difference is 2,032 − 1,651 = 381 = 3 × 127.",
+   "127 divides both: 1,651 = 127 × 13 and 2,032 = 127 × 16. The HCF is 127."
+  ],
+  "wrong": {
+   "123": "123 does not divide 1,651 exactly.",
+   "253": "253 does not divide 1,651 or 2,032 exactly.",
+   "305": "305 does not divide 1,651 exactly."
+  },
+  "tip": "The HCF must divide the difference, 381. Among the options only 127 does."
+ },
+ "hcf-lcm-same-remainder-7": {
+  "answer": "9,963",
+  "ask": "We want the biggest four-digit number that leaves 3 when divided by 12, 15 and 20.",
+  "steps": [
+   "Such a number is a multiple of the LCM, plus 3.",
+   "The LCM of 12, 15 and 20 is 60.",
+   "The biggest four-digit multiple of 60 is 60 × 166 = 9,960.",
+   "Add the remainder: 9,960 + 3 = 9,963.",
+   "It is still four digits."
+  ],
+  "wrong": {
+   "9,960": "9,960 divides exactly. It leaves 0, not 3.",
+   "9,957": "9,957 is 9,960 − 3. It takes the 3 away instead of adding it.",
+   "9,993": "9,993 leaves 3 by 15, but it leaves 9 by 12 and 13 by 20."
+  },
+  "tip": "Find the multiple first, then add the remainder."
+ },
+ "hcf-lcm-same-remainder-8": {
+  "answer": "6",
+  "ask": "We count numbers between 10 and 500 that leave 4 when divided by 6, 8 and 9.",
+  "steps": [
+   "Such a number is 72 × k + 4, because the LCM of 6, 8 and 9 is 72.",
+   "Put k = 1, 2, 3 and so on.",
+   "We get 76, 148, 220, 292, 364 and 436.",
+   "The next one is 508, which is too big.",
+   "k = 0 gives 4, which is below 10. So there are 6 numbers."
+  ],
+  "wrong": {
+   "5": "5 misses one of the six, often 436.",
+   "7": "7 counts 4 or 508, which are outside the range.",
+   "8": "8 is too many. Only multiples of 72 plus 4 work."
+  },
+  "tip": "Check the two ends of the range carefully.",
+  "words": [
+   [
+    "between",
+    "inside these two limits"
+   ]
+  ]
+ },
+ "hcf-lcm-same-remainder-9": {
+  "answer": "118",
+  "ask": "A box has more than 100 marbles. Groups of 3, 4 and 5 leave 1, 2 and 3. We want the smallest count.",
+  "steps": [
+   "See the gaps: 3 − 1 = 2, 4 − 2 = 2 and 5 − 3 = 2.",
+   "So the number is always 2 short of a full group.",
+   "Number + 2 is a multiple of the LCM of 3, 4 and 5, which is 60.",
+   "60 − 2 = 58 is not more than 100.",
+   "The next is 120 − 2 = 118."
+  ],
+  "wrong": {
+   "122": "122 is 120 + 2. It leaves 2 when divided by 3, not 1.",
+   "178": "178 is 180 − 2. It works, but it is not the smallest.",
+   "158": "158 leaves 2 by 3, so it fails."
+  },
+  "tip": "Same gap below each divisor means multiple of LCM minus the gap."
+ },
+ "hcf-lcm-same-remainder-10": {
+  "answer": "17 cm",
+  "ask": "Three rods are cut into equal pieces. Some ends are wasted. We want the length of one piece.",
+  "steps": [
+   "Take the wasted part away: 400 − 9 = 391, 435 − 10 = 425 and 541 − 14 = 527.",
+   "These used lengths are cut with nothing left.",
+   "The longest piece is their HCF.",
+   "391 = 17 × 23, 425 = 17 × 25 and 527 = 17 × 31.",
+   "So each piece is 17 cm."
+  ],
+  "wrong": {
+   "19 cm": "19 cm does not divide 391 exactly.",
+   "23 cm": "23 cm divides 391 but not 425.",
+   "34 cm": "34 cm is 2 × 17, but it does not divide 391."
+  },
+  "tip": "A wasted end must be shorter than a piece. So the piece must be longer than 14 cm.",
+  "words": [
+   [
+    "wasted",
+    "not used"
+   ]
+  ]
+ },
+ "hcf-lcm-word-problems-1": {
+  "answer": "180",
+  "ask": "Three lights blink every 20, 30 and 45 seconds. We want when they blink together again.",
+  "steps": [
+   "Each light blinks at multiples of its own time.",
+   "They blink together at a common multiple.",
+   "The first such time is the LCM.",
+   "20 = 2² × 5, 30 = 2 × 3 × 5 and 45 = 3² × 5.",
+   "LCM = 4 × 9 × 5 = 180 seconds."
+  ],
+  "wrong": {
+   "90": "90 is not a multiple of 20.",
+   "120": "120 is not a multiple of 45.",
+   "360": "360 is a meeting time, but it is the second one, not the next."
+  },
+  "tip": "“Together again” means LCM.",
+  "words": [
+   [
+    "blink",
+    "flash on and off"
+   ]
+  ]
+ },
+ "hcf-lcm-word-problems-2": {
+  "answer": "576",
+  "ask": "Three runners take 48, 64 and 72 seconds per lap. We want when they are all at the start again.",
+  "steps": [
+   "A runner is at the start after a multiple of his lap time.",
+   "All three are there at a common multiple, so we need the LCM.",
+   "48 = 2⁴ × 3, 64 = 2⁶ and 72 = 2³ × 3².",
+   "Take the highest powers: 2⁶ × 3² = 64 × 9.",
+   "That is 576 seconds."
+  ],
+  "wrong": {
+   "288": "288 is not a multiple of 64.",
+   "192": "192 is not a multiple of 72.",
+   "1,152": "1,152 is twice the LCM, so it is the second meeting."
+  },
+  "tip": "The answer must divide by 64. Then check 72.",
+  "words": [
+   [
+    "lap",
+    "one full round of the track"
+   ]
+  ]
+ },
+ "hcf-lcm-word-problems-3": {
+  "answer": "31 litres",
+  "ask": "Three cans hold 403, 434 and 465 litres. We want the biggest measure that empties each can exactly.",
+  "steps": [
+   "The measure must divide all three amounts, so we need the HCF.",
+   "The gaps are 434 − 403 = 31 and 465 − 434 = 31.",
+   "The HCF must divide these gaps, so it is 31 or 1.",
+   "Check: 403 = 31 × 13, 434 = 31 × 14 and 465 = 31 × 15.",
+   "So the answer is 31 litres."
+  ],
+  "wrong": {
+   "13 litres": "13 litres divides 403 only.",
+   "15 litres": "15 litres divides 465 only.",
+   "62 litres": "62 litres divides 434 but not 403."
+  },
+  "tip": "When the numbers are evenly spaced, test the gap first.",
+  "words": [
+   [
+    "measure",
+    "a small pot used to take out liquid"
+   ]
+  ]
+ },
+ "hcf-lcm-word-problems-4": {
+  "answer": "12",
+  "ask": "Boys and girls stand in equal rows, but never mixed. We want the fewest rows.",
+  "steps": [
+   "Fewest rows means biggest row size.",
+   "The row size must divide 84 and 60, so it is their HCF.",
+   "HCF of 84 and 60 is 12.",
+   "Boys need 84 ÷ 12 = 7 rows. Girls need 60 ÷ 12 = 5 rows.",
+   "Total = 7 + 5 = 12 rows."
+  ],
+  "wrong": {
+   "24": "24 comes from rows of 6 students, which is not the largest size.",
+   "10": "10 does not fit, since rows of 12 need 12 rows in all.",
+   "14": "14 does not come from 7 + 5, which is the true count."
+  },
+  "tip": "Rows = total students ÷ HCF, here 144 ÷ 12 = 12."
+ },
+ "hcf-lcm-word-problems-5": {
+  "answer": "8:27:12 am",
+  "ask": "Three traffic lights change every 48, 72 and 108 seconds. They change together at 8:20:00. We want the next time.",
+  "steps": [
+   "We need the LCM of 48, 72 and 108.",
+   "48 = 2⁴ × 3, 72 = 2³ × 3² and 108 = 2² × 3³.",
+   "LCM = 2⁴ × 3³ = 432 seconds.",
+   "432 seconds is 7 minutes and 12 seconds.",
+   "Add this to 8:20:00. The answer is 8:27:12 am."
+  ],
+  "wrong": {
+   "8:23:36 am": "8:23:36 am is 216 seconds later, which is half the LCM and not a multiple of 48.",
+   "8:24:12 am": "8:24:12 am is 252 seconds later, which 48 does not divide.",
+   "8:34:24 am": "8:34:24 am is 864 seconds later. That is the second meeting."
+  },
+  "tip": "Turn seconds into minutes by dividing by 60: 7 full minutes and 12 seconds."
+ },
+ "hcf-lcm-word-problems-6": {
+  "answer": "814",
+  "ask": "A floor is 15 m 17 cm by 9 m 2 cm. We cover it with equal square tiles. We want the fewest tiles.",
+  "steps": [
+   "Change to centimetres: 1,517 cm and 902 cm.",
+   "Fewest tiles means the biggest tile, so find the HCF.",
+   "1,517 − 902 = 615, then 902 − 615 = 287, then 615 − 2 × 287 = 41, and 287 = 7 × 41.",
+   "So the HCF is 41 cm.",
+   "Tiles = (1,517 ÷ 41) × (902 ÷ 41) = 37 × 22 = 814."
+  ],
+  "wrong": {
+   "407": "407 is half of the true number.",
+   "820": "820 is close, but 37 × 22 is 814.",
+   "902": "902 is the width in centimetres, not a tile count."
+  },
+  "tip": "The answer must equal length ÷ side times width ÷ side.",
+  "words": [
+   [
+    "identical",
+    "exactly the same"
+   ]
+  ]
+ },
+ "hcf-lcm-word-problems-7": {
+  "answer": "12",
+  "ask": "A dealer has 45 kg, 60 kg and 75 kg of rice. He makes equal bags without mixing. We want the fewest bags.",
+  "steps": [
+   "Fewest bags means the heaviest bag.",
+   "The bag weight must divide 45, 60 and 75, so take the HCF.",
+   "The HCF is 15 kg.",
+   "Bags: 45 ÷ 15 = 3, 60 ÷ 15 = 4 and 75 ÷ 15 = 5.",
+   "Total = 3 + 4 + 5 = 12 bags."
+  ],
+  "wrong": {
+   "9": "9 does not come from any bag size, since 15 kg bags make 12.",
+   "15": "15 is the weight of one bag, not the number of bags.",
+   "18": "18 would need 180 ÷ 18 = 10 kg bags, but 10 does not divide 45."
+  },
+  "tip": "Bags = total weight ÷ HCF = 180 ÷ 15."
+ },
+ "hcf-lcm-word-problems-8": {
+  "answer": "3",
+  "ask": "Two toothed wheels have 24 and 36 teeth. We want how many turns the small wheel makes before the marks meet again.",
+  "steps": [
+   "The wheels touch tooth by tooth, so both move the same number of teeth.",
+   "The marks meet again after a number of teeth that is a multiple of 24 and 36.",
+   "The first such number is the LCM, which is 72.",
+   "The small wheel makes 72 ÷ 24 = 3 turns.",
+   "So the answer is 3."
+  ],
+  "wrong": {
+   "2": "2 is the number of turns of the large wheel.",
+   "6": "6 is twice the number needed. The marks meet earlier.",
+   "4": "4 would be 96 teeth, which 36 does not divide."
+  },
+  "tip": "Turns of one wheel = LCM ÷ its teeth.",
+  "words": [
+   [
+    "toothed wheel",
+    "a gear"
+   ],
+   [
+    "lined up",
+    "placed next to each other"
+   ]
+  ]
+ },
+ "hcf-lcm-word-problems-9": {
+  "answer": "16",
+  "ask": "Six bells ring every 2, 4, 6, 8, 10 and 12 seconds. We count how often they ring together in 30 minutes, including the start.",
+  "steps": [
+   "They ring together every LCM seconds.",
+   "The LCM of 2, 4, 6, 8, 10 and 12 is 120 seconds.",
+   "That is 2 minutes.",
+   "In 30 minutes there are 30 ÷ 2 = 15 meetings after the start.",
+   "Add 1 for the start: 16."
+  ],
+  "wrong": {
+   "15": "15 forgets the first ring at time zero.",
+   "14": "14 takes away one instead of adding one.",
+   "30": "30 is the number of minutes, not the number of times."
+  },
+  "tip": "When the start is counted, add 1.",
+  "words": [
+   [
+    "counting the start",
+    "include the first time"
+   ]
+  ]
+ },
+ "hcf-lcm-word-problems-10": {
+  "answer": "84 m",
+  "ask": "Three friends have steps of 70, 75 and 80 cm. We want the shortest distance that is a whole number of steps for all.",
+  "steps": [
+   "The distance must be a multiple of 70, 75 and 80.",
+   "So we need the LCM.",
+   "70 = 2 × 5 × 7, 75 = 3 × 5² and 80 = 2⁴ × 5.",
+   "LCM = 2⁴ × 3 × 5² × 7 = 8,400 cm.",
+   "8,400 cm = 84 m."
+  ],
+  "wrong": {
+   "42 m": "42 m = 4,200 cm, and 80 does not divide it.",
+   "56 m": "56 m = 5,600 cm, and 75 does not divide it.",
+   "168 m": "168 m works, but it is twice the shortest distance."
+  },
+  "tip": "Change the answer to metres only at the end. 100 cm make 1 m.",
+  "words": [
+   [
+    "whole number of steps",
+    "no part step"
+   ]
+  ]
+ },
+ "hcf-lcm-fractions-1": {
+  "answer": "4/3",
+  "ask": "We must find the LCM of the fractions 2/3 and 4/9.",
+  "steps": [
+   "Rule: LCM of fractions = LCM of top numbers ÷ HCF of bottom numbers.",
+   "LCM of 2 and 4 is 4.",
+   "HCF of 3 and 9 is 3.",
+   "So the LCM is 4/3.",
+   "Check: 4/3 is 2 times 2/3 and 3 times 4/9."
+  ],
+  "wrong": {
+   "2/9": "2/9 is the HCF of the two fractions, not the LCM.",
+   "8/9": "8/9 is 2 × 4/9, but 2/3 does not go into it a whole number of times.",
+   "8/27": "8/27 is the product of the fractions, not the LCM."
+  },
+  "tip": "An LCM cannot be smaller than the bigger fraction, 2/3.",
+  "words": [
+   [
+    "numerator",
+    "the top number"
+   ],
+   [
+    "denominator",
+    "the bottom number"
+   ]
+  ]
+ },
+ "hcf-lcm-fractions-2": {
+  "answer": "3/50",
+  "ask": "We must find the HCF of 9/10 and 12/25.",
+  "steps": [
+   "Rule: HCF of fractions = HCF of top numbers ÷ LCM of bottom numbers.",
+   "HCF of 9 and 12 is 3.",
+   "LCM of 10 and 25 is 50.",
+   "So the HCF is 3/50.",
+   "Check: 9/10 = 15 × 3/50 and 12/25 = 8 × 3/50."
+  ],
+  "wrong": {
+   "3/5": "3/5 uses the HCF of the bottom numbers, which is 5. We need their LCM.",
+   "36/5": "36/5 is the LCM of the fractions, not the HCF.",
+   "3/25": "3/25 takes 25 as the bottom number, but the LCM of 10 and 25 is 50."
+  },
+  "tip": "An HCF is small, never bigger than the smaller fraction."
+ },
+ "hcf-lcm-fractions-3": {
+  "answer": "15/2",
+  "ask": "We must find the LCM of 1/2, 3/4 and 5/6.",
+  "steps": [
+   "LCM of fractions = LCM of tops ÷ HCF of bottoms.",
+   "The tops are 1, 3 and 5. Their LCM is 15.",
+   "The bottoms are 2, 4 and 6. Their HCF is 2.",
+   "So the LCM is 15/2.",
+   "Check: 15/2 ÷ 1/2 = 15, and the others also give whole numbers, 10 and 9."
+  ],
+  "wrong": {
+   "15/4": "15/4 uses 4 as the bottom number, but the HCF of 2, 4 and 6 is 2.",
+   "5/4": "5/4 is not a multiple of 1/2.",
+   "1/12": "1/12 is the HCF of the three fractions, not the LCM."
+  },
+  "tip": "All fractions must divide the answer a whole number of times."
+ },
+ "hcf-lcm-fractions-4": {
+  "answer": "0.3",
+  "ask": "We must find the HCF of the decimals 0.6 and 1.5.",
+  "steps": [
+   "Move the point one place in both to get 6 and 15.",
+   "The HCF of 6 and 15 is 3.",
+   "Now move the point back one place.",
+   "This gives 0.3.",
+   "Check: 0.6 = 0.3 × 2 and 1.5 = 0.3 × 5."
+  ],
+  "wrong": {
+   "0.03": "0.03 moves the point back two places instead of one.",
+   "3": "3 forgets to move the point back.",
+   "0.1": "0.1 divides both, but 0.3 is bigger."
+  },
+  "tip": "Move the point the same number of places in all numbers, then move it back.",
+  "words": [
+   [
+    "decimal",
+    "a number with a point"
+   ]
+  ]
+ },
+ "hcf-lcm-fractions-5": {
+  "answer": "3/16 litre",
+  "ask": "Three jars hold 3/4, 9/8 and 15/16 litre. We want the biggest cup that measures all three exactly.",
+  "steps": [
+   "The biggest cup is the HCF of the three fractions.",
+   "HCF of tops 3, 9 and 15 is 3.",
+   "LCM of bottoms 4, 8 and 16 is 16.",
+   "So the cup is 3/16 litre.",
+   "Check: the jars hold 4, 6 and 5 cups."
+  ],
+  "wrong": {
+   "3/4 litre": "3/4 litre does not fit a whole number of times into 9/8 litre.",
+   "3/8 litre": "3/8 litre does not fit a whole number of times into 15/16 litre.",
+   "1/16 litre": "1/16 litre works, but it is not the largest."
+  },
+  "tip": "Write all as sixteenths, 12, 18 and 15, and find their HCF."
+ },
+ "hcf-lcm-fractions-6": {
+  "answer": "30",
+  "ask": "Three runners take 5/2, 10/3 and 15/4 minutes per lap. We want when they meet at the start again.",
+  "steps": [
+   "We need the LCM of the three fractions.",
+   "LCM of tops 5, 10 and 15 is 30.",
+   "HCF of bottoms 2, 3 and 4 is 1.",
+   "So the LCM is 30 minutes.",
+   "Check: they run 12, 9 and 8 laps."
+  ],
+  "wrong": {
+   "15": "15 minutes gives 4.5 laps for the second runner, which is not a whole number.",
+   "20": "20 minutes gives only 16/3 laps for the third runner.",
+   "60": "60 minutes is the second meeting."
+  },
+  "tip": "Check an option by dividing it by each lap time. All must be whole."
+ },
+ "hcf-lcm-fractions-7": {
+  "answer": "10",
+  "ask": "Three ribbons are cut into equal pieces as long as possible. We count all the pieces.",
+  "steps": [
+   "Write the lengths as fractions: 3/2, 9/4 and 15/4 m, or 6/4, 9/4 and 15/4.",
+   "The longest piece is the HCF.",
+   "HCF of 6, 9 and 15 is 3, so the piece is 3/4 m.",
+   "The ribbons give 2, 3 and 5 pieces.",
+   "Total = 2 + 3 + 5 = 10."
+  ],
+  "wrong": {
+   "5": "5 counts only the pieces of the longest ribbon.",
+   "8": "8 does not come from 2 + 3 + 5, which is 10.",
+   "15": "15 is the top number of the longest ribbon in quarters, not the count of pieces."
+  },
+  "tip": "Total length is 15/2 m, and 15/2 ÷ 3/4 = 10.",
+  "words": [
+   [
+    "nothing wasted",
+    "no part is left over"
+   ]
+  ]
+ },
+ "hcf-lcm-fractions-8": {
+  "answer": "12",
+  "ask": "We must find the LCM of 1.2, 0.8 and 2.",
+  "steps": [
+   "Give all numbers one decimal place: 1.2, 0.8 and 2.0.",
+   "Remove the point: 12, 8 and 20.",
+   "The LCM of 12, 8 and 20 is 120.",
+   "Put the point back one place: 12.0.",
+   "So the LCM is 12."
+  ],
+  "wrong": {
+   "24": "24 is a common multiple of all three, but it is twice the smallest one, 12.",
+   "6": "6 is not a multiple of 0.8.",
+   "120": "120 forgets to move the point back."
+  },
+  "tip": "Check: 12 ÷ 1.2 = 10, 12 ÷ 0.8 = 15 and 12 ÷ 2 = 6."
+ },
+ "hcf-lcm-fractions-9": {
+  "answer": "5/8",
+  "ask": "We multiply the HCF of 3/4 and 5/6 by their LCM. We want the result.",
+  "steps": [
+   "For two numbers, HCF × LCM = product of the numbers.",
+   "This also works for fractions.",
+   "So we only need 3/4 × 5/6.",
+   "That is 15/24 = 5/8.",
+   "Check: HCF is 1/12 and LCM is 15/2, and their product is 5/8."
+  ],
+  "wrong": {
+   "15/2": "15/2 is the LCM only.",
+   "1/12": "1/12 is the HCF only.",
+   "4/5": "4/5 does not equal the product, which is 5/8."
+  },
+  "tip": "Do not find HCF and LCM. Just multiply the two fractions."
+ },
+ "hcf-lcm-fractions-10": {
+  "answer": "8",
+  "ask": "Two lamps blink every 3/4 and 5/6 minute. They blink together at noon. We count how many more times they do so by 1 pm.",
+  "steps": [
+   "They blink together every LCM minutes.",
+   "LCM of tops 3 and 5 is 15. HCF of bottoms 4 and 6 is 2.",
+   "So the LCM is 15/2 = 7.5 minutes.",
+   "One hour is 60 minutes, and 60 ÷ 7.5 = 8.",
+   "The noon blink is not counted, so the answer is 8."
+  ],
+  "wrong": {
+   "4": "4 uses 15 minutes, which is twice the real gap.",
+   "9": "9 counts the noon blink too, but the question says “more times”.",
+   "6": "6 uses a gap of 10 minutes, which is not the LCM."
+  },
+  "tip": "“How many more times” means do not count the start.",
+  "words": [
+   [
+    "noon",
+    "12 o’clock in the day"
+   ]
+  ]
+ },
+ "hcf-lcm-1": {
+  "answer": "72",
+  "ask": "HCF is 12, LCM is 360 and one number is 60. We must find the other number.",
+  "steps": [
+   "For two numbers, one number × other number = HCF × LCM.",
+   "12 × 360 = 4,320.",
+   "Divide by the known number: 4,320 ÷ 60 = 72.",
+   "Check: the HCF of 60 and 72 is 12, and their LCM is 360.",
+   "So the other number is 72."
+  ],
+  "wrong": {
+   "48": "48 has HCF 12 with 60, but the LCM is 240.",
+   "84": "84 has HCF 12 with 60, but the LCM is 420.",
+   "96": "96 has HCF 12 with 60, but the LCM is 480."
+  },
+  "tip": "Divide 360 by 60 to get 6, then 12 × 6 = 72."
+ },
+ "hcf-lcm-2": {
+  "answer": "10:12 am",
+  "ask": "Three bells ring every 12, 18 and 24 minutes. They ring together at 9:00 am. We want the next time.",
+  "steps": [
+   "We need the LCM of 12, 18 and 24.",
+   "12 = 2² × 3, 18 = 2 × 3² and 24 = 2³ × 3.",
+   "LCM = 2³ × 3² = 72 minutes.",
+   "72 minutes is 1 hour and 12 minutes.",
+   "So the time is 10:12 am."
+  ],
+  "wrong": {
+   "9:48 am": "9:48 am is 48 minutes later, and 18 does not divide 48.",
+   "10:00 am": "10:00 am is 60 minutes later, and 18 and 24 do not divide 60.",
+   "10:24 am": "10:24 am is 84 minutes later, and 18 does not divide 84."
+  },
+  "tip": "Turn each option into minutes after 9 and test it.",
+  "words": [
+   [
+    "intervals",
+    "gaps of time"
+   ]
+  ]
+ },
+ "hcf-lcm-3": {
+  "answer": "16",
+  "ask": "A number divides 245 and 1,029 and leaves 5 each time. We want the biggest such number.",
+  "steps": [
+   "Take away the remainder: 245 − 5 = 240 and 1,029 − 5 = 1,024.",
+   "The number must divide both exactly.",
+   "So we need their HCF.",
+   "240 = 16 × 15 and 1,024 = 16 × 64.",
+   "15 and 64 share no factor, so the HCF is 16."
+  ],
+  "wrong": {
+   "8": "8 works, but 16 is bigger.",
+   "12": "12 divides 240 but not 1,024.",
+   "20": "20 divides 240 but not 1,024."
+  },
+  "tip": "1,024 is a power of 2, so the HCF must be a power of 2."
+ },
+ "hcf-lcm-4": {
+  "answer": "77",
+  "ask": "A number leaves 5 when divided by 6, 8 and 12, and 7 divides it. We want the smallest.",
+  "steps": [
+   "The LCM of 6, 8 and 12 is 24.",
+   "So the number is 24 × k + 5.",
+   "Try k = 1, 2 and 3: the numbers are 29, 53 and 77.",
+   "Only 77 is a multiple of 7, since 7 × 11 = 77.",
+   "So the answer is 77."
+  ],
+  "wrong": {
+   "53": "53 leaves 5 correctly, but 7 does not divide it.",
+   "101": "101 leaves 5 correctly, but 7 does not divide it.",
+   "125": "125 leaves 5 correctly, but 7 does not divide it."
+  },
+  "tip": "In the exam, check which option 7 divides."
+ },
+ "hcf-lcm-5": {
+  "answer": "42",
+  "ask": "A floor is 4.2 m by 3.6 m. We cover it with equal square tiles. We want the fewest tiles.",
+  "steps": [
+   "Change to centimetres: 420 cm and 360 cm.",
+   "The biggest tile side is the HCF, which is 60 cm.",
+   "Along the length: 420 ÷ 60 = 7 tiles.",
+   "Along the width: 360 ÷ 60 = 6 tiles.",
+   "Total = 7 × 6 = 42 tiles."
+  ],
+  "wrong": {
+   "35": "35 is 7 × 5, but the width needs 6 tiles.",
+   "56": "56 is 8 × 7, which does not match either side.",
+   "48": "48 is 8 × 6, but the length needs 7 tiles."
+  },
+  "tip": "Change metres to centimetres first, so the HCF is easy."
+ }
+}

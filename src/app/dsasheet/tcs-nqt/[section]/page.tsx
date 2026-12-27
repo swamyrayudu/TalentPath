@@ -2,9 +2,10 @@ import React from 'react';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 
-import { PartLinks, PriorityBadge, ProgressLine, RowLink } from '@/components/tcs-nqt/bits';
+import { ProgressLine } from '@/components/tcs-nqt/bits';
 import { NqtShell, PageHeading } from '@/components/tcs-nqt/shell';
-import { NQT_BASE, SECTIONS, getSection, topicGroups, topicKey, topicParts } from '@/lib/tcs-nqt';
+import { TopicBrowser } from '@/components/tcs-nqt/topic-browser';
+import { SECTIONS, browserTopics, getSection, topicKey } from '@/lib/tcs-nqt';
 
 type Params = { params: Promise<{ section: string }> };
 
@@ -32,29 +33,9 @@ export default async function NqtSectionPage({ params }: Params) {
         <ProgressLine keys={section.topics.map((t) => topicKey(section.slug, t.slug))} unit="topics" />
       </div>
 
-      {topicGroups(section).map(({ title, topics }) => (
-        <section key={title} className="mt-8">
-          <h2 className="text-sm font-semibold tracking-tight">{title}</h2>
-          <div className="mt-3 space-y-2">
-            {topics.map((topic) => (
-              <div key={topic.slug}>
-                <RowLink
-                  href={`${NQT_BASE}/${section.slug}/${topic.slug}`}
-                  progressKey={topicKey(section.slug, topic.slug)}
-                  title={topic.title}
-                  detail={topic.summary}
-                  trailing={<PriorityBadge priority={topic.priority} />}
-                />
-                {topic.subtopics && (
-                  <div className="mb-5 ml-6 mt-1 border-l pl-3">
-                    <PartLinks parts={topicParts(section, topic)} />
-                  </div>
-                )}
-              </div>
-            ))}
-          </div>
-        </section>
-      ))}
+      <div className="mt-8">
+        <TopicBrowser topics={browserTopics(section)} />
+      </div>
     </NqtShell>
   );
 }

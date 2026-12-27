@@ -1,0 +1,1229 @@
+{
+ "error-spotting-subject-verb-1": {
+  "answer": "have to wear",
+  "ask": "A sentence about ID cards is cut into three parts. We must find the part with a mistake.",
+  "steps": [
+   "The rule: “every” takes a singular verb.",
+   "“Every employee” means each single employee.",
+   "So the verb must be “has to wear”, not “have to wear”.",
+   "The correct sentence is: “Every employee has to wear an identity card.”",
+   "The wrong part is “have to wear”."
+  ],
+  "wrong": {
+   "Every employee": "“Every employee” is correct. After “every” we use a singular noun.",
+   "an identity card": "“an identity card” is correct. “An” goes before a vowel sound.",
+   "No error": "There is a mistake, because a plural verb follows “every”."
+  },
+  "tip": "Every, each and everyone take “has”, “is” and verbs with -s.",
+  "words": [
+   [
+    "identity card",
+    "a card that shows who you are"
+   ]
+  ]
+ },
+ "error-spotting-subject-verb-2": {
+  "answer": "are not working",
+  "ask": "We must find the wrong part in a sentence about a broken lift.",
+  "steps": [
+   "The rule: in “one of the + plural noun”, the verb agrees with “one”.",
+   "Here the subject is “One”, even though “lifts” is near the verb.",
+   "“In our building” only tells where.",
+   "So the verb must be singular: “is not working”.",
+   "The correct sentence is “One of the lifts in our building is not working.” The wrong part is “are not working”."
+  ],
+  "wrong": {
+   "One of the lifts": "“One of the lifts” is correct. After “one of the” the noun is plural.",
+   "in our building": "“in our building” is a correct phrase that tells the place.",
+   "No error": "There is an error, because “one” cannot take “are”."
+  },
+  "tip": "One of the boys is. One of the lifts is. Look at “one”, not the noun after it.",
+  "words": [
+   [
+    "lift",
+    "a machine that carries people up and down"
+   ]
+  ]
+ },
+ "error-spotting-subject-verb-3": {
+  "answer": "have increased",
+  "ask": "A sentence talks about the number of buses. We must find the wrong part.",
+  "steps": [
+   "The rule: “The number of” is singular.",
+   "The subject is “The number”, which is one figure.",
+   "“Of buses on this route” only describes the number.",
+   "So the verb should be “has increased”.",
+   "The correct sentence is “The number of buses on this route has increased.” The wrong part is “have increased”."
+  ],
+  "wrong": {
+   "The number of buses": "“The number of buses” is correct. “Buses” is rightly plural.",
+   "on this route": "“on this route” correctly tells which buses.",
+   "No error": "There is a mistake in the verb."
+  },
+  "tip": "The number of = singular. A number of = plural.",
+  "words": [
+   [
+    "route",
+    "the road a bus follows"
+   ]
+  ]
+ },
+ "error-spotting-subject-verb-4": {
+  "answer": "was",
+  "ask": "A bowler and two batters are named with “as well as”. We must pick the verb.",
+  "steps": [
+   "The rule: after “as well as”, the verb agrees with the first noun.",
+   "The first noun is “The bowler”, which is singular.",
+   "The words between the commas are extra.",
+   "The selection has happened in the past, so we use “was”.",
+   "The correct sentence is “The bowler, as well as the two batters, was selected for the state team.” The answer is “was”."
+  ],
+  "wrong": {
+   "were": "“were” agrees with “batters”, which are inside the extra part.",
+   "are": "“are” is plural and also in the present, so it does not agree with “bowler”.",
+   "have been": "“have been” is plural and cannot follow “The bowler”."
+  },
+  "tip": "Cover the “as well as” part with your finger. Then choose the verb.",
+  "words": [
+   [
+    "selected",
+    "chosen"
+   ]
+  ]
+ },
+ "error-spotting-subject-verb-5": {
+  "answer": "was aware",
+  "ask": "We must find the wrong part in a sentence with “Neither ... nor”.",
+  "steps": [
+   "The rule: with “neither A nor B”, the verb agrees with B, the nearer noun.",
+   "A is “the manager” and B is “the team members”.",
+   "“Team members” is plural.",
+   "So we need the plural verb “were aware”.",
+   "The correct sentence is “Neither the manager nor the team members were aware of the change in the deadline.” The wrong part is “was aware”."
+  ],
+  "wrong": {
+   "Neither the manager nor the team members": "“Neither the manager nor the team members” is a correct pair of “neither” and “nor”.",
+   "of the change in the deadline": "“of the change in the deadline” is correct, as we say “aware of”.",
+   "No error": "There is an error, since “was” does not match “members”."
+  },
+  "tip": "With or and nor, look at the noun next to the verb.",
+  "words": [
+   [
+    "deadline",
+    "last date for work"
+   ]
+  ]
+ },
+ "error-spotting-subject-verb-6": {
+  "answer": "still trouble",
+  "ask": "Only the last sentence is split into parts. The first two sentences are correct background. We must find the error.",
+  "steps": [
+   "The rule: find the real subject of the verb.",
+   "Ask what troubles the people near the window.",
+   "It is “the strong smell”, not the curtains. “Of the new curtains” only describes the smell.",
+   "“Smell” is singular, so the verb needs -s.",
+   "The correct sentence is “However, the strong smell of the new curtains still troubles the people who sit near the window.” The wrong part is “still trouble”."
+  ],
+  "wrong": {
+   "However, the strong smell of the new curtains": "“However, the strong smell of the new curtains” is correct as the subject.",
+   "the people who sit near the window": "“the people who sit near the window” is correct, as “people” takes “sit”.",
+   "No error": "There is an error in the verb."
+  },
+  "tip": "A plural noun just before the verb is often a trap. Look before “of”.",
+  "words": [
+   [
+    "trouble",
+    "bother"
+   ]
+  ]
+ },
+ "error-spotting-subject-verb-7": {
+  "answer": "No error",
+  "ask": "A sentence says some candidates cleared a round. We must check each part for errors.",
+  "steps": [
+   "The rule: “A number of” means “many” or “several”.",
+   "So it takes a plural verb.",
+   "“A number of candidates have cleared” is correct.",
+   "“From our college” and “the first round” are also correct.",
+   "The sentence is right: “A number of candidates from our college have cleared the first round.” The answer is “No error”."
+  ],
+  "wrong": {
+   "A number of candidates": "“A number of candidates” is a correct phrase with a plural noun.",
+   "from our college": "“from our college” correctly tells which candidates.",
+   "have cleared the first round": "“have cleared the first round” is correct because “a number of” is plural."
+  },
+  "tip": "Some questions have no error. Do not invent one. Check “a” or “the” before “number”.",
+  "words": [
+   [
+    "candidate",
+    "a person trying for a job"
+   ]
+  ]
+ },
+ "error-spotting-subject-verb-8": {
+  "answer": "One of the main reason",
+  "ask": "We must find the wrong part in a sentence about a project delay.",
+  "steps": [
+   "The rule: “one of the” is followed by a plural noun.",
+   "We pick one from many, so there must be many reasons.",
+   "So “reason” must be “reasons”.",
+   "The verb “was” agrees with “One”, so it is right.",
+   "The correct sentence is “One of the main reasons for the delay in the project was the heavy rain in July.” The wrong part is “One of the main reason”."
+  ],
+  "wrong": {
+   "for the delay in the project": "“for the delay in the project” is correct, as we say “reason for”.",
+   "was the heavy rain in July": "“was the heavy rain in July” is correct with a singular past verb.",
+   "No error": "There is a mistake in the noun after “one of the”."
+  },
+  "tip": "One of the + plural noun + singular verb. Learn all three together.",
+  "words": [
+   [
+    "main",
+    "most important"
+   ]
+  ]
+ },
+ "error-spotting-subject-verb-9": {
+  "answer": "The number of complaints has fallen since the last update.",
+  "ask": "Four sentences are given. Only one has the verb matching the subject.",
+  "steps": [
+   "The rule for the first: “The number of” is singular, so “has fallen” is right.",
+   "The second should be “The list ... is”, as the subject is “list”.",
+   "The third should be “Every one of the tickets was sold”.",
+   "The fourth should be “The teachers ... were”, as the first noun is plural.",
+   "So the correct sentence is “The number of complaints has fallen since the last update.”"
+  ],
+  "wrong": {
+   "The list of the selected interns are on the notice board.": "The list of interns takes “is”, because “list” is one thing and “interns” only describes it.",
+   "Every one of the tickets were sold within an hour.": "Every one of the tickets takes “was”, because “every one” is singular.",
+   "The teachers, along with the principal, was on the stage.": "The teachers along with the principal take “were”, because the verb follows “teachers”."
+  },
+  "tip": "In each sentence, find the first head noun and match the verb to it.",
+  "words": [
+   [
+    "complaint",
+    "saying something is wrong"
+   ]
+  ]
+ },
+ "error-spotting-subject-verb-10": {
+  "answer": "is, gets",
+  "ask": "A notice has two blanks, one for the coordinator and one for each volunteer. The first two sentences are only background.",
+  "steps": [
+   "Rule one: with “together with”, the verb agrees with the first noun.",
+   "The first noun is “The coordinator”, which is singular. So “is”.",
+   "Rule two: “each of the volunteers” means each one. It is singular.",
+   "So the second verb is “gets”.",
+   "The correct sentence: “The coordinator, together with her two assistants, is meeting new volunteers today, and each of the volunteers gets a free T-shirt.” The answer is “is, gets”."
+  ],
+  "wrong": {
+   "are, gets": "“are” agrees with the assistants, who are only in the extra part.",
+   "is, get": "“get” is plural and does not suit “each”.",
+   "are, get": "“are” and “get” both follow the plural nouns that are there to mislead."
+  },
+  "tip": "Each of + plural noun still takes a singular verb.",
+  "words": [
+   [
+    "coordinator",
+    "the person who organises"
+   ],
+   [
+    "volunteer",
+    "a person who helps without pay"
+   ]
+  ]
+ },
+ "error-spotting-tense-1": {
+  "answer": "Last Tuesday we have finished",
+  "ask": "We must find the wrong part in a sentence about a survey of shops.",
+  "steps": [
+   "The rule: a finished time word needs the simple past.",
+   "“Last Tuesday” is a finished time.",
+   "“Have finished” is present perfect. It cannot be used with a finished time.",
+   "So it should be “Last Tuesday we finished”.",
+   "The correct sentence is “Last Tuesday we finished the survey of all the shops on the main road.” The wrong part is “Last Tuesday we have finished”."
+  ],
+  "wrong": {
+   "the survey of all the shops": "“the survey of all the shops” is a correct noun phrase.",
+   "on the main road": "“on the main road” correctly tells the place.",
+   "No error": "There is a tense mistake with “Last Tuesday”."
+  },
+  "tip": "Yesterday, ago, last week: use the past form, not “have”.",
+  "words": [
+   [
+    "survey",
+    "a study of many things or people"
+   ]
+  ]
+ },
+ "error-spotting-tense-2": {
+  "answer": "came to the meeting",
+  "ask": "We must find the wrong part about Ravi and a meeting.",
+  "steps": [
+   "The rule: after “did not”, use the base form of the verb.",
+   "“Did” already shows the past.",
+   "So “came” gives the past twice.",
+   "It must be “come”.",
+   "The correct sentence is “Ravi did not come to the meeting on Monday.” The wrong part is “came to the meeting”."
+  ],
+  "wrong": {
+   "Ravi did not": "“Ravi did not” is a correct past negative.",
+   "on Monday": "“on Monday” is correct, because we use “on” before a day.",
+   "No error": "There is an error in the verb after “did not”."
+  },
+  "tip": "After did, do, does, can and must, use the plain verb.",
+  "words": [
+   [
+    "meeting",
+    "a planned talk among people"
+   ]
+  ]
+ },
+ "error-spotting-tense-3": {
+  "answer": "for 2015",
+  "ask": "We must find the wrong part about an uncle living in Nagpur.",
+  "steps": [
+   "The rule: “since” is for a starting point and “for” is for a length of time.",
+   "2015 is a year when the living began. It is a point.",
+   "So we need “since 2015”.",
+   "“For” would need a length, such as “for ten years”.",
+   "The correct sentence is “My uncle has lived in Nagpur since 2015.” The wrong part is “for 2015”."
+  ],
+  "wrong": {
+   "My uncle has lived": "“My uncle has lived” is right because the living still goes on.",
+   "in Nagpur": "“in Nagpur” is right, as we use “in” with a city.",
+   "No error": "There is a mistake with “for”."
+  },
+  "tip": "Since + starting time. For + how long.",
+  "words": [
+   [
+    "since",
+    "from a past time till now"
+   ]
+  ]
+ },
+ "error-spotting-tense-4": {
+  "answer": "when the passengers",
+  "ask": "A sentence starts with “No sooner”. We must find the wrong part.",
+  "steps": [
+   "The rule: “No sooner” pairs with “than”.",
+   "The first part, “had the train stopped”, is correct.",
+   "The second part must begin with “than”, not “when”.",
+   "The word “when” goes with “Hardly”.",
+   "The correct sentence is “No sooner had the train stopped than the passengers rushed to the doors.” The wrong part is “when the passengers”."
+  ],
+  "wrong": {
+   "No sooner had the train stopped": "“No sooner had the train stopped” is correct, with “had” before the subject.",
+   "rushed to the doors": "“rushed to the doors” is a correct simple past.",
+   "No error": "There is an error in the joining word."
+  },
+  "tip": "No sooner ... than. Hardly ... when.",
+  "words": [
+   [
+    "rush",
+    "move very fast"
+   ]
+  ]
+ },
+ "error-spotting-tense-5": {
+  "answer": "No error",
+  "ask": "We must check a sentence about a doctor and a patient for errors.",
+  "steps": [
+   "The rule: of two past actions, the earlier one can take “had + third form”.",
+   "The doctor’s arrival is the later action, so “arrived” is right.",
+   "The patient started to feel better before that.",
+   "So “had already started” is right.",
+   "All parts are correct: “By the time the doctor arrived, the patient had already started to feel better.” The answer is “No error”."
+  ],
+  "wrong": {
+   "By the time the doctor arrived": "“By the time the doctor arrived” correctly uses the simple past for the later action.",
+   "the patient had already": "“the patient had already” correctly begins the past perfect for the earlier action.",
+   "started to feel better": "“started to feel better” is correct, as “started” is the third form after “had”."
+  },
+  "tip": "“By the time + past” usually takes “had” in the other half.",
+  "words": [
+   [
+    "patient",
+    "a sick person being treated"
+   ]
+  ]
+ },
+ "error-spotting-tense-6": {
+  "answer": "The trainer made us to repeat",
+  "ask": "A trainer forced the trainees to do an exercise again. We must find the wrong part.",
+  "steps": [
+   "The rule is about “made” when it means “forced”.",
+   "After “made” and a person, we use the plain verb without “to”.",
+   "So “made us to repeat” has an extra “to”.",
+   "It should be “made us repeat”.",
+   "The correct sentence is “The trainer made us repeat the whole exercise until there were no mistakes.” The wrong part is “The trainer made us to repeat”."
+  ],
+  "wrong": {
+   "the whole exercise": "“the whole exercise” is a correct noun phrase.",
+   "until there were no mistakes": "“until there were no mistakes” correctly uses “were” with a plural noun.",
+   "No error": "There is an error, because of the extra “to”."
+  },
+  "tip": "Make and let take no “to”. Ask, tell and force take “to”.",
+  "words": [
+   [
+    "repeat",
+    "do again"
+   ]
+  ]
+ },
+ "error-spotting-tense-7": {
+  "answer": "and we are using online forms",
+  "ask": "Only the last sentence is split into parts. The first two sentences are background. We must find the wrong part about online forms.",
+  "steps": [
+   "The action began “since the beginning of last year” and is still going on.",
+   "An action from the past till now takes the perfect tense.",
+   "“Are using” is only present continuous. It does not go with “since”.",
+   "It should be “we have been using”.",
+   "The correct sentence is “The branch now has thirty employees, and we have been using online forms since the beginning of last year.” The wrong part is “and we are using online forms”."
+  ],
+  "wrong": {
+   "The branch now has thirty employees": "“The branch now has thirty employees” is right, as “now” takes the simple present.",
+   "since the beginning of last year": "“since the beginning of last year” is right, because it is a starting point.",
+   "No error": "There is a tense error before “since”."
+  },
+  "tip": "If an action began in the past and still goes on, and you see “since” or “for”, use “has” or “have” in the verb.",
+  "words": [
+   [
+    "beginning",
+    "start"
+   ]
+  ]
+ },
+ "error-spotting-tense-8": {
+  "answer": "Hardly had we sat down when the lights went out.",
+  "ask": "Four sentences use “Hardly”. We must pick the correct one.",
+  "steps": [
+   "The rule: “Hardly” pairs with “when”.",
+   "When “Hardly” starts a sentence, “had” comes before the subject.",
+   "After “had” we use the third form of the verb.",
+   "The third form of “sit” is “sat”.",
+   "The correct sentence is “Hardly had we sat down when the lights went out.”"
+  ],
+  "wrong": {
+   "Hardly we had sat down when the lights went out.": "“Hardly we had sat down” keeps the normal order. “Had” must come before “we”.",
+   "Hardly had we sat down than the lights went out.": "The word “than” belongs to “No sooner”, not to “Hardly”.",
+   "Hardly had we sit down when the lights went out.": "“had we sit” uses the plain verb after “had”. It needs “sat”."
+  },
+  "tip": "Check three things: had before subject, third form, and “when”.",
+  "words": [
+   [
+    "hardly",
+    "almost not, just"
+   ]
+  ]
+ },
+ "error-spotting-tense-9": {
+  "answer": "No error",
+  "ask": "A sentence starts with “It is high time”. We must check it for errors.",
+  "steps": [
+   "The rule: “It is high time” means something should be done now.",
+   "After it, English uses the past form of the verb.",
+   "The past form does not mean past time here. It shows the action is still not done.",
+   "So “we replaced” is correct.",
+   "The full sentence “It is high time we replaced these old cables with new ones.” is right, so the answer is “No error”."
+  ],
+  "wrong": {
+   "It is high time": "“It is high time” is a correct fixed phrase.",
+   "we replaced these old cables": "“we replaced these old cables” looks wrong for a present need, but this pattern needs the past.",
+   "with new ones": "“with new ones” is correct, as we say “replace A with B”."
+  },
+  "tip": "When “It is time” or “It is high time” is followed by a person or thing, use the past form of the verb.",
+  "words": [
+   [
+    "replace",
+    "put a new thing in place of an old one"
+   ]
+  ]
+ },
+ "error-spotting-tense-10": {
+  "answer": "The nightly backup had already ran",
+  "ask": "Only the last sentence is split into parts. The letter before it is background. We must find the wrong verb.",
+  "steps": [
+   "The rule: after “had” we use the third form of the verb.",
+   "The forms of “run” are run, ran, run.",
+   "The third form is “run”, not “ran”.",
+   "So “had already ran” is wrong.",
+   "The correct sentence is “The nightly backup had already run before the server stopped, so no file has been lost.” The wrong part is “The nightly backup had already ran”."
+  ],
+  "wrong": {
+   "before the server stopped": "“before the server stopped” is right, as the later action takes the simple past.",
+   "so no file has been lost": "“so no file has been lost” is right, because the result is true now.",
+   "No error": "There is an error in the verb form after “had”."
+  },
+  "tip": "Learn three forms of tricky verbs: run ran run, come came come, go went gone.",
+  "words": [
+   [
+    "backup",
+    "a safe extra copy of data"
+   ]
+  ]
+ },
+ "error-spotting-pronouns-modifiers-1": {
+  "answer": "Between you and I",
+  "ask": "We must find the wrong part in a sentence comparing designs.",
+  "steps": [
+   "The rule: after a preposition we use me, him, her, us or them.",
+   "“Between” is a preposition.",
+   "So the words after it must be “you and me”.",
+   "“I” is used only when the person does the action.",
+   "The correct sentence is “Between you and me, the second design looks better.” The wrong part is “Between you and I”."
+  ],
+  "wrong": {
+   "the second design": "“the second design” is a correct subject.",
+   "looks better": "“looks better” is right. One design takes “looks”, and two designs take “better”.",
+   "No error": "There is an error, the word “I” after “between”."
+  },
+  "tip": "Always say “between you and me”.",
+  "words": [
+   [
+    "design",
+    "a plan for how something looks"
+   ]
+  ]
+ },
+ "error-spotting-pronouns-modifiers-2": {
+  "answer": "This is the most easiest",
+  "ask": "We must find the wrong part in a sentence about an easy question.",
+  "steps": [
+   "The rule: compare only once.",
+   "For short words like “easy”, we add -est to say “most”.",
+   "“Easiest” already means “most easy”.",
+   "So “most easiest” says “most” two times.",
+   "The correct sentence is “This is the easiest question in the whole paper.” The wrong part is “This is the most easiest”."
+  ],
+  "wrong": {
+   "question in": "“question in” is correct.",
+   "the whole paper": "“the whole paper” is correct, as “whole” means all of it.",
+   "No error": "There is a double comparison, so there is an error."
+  },
+  "tip": "Never use “more” or “most” with a word that already has “-er” or “-est” added to compare.",
+  "words": [
+   [
+    "whole",
+    "complete"
+   ]
+  ]
+ },
+ "error-spotting-pronouns-modifiers-3": {
+  "answer": "it’s logo",
+  "ask": "A company changed its logo. We must find the wrong part.",
+  "steps": [
+   "The rule: “it’s” is short for “it is” or “it has”.",
+   "To show owning, we write “its” with no apostrophe.",
+   "Test it: “The company has changed it is logo” makes no sense.",
+   "So “it’s” is wrong here.",
+   "The correct sentence is “The company has changed its logo for the third time.” The wrong part is “it’s logo”."
+  ],
+  "wrong": {
+   "The company has changed": "“The company has changed” is a correct present perfect.",
+   "for the third time": "“for the third time” is a correct phrase.",
+   "No error": "There is an error because of the apostrophe."
+  },
+  "tip": "Read “it’s” as “it is”. If it sounds silly, write “its”.",
+  "words": [
+   [
+    "logo",
+    "the picture sign of a company"
+   ],
+   [
+    "apostrophe",
+    "a small raised comma used in words like it’s"
+   ]
+  ]
+ },
+ "error-spotting-pronouns-modifiers-4": {
+  "answer": "While walking home, I saw a peacock.",
+  "ask": "You walked home and saw a peacock. We must choose the sentence that says this.",
+  "steps": [
+   "Each sentence starts with “While walking home”.",
+   "This opening has no name of its own.",
+   "So the word right after the comma is taken as the walker.",
+   "The walker is “I”.",
+   "So the correct sentence is “While walking home, I saw a peacock.”"
+  ],
+  "wrong": {
+   "While walking home, a peacock saw me.": "“a peacock saw me” makes the peacock the one walking home.",
+   "While walking home, a peacock was seen by me.": "“a peacock was seen by me” also puts the peacock after the comma, so it seems to walk home.",
+   "While walking home, there was a peacock.": "“there was a peacock” names no walker at all."
+  },
+  "tip": "After an opening with -ing, the very next noun must be the doer.",
+  "words": [
+   [
+    "peacock",
+    "a large bird with a colourful tail"
+   ]
+  ]
+ },
+ "error-spotting-pronouns-modifiers-5": {
+  "answer": "than your town",
+  "ask": "We must find the wrong part in a sentence that compares roads.",
+  "steps": [
+   "The rule: compare like with like.",
+   "The first thing is “The roads of our town”.",
+   "The sentence compares them with “your town”, which is not a road.",
+   "We need “those of your town”, where “those” means “the roads”.",
+   "The correct sentence is “The roads of our town are wider than those of your town.” The wrong part is “than your town”."
+  ],
+  "wrong": {
+   "The roads of our town": "“The roads of our town” is a correct plural subject.",
+   "are wider": "“are wider” is correct with a plural subject.",
+   "No error": "There is an error, because roads are compared with a whole town."
+  },
+  "tip": "Ask “what is compared with what?” Use “that of” for one thing and “those of” for many.",
+  "words": [
+   [
+    "wider",
+    "more broad"
+   ]
+  ]
+ },
+ "error-spotting-pronouns-modifiers-6": {
+  "answer": "the director thanked Neha and I",
+  "ask": "Only the last sentence is split into parts. The story of the report is background. We must find the wrong part.",
+  "steps": [
+   "The rule: after a verb, use “me”, not “I”.",
+   "The director did the thanking, so the people thanked receive the action.",
+   "Test by removing Neha: “the director thanked I” is wrong.",
+   "We say “thanked me”.",
+   "The correct sentence is “At the party last Friday, the director thanked Neha and me in front of the whole team.” The wrong part is “the director thanked Neha and I”."
+  ],
+  "wrong": {
+   "At the party last Friday": "“At the party last Friday” correctly gives the time and place.",
+   "in front of the whole team": "“in front of the whole team” is a correct phrase.",
+   "No error": "There is an error in the pronoun."
+  },
+  "tip": "With two people, hide the other one and listen to the sentence.",
+  "words": [
+   [
+    "director",
+    "a senior manager"
+   ]
+  ]
+ },
+ "error-spotting-pronouns-modifiers-7": {
+  "answer": "No error",
+  "ask": "The sentence compares two laptops. We must check it for errors.",
+  "steps": [
+   "The rule: for two things, use the -er form.",
+   "For three or more, use the -est form.",
+   "Here there are two laptops.",
+   "When we pick one of two, we can say “the lighter”.",
+   "The sentence “Of the two laptops, the silver one is the lighter.” is right, so the answer is “No error”."
+  ],
+  "wrong": {
+   "Of the two laptops": "“Of the two laptops” correctly names the group.",
+   "the silver one": "“the silver one” is correct, as “one” stands for laptop.",
+   "is the lighter": "“is the lighter” looks odd because of “the”, but it is right for one of two."
+  },
+  "tip": "“Of the two” goes with “the” + -er word.",
+  "words": [
+   [
+    "lighter",
+    "less heavy"
+   ]
+  ]
+ },
+ "error-spotting-pronouns-modifiers-8": {
+  "answer": "than any state",
+  "ask": "We must find the wrong part in a sentence saying Rajasthan is larger.",
+  "steps": [
+   "The rule: compare a member of a group with the others, not with itself.",
+   "Rajasthan is one state of India.",
+   "“Any state” includes Rajasthan too.",
+   "So we must add “other”.",
+   "The correct sentence is “Rajasthan is larger than any other state in India.” The wrong part is “than any state”."
+  ],
+  "wrong": {
+   "Rajasthan is larger": "“Rajasthan is larger” is correct.",
+   "in India": "“in India” correctly tells which group of states.",
+   "No error": "There is an error, because Rajasthan cannot be larger than itself."
+  },
+  "tip": "With “than any”, check if the thing belongs to the group. If yes, add “other”.",
+  "words": [
+   [
+    "state",
+    "a part of a country"
+   ]
+  ]
+ },
+ "error-spotting-pronouns-modifiers-9": {
+  "answer": "Divya switched off the laptop",
+  "ask": "Divya finished a test. We must choose the ending that makes her the doer. The hot laptop, battery and umbrella are extra details.",
+  "steps": [
+   "The opening is “Having finished the test at 11 am”.",
+   "It has no name, so the next words must name the person.",
+   "Only Divya finished the test.",
+   "So the ending must start with “Divya”.",
+   "Full sentence: “Having finished the test at 11 am, Divya switched off the laptop.” The answer is “Divya switched off the laptop”."
+  ],
+  "wrong": {
+   "the laptop was switched off by Divya": "“the laptop was switched off by Divya” starts with the laptop, so the laptop seems to take the test.",
+   "the laptop was switched off at once": "“the laptop was switched off at once” also makes the laptop the doer and hides Divya.",
+   "it was time to switch off the laptop": "“it was time” makes “it” the doer, and “it” cannot finish a test."
+  },
+  "tip": "Pick the ending that starts with a person.",
+  "words": [
+   [
+    "having finished",
+    "after finishing"
+   ]
+  ]
+ },
+ "error-spotting-pronouns-modifiers-10": {
+  "answer": "than travelling to the office every day",
+  "ask": "Colleagues like home working better than travelling. We must find the wrong part.",
+  "steps": [
+   "The rule: “prefer” takes “to” between the two choices.",
+   "The pattern is prefer A to B.",
+   "A is “working from home” and B is “travelling to the office”.",
+   "So “than” must be “to”.",
+   "The correct sentence is “Most of my colleagues prefer working from home to travelling to the office every day.” The wrong part is “than travelling to the office every day”."
+  ],
+  "wrong": {
+   "Most of my colleagues prefer": "“Most of my colleagues prefer” is correct with a plural verb.",
+   "working from home": "“working from home” is a correct -ing phrase.",
+   "No error": "There is an error, because “than” cannot follow “prefer” here."
+  },
+  "tip": "Prefer tea to coffee. Better than, but prefer to.",
+  "words": [
+   [
+    "prefer",
+    "like more"
+   ]
+  ]
+ },
+ "error-spotting-improvement-1": {
+  "answer": "entered the room",
+  "ask": "A man went into a room and sat. We must improve the words in brackets.",
+  "steps": [
+   "The rule: do not repeat an idea.",
+   "“Enter” already means “go into”.",
+   "So “into” after “enter” says the same thing twice.",
+   "“Enter” takes the place directly.",
+   "The correct sentence is “He entered the room and sat down.” The answer is “entered the room”."
+  ],
+  "wrong": {
+   "entered to the room": "“entered to the room” adds “to”, which “enter” does not need.",
+   "entered in the room": "“entered in the room” adds “in”, which is also not needed.",
+   "No improvement needed": "The first version repeats the idea with “into”, so it needs a change."
+  },
+  "tip": "Say “enter the room”, “discuss the plan”, “reach the office” and “order food”. No small word is needed after these verbs here.",
+  "words": [
+   [
+    "enter",
+    "go into"
+   ]
+  ]
+ },
+ "error-spotting-improvement-2": {
+  "answer": "a lot of good advice",
+  "ask": "A father gave advice. We must improve “many good advices”.",
+  "steps": [
+   "The rule: “advice” is never plural.",
+   "It cannot be counted, so there is no “advices”.",
+   "“Many” and “a” are used only with things we can count.",
+   "“A lot of” works with uncountable nouns.",
+   "The correct sentence is “My father gave me a lot of good advice.” The answer is “a lot of good advice”."
+  ],
+  "wrong": {
+   "many good advice": "“many good advice” removes the -s, but “many” still needs a countable noun.",
+   "a good advice": "“a good advice” uses “a”, which means one item. Advice cannot be counted.",
+   "No improvement needed": "The word “advices” is a mistake, so a change is needed."
+  },
+  "tip": "To count it, say “a piece of advice”.",
+  "words": [
+   [
+    "advice",
+    "an opinion on what to do"
+   ]
+  ]
+ },
+ "error-spotting-improvement-3": {
+  "answer": "dancing and singing",
+  "ask": "Anita likes two activities. We must improve “dancing and to sing”.",
+  "steps": [
+   "The rule: words joined by “and” must have the same form.",
+   "The first word is “dancing”, with -ing.",
+   "The second part is “to sing”, a different form.",
+   "Change it to “singing”.",
+   "The correct sentence is “Anita likes dancing and singing.” The answer is “dancing and singing”."
+  ],
+  "wrong": {
+   "to dance and singing": "“to dance and singing” just swaps the mismatch to the other side.",
+   "dancing and sing": "“dancing and sing” mixes an -ing word with a plain verb.",
+   "No improvement needed": "The two halves do not match, so a change is needed."
+  },
+  "tip": "Check both sides of “and”. They should look alike.",
+  "words": [
+   [
+    "improve",
+    "make better"
+   ]
+  ]
+ },
+ "error-spotting-improvement-4": {
+  "answer": "we went out",
+  "ask": "A sentence starts with “Although” and then has “but”. We must improve the bracket.",
+  "steps": [
+   "The rule: say a link only once.",
+   "“Although” already shows the contrast between rain and going out.",
+   "“But” shows the same contrast again.",
+   "So remove “but”.",
+   "The correct sentence is “Although it was raining, we went out.” The answer is “we went out”."
+  ],
+  "wrong": {
+   "and we went out": "“and we went out” adds a second joining word, which “Although” does not allow.",
+   "but we had gone out": "“but we had gone out” keeps “but” and adds a tense that is not needed.",
+   "No improvement needed": "The extra “but” is a mistake, so we must change it."
+  },
+  "tip": "Never use “although” and “but” in the same sentence pair. Choose one.",
+  "words": [
+   [
+    "although",
+    "even though"
+   ]
+  ]
+ },
+ "error-spotting-improvement-5": {
+  "answer": "No improvement needed",
+  "ask": "A sentence praises Sanjay for two skills. We must see if the bracket needs a change.",
+  "steps": [
+   "The rule: both sides of “not only ... but also” must have the same form.",
+   "The first side is “at coding”.",
+   "The second side is “at design”.",
+   "Both use “at” after “good”, which is the right pair.",
+   "The sentence “Sanjay is good not only at coding but also at design.” is correct. The answer is “No improvement needed”."
+  ],
+  "wrong": {
+   "not only at coding but also in design": "“in design” does not go with “good” and breaks the match with “at coding”.",
+   "not only coding but also at design": "“not only coding but also at design” has “at” on one side only.",
+   "not only at coding but also design": "“not only at coding but also design” drops “at” from the second side."
+  },
+  "tip": "Put the small word after “not only” and after “but also”, or before both.",
+  "words": [
+   [
+    "design",
+    "planning how something looks"
+   ]
+  ]
+ },
+ "error-spotting-improvement-6": {
+  "answer": "All the furniture has been checked",
+  "ask": "A hostel notice says “All furnitures has been checked”. The other sentences are background. We must fix the bracket.",
+  "steps": [
+   "The rule: “furniture” is never plural.",
+   "So there is no “furnitures”.",
+   "A noun with no plural takes a singular verb.",
+   "So we say “All the furniture has been checked”.",
+   "The correct sentence is “All the furniture has been checked, and students must report any damage.” The answer is “All the furniture has been checked”."
+  ],
+  "wrong": {
+   "All furnitures have been checked": "“All furnitures have been checked” keeps the wrong -s.",
+   "All the furniture have been checked": "“All the furniture have” uses a plural verb with an uncountable noun.",
+   "No improvement needed": "“furnitures” is not an English word, so a change is needed."
+  },
+  "tip": "Furniture, information, equipment: no -s, and “is” or “has”.",
+  "words": [
+   [
+    "furniture",
+    "tables, chairs, beds"
+   ],
+   [
+    "damage",
+    "harm to a thing"
+   ]
+  ]
+ },
+ "error-spotting-improvement-7": {
+  "answer": "leaves at 6 am",
+  "ask": "A bus leaves at a time. We must improve “leaves at 6 am in the morning”.",
+  "steps": [
+   "The rule: say it once.",
+   "“Am” already means before noon, which is morning.",
+   "So “in the morning” repeats it.",
+   "We use “at” for an exact clock time.",
+   "The correct sentence is “The bus to Goa leaves at 6 am from Gate 2.” The answer is “leaves at 6 am”."
+  ],
+  "wrong": {
+   "leaves on 6 am": "“on 6 am” uses “on”, which is for days and dates.",
+   "leaves in the 6 am": "“in the 6 am” uses “in” and “the”, which do not fit a clock time.",
+   "No improvement needed": "The words “am in the morning” say the same thing twice."
+  },
+  "tip": "At a time, on a day, in a month.",
+  "words": [
+   [
+    "am",
+    "the hours before noon"
+   ]
+  ]
+ },
+ "error-spotting-improvement-8": {
+  "answer": "neither called nor sent",
+  "ask": "Nitin did not call and did not send a message. We must improve “neither called nor he sent”.",
+  "steps": [
+   "The rule: “neither” pairs with “nor”.",
+   "The words after each must have the same form.",
+   "After “neither” we have “called”.",
+   "After “nor” we need only “sent”. The extra “he” breaks the match.",
+   "The correct sentence is “Nitin neither called nor sent a message.” The answer is “neither called nor sent”."
+  ],
+  "wrong": {
+   "neither called or sent": "“neither called or sent” uses “or”, which pairs with “either”.",
+   "neither called nor did sent": "“nor did sent” puts the past form after “did”, which needs “send”.",
+   "No improvement needed": "The extra “he” makes the two sides unequal, so it needs a change."
+  },
+  "tip": "Either ... or, neither ... nor.",
+  "words": [
+   [
+    "neither",
+    "not this one and not the other"
+   ]
+  ]
+ },
+ "error-spotting-improvement-9": {
+  "answer": "prepare a weekly report",
+  "ask": "A job advertisement lists three duties after “will”. We must fix the third one. The office place and hours are extra.",
+  "steps": [
+   "The rule: items in a list must have the same form.",
+   "The list begins: “will answer customer calls, record every problem”.",
+   "“Answer” and “record” are plain verbs.",
+   "The third item must be a plain verb too: “prepare”.",
+   "The correct sentence is “The engineer will answer customer calls, record every problem and prepare a weekly report.” The answer is “prepare a weekly report”."
+  ],
+  "wrong": {
+   "preparing a weekly report": "“preparing a weekly report” would give “will preparing”, which is wrong.",
+   "to prepare a weekly report": "“to prepare a weekly report” would give “will to prepare”. “Will” takes no “to”.",
+   "No improvement needed": "“the preparation” is a noun in a list of verbs, so it must change."
+  },
+  "tip": "Read “will” with each item in turn. All should sound right.",
+  "words": [
+   [
+    "advertisement",
+    "a notice asking people to apply or buy"
+   ]
+  ]
+ },
+ "error-spotting-improvement-10": {
+  "answer": "No improvement needed",
+  "ask": "Divers found some bags. We must see if “two pieces of luggage” needs a change.",
+  "steps": [
+   "The rule: “luggage” is never plural.",
+   "To count it, we use “piece” or “pieces”.",
+   "We have two, so “pieces” takes the -s.",
+   "“Luggage” stays without -s.",
+   "The sentence “The divers found two pieces of luggage in the lake.” is correct. The answer is “No improvement needed”."
+  ],
+  "wrong": {
+   "two luggages": "“two luggages” adds -s to a word that has no plural.",
+   "two luggage": "“two luggage” counts an uncountable word without “pieces”.",
+   "two pieces of luggages": "“two pieces of luggages” counts correctly with “pieces” but wrongly adds -s to luggage."
+  },
+  "tip": "Put the -s on “piece”, never on the uncountable noun.",
+  "words": [
+   [
+    "luggage",
+    "bags carried when travelling"
+   ]
+  ]
+ },
+ "error-spotting-1": {
+  "answer": "have submitted",
+  "ask": "We must find the wrong part in a sentence about students and an assignment.",
+  "steps": [
+   "The rule: “each” takes a singular verb.",
+   "“Each of the students” means every single student, one by one.",
+   "So the verb is “has”, not “have”.",
+   "The word “students” is only inside “of the students”.",
+   "The correct sentence is “Each of the students has submitted the assignment on time.” The wrong part is “have submitted”."
+  ],
+  "wrong": {
+   "Each of the students": "“Each of the students” is correct, with a plural noun after “of”.",
+   "the assignment on time": "“the assignment on time” is correct.",
+   "No error": "There is an error in the verb."
+  },
+  "tip": "Look at “each”, not at the plural noun after “of”.",
+  "words": [
+   [
+    "assignment",
+    "a piece of set work"
+   ],
+   [
+    "submit",
+    "hand in"
+   ]
+  ]
+ },
+ "error-spotting-2": {
+  "answer": "since five years",
+  "ask": "A woman works as a tester. We must find the wrong time word.",
+  "steps": [
+   "The rule: “for” shows a length of time and “since” shows a starting point.",
+   "“Five years” is a length of time.",
+   "So we need “for”.",
+   "A starting point would be a year or a day, such as “since 2020”.",
+   "The correct sentence is “She has been working here for five years as a tester.” The wrong part is “since five years”."
+  ],
+  "wrong": {
+   "She has been working here": "“She has been working here” is the correct tense for work that still goes on.",
+   "as a tester": "“as a tester” correctly tells her job.",
+   "No error": "There is an error with “since”."
+  },
+  "tip": "If you can count it (five years), use “for”.",
+  "words": [
+   [
+    "tester",
+    "a person who checks software"
+   ]
+  ]
+ },
+ "error-spotting-3": {
+  "answer": "some useful informations",
+  "ask": "A manager gave information about a project. We must find the wrong part.",
+  "steps": [
+   "The rule: “information” has no plural.",
+   "It cannot be counted.",
+   "So “informations” is wrong.",
+   "“Some” is fine with it.",
+   "The correct sentence is “The manager gave me some useful information about the project.” The wrong part is “some useful informations”."
+  ],
+  "wrong": {
+   "The manager gave me": "“The manager gave me” is correct, with “me” after the verb.",
+   "about the project": "“about the project” is correct.",
+   "No error": "There is an error, because of the extra -s."
+  },
+  "tip": "To count it, say “a piece of information”.",
+  "words": [
+   [
+    "useful",
+    "helpful"
+   ]
+  ]
+ },
+ "error-spotting-4": {
+  "answer": "No error",
+  "ask": "A sentence talks about one friend in Chennai. We must check it for errors.",
+  "steps": [
+   "The rule: “One of” + plural noun takes a singular verb.",
+   "“One of my friends” has the plural noun “friends”.",
+   "The verb “lives” is singular and matches “One”.",
+   "“His parents” matches one friend.",
+   "All parts are correct: “One of my friends lives in Chennai with his parents.” The answer is “No error”."
+  ],
+  "wrong": {
+   "One of my friends": "“One of my friends” is correct because we pick one from many.",
+   "lives in Chennai": "“lives in Chennai” is correct with a singular subject.",
+   "with his parents": "“with his parents” is correct, as the friend is one person."
+  },
+  "tip": "Not every sentence has a mistake. Check the rule and trust it.",
+  "words": [
+   [
+    "parents",
+    "mother and father"
+   ]
+  ]
+ },
+ "error-spotting-5": {
+  "answer": "He is taller than his brother.",
+  "ask": "Four sentences compare the heights of two brothers. We must pick the correct one.",
+  "steps": [
+   "The rule: compare only once.",
+   "For two people, we use the -er form with “than”.",
+   "“Tall” becomes “taller”.",
+   "There is no need for “more”.",
+   "The correct sentence is “He is taller than his brother.”"
+  ],
+  "wrong": {
+   "He is more taller than his brother.": "“more taller” compares two times.",
+   "He is tallest than his brother.": "“tallest” is for three or more and does not go with “than” here.",
+   "He is more tall than his brother.": "“more tall” is not used for a short word like “tall”, which takes -er."
+  },
+  "tip": "Short words take -er. Long words take “more”.",
+  "words": [
+   [
+    "compare",
+    "see how two things differ"
+   ]
+  ],
+  "rules": [
+   "error-spotting/pronouns-modifiers/compare-once-like-with-like"
+  ]
+ },
+ "error-spotting-6": {
+  "answer": "No sooner did the bell ring than the students left.",
+  "ask": "Four sentences use “No sooner”. We must pick the correct one.",
+  "steps": [
+   "The rule: “No sooner” is followed by “did” or “had” before the subject.",
+   "After “did” we use the base verb.",
+   "The joining word is “than”.",
+   "So we need “did the bell ring than”.",
+   "The correct sentence is “No sooner did the bell ring than the students left.”"
+  ],
+  "wrong": {
+   "No sooner the bell rang when the students left.": "“No sooner the bell rang when” has no “did” and uses “when” in place of “than”.",
+   "No sooner did the bell rang than the students left.": "“did the bell rang” puts a past form after “did”.",
+   "No sooner did the bell ring when the students left.": "“did the bell ring when” has the right start but uses “when”."
+  },
+  "tip": "No sooner + did or had + subject ... than.",
+  "words": [
+   [
+    "rang",
+    "past of ring"
+   ]
+  ]
+ },
+ "error-spotting-7": {
+  "answer": "were not",
+  "ask": "A sentence talks about the quality of mangoes. We must find the wrong part.",
+  "steps": [
+   "The rule: find the real subject.",
+   "The subject is “The quality”.",
+   "“Of the mangoes” only describes it.",
+   "“Quality” is singular, so the verb is “was not”.",
+   "The correct sentence is “The quality of the mangoes was not good this year.” The wrong part is “were not”."
+  ],
+  "wrong": {
+   "The quality of the mangoes": "“The quality of the mangoes” is correct.",
+   "good this year": "“good this year” is correct.",
+   "No error": "There is an error, since “were” does not match “quality”."
+  },
+  "tip": "The noun after “of” is often a trap. Check the noun before “of”.",
+  "words": [
+   [
+    "quality",
+    "how good something is"
+   ]
+  ],
+  "rules": [
+   "error-spotting/subject-verb/find-the-real-subject"
+  ]
+ },
+ "error-spotting-8": {
+  "answer": "and is senior than me",
+  "ask": "A cousin has a higher rank than you. We must find the wrong part.",
+  "steps": [
+   "Words like “senior” and “junior” do not take “than”.",
+   "They take “to”.",
+   "So “senior than me” is wrong.",
+   "It must be “senior to me”.",
+   "The correct sentence is “My cousin joined last year and is senior to me in the company.” The wrong part is “and is senior than me”."
+  ],
+  "wrong": {
+   "My cousin joined last year": "“My cousin joined last year” uses the correct past with “last year”.",
+   "in the company": "“in the company” is correct.",
+   "No error": "There is an error with “than”."
+  },
+  "tip": "Senior to, junior to, superior to, prefer to.",
+  "words": [
+   [
+    "senior",
+    "higher in rank or longer in service"
+   ]
+  ],
+  "rules": [
+   "error-spotting/pronouns-modifiers/compare-once-like-with-like"
+  ]
+ },
+ "error-spotting-9": {
+  "answer": "I look forward to meeting you.",
+  "ask": "Four sentences use “look forward”. We must pick the correct one.",
+  "steps": [
+   "The phrase is “look forward to”.",
+   "Here “to” is a preposition.",
+   "A verb after a preposition takes -ing.",
+   "So we write “to meeting”.",
+   "The correct sentence is “I look forward to meeting you.”"
+  ],
+  "wrong": {
+   "I look forward to meet you.": "“to meet” uses the plain verb after this preposition.",
+   "I am looking forward to meet you.": "“I am looking forward to meet you” has the right start but the same plain verb mistake.",
+   "I look forward meeting you.": "“look forward meeting” leaves out “to”, which the phrase needs."
+  },
+  "tip": "Keep all three parts: look, forward, to. Then add -ing.",
+  "words": [
+   [
+    "look forward to",
+    "wait happily for"
+   ]
+  ]
+ },
+ "error-spotting-10": {
+  "answer": "The team leader, along with the engineers, was present.",
+  "ask": "A team leader came with engineers. We must pick the sentence with the right verb.",
+  "steps": [
+   "The rule: after “along with”, the verb agrees with the first noun.",
+   "The first noun is “The team leader”, which is singular.",
+   "“Along with the engineers” is extra information.",
+   "So the verb is “was”.",
+   "The correct sentence is “The team leader, along with the engineers, was present.”"
+  ],
+  "wrong": {
+   "The team leader, along with the engineers, were present.": "“were present” agrees with “engineers”, which are only extra.",
+   "The team leader along with the engineers are present.": "“are present” is plural and has no commas around the extra part.",
+   "The team leader, along with the engineers, have been present.": "“have been present” is plural and cannot follow one leader."
+  },
+  "tip": "Remove “along with ...” and read the sentence again.",
+  "words": [
+   [
+    "present",
+    "there, attending"
+   ]
+  ]
+ },
+ "error-spotting-11": {
+  "answer": "Please return back",
+  "ask": "A request asks to give back books. We must find the wrong part.",
+  "steps": [
+   "The rule: say it once.",
+   "“Return” already means “give back”.",
+   "So “return back” repeats “back”.",
+   "Remove “back”.",
+   "The correct sentence is “Please return the borrowed books before Monday.” The wrong part is “Please return back”."
+  ],
+  "wrong": {
+   "the borrowed books": "“the borrowed books” is correct.",
+   "before Monday": "“before Monday” correctly gives the last day.",
+   "No error": "There is an error, a repeated idea."
+  },
+  "tip": "Watch for return back, repeat again and reply back.",
+  "words": [
+   [
+    "borrowed",
+    "taken for a time"
+   ]
+  ],
+  "rules": [
+   "error-spotting/improvement/say-it-once"
+  ]
+ },
+ "error-spotting-12": {
+  "answer": "Unless you do not work hard",
+  "ask": "A warning about an exam starts with “Unless”. We must find the wrong part.",
+  "steps": [
+   "The rule: “unless” means “if not”.",
+   "It is already negative.",
+   "Adding “do not” makes a second negative.",
+   "So we should say “Unless you work hard”.",
+   "The correct sentence is “Unless you work hard, you cannot clear the exam.” The wrong part is “Unless you do not work hard”."
+  ],
+  "wrong": {
+   "you cannot": "“you cannot” is correct, as this is the result.",
+   "clear the exam": "“clear the exam” is correct and means pass it.",
+   "No error": "There is an error, a double negative."
+  },
+  "tip": "Never put “not” right inside an “unless” part.",
+  "words": [
+   [
+    "unless",
+    "if not"
+   ]
+  ],
+  "rules": [
+   "error-spotting/improvement/say-it-once"
+  ]
+ }
+}

@@ -1,0 +1,1294 @@
+{
+ "reading-comprehension-main-idea-1": {
+  "answer": "How checklists protect skilled people from small slips",
+  "ask": "The passage talks about checklists, pilots and hospitals. We must say what it is mainly about.",
+  "steps": [
+   "The first lines say a checklist looks too simple to be useful.",
+   "Then it shows pilots and hospital teams using one. These are examples.",
+   "The reason given is that skilled people can skip a step they know by heart.",
+   "The last line sums up: a list “can protect skilled people from the small slips that lead to large problems”.",
+   "So the main idea is “How checklists protect skilled people from small slips”."
+  ],
+  "wrong": {
+   "How pilots are trained to fly a new type of aircraft": "Training pilots on a new aircraft is not discussed. The passage speaks of pilots who have flown the same one for years.",
+   "How to write a list that covers every detail": "The passage says a good list is short, so covering every detail goes against it.",
+   "Why hospitals need more time before operations": "The passage says the hospital pause takes very little time. It never asks for more time."
+  },
+  "tip": "The first and last lines usually hold the main idea. Check the answer against both.",
+  "words": [
+   [
+    "slip",
+    "a small mistake"
+   ],
+   [
+    "allergy",
+    "a bad reaction of the body to something"
+   ]
+  ]
+ },
+ "reading-comprehension-main-idea-2": {
+  "answer": "Short Lists, Fewer Mistakes",
+  "ask": "We need the best title for the checklist passage. A title must cover the whole passage.",
+  "steps": [
+   "List the parts: the simple checklist, pilots, hospitals and what makes a good list.",
+   "The common point is that a list stops small mistakes.",
+   "The passage also says “A good list is short”.",
+   "The title “Short Lists, Fewer Mistakes” holds both ideas.",
+   "So the best title is “Short Lists, Fewer Mistakes”."
+  ],
+  "wrong": {
+   "The End of Training": "“The End of Training” goes against the last line, which says no list can replace training.",
+   "Why Operations Go Wrong": "“Why Operations Go Wrong” is about hospitals only, and the passage does not study why operations fail.",
+   "A Day in the Life of a Pilot": "“A Day in the Life of a Pilot” takes one example and makes it the whole story."
+  },
+  "tip": "Throw out titles that name only one example.",
+  "words": [
+   [
+    "title",
+    "the heading of a piece of writing"
+   ]
+  ]
+ },
+ "reading-comprehension-main-idea-3": {
+  "answer": "To show that the idea works in another field",
+  "ask": "The passage moves from pilots to hospitals. We must say why the writer brings in hospitals.",
+  "steps": [
+   "Find the line: “Many hospitals now use the same idea.”",
+   "The words “the same idea” point back to the pilot’s checklist.",
+   "So hospitals are a second place where the idea is used.",
+   "This shows the idea is not only for flying.",
+   "So the writer wants “To show that the idea works in another field”."
+  ],
+  "wrong": {
+   "To say that doctors are careless people": "The passage calls the people skilled and experienced. It does not call doctors careless.",
+   "To compare the salaries of two jobs": "Salaries are never mentioned anywhere in the passage.",
+   "To explain how an operation is done": "Only the short pause before an operation is described, not how the operation is done."
+  },
+  "tip": "For “why mention” questions, read the sentence just before and just after the example.",
+  "words": [
+   [
+    "field",
+    "an area of work"
+   ]
+  ]
+ },
+ "reading-comprehension-main-idea-4": {
+  "answer": "It gives a limit and repeats the main point",
+  "ask": "We must say what job the last sentence does. It is: “No list can replace training or judgement, but it can protect skilled people from the small slips that lead to large problems.”",
+  "steps": [
+   "Split the sentence at “but”.",
+   "The first half says a list cannot replace training or judgement. This is a limit.",
+   "The second half says a list can protect skilled people. This is the main point again.",
+   "So the sentence does two jobs together.",
+   "The answer is “It gives a limit and repeats the main point”."
+  ],
+  "wrong": {
+   "It asks the reader to solve a new problem": "The sentence makes a statement. It asks the reader nothing.",
+   "It gives one more example from a hospital": "No patient, team or operation appears in this sentence, so it is not a hospital example.",
+   "It says that training is no longer needed": "It says the opposite: “No list can replace training”."
+  },
+  "tip": "A last line with “but” often admits a weak point and then states the main idea again.",
+  "words": [
+   [
+    "judgement",
+    "the power to decide well"
+   ],
+   [
+    "replace",
+    "take the place of"
+   ]
+  ]
+ },
+ "reading-comprehension-main-idea-5": {
+  "answer": "Trees can cool a city, but only if they are cared for",
+  "ask": "The passage is about hot streets, air conditioners and trees. We must find the main idea.",
+  "steps": [
+   "First it describes the problem: streets without trees are very hot.",
+   "The usual answer, an air conditioner, has costs.",
+   "Then it says trees cool the ground and the air.",
+   "After “however” it warns that trees need years of care and many die without water.",
+   "The last line says to count living trees. So the main idea is “Trees can cool a city, but only if they are cared for”."
+  ],
+  "wrong": {
+   "Concrete streets stay warm even after the sun has set": "Warm nights are only one detail used to describe the problem.",
+   "Air conditioners should not be allowed in hot cities": "The passage shows the costs of air conditioners but never asks to ban them.",
+   "Planting drives are the quickest way to cool a street": "The writer says trees are not a quick solution and that planting drives often disappoint."
+  },
+  "tip": "Give extra weight to what comes after “however”. It often carries the real point.",
+  "words": [
+   [
+    "sapling",
+    "a very young tree"
+   ],
+   [
+    "planting drive",
+    "an event where many trees are planted"
+   ]
+  ]
+ },
+ "reading-comprehension-main-idea-6": {
+  "answer": "To show that the common answer has its own costs",
+  "ask": "The writer speaks about the air conditioner before speaking about trees. We must say why.",
+  "steps": [
+   "Find the words “The usual answer is an air conditioner.”",
+   "The next line admits that it cools the room.",
+   "Then come two bad effects: it pushes hot air into the street and adds to the electricity bill.",
+   "After this the writer says “Trees work differently”. So the machine is a contrast.",
+   "The purpose is “To show that the common answer has its own costs”."
+  ],
+  "wrong": {
+   "To explain how the inside of the machine works": "Nothing is said about the parts inside the machine or how they work.",
+   "To prove that nothing can cool a room in summer": "The passage says it “cools the room”, so it does not claim that nothing can.",
+   "To advise readers to buy a machine that uses less power": "The writer gives no buying advice and never mentions low-power machines."
+  },
+  "tip": "When an example is followed by “but” and bad effects, it is there to show a weakness.",
+  "words": [
+   [
+    "usual",
+    "common, normal"
+   ]
+  ]
+ },
+ "reading-comprehension-main-idea-7": {
+  "answer": "To persuade cities to look after the trees they plant",
+  "ask": "We must say what the writer wants to achieve with the whole passage.",
+  "steps": [
+   "The writer praises trees for cooling streets.",
+   "Then the writer warns that many saplings die because nobody waters them.",
+   "Planting drives are said to “often disappoint”.",
+   "The last line gives advice to cities: count the trees alive after five years.",
+   "So the purpose is “To persuade cities to look after the trees they plant”."
+  ],
+  "wrong": {
+   "To compare the price of trees and air conditioners": "Prices of trees and machines are never compared.",
+   "To encourage cities to hold more planting drives": "The writer is doubtful about planting drives, so does not ask for more of them.",
+   "To describe how a sapling grows into a tall tree": "The growth of a sapling is not described step by step. Only its need for care is mentioned."
+  },
+  "tip": "A passage that ends with “should” is trying to persuade. Find who should do what.",
+  "words": [
+   [
+    "persuade",
+    "make someone agree and act"
+   ]
+  ]
+ },
+ "reading-comprehension-main-idea-8": {
+  "answer": "Repair has become rare, and this has costs we do not see at once",
+  "ask": "The passage tells how repair shops closed and why this matters. We must find the main idea.",
+  "steps": [
+   "It begins with streets where almost anything could be mended.",
+   "Then “Many of those shops have closed.” Reasons follow.",
+   "Next: “The real cost appears elsewhere.” It names waste and lost skills.",
+   "These costs are not seen at the time of buying.",
+   "So the main idea is “Repair has become rare, and this has costs we do not see at once”."
+  ],
+  "wrong": {
+   "New goods have become cheaper today because companies glue them shut": "Glued gadgets are only one reason for less repair, and they are not why goods are cheap.",
+   "New rules will soon bring back the old repair streets everywhere": "The passage says the rules “will not bring back the old streets”.",
+   "Broken radios and watches were once mended in most Indian towns": "The mended radios and watches are just the opening picture, not the whole point."
+  },
+  "tip": "A main idea must cover the change and why it matters, not only the first lines.",
+  "words": [
+   [
+    "mend",
+    "repair"
+   ],
+   [
+    "gadget",
+    "a small electronic device"
+   ]
+  ]
+ },
+ "reading-comprehension-main-idea-9": {
+  "answer": "The Choice to Repair",
+  "ask": "We need the best title for the repair passage.",
+  "steps": [
+   "The passage is about repair, why it declined and what it costs.",
+   "The end speaks of new rules that may give people a choice.",
+   "That choice is “to keep the things they own”, which means to repair them.",
+   "A title with “Repair” and “Choice” matches the whole passage.",
+   "So the best title is “The Choice to Repair”."
+  ],
+  "wrong": {
+   "The History of Indian Towns": "“The History of Indian Towns” is far too wide. Only one kind of shop is discussed.",
+   "Cheaper Goods, Happier Buyers": "“Cheaper Goods, Happier Buyers” ignores the costs, and the passage does not say buyers are happier.",
+   "How to Mend a Fan": "“How to Mend a Fan” suggests instructions. A fan is only mentioned in one line."
+  },
+  "tip": "A good title is neither one small detail nor a huge subject.",
+  "words": [
+   [
+    "title",
+    "the heading of a piece of writing"
+   ]
+  ]
+ },
+ "reading-comprehension-main-idea-10": {
+  "answer": "A change, its reasons, its costs and a possible response",
+  "ask": "We must say how the repair passage is built, part by part.",
+  "steps": [
+   "Start: old repair streets have gone. This is a change.",
+   "Next: cheaper goods, rare parts and glued gadgets. These are reasons.",
+   "Then: waste piles up and skills vanish. These are costs.",
+   "Last: some governments ask companies to share parts and manuals. This is a possible response.",
+   "So the order is “A change, its reasons, its costs and a possible response”."
+  ],
+  "wrong": {
+   "Two opposite opinions, followed by a vote for one": "The writer does not set two opinions against each other or vote for one.",
+   "A personal story, followed by a lesson for children": "There is no personal story and no lesson aimed at children.",
+   "A problem, followed by two solutions that have failed": "Only one kind of response is given, and it has not failed. The passage says it “may” help."
+  },
+  "tip": "Write one or two words beside each part of the passage, then match them to the options.",
+  "words": [
+   [
+    "response",
+    "an action taken to deal with something"
+   ]
+  ]
+ },
+ "reading-comprehension-details-1": {
+  "answer": "15 August 1972",
+  "ask": "We must find the date when the PIN started. Look for a date in the passage.",
+  "steps": [
+   "Look for the words “Postal Index Number”.",
+   "The line says it “was introduced on 15 August 1972”.",
+   "Introduced means started for the first time.",
+   "Check all three parts: day 15, month August, year 1972.",
+   "So the answer is “15 August 1972”."
+  ],
+  "wrong": {
+   "15 August 1947": "1947 is the year of independence. The day and month match but the year does not.",
+   "26 January 1972": "The year 1972 is right, but 26 January is not the date in the passage.",
+   "26 January 1950": "26 January 1950 is Republic Day and appears nowhere in the passage."
+  },
+  "tip": "In date questions, do not trust memory of famous days. Find the line and read it.",
+  "words": [
+   [
+    "astray",
+    "to the wrong place"
+   ]
+  ]
+ },
+ "reading-comprehension-details-2": {
+  "answer": "A particular post office",
+  "ask": "A PIN has six digits. We must say what the last three show.",
+  "steps": [
+   "Find the part that explains the digits.",
+   "Digit one shows the region and digit two the sub-region.",
+   "Digit three shows the sorting district.",
+   "The text then says: “The last three point to a particular post office.”",
+   "So the answer is “A particular post office”."
+  ],
+  "wrong": {
+   "The region of the country": "The region of the country is shown by the first digit only.",
+   "The house and the street": "The house and street are not in the PIN. The passage says the postman still needs the address.",
+   "The sorting district": "The sorting district is shown by the third digit."
+  },
+  "tip": "Make a quick map: 1 region, 2 sub-region, 3 district, last three post office.",
+  "words": [
+   [
+    "digit",
+    "a single number from 0 to 9"
+   ]
+  ]
+ },
+ "reading-comprehension-details-3": {
+  "answer": "Eight",
+  "ask": "We must find how many PIN regions belong to parts of the country, not to the army.",
+  "steps": [
+   "Find the line about regions: “There are nine regions”.",
+   "The same line goes on: “eight cover parts of the country”.",
+   "The ninth is kept for the army.",
+   "Check: 8 + 1 = 9.",
+   "So the answer is “Eight”."
+  ],
+  "wrong": {
+   "Nine": "Nine is the total, which includes the army region.",
+   "Three": "Three is the count of the last digits that point to a post office, not of regions.",
+   "Six": "Six is the number of digits in a PIN."
+  },
+  "tip": "Passages often hold several numbers. Match each number to the thing it counts.",
+  "words": [
+   [
+    "region",
+    "a large area"
+   ]
+  ]
+ },
+ "reading-comprehension-details-4": {
+  "answer": "The postmen did not know the streets",
+  "ask": "The passage gives reasons why letters got lost. Three options are in the text. We must find the one that is not.",
+  "steps": [
+   "Read the second sentence of the passage.",
+   "It says many towns had similar names. That option is in the text.",
+   "It says addresses were written in several languages. That is in the text.",
+   "It says the handwriting was not always clear. That is in the text.",
+   "Postmen not knowing streets is nowhere. So the answer is “The postmen did not know the streets”."
+  ],
+  "wrong": {
+   "The handwriting was not always clear": "Unclear handwriting is stated as a problem, so it is a given reason.",
+   "Several languages were used": "Several languages are stated in the passage.",
+   "Many towns had similar names": "Similar town names are the first reason given."
+  },
+  "tip": "For NOT questions, tick each option you can find. The one without a tick wins.",
+  "words": [
+   [
+    "similar",
+    "almost the same"
+   ]
+  ]
+ },
+ "reading-comprehension-details-5": {
+  "answer": "The supply of saline was running low",
+  "ask": "A doctor in a camp chose a drink instead of the usual saline. We must say why.",
+  "steps": [
+   "Find the words “Dr Dilip Mahalanabis decided”.",
+   "Read the sentence just before it: “the saline began to run out”.",
+   "To run out means there is very little left.",
+   "So he needed another way to give water and salts.",
+   "The reason is “The supply of saline was running low”."
+  ],
+  "wrong": {
+   "The relatives were afraid of needles": "No fear of needles among relatives is mentioned.",
+   "The saline was making patients worse": "Saline was the standard treatment. The passage never says it harmed patients.",
+   "The doctors had asked for a new test": "No doctors asked for a test. Many in fact doubted that untrained people could manage the drink."
+  },
+  "tip": "For “why” questions, read the sentence just before the action.",
+  "words": [
+   [
+    "saline",
+    "salt water given into a vein"
+   ],
+   [
+    "run out",
+    "be used up"
+   ]
+  ]
+ },
+ "reading-comprehension-details-6": {
+  "answer": "It helps the gut take in salt",
+  "ask": "The drink has sugar in it. We must say what the sugar mainly does.",
+  "steps": [
+   "Find the line that starts “The sugar in the drink”.",
+   "It says the sugar is “not there mainly for energy or taste”.",
+   "The next line says: “It helps the gut absorb salt”.",
+   "Absorb means take in. Water then follows the salt into the body.",
+   "So the answer is “It helps the gut take in salt”."
+  ],
+  "wrong": {
+   "It kills the germs of cholera": "The passage never says the sugar kills germs.",
+   "It gives energy to weak patients": "Energy is named only to say it is not the main job.",
+   "It hides the taste of the salt": "Taste is also ruled out as the main job."
+  },
+  "tip": "Watch for “not”. The options often use the very words that the passage rejects.",
+  "words": [
+   [
+    "gut",
+    "the food tube and intestines"
+   ],
+   [
+    "absorb",
+    "take in"
+   ]
+  ]
+ },
+ "reading-comprehension-details-7": {
+  "answer": "Family members gave the drink to the patients",
+  "ask": "We must find the one true statement about the drink. Check each option against the passage.",
+  "steps": [
+   "Look for who gave the drink to patients.",
+   "The passage says “relatives gave it to the patients cup by cup”.",
+   "Relatives are family members.",
+   "The other three statements clash with other lines of the passage.",
+   "So the true statement is “Family members gave the drink to the patients”."
+  ],
+  "wrong": {
+   "The drink was given through a needle into a vein": "The needle into a vein was for saline. The drink was taken by mouth from cups.",
+   "Most doctors were sure that the plan would work": "The passage says many doctors doubted the plan.",
+   "No doctor had tested such a drink before 1971": "It says doctors “had tested such drinks before”."
+  },
+  "tip": "Passages use other words for the same thing: relatives means family members.",
+  "words": [
+   [
+    "relative",
+    "a family member"
+   ],
+   [
+    "doubt",
+    "not feel sure"
+   ]
+  ]
+ },
+ "reading-comprehension-details-8": {
+  "answer": "The taxi bill",
+  "ask": "Meera paid ₹320 for a taxi on a work trip in May. We must say what she must attach.",
+  "steps": [
+   "Find the rule about bills: a photo is needed for a single expense above ₹500.",
+   "For smaller amounts a short note is enough.",
+   "₹320 is less than ₹500.",
+   "But read on: “except for taxis, which always need a bill”.",
+   "So she must add “The taxi bill”."
+  ],
+  "wrong": {
+   "Nothing at all": "Every claim needs at least a note or a bill, so adding nothing is not allowed.",
+   "A short note only": "A short note works for other small costs, but taxis are the exception.",
+   "A paper claim form": "Paper forms are only for trips that ended before 1 April, and her trip is in May."
+  },
+  "tip": "After a general rule, look for “except”. The question is often about the exception.",
+  "words": [
+   [
+    "expense",
+    "money spent"
+   ],
+   [
+    "except",
+    "but not"
+   ]
+  ]
+ },
+ "reading-comprehension-details-9": {
+  "answer": "His team lead and the department head",
+  "ask": "Anand claims ₹12,500. We must find who has to say yes.",
+  "steps": [
+   "Team leads approve claims up to ₹10,000.",
+   "₹12,500 is more than ₹10,000.",
+   "The notice says anything higher “also needs the approval of the department head”.",
+   "“Also” means the department head is added. The team lead is not removed.",
+   "So the claim needs “His team lead and the department head”."
+  ],
+  "wrong": {
+   "The accounts team and the department head": "The accounts team is not named as an approver anywhere.",
+   "The department head, but not his team lead": "The word “also” keeps the team lead in the process.",
+   "His team lead, but not the department head": "A claim above ₹10,000 cannot pass without the department head."
+  },
+  "tip": "“Also” adds a step. It does not swap one step for another.",
+  "words": [
+   [
+    "approval",
+    "official yes"
+   ]
+  ]
+ },
+ "reading-comprehension-details-10": {
+  "answer": "A rejected claim can be sent again one time",
+  "ask": "We must find which statement matches the travel claim notice. Check each one.",
+  "steps": [
+   "Look at the last part about rejected claims.",
+   "It says the claim “may be corrected and sent again once”.",
+   "Once means one time.",
+   "So a rejected claim can be sent one more time.",
+   "The correct statement is “A rejected claim can be sent again one time”."
+  ],
+  "wrong": {
+   "Paper forms for any trip are accepted until 15 April": "Paper forms are accepted until 15 April only for trips that ended before 1 April.",
+   "The ten days are counted from the start of a trip": "The ten working days start at the end of a trip, “not the start”.",
+   "Approved claims are paid within three days": "Approved claims are paid with the next salary. The three days are extra approval time for large claims."
+  },
+  "tip": "Small words like once, only, end and start decide these questions.",
+  "words": [
+   [
+    "rejected",
+    "not accepted"
+   ]
+  ]
+ },
+ "reading-comprehension-inference-1": {
+  "answer": "They cost less than Iqbal’s",
+  "ask": "We must work out something about textbook prices in the online store. The passage does not say it directly. Look at the lines about Iqbal’s choice.",
+  "steps": [
+   "Sales of Iqbal’s textbooks fell by half after the online store came.",
+   "Iqbal “did not try to match the online prices, because he knew that he could not”.",
+   "To match a price means to charge the same.",
+   "He could not go as low as the store. So the store’s prices were lower.",
+   "So the textbooks there “cost less than Iqbal’s”."
+  ],
+  "wrong": {
+   "They were sold only to schools": "Selling only to schools is never mentioned, and students in town clearly moved away from his shop.",
+   "They were older editions": "Nothing is said about old or new editions.",
+   "They reached buyers late": "Late delivery would not make Iqbal lose sales, and the text says nothing about it."
+  },
+  "tip": "An inference must follow from the words on the page. Do not add your own guesses.",
+  "words": [
+   [
+    "inferred",
+    "worked out from clues"
+   ],
+   [
+    "match",
+    "be equal to"
+   ]
+  ]
+ },
+ "reading-comprehension-inference-2": {
+  "answer": "Sales of novels",
+  "ask": "The rent is paid, but not by textbooks any more. We must work out what pays it now.",
+  "steps": [
+   "The textbook shelves were cleared away.",
+   "In their place came tables where students read free of charge.",
+   "Many readers “went home with a novel”. So they bought novels.",
+   "The passage says “it is no longer textbooks that pay it”.",
+   "So the rent is most likely paid by “Sales of novels”."
+  ],
+  "wrong": {
+   "Sales of textbooks": "The passage says directly that textbooks no longer pay the rent.",
+   "Fees for using the tables": "Reading at the tables is “free of charge”, so there are no fees.",
+   "Money from the online store": "The online store is the rival. It gives Iqbal no money."
+  },
+  "tip": "“Most likely” means join the clues. Here two lines together give the answer.",
+  "words": [
+   [
+    "free of charge",
+    "with no payment"
+   ]
+  ]
+ },
+ "reading-comprehension-inference-3": {
+  "answer": "Even the rival’s worker enjoys the shop",
+  "ask": "The last line says the online store’s delivery man often reads in the shop. We must say what this suggests.",
+  "steps": [
+   "The delivery man works for the rival, the online store.",
+   "When he has a free hour, he comes to Iqbal’s shop.",
+   "He sits at the second table, “lost in a detective story”. This means he is enjoying it very much.",
+   "So even a person from the other side likes the shop.",
+   "The suggestion is “Even the rival’s worker enjoys the shop”."
+  ],
+  "wrong": {
+   "The online store now sells detective stories": "He is reading the story in Iqbal’s shop. It says nothing about what the online store sells.",
+   "Iqbal has hired the delivery man": "He only reads there in free time. No job from Iqbal is mentioned.",
+   "The delivery man has lost his job": "He has “a free hour”, which shows he still has work at other hours."
+  },
+  "tip": "A last line often gives a small funny picture that proves the success of the main person.",
+  "words": [
+   [
+    "rival",
+    "a competitor"
+   ]
+  ]
+ },
+ "reading-comprehension-inference-4": {
+  "answer": "Admiring",
+  "ask": "We must say how the writer feels about Iqbal.",
+  "steps": [
+   "Read what the writer tells us he did: he found a new idea when sales fell.",
+   "He gave students tables and kept a book of requests.",
+   "The result is good: “the tables were full every evening”.",
+   "“The rent is still paid on time” shows he succeeded.",
+   "The writer shows him as clever and successful, so the tone is “Admiring”."
+  ],
+  "wrong": {
+   "Doubtful": "The writer reports the success without any question about it.",
+   "Critical": "No line blames Iqbal for any act.",
+   "Pitying": "Pity is for someone who suffers and fails. Iqbal solved his problem."
+  },
+  "tip": "Ask if the story ends well and if the writer’s words are warm. If yes, think of admiring.",
+  "words": [
+   [
+    "tone",
+    "the writer’s feeling"
+   ],
+   [
+    "admiring",
+    "showing respect and praise"
+   ]
+  ]
+ },
+ "reading-comprehension-inference-5": {
+  "answer": "They can be wrong when a person lies awake without moving",
+  "ask": "The passage says fitness bands estimate sleep. We must work out what this means for their readings.",
+  "steps": [
+   "Find the line “Nor are the readings as exact as they look.”",
+   "Most bands estimate sleep from movement and heart rate.",
+   "The example is “a person who lies still and worries”.",
+   "She is awake, but the band may say she slept well.",
+   "So readings “can be wrong when a person lies awake without moving”."
+  ],
+  "wrong": {
+   "They are correct only for people who walk a lot by day": "Nothing links correct sleep readings with walking a lot in the day.",
+   "They are more exact than the tests that a doctor can do": "The writer says “not as a doctor”, so bands are not better than a doctor’s tests.",
+   "They always show less sleep than the person really had": "The word “always” is too strong, and the example shows more sleep than real, not less."
+  },
+  "tip": "Options with “always”, “only” or “never” are often too strong for inference questions.",
+  "words": [
+   [
+    "estimate",
+    "make a careful guess"
+   ],
+   [
+    "exact",
+    "fully correct"
+   ]
+  ]
+ },
+ "reading-comprehension-inference-6": {
+  "answer": "Chasing a target can defeat its purpose",
+  "ask": "The passage describes someone walking around the bed at midnight. We must say what this example proves.",
+  "steps": [
+   "Read the line just before: “The trouble starts when the number becomes the goal.”",
+   "The goal of walking is better health.",
+   "This wearer walks only to finish the number.",
+   "She gets a tick on the screen but loses half an hour of sleep, which hurts health.",
+   "So the example shows that “Chasing a target can defeat its purpose”."
+  ],
+  "wrong": {
+   "Walking at night is better than walking by day": "The passage does not compare night walking with day walking as exercise.",
+   "Half an hour of sleep makes little difference": "The lost sleep is given as a real loss, not a small thing.",
+   "Bands should be switched off before bedtime": "The writer gives no advice about switching bands off."
+  },
+  "tip": "An example proves the sentence near it. Find that sentence first.",
+  "words": [
+   [
+    "defeat its purpose",
+    "work against the reason for doing it"
+   ],
+   [
+    "target",
+    "a goal"
+   ]
+  ]
+ },
+ "reading-comprehension-inference-7": {
+  "answer": "Balanced: they help, but they have limits",
+  "ask": "We must say what the writer thinks of fitness bands.",
+  "steps": [
+   "Good words: for some people a band “is exactly the push they need”.",
+   "Problems: people chase the number, and readings are not exact.",
+   "Then the writer says none of this “makes the devices useless”.",
+   "The last line: treat the band as a helpful friend, not as a doctor.",
+   "There is praise and there is a limit, so the attitude is “Balanced: they help, but they have limits”."
+  ],
+  "wrong": {
+   "Indifferent: it does not matter who uses them": "The writer clearly cares how people use bands and gives advice.",
+   "Enthusiastic: everybody should wear one": "The writer never says everybody should wear one, and lists real problems.",
+   "Hostile: they are a waste of money": "The writer says they are not useless, so they are not a waste."
+  },
+  "tip": "When a passage gives both good and bad sides, check the balanced option first.",
+  "words": [
+   [
+    "attitude",
+    "way of thinking about something"
+   ],
+   [
+    "hostile",
+    "strongly against"
+   ]
+  ]
+ },
+ "reading-comprehension-inference-8": {
+  "answer": "People were looking for a quiet place to work",
+  "ask": "A small meeting room was often taken by one person with a laptop. We must say why.",
+  "steps": [
+   "The office walls were removed.",
+   "The result was noise. People wore large headphones.",
+   "A meeting room has walls and a door, so it is quiet.",
+   "A single person with a laptop does not need it for a meeting.",
+   "So the reason is “People were looking for a quiet place to work”."
+  ],
+  "wrong": {
+   "Clients had started to visit the office every day": "No clients or visitors appear anywhere in the passage.",
+   "The firm had bought too few desks for its staff": "Nothing says desks were too few. The problem was noise.",
+   "The network did not work well at the open desks": "No network trouble is mentioned. Messages were being sent without difficulty."
+  },
+  "tip": "Read the sentences just before the detail. They usually give its cause.",
+  "words": [
+   [
+    "headphones",
+    "things worn on the ears to hear sound"
+   ]
+  ]
+ },
+ "reading-comprehension-inference-9": {
+  "answer": "They bring back much of what the firm had removed",
+  "ask": "The managers bring tall screens to solve the problem. We must say what this suggests.",
+  "steps": [
+   "At first the firm removed every wall.",
+   "Now it puts screens between desks.",
+   "Each screen is “about the height of a wall”.",
+   "So the screens do almost the same job as the walls.",
+   "The suggestion is that “They bring back much of what the firm had removed”."
+  ],
+  "wrong": {
+   "They were first suggested by members of the staff": "The management announced the screens. The staff only welcomed them.",
+   "They will soon be replaced by real walls again": "Nothing is said about real walls coming back later.",
+   "They have made the office noisier than before": "The passage gives no sign that screens add noise. Staff welcomed them."
+  },
+  "tip": "When a writer gives the size of something, ask why. Here the size compares it to a wall.",
+  "words": [
+   [
+    "screen",
+    "a light wall that divides space"
+   ]
+  ]
+ },
+ "reading-comprehension-inference-10": {
+  "answer": "Gently mocking",
+  "ask": "We must name the feeling of the whole passage.",
+  "steps": [
+   "The firm said open space would make ideas flow. The writer replies: “What flowed was mostly noise.”",
+   "The managers study the facts “with great care” and then basically bring walls back.",
+   "The newsletter calls this “a bold new idea”, which is funny because it is not new.",
+   "The writer is laughing softly at the firm, with no harsh words.",
+   "So the tone is “Gently mocking”."
+  ],
+  "wrong": {
+   "Bitterly angry": "There are no strong angry words or attacks on anyone.",
+   "Openly grateful": "The writer thanks nobody. The praise in the story is meant as a joke.",
+   "Deeply worried": "The writer shows no fear about health or the future."
+  },
+  "tip": "If the praise in a passage sounds too grand for the facts, the writer is probably mocking.",
+  "words": [
+   [
+    "mocking",
+    "making fun of"
+   ],
+   [
+    "grateful",
+    "thankful"
+   ]
+  ]
+ },
+ "reading-comprehension-words-context-1": {
+  "answer": "rented out",
+  "ask": "We must find the meaning of “let” in “the top floors were let cheaply to servants and poor students”.",
+  "steps": [
+   "“Let” has more than one meaning. The sentence around it decides.",
+   "Here the floors were given to people “cheaply”, so money was paid.",
+   "Later the passage calls people in the building “tenants”. A tenant pays rent.",
+   "So “let” means “rented out”.",
+   "Test it: “the top floors were rented out cheaply to servants”. The answer is “rented out”."
+  ],
+  "wrong": {
+   "sold off": "Sold off would make the servants owners, but the passage speaks of tenants.",
+   "allowed": "“Allowed” is the common meaning, but floors cannot be “allowed cheaply to” someone.",
+   "left empty": "The floors had people in them, so they were not empty."
+  },
+  "tip": "Put each option into the sentence. Keep the one that reads well.",
+  "words": [
+   [
+    "tenant",
+    "a person who pays rent"
+   ]
+  ]
+ },
+ "reading-comprehension-words-context-2": {
+  "answer": "daring",
+  "ask": "The passage says Otis gave “a bold demonstration”. We must find the meaning of “bold”.",
+  "steps": [
+   "Read what he did: he stood on a raised platform and had the rope cut.",
+   "This was dangerous. A snapped rope could mean death.",
+   "A person who does a risky thing in front of others has courage.",
+   "The word for brave and ready to take risk is “daring”.",
+   "So “bold” means “daring”."
+  ],
+  "wrong": {
+   "rude": "“rude” means not polite. It is a different kind of boldness that does not fit a safety show.",
+   "secret": "It was done in front of people, so it was not secret.",
+   "careless": "He had designed a brake before the test, so he was careful, not careless."
+  },
+  "tip": "Read the next sentence or two. They show the action that explains the word.",
+  "words": [
+   [
+    "demonstration",
+    "showing how something works"
+   ]
+  ]
+ },
+ "reading-comprehension-words-context-3": {
+  "answer": "wanted by many people",
+  "ask": "The top floor became “the most sought-after address in the building”. We must explain “sought-after”.",
+  "steps": [
+   "“Sought” is the past of “seek”, which means look for and try to get.",
+   "Rich tenants moved up to enjoy light, quiet and view.",
+   "So many people now wanted the top floor.",
+   "A thing that many try to get is “sought-after”.",
+   "The meaning is “wanted by many people”."
+  ],
+  "wrong": {
+   "difficult to find": "The top floor was easy to find. The point is that people wanted it.",
+   "built most recently": "The passage does not say the top floor was the newest.",
+   "seen from far away": "The view from the floor is mentioned, not how far away it can be seen."
+  },
+  "tip": "“Sought” is the past of “seek”. If many people seek a thing, many people want it.",
+  "words": [
+   [
+    "seek",
+    "try to get"
+   ]
+  ]
+ },
+ "reading-comprehension-words-context-4": {
+  "answer": "the lift",
+  "ask": "The last sentence says “Without it, there would be little point in building upwards at all.” We must say what “it” means.",
+  "steps": [
+   "A pronoun like “it” points back to a noun said before.",
+   "The sentence before says: “The lift also changed the shape of cities.”",
+   "So the writer is still talking about the lift.",
+   "Test it: “Without the lift, there would be little point in building upwards.” This makes sense.",
+   "So “it” means “the lift”."
+  ],
+  "wrong": {
+   "the view": "Without a view, people could still build tall. The view is not what makes height usable.",
+   "the top floor": "The top floor exists only in a tall building. It cannot be the reason to build upwards.",
+   "the city": "“the city” is in the sentence before, but it cannot be what lets us build up."
+  },
+  "tip": "Put the noun in place of “it” and check if the sentence still makes sense.",
+  "words": [
+   [
+    "refer to",
+    "point to"
+   ]
+  ]
+ },
+ "reading-comprehension-words-context-5": {
+  "answer": "protects",
+  "ask": "Makers say a smaller packet “spares poor families from a sudden jump in price”. We must explain “spares”.",
+  "steps": [
+   "Makers are defending what they do, so the sentence must show a good effect.",
+   "A “sudden jump in price” is bad for poor families.",
+   "The packet keeps them away from this bad thing.",
+   "To keep someone away from harm is to protect them.",
+   "So “spares” means “protects”."
+  ],
+  "wrong": {
+   "gives away": "“gives away” means give free. The sentence does not say poor families are given a gift.",
+   "saves up": "“saves up” means collect money over time. It does not fit “spares families from”.",
+   "charges": "“charges” means asks for money, which is the opposite of helping."
+  },
+  "tip": "“Spare someone from” means save them from something unpleasant.",
+  "words": [
+   [
+    "spare from",
+    "keep away from something bad"
+   ]
+  ]
+ },
+ "reading-comprehension-words-context-6": {
+  "answer": "not persuaded by it",
+  "ask": "The passage says critics “are not moved by this argument”. We must explain this.",
+  "steps": [
+   "The argument is the makers’ defence: correct label and no price jump.",
+   "Read the next sentence. It gives the critics’ view.",
+   "They say a change printed in tiny letters is meant to be missed.",
+   "So they heard the defence, but they still disagree.",
+   "“Not moved” means “not persuaded by it”."
+  ],
+  "wrong": {
+   "not aware of it": "The critics answer the argument, so they know about it.",
+   "not harmed by it": "Nobody is talking about harm from the argument itself.",
+   "not slowed down by it": "“Moved” here is about the mind, not about speed or slowing down."
+  },
+  "tip": "“Moved” in talk about ideas or feelings means changed inside, not changed place.",
+  "words": [
+   [
+    "critic",
+    "a person who finds fault"
+   ],
+   [
+    "persuade",
+    "make someone agree"
+   ]
+  ]
+ },
+ "reading-comprehension-words-context-7": {
+  "answer": "not exciting",
+  "ask": "The writer calls the best defence “a dull one”. We must find what “dull” means here.",
+  "steps": [
+   "The defence is: turn the packet over and compare the price of every hundred grams.",
+   "This is slow, ordinary work.",
+   "It is useful, but no one finds it fun.",
+   "When “dull” describes a task, it means “not exciting”.",
+   "So the answer is “not exciting”."
+  ],
+  "wrong": {
+   "not clever": "“not clever” would say the method is foolish, but the writer calls it the best.",
+   "not bright": "“not bright” is about weak light or colour, or a person who is slow to learn. It does not suit a way of checking prices.",
+   "not sharp": "“not sharp” is about a knife or pencil that does not cut or write finely, or a slow mind. It does not suit a way of checking prices."
+  },
+  "tip": "A word has many meanings. Pick the one that suits the thing it describes here.",
+  "words": [
+   [
+    "defence",
+    "a way to protect yourself"
+   ]
+  ]
+ },
+ "reading-comprehension-words-context-8": {
+  "answer": "strip",
+  "ask": "The passage speaks of “a healthy belt of mangroves”. We must find the meaning of “belt”.",
+  "steps": [
+   "A mangrove forest grows along the shore.",
+   "It stands between the sea and the land and weakens the waves.",
+   "A long narrow area like this is called a “belt”.",
+   "A strip is also a long narrow area.",
+   "So “belt” means a “strip”."
+  ],
+  "wrong": {
+   "strap": "A strap is a thin band of cloth or leather. A forest cannot be a strap.",
+   "blow": "“Belt” can be slang for a hit, but a healthy blow of mangroves makes no sense.",
+   "buckle": "A buckle is the metal clip on a waist belt."
+  },
+  "tip": "Think of shape. A belt is long and narrow, and so is a strip.",
+  "words": [
+   [
+    "strip",
+    "a long narrow piece"
+   ],
+   [
+    "mangrove",
+    "a tree that grows in salty coastal mud"
+   ]
+  ]
+ },
+ "reading-comprehension-words-context-9": {
+  "answer": "Young sea animals grow there in safety",
+  "ask": "The writer calls the forest “a nursery”. We must say why.",
+  "steps": [
+   "Find the sentence: “The forest is also a nursery”.",
+   "The rest of the sentence explains it.",
+   "Young fish and crabs hide there until they are big enough for the open sea.",
+   "A nursery is a place where the young are kept safe while they grow.",
+   "So the reason is “Young sea animals grow there in safety”."
+  ],
+  "wrong": {
+   "Sick fish and crabs are treated there": "No treatment of sick animals is mentioned.",
+   "Small children are looked after there": "A nursery for children is a real meaning, but the passage talks about fish and crabs.",
+   "Seedlings are grown there to be sold": "A plant nursery grows seedlings for sale, but selling is never mentioned here."
+  },
+  "tip": "When a word is used as a picture, the words right after it usually explain it.",
+  "words": [
+   [
+    "nursery",
+    "a safe place where young ones grow"
+   ]
+  ]
+ },
+ "reading-comprehension-words-context-10": {
+  "answer": "the seedlings",
+  "ask": "We must say what “them” means in “The tide must reach them”.",
+  "steps": [
+   "Read the sentence before: replanting is not a matter of pushing seedlings into any patch of mud.",
+   "“Them” is plural and points to something in that sentence.",
+   "The next words say “or they will drown or dry out”.",
+   "A young plant can drown in too much water or dry out with too little.",
+   "So “them” means “the seedlings”."
+  ],
+  "wrong": {
+   "the fish and crabs": "Fish and crabs live in water, so they are not drowned by the tide in this sense.",
+   "the fishing families": "Fishing families are not planted in mud and are named much earlier.",
+   "the patches of mud": "Mud cannot drown. The mud is only where the plants go."
+  },
+  "tip": "Check which noun can do what follows. Here the noun must be able to drown or dry out.",
+  "words": [
+   [
+    "seedling",
+    "a very young plant"
+   ],
+   [
+    "tide",
+    "the regular rise and fall of the sea"
+   ]
+  ]
+ },
+ "reading-comprehension-1": {
+  "answer": "Remote work kept output steady but made informal learning harder",
+  "ask": "The passage is about work moving online. We must find the main point.",
+  "steps": [
+   "It begins with a fear: people would work less.",
+   "Surveys showed output “held steady”, and in some teams it rose.",
+   "Then “What suffered was harder to measure.” New staff learned more slowly and free advice was lost.",
+   "The main point needs both sides.",
+   "So it is “Remote work kept output steady but made informal learning harder”."
+  ],
+  "wrong": {
+   "Remote work lowers output": "The passage says output held steady or rose, not that it fell.",
+   "Offices should never have moved online": "The firms chose a mix. The writer never says offices should not have moved online.",
+   "New employees dislike working from home": "The passage says new staff learned slowly, not that they dislike home working."
+  },
+  "tip": "If a passage has a “but” turn, the main point usually holds both halves.",
+  "words": [
+   [
+    "output",
+    "amount of work done"
+   ],
+   [
+    "informal",
+    "not planned or official"
+   ]
+  ]
+ },
+ "reading-comprehension-2": {
+  "answer": "They could not overhear colleagues solving problems",
+  "ask": "New employees needed more time to learn their work. We must find why.",
+  "steps": [
+   "Find the sentence about new employees.",
+   "It says they “took longer to learn how things were done”.",
+   "The reason comes after “because”.",
+   "“They could no longer overhear a colleague solving a problem.”",
+   "So the answer is “They could not overhear colleagues solving problems”."
+  ],
+  "wrong": {
+   "They had less training material": "Training material is never mentioned.",
+   "Their managers were too busy": "The passage says nothing about managers being busy.",
+   "They worked shorter hours": "Output held steady, and shorter hours are never mentioned."
+  },
+  "tip": "Look for “because” near the words in the question.",
+  "words": [
+   [
+    "overhear",
+    "hear talk that is not said to you"
+   ],
+   [
+    "colleague",
+    "a person you work with"
+   ]
+  ]
+ },
+ "reading-comprehension-3": {
+  "answer": "Combine in-person and home working",
+  "ask": "Several firms made a choice about where to work. We must find it.",
+  "steps": [
+   "Go to the last sentence, which starts “Several firms”.",
+   "It says they have “settled on a mix”.",
+   "People meet in person for training and planning.",
+   "Focused work is done at home.",
+   "So they chose to “Combine in-person and home working”."
+  ],
+  "wrong": {
+   "Return fully to the office": "Only some activities happen in person, so it is not a full return.",
+   "Work fully from home": "Training and planning are done face to face, so it is not all from home.",
+   "Stop training new staff": "Training is one of the reasons to meet, so it has not stopped."
+  },
+  "tip": "“A mix” in the passage means “combine” in the options.",
+  "words": [
+   [
+    "settle on",
+    "decide on"
+   ]
+  ]
+ },
+ "reading-comprehension-4": {
+  "answer": "used to come without any planning",
+  "ask": "The passage says “Informal advice, once free, now needed a scheduled call.” We must explain what this suggests.",
+  "steps": [
+   "“Free” here is not only about money.",
+   "It is compared with “now needed a scheduled call”.",
+   "A scheduled call has to be planned in advance.",
+   "So earlier, the advice needed no planning. You just asked.",
+   "The meaning is that it “used to come without any planning”."
+  ],
+  "wrong": {
+   "was never useful": "The passage treats the loss of advice as a harm, so it was useful.",
+   "had to be paid for": "No payment is mentioned. “Free” is the opposite of effort here.",
+   "was given only by managers": "The example is about colleagues, not only managers."
+  },
+  "tip": "Compare the “once” part with the “now” part. The difference gives the meaning.",
+  "words": [
+   [
+    "scheduled",
+    "fixed for a time"
+   ]
+  ]
+ },
+ "reading-comprehension-5": {
+  "answer": "Piped supply arrived",
+  "ask": "Old ponds and stepwells were left unused. We must say why.",
+  "steps": [
+   "Find the word “abandoned”.",
+   "The sentence says: “When piped supply arrived, many of these structures were abandoned.”",
+   "“Abandoned” means left and not cared for.",
+   "Water now came through pipes, so people thought the ponds were not needed.",
+   "So the reason is “Piped supply arrived”."
+  ],
+  "wrong": {
+   "They were unsafe": "Safety is never mentioned.",
+   "The rains stopped": "The passage says monsoons still come, and never says rain stopped.",
+   "The government closed them": "No government action is mentioned."
+  },
+  "tip": "A “when” clause often holds the cause.",
+  "words": [
+   [
+    "abandoned",
+    "left without care"
+   ],
+   [
+    "silt",
+    "fine mud carried by water"
+   ]
+  ]
+ },
+ "reading-comprehension-6": {
+  "answer": "Groundwater levels fell",
+  "ask": "Borewells replaced the old ponds. We must say what happened next.",
+  "steps": [
+   "Find the sentence with “Borewells took over”.",
+   "The rest of it says “and groundwater levels began to fall”.",
+   "Groundwater is the water stored under the earth.",
+   "Borewells pull this water up, so less is left.",
+   "So the answer is “Groundwater levels fell”."
+  ],
+  "wrong": {
+   "Rainfall increased": "Rainfall is not said to change at all.",
+   "Pipes were removed": "Pipes were not removed. The writer says pipes are not bad.",
+   "Ponds were cleared at once": "The ponds were cleared only in the last few decades, not at once."
+  },
+  "tip": "Find the exact name in the question and read to the end of that sentence.",
+  "words": [
+   [
+    "borewell",
+    "a deep narrow well made by drilling"
+   ]
+  ]
+ },
+ "reading-comprehension-7": {
+  "answer": "An aquifer needs several monsoons to recover",
+  "ask": "Ponds were cleared, but results took time. We must say why.",
+  "steps": [
+   "Find the words “The results are not immediate”.",
+   "“Since” here means “because”.",
+   "The reason: “an aquifer takes several monsoons to recover”.",
+   "An aquifer is a layer under the ground that holds water. It fills slowly.",
+   "So the answer is “An aquifer needs several monsoons to recover”."
+  ],
+  "wrong": {
+   "The work is badly done": "Nothing says the cleaning was done badly. Dry wells began to hold water.",
+   "People do not use the water": "Use of the water is not discussed as a reason for delay.",
+   "Silt returns every year": "Silt filled ponds after they were abandoned. The passage does not say it returns every year."
+  },
+  "tip": "“Since” after a fact usually introduces its reason.",
+  "words": [
+   [
+    "aquifer",
+    "underground layer that holds water"
+   ],
+   [
+    "monsoon",
+    "the rainy season"
+   ]
+  ]
+ },
+ "reading-comprehension-8": {
+  "answer": "New systems can work alongside old ones",
+  "ask": "We must pick the statement the writer would agree with.",
+  "steps": [
+   "Read the last sentence.",
+   "It says “The lesson is not that pipes are bad”.",
+   "It adds that a new system “should not make people forget the old one”.",
+   "So both can be kept and used.",
+   "The writer would agree that “New systems can work alongside old ones”."
+  ],
+  "wrong": {
+   "Pipes should be removed": "The writer says pipes are not bad, so removing them is not the idea.",
+   "Old systems are always better": "“Always better” is too strong. The writer never says this.",
+   "Borewells solved the problem": "Borewells were followed by falling groundwater, so they did not solve it."
+  },
+  "tip": "Choose the balanced statement and avoid ones with “always”.",
+  "words": [
+   [
+    "alongside",
+    "together with"
+   ]
+  ]
+ },
+ "reading-comprehension-9": {
+  "answer": "The setting",
+  "ask": "The passage is about forming habits. We must find what matters most.",
+  "steps": [
+   "People often blame low willpower.",
+   "Researchers give a different view: “the setting matters more”.",
+   "The setting means the things around you.",
+   "The book on the pillow and the phone in another room are examples.",
+   "So the answer is “The setting”."
+  ],
+  "wrong": {
+   "Willpower": "The passage says people blame willpower, but researchers say something else matters more.",
+   "Strict rules": "The phone example works “without any rule being made”.",
+   "Rewards": "Rewards are never mentioned."
+  },
+  "tip": "A view that “People often” hold is usually corrected in the next sentence. Choose the correction.",
+  "words": [
+   [
+    "willpower",
+    "power to control yourself"
+   ],
+   [
+    "setting",
+    "surroundings"
+   ]
+  ]
+ },
+ "reading-comprehension-10": {
+  "answer": "To show how fewer steps make an action likelier",
+  "ask": "The writer speaks of a book kept on a pillow. We must say why.",
+  "steps": [
+   "A book on the pillow is easy to pick up. A book on a shelf needs more steps.",
+   "People with the book on the pillow read more.",
+   "The next sentence says: “reduce the number of steps between intention and action”.",
+   "So the example proves that idea.",
+   "The answer is “To show how fewer steps make an action likelier”."
+  ],
+  "wrong": {
+   "To praise reading at night": "The place of the book matters, not the time of reading.",
+   "To show that readers are determined": "The passage says both people are equally determined, so effort is not the point.",
+   "To compare books with phones": "The phone comes later as a reverse example. The two objects are not compared."
+  },
+  "tip": "The sentence after an example often says what it proves.",
+  "words": [
+   [
+    "intention",
+    "what you plan to do"
+   ],
+   [
+    "determined",
+    "having a strong wish"
+   ]
+  ]
+ },
+ "reading-comprehension-11": {
+  "answer": "When arranging the surroundings once",
+  "ask": "We must find when the writer says discipline helps most.",
+  "steps": [
+   "Go to the last sentence.",
+   "“Discipline still counts, but it is most useful when spent once”.",
+   "It is spent “on arranging the surroundings”.",
+   "The writer says this is better than daily fighting against temptation.",
+   "So the answer is “When arranging the surroundings once”."
+  ],
+  "wrong": {
+   "When resisting temptation every day": "Resisting every day is the way the writer advises against.",
+   "When making new rules": "New rules are not suggested. The phone example needs no rule.",
+   "When reading at night": "Night reading has nothing to do with discipline in this passage."
+  },
+  "tip": "Watch for “rather than”. The part after it is the rejected idea.",
+  "words": [
+   [
+    "resist",
+    "fight against"
+   ],
+   [
+    "temptation",
+    "a strong wish to do something not good"
+   ]
+  ]
+ },
+ "reading-comprehension-12": {
+  "answer": "greatly",
+  "ask": "The passage says moving a phone “cuts its use sharply”. We must explain “sharply”.",
+  "steps": [
+   "“Cuts its use” means makes people use it less.",
+   "“Sharply” tells how big this fall is.",
+   "When we say prices fell sharply, we mean they fell a lot.",
+   "So “sharply” here means “greatly”.",
+   "Test it: “moving a phone to another room cuts its use greatly”. The answer is “greatly”."
+  ],
+  "wrong": {
+   "painfully": "“painfully” is about hurt, which a knife might cause. No pain is involved here.",
+   "slowly": "“slowly” is about speed, and it does not show a big change.",
+   "cleverly": "“cleverly” can describe a clever person, not the size of a fall."
+  },
+  "tip": "With words about rise and fall, “sharply” means a big and quick change.",
+  "words": [
+   [
+    "sharply",
+    "by a large amount"
+   ]
+  ]
+ }
+}

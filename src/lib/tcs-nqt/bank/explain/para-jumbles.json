@@ -1,0 +1,956 @@
+{
+ "para-jumbles-four-sentences-1": {
+  "answer": "QRPS",
+  "ask": "Four sentences tell a story of a train ticket. We must put them in order.",
+  "steps": [
+   "Q names “Imran” and “a ticket”, so it opens the story.",
+   "R says the ticket was missing at the gate. This comes next.",
+   "P says he ran back and found it on the counter.",
+   "S says the train was late and he got in. This ends the story.",
+   "The order is Q, R, P, S, so the answer is “QRPS”."
+  ],
+  "wrong": {
+   "QRSP": "QRSP has him get in before he finds the ticket.",
+   "QPRS": "QPRS has him find the ticket before it is missing.",
+   "RQPS": "RQPS starts with “the ticket” and “he” before we know who or which ticket."
+  },
+  "tip": "Find the sentence with a name and “a”. It is usually first.",
+  "words": [
+   [
+    "counter",
+    "the desk where tickets are sold"
+   ]
+  ]
+ },
+ "para-jumbles-four-sentences-2": {
+  "answer": "PSQR",
+  "ask": "Four sentences tell of a hungry dog. We must put them in order.",
+  "steps": [
+   "P begins with “A hungry dog”, the first meeting. It comes first.",
+   "S says the postmaster gave it some rice.",
+   "Q says “It ate the food”. The food is the rice from S, so Q follows S.",
+   "R says “now sleeps beside his desk”. “His” is the postmaster, and “now” ends the story.",
+   "The order is P, S, Q, R, so the answer is “PSQR”."
+  ],
+  "wrong": {
+   "PSRQ": "PSRQ puts the ending “now sleeps” before the dog has eaten the food.",
+   "PQSR": "PQSR has the dog eat “the food” before any food is given.",
+   "SPQR": "SPQR starts with “it”, before any dog is mentioned."
+  },
+  "tip": "“The food” needs the food named first. Look for such links.",
+  "words": [
+   [
+    "refused",
+    "said no to"
+   ]
+  ]
+ },
+ "para-jumbles-four-sentences-3": {
+  "answer": "QSPR",
+  "ask": "Four sentences tell how Shalini looked for a job. We must order them.",
+  "steps": [
+   "Q names Shalini and her wish. It is first.",
+   "S says “So she first wrote a one-page resume”. “First” marks the start of her actions.",
+   "P says “Next, she sent it”. “It” is the resume.",
+   "R says “One of them called her”. “Them” means the three companies in P.",
+   "The order is Q, S, P, R, so the answer is “QSPR”."
+  ],
+  "wrong": {
+   "SQPR": "SQPR starts with “So she”, before we know who she is or why.",
+   "QPSR": "QPSR sends “it” before the resume is written.",
+   "QSRP": "QSRP has “one of them” call before any company gets the resume."
+  },
+  "tip": "Order words like “first” and “next” give the line quickly.",
+  "words": [
+   [
+    "resume",
+    "a short paper about your studies and work"
+   ]
+  ]
+ },
+ "para-jumbles-four-sentences-4": {
+  "answer": "RPSQ",
+  "ask": "Four sentences tell about a fallen tree and a late bus. We must order them.",
+  "steps": [
+   "R names “A tree” for the first time. It opens.",
+   "P says “It blocked both lanes”. “It” is the tree.",
+   "S says “Because of this”, a bus took a longer road. “This” is the blocked road.",
+   "Q says “Its passengers” arrived late. “Its” means the bus in S.",
+   "The order is R, P, S, Q, so the answer is “RPSQ”."
+  ],
+  "wrong": {
+   "RPQS": "RPQS puts “Its passengers” before any bus is named.",
+   "PRSQ": "PRSQ starts with “It”, with nothing for it to point to.",
+   "RSPQ": "RSPQ takes a longer road before the road is said to be blocked."
+  },
+  "tip": "Link each “it”, “this” and “its” to the noun just before.",
+  "words": [
+   [
+    "lane",
+    "a line of the road for vehicles"
+   ]
+  ]
+ },
+ "para-jumbles-four-sentences-5": {
+  "answer": "SPRQ",
+  "ask": "Four sentences tell how Velcro was invented. We must order them.",
+  "steps": [
+   "S gives the year, full name and the event. It opens.",
+   "P says “he looked at one of them”. “Them” means the burrs in S.",
+   "R says “Its surface” had tiny hooks. “Its” is the burr under the microscope.",
+   "Q says he spent years “copying this idea”. The idea is the hooks in R.",
+   "The order is S, P, R, Q, so the answer is “SPRQ”."
+  ],
+  "wrong": {
+   "SRPQ": "SRPQ talks about “Its surface” right after many burrs, before one is chosen.",
+   "SPQR": "SPQR copies “this idea” before the hooks are described.",
+   "PSRQ": "PSRQ starts with “he” and “them” with no one named yet."
+  },
+  "tip": "The full name with a date is nearly always the first sentence.",
+  "words": [
+   [
+    "burrs",
+    "seed cases that stick to clothes"
+   ],
+   [
+    "microscope",
+    "a tool to see very small things"
+   ]
+  ]
+ },
+ "para-jumbles-four-sentences-6": {
+  "answer": "SQPR",
+  "ask": "Four sentences tell of a bank and complaints. We must order them.",
+  "steps": [
+   "S says the bank hired ten more people. It introduces the story.",
+   "Q says “Yet the number of complaints did not fall”. “Yet” turns against the hiring.",
+   "P says the manager listened “to find out why”. “Why” means why complaints did not fall.",
+   "R says “She heard polite voices”. This is what the manager found.",
+   "The order is S, Q, P, R, so the answer is “SQPR”."
+  ],
+  "wrong": {
+   "QSPR": "QSPR starts with “Yet”, which needs an earlier sentence.",
+   "SPQR": "SPQR asks “why” before any problem is given.",
+   "SQRP": "SQRP has “She” before the manager is mentioned."
+  },
+  "tip": "A sentence that starts with “Yet” can never be first.",
+  "words": [
+   [
+    "polite",
+    "having good manners"
+   ]
+  ]
+ },
+ "para-jumbles-four-sentences-7": {
+  "answer": "RQSP",
+  "ask": "Four sentences tell why some farmers leave dry leaves on fields. We must order them.",
+  "steps": [
+   "R introduces “a layer of dry leaves”. It comes first.",
+   "Q says “The layer shades the ground” and slows water loss.",
+   "S says “This keeps the soil wet”. “This” is the slower loss of water.",
+   "P says “As a result” pumps run less. This is the final effect.",
+   "The order is R, Q, S, P, so the answer is “RQSP”."
+  ],
+  "wrong": {
+   "RQPS": "RQPS says pumps run less before saying the soil stays wet.",
+   "QRSP": "QRSP starts with “The layer” before any layer is named.",
+   "SRQP": "SRQP starts with “This”, with nothing before it."
+  },
+  "tip": "Follow the chain of cause and effect from the first action to the last result.",
+  "words": [
+   [
+    "shade",
+    "keep the sun off"
+   ]
+  ]
+ },
+ "para-jumbles-four-sentences-8": {
+  "answer": "SRQP",
+  "ask": "Four sentences tell of Naveen’s novel. We must order them.",
+  "steps": [
+   "S names Naveen and the novel. It opens.",
+   "R says most friends forgot “it”, which means the novel.",
+   "Q says his sister Leela, “however”, kept asking. This is the opposite of friends.",
+   "P says “She got her answer”. “She” is Leela.",
+   "The order is S, R, Q, P, so the answer is “SRQP”."
+  ],
+  "wrong": {
+   "SRPQ": "SRPQ gives “She” her answer before Leela is introduced.",
+   "RSQP": "RSQP starts with “his” and “it” before Naveen is named.",
+   "SQRP": "SQRP puts “however” straight after the start, with nobody yet to contrast."
+  },
+  "tip": "“However” needs an opposite idea right before it.",
+  "words": [
+   [
+    "novel",
+    "a long story book"
+   ]
+  ]
+ },
+ "para-jumbles-four-sentences-9": {
+  "answer": "QSPR",
+  "ask": "Four sentences tell of a juice machine. We must order them.",
+  "steps": [
+   "Q says “a juice machine” was put in June. It opens.",
+   "S says “At first” it was empty by noon.",
+   "P says “By August, though” hardly anyone used it.",
+   "R gives “The reason”: a cheaper shop across the road.",
+   "The order is Q, S, P, R, so the answer is “QSPR”."
+  ],
+  "wrong": {
+   "QSRP": "QSRP gives the reason before the drop in use is mentioned.",
+   "QPSR": "QPSR puts August before “At first”.",
+   "SQPR": "SQPR starts with “the machine” before it is introduced."
+  },
+  "tip": "Put times in order: June, at first, August.",
+  "words": [
+   [
+    "hardly anyone",
+    "almost nobody"
+   ]
+  ]
+ },
+ "para-jumbles-four-sentences-10": {
+  "answer": "RSQP",
+  "ask": "Four sentences are about the memory of goldfish. We must order them.",
+  "steps": [
+   "R gives what “Many people believe”. It opens.",
+   "S says experiments “however” disagree.",
+   "Q gives “one kind of test”, an example of the experiments.",
+   "P says weeks later the fish still remember “how to do it”, which is pressing the lever.",
+   "The order is R, S, Q, P, so the answer is “RSQP”."
+  ],
+  "wrong": {
+   "SRQP": "SRQP starts with “however”, with no belief to go against.",
+   "RQSP": "RQSP gives a test before any experiments are mentioned.",
+   "RSPQ": "RSPQ says “them” and “do it” before the fish and lever appear."
+  },
+  "tip": "A common belief followed by “however” is a usual opening pair.",
+  "words": [
+   [
+    "experiment",
+    "a test to learn something"
+   ]
+  ]
+ },
+ "para-jumbles-fixed-ends-1": {
+  "answer": "PSQR",
+  "ask": "Sentence 1 says Deepa wanted to learn swimming. We must order P, Q, R and S after it.",
+  "steps": [
+   "Her wish leads to action. P says “So she joined a class”. It comes next.",
+   "S says “On the first day, she was afraid”. This is the start of the class.",
+   "Q says “After a week, she could float”. This is later.",
+   "R says “Now she swims twenty lengths”. This is today, the end.",
+   "The order is P, S, Q, R, so the answer is “PSQR”."
+  ],
+  "wrong": {
+   "PQSR": "PQSR has her float after a week before the first day.",
+   "SPQR": "SPQR talks of the first day of class before she joins it.",
+   "PSRQ": "PSRQ puts “Now” before “After a week”."
+  },
+  "tip": "Follow time words: first day, after a week, now.",
+  "words": [
+   [
+    "float",
+    "stay on top of water"
+   ]
+  ]
+ },
+ "para-jumbles-fixed-ends-2": {
+  "answer": "QSPR",
+  "ask": "Sentence 1 says the printer stopped. We must order the other four.",
+  "steps": [
+   "The next step for a broken printer is to call help. Q says the manager called “a technician”.",
+   "S says “The technician opened the back cover”.",
+   "P says “He found a piece of paper”.",
+   "R says “After he removed it”, the printer worked.",
+   "The order is Q, S, P, R, so the answer is “QSPR”."
+  ],
+  "wrong": {
+   "SQPR": "SQPR has “The technician” open the cover before anyone calls one.",
+   "QSRP": "QSRP removes “it” before the paper is found.",
+   "QPSR": "QPSR finds the paper inside before the cover is opened."
+  },
+  "tip": "“A technician” comes before “the technician”.",
+  "words": [
+   [
+    "technician",
+    "a person who repairs machines"
+   ]
+  ]
+ },
+ "para-jumbles-fixed-ends-3": {
+  "answer": "RQSP",
+  "ask": "The last line says this is how the college got a music club. We must order the four before it.",
+  "steps": [
+   "R introduces “Three students” who play guitar. It comes first.",
+   "Q says “They practised in an empty classroom”.",
+   "S says “others ... asked to join”.",
+   "P says the group grew to twenty and got “a proper room”. This leads to “music club”.",
+   "The order is R, Q, S, P, so the answer is “RQSP”."
+  ],
+  "wrong": {
+   "RSQP": "RSQP has others stop at the door before anyone practises.",
+   "QRSP": "QRSP starts with “They” before the students are named.",
+   "RQPS": "RQPS has the group grow to twenty before others ask to join."
+  },
+  "tip": "For a fixed last line, find what leads straight to it.",
+  "words": [
+   [
+    "principal",
+    "head of a college"
+   ]
+  ]
+ },
+ "para-jumbles-fixed-ends-4": {
+  "answer": "QPSR",
+  "ask": "Sentence 1 says coffee needs patience. We must order the steps.",
+  "steps": [
+   "Q says “First, press the coffee powder”. “First” marks step one.",
+   "P says “Then pour hot water over it”. “It” is the powder.",
+   "S says that after fifteen minutes coffee collects below.",
+   "R says “Finally, mix this”. “This” is the collected coffee.",
+   "The order is Q, P, S, R, so the answer is “QPSR”."
+  ],
+  "wrong": {
+   "QPRS": "QPRS mixes the coffee with milk before it has collected.",
+   "PQSR": "PQSR pours water before the powder is put in.",
+   "QSPR": "QSPR waits for coffee before any water is poured."
+  },
+  "tip": "“First” and “Finally” fix the two ends.",
+  "words": [
+   [
+    "patience",
+    "waiting calmly"
+   ]
+  ]
+ },
+ "para-jumbles-fixed-ends-5": {
+  "answer": "SQPR",
+  "ask": "Sentences 1 and 6 frame the story of penicillin. We must order the four between.",
+  "steps": [
+   "S says “Before he left” he put dishes of bacteria on a bench. This follows the holiday line.",
+   "Q says “One of these dishes now had” mould.",
+   "P says around “the mould” the bacteria had died.",
+   "R says he “guessed” the mould made something. Line 6 calls it “this substance”.",
+   "The order is S, Q, P, R, so the answer is “SQPR”."
+  ],
+  "wrong": {
+   "SPQR": "SPQR speaks of “the mould” before any mould is found.",
+   "QSPR": "QSPR talks of “these dishes” before any dishes are mentioned.",
+   "SQRP": "SQRP has him guess what killed “them” before we read that bacteria died."
+  },
+  "tip": "“These” and “the” point back. Make sure their noun comes first.",
+  "words": [
+   [
+    "mould",
+    "a soft growth like on old bread"
+   ],
+   [
+    "substance",
+    "a kind of material"
+   ]
+  ]
+ },
+ "para-jumbles-fixed-ends-6": {
+  "answer": "SRPQ",
+  "ask": "The city closed a road on Sundays and shopkeepers changed their view. We must order the middle.",
+  "steps": [
+   "S says shopkeepers “were angry at first”. It reacts to line 1.",
+   "R says “They said” customers could not park. This is their reason.",
+   "P says “What happened was the opposite”.",
+   "Q shows the opposite: families came and bought snacks.",
+   "The order is S, R, P, Q, so the answer is “SRPQ”."
+  ],
+  "wrong": {
+   "SRQP": "SRQP shows the crowds before saying the opposite happened.",
+   "RSPQ": "RSPQ starts with “They” before the shopkeepers are named.",
+   "SPRQ": "SPRQ says “the opposite” before the fear is stated."
+  },
+  "tip": "“The opposite” must come right after a clear fear or claim.",
+  "words": [
+   [
+    "opposite",
+    "completely different"
+   ]
+  ]
+ },
+ "para-jumbles-fixed-ends-7": {
+  "answer": "QSRP",
+  "ask": "A hospital had missed appointments and now has few. We must order the steps it took.",
+  "steps": [
+   "The hospital first looks for a cause. Q says a survey showed patients “forgot the date”.",
+   "S says “So it began to send a text message”. This answers the forgetting.",
+   "R says “The messages helped”, but some older patients did not read them.",
+   "P says “For this group” the staff phoned. “This group” means the older patients.",
+   "The order is Q, S, R, P, so the answer is “QSRP”."
+  ],
+  "wrong": {
+   "QSPR": "QSPR uses “this group” before the older patients are mentioned.",
+   "SQRP": "SQRP starts with “So”, before the reason is found.",
+   "QRSP": "QRSP speaks of “The messages” before any message is sent."
+  },
+  "tip": "Think like a doctor: find the cause, try a fix, then fix the gap.",
+  "words": [
+   [
+    "appointment",
+    "a fixed time to meet"
+   ],
+   [
+    "survey",
+    "questions asked to many people"
+   ]
+  ]
+ },
+ "para-jumbles-fixed-ends-8": {
+  "answer": "RSPQ",
+  "ask": "Sentence 1 says astronauts grow taller in space, and 6 says they return to normal. We must order the why.",
+  "steps": [
+   "R explains that on Earth gravity presses the spine bones together.",
+   "S says “Without that pull”, the discs expand. “That pull” is gravity.",
+   "P says “The spine therefore becomes a little longer”.",
+   "Q says the change does not last. Line 6 then tells what happens at home.",
+   "The order is R, S, P, Q, so the answer is “RSPQ”."
+  ],
+  "wrong": {
+   "RSQP": "RSQP says the change does not last before saying the spine grows.",
+   "SRPQ": "SRPQ starts with “that pull” before gravity is mentioned.",
+   "RPSQ": "RPSQ says “therefore” longer right after gravity presses, which is backwards."
+  },
+  "tip": "“Therefore” and “however” need the right sentence just before them.",
+  "words": [
+   [
+    "spine",
+    "backbone"
+   ],
+   [
+    "gravity",
+    "the pull of the Earth"
+   ]
+  ]
+ },
+ "para-jumbles-fixed-ends-9": {
+  "answer": "QSPR",
+  "ask": "Ritu’s first month went badly, and she keeps a sentence on a card. We must order what happened.",
+  "steps": [
+   "Q says she checked and answered everything herself. This explains why it went badly.",
+   "S says “All this extra work” made her tired and the team bored.",
+   "P says her manager saw this and gave advice.",
+   "R gives the advice in his words. Line 6 calls it “that sentence”.",
+   "The order is Q, S, P, R, so the answer is “QSPR”."
+  ],
+  "wrong": {
+   "QSRP": "QSRP has “he said” before the manager appears.",
+   "QPRS": "QPRS puts “All this extra work” after the advice, breaking the problem story.",
+   "SQPR": "SQPR speaks of “All this extra work” before any work is described."
+  },
+  "tip": "The advice must sit just before “that sentence”.",
+  "words": [
+   [
+    "advice",
+    "words that guide you"
+   ]
+  ]
+ },
+ "para-jumbles-fixed-ends-10": {
+  "answer": "RPSQ",
+  "ask": "Sentence 1 is about old newspapers and 6 is about a mill. We must order the path of the paper.",
+  "steps": [
+   "R says families save “them” for the kabadiwala. “Them” is the newspapers.",
+   "P says “He weighs the bundles”. “He” is the kabadiwala.",
+   "S says by evening he sells to “a dealer”.",
+   "Q says “The dealer” sends it to a mill. Line 6 begins with “There”.",
+   "The order is R, P, S, Q, so the answer is “RPSQ”."
+  ],
+  "wrong": {
+   "PRSQ": "PRSQ starts with “He” before the kabadiwala is named.",
+   "RPQS": "RPQS uses “The dealer” before “a dealer” appears.",
+   "RSPQ": "RSPQ fills his cart before he weighs and buys any bundle."
+  },
+  "tip": "“A” comes first, “the” follows.",
+  "words": [
+   [
+    "kabadiwala",
+    "a man who buys old things"
+   ],
+   [
+    "pulp",
+    "soft wet mass of paper"
+   ]
+  ]
+ },
+ "para-jumbles-odd-sentence-1": {
+  "answer": "Sentence R",
+  "ask": "Three sentences explain one idea about honey. We must find the one that does not fit.",
+  "steps": [
+   "P says honey keeps very long without going bad. This is the main point.",
+   "Q gives a reason: it has very little water.",
+   "S gives a second reason: natural acids.",
+   "R says children like honey on bread. This is about taste, not about keeping.",
+   "So the odd one is “Sentence R”."
+  ],
+  "wrong": {
+   "Sentence P": "It states the main point, that honey lasts long.",
+   "Sentence Q": "It explains why germs cannot grow in honey.",
+   "Sentence S": "It adds with “also” another reason against germs."
+  },
+  "tip": "Find the point of the paragraph, not just the topic word.",
+  "words": [
+   [
+    "acids",
+    "sour substances"
+   ]
+  ]
+ },
+ "para-jumbles-odd-sentence-2": {
+  "answer": "Sentence Q",
+  "ask": "Three sentences talk about one thing. We must find the odd one.",
+  "steps": [
+   "R says walking is an easy way to stay fit. This is the main point.",
+   "P says it needs no special equipment. “It” is walking.",
+   "S says people of almost any age can do it.",
+   "Q talks about a crowded bus stop. It has no link to walking for fitness.",
+   "So the odd one is “Sentence Q”."
+  ],
+  "wrong": {
+   "Sentence P": "It gives one reason walking is easy.",
+   "Sentence R": "It is the main point of the paragraph.",
+   "Sentence S": "It gives another reason walking is easy."
+  },
+  "tip": "Join the sentences using “it”. The one that will not join is odd.",
+  "words": [
+   [
+    "equipment",
+    "tools needed for a task"
+   ]
+  ]
+ },
+ "para-jumbles-odd-sentence-3": {
+  "answer": "The last two hours of typing were gone.",
+  "ask": "Nikhil did not save his work before a power cut. We must choose the next sentence.",
+  "steps": [
+   "He forgot to save. This is the key fact.",
+   "The power went out, and unsaved work is lost then.",
+   "The lights came back and he opened the file.",
+   "What would he see? His recent typing would be missing.",
+   "So the next sentence is “The last two hours of typing were gone.”"
+  ],
+  "wrong": {
+   "The lights had never gone out at all.": "It says the lights never went out, but the story says they did.",
+   "Luckily, he had saved it just in time.": "It says he saved in time, but the first line says he forgot.",
+   "So he bought a new ceiling fan.": "A new fan has no link to the file."
+  },
+  "tip": "The next line must agree with what is already said.",
+  "words": [
+   [
+    "save",
+    "store a file on the computer"
+   ]
+  ]
+ },
+ "para-jumbles-odd-sentence-4": {
+  "answer": "Nobody could reach the town market.",
+  "ask": "A river rose and covered the only bridge for three days. We must pick the next sentence.",
+  "steps": [
+   "The bridge is the only way out.",
+   "It was under water for three days.",
+   "So people could not cross.",
+   "A result of that is that they could not reach the market.",
+   "So the next sentence is “Nobody could reach the town market.”"
+  ],
+  "wrong": {
+   "That is why the river is dry in July.": "A river that rises in the monsoon cannot be dry in July, when it covered the bridge.",
+   "The bridge was painted green in March.": "Painting the bridge has nothing to do with the flood.",
+   "Therefore, the village has two bridges.": "The text says there is only one bridge, and “Therefore” gives no real link."
+  },
+  "tip": "Look for the natural effect of the last line.",
+  "words": [
+   [
+    "monsoon",
+    "the rainy season"
+   ]
+  ]
+ },
+ "para-jumbles-odd-sentence-5": {
+  "answer": "Sentence S",
+  "ask": "Three sentences are about what video calls save. We must find the odd one.",
+  "steps": [
+   "P says video calls save companies travel.",
+   "Q gives an example: a flight becomes one hour at a desk.",
+   "R says the saving shows in costs and days.",
+   "S tells where to put a camera. That is a usage tip.",
+   "So the odd one is “Sentence S”."
+  ],
+  "wrong": {
+   "Sentence P": "It states the main point about saving travel.",
+   "Sentence Q": "It gives an example of the saving.",
+   "Sentence R": "It speaks of “The saving” and follows from the first two."
+  },
+  "tip": "The same topic is not enough. The point must match.",
+  "words": [
+   [
+    "saving",
+    "something not spent"
+   ]
+  ]
+ },
+ "para-jumbles-odd-sentence-6": {
+  "answer": "Sentence R",
+  "ask": "Three sentences explain why sparrows are fewer. We must find the odd one.",
+  "steps": [
+   "Q says sparrows are now harder to find. This is the main point.",
+   "P gives a reason: buildings have few gaps for nests.",
+   "S gives another reason: pesticides killed the insects they feed the young.",
+   "R says what a nest is made of. It does not explain the fall.",
+   "So the odd one is “Sentence R”."
+  ],
+  "wrong": {
+   "Sentence P": "It gives one cause of the fall in sparrows.",
+   "Sentence Q": "It is the main point of the paragraph.",
+   "Sentence S": "It gives a second cause, joined with “also”."
+  },
+  "tip": "Ask of each sentence: does it help answer “why”?",
+  "words": [
+   [
+    "pesticide",
+    "poison to kill insects"
+   ]
+  ]
+ },
+ "para-jumbles-odd-sentence-7": {
+  "answer": "Sentence P",
+  "ask": "Three sentences tell of a four-day week trial. We must find the odd one.",
+  "steps": [
+   "Q starts the story: a software company tried the four-day week.",
+   "R says how: work was planned and meetings cut.",
+   "S gives the result: output was the same.",
+   "P talks about the canteen food. It is not part of the trial.",
+   "So the odd one is “Sentence P”."
+  ],
+  "wrong": {
+   "Sentence Q": "It introduces the trial.",
+   "Sentence R": "It tells what changed during the trial.",
+   "Sentence S": "It tells how the trial ended."
+  },
+  "tip": "Make a start, middle and end. The leftover is the odd one.",
+  "words": [
+   [
+    "trial",
+    "a test period"
+   ]
+  ]
+ },
+ "para-jumbles-odd-sentence-8": {
+  "answer": "Within a month, the number of books borrowed had doubled.",
+  "ask": "A library was open only during class hours, so few books were taken. Then hours got longer. We must pick the next sentence.",
+  "steps": [
+   "The problem: students were in class when the library was open.",
+   "So very few books were borrowed.",
+   "The change: open until eight.",
+   "Students can now come after class, so more books are borrowed.",
+   "So the next sentence is “Within a month, the number of books borrowed had doubled.”"
+  ],
+  "wrong": {
+   "However, the library had always stayed open until eight.": "It says the library was always open until eight, but it was open ten to five.",
+   "As a result, students no longer had any time to visit it.": "Longer hours give students more time, not none.",
+   "For example, the college also has a large sports ground.": "A sports ground is not an example of anything said here."
+  },
+  "tip": "After a fix is made, expect the result of the fix.",
+  "words": [
+   [
+    "puzzled",
+    "not able to understand"
+   ],
+   [
+    "borrow",
+    "take to read and return"
+   ]
+  ]
+ },
+ "para-jumbles-odd-sentence-9": {
+  "answer": "Finishing one task before starting the next is therefore often faster.",
+  "ask": "The passage says the brain switches between tasks and each switch costs time. We must pick the next line.",
+  "steps": [
+   "Each switch takes a little time.",
+   "Doing two things at once means many switches.",
+   "So doing one task at a time means fewer switches.",
+   "Fewer switches save time.",
+   "So the next sentence is “Finishing one task before starting the next is therefore often faster.”"
+  ],
+  "wrong": {
+   "On the other hand, switching between two tasks takes some time.": "“On the other hand” promises an opposite view, but it only repeats that switching takes time.",
+   "This proves that the brain can do any number of tasks at once.": "The text says the brain cannot do two difficult tasks at once.",
+   "Therefore, people should do as many tasks together as they can.": "More tasks together means more switching and more lost time."
+  },
+  "tip": "Check that the joining word at the start matches the link.",
+  "words": [
+   [
+    "switch",
+    "change from one to another"
+   ]
+  ]
+ },
+ "para-jumbles-odd-sentence-10": {
+  "answer": "So old plastic is often made into simpler things, such as pipes or floor mats.",
+  "ask": "Glass can be recycled without loss, but plastic gets weaker. We must pick the next sentence.",
+  "steps": [
+   "The last line says melted plastic becomes weaker.",
+   "A weaker material cannot always make the same strong product.",
+   "So it is used for simpler things.",
+   "“So” shows this result.",
+   "The next sentence is “So old plastic is often made into simpler things, such as pipes or floor mats.”"
+  ],
+  "wrong": {
+   "In the same way, glass becomes weaker each time that it is melted.": "The first line says glass keeps its quality, so it does not get weaker.",
+   "For this reason, a glass bottle can be melted and used only once.": "Glass can be used again and again, not only once.",
+   "So a plastic bottle can be made into a new one for ever, just like glass.": "Plastic gets weaker each time, so it cannot go on for ever."
+  },
+  "tip": "Test each option against the facts already given. Throw out any that fight them.",
+  "words": [
+   [
+    "quality",
+    "how good a material is"
+   ]
+  ]
+ },
+ "para-jumbles-1": {
+  "answer": "QPRS",
+  "ask": "We have four sentences about an app that Ravi made. We must put them in the order that tells the story correctly.",
+  "steps": [
+   "The first sentence must name the person. Only Q names “Ravi”, so Q starts. P and R only say “he”.",
+   "P says he tested it “first” on his own phone. So P comes just after Q.",
+   "R says that after a week without crashes he shared it with friends. Sharing comes after his own test.",
+   "S says “Their feedback”. “Their” needs a group of people before it. The friends are in R, so S follows R.",
+   "The order is QPRS. Read it: Ravi wrote an app, tested it, shared it, and improved it."
+  ],
+  "wrong": {
+   "PQRS": "PQRS starts with “He tested it”, but we do not yet know who “he” is or what “it” is.",
+   "QRPS": "QRPS shares the app with friends before testing it on his own phone, which should happen “first”.",
+   "RQPS": "RQPS starts with “After a week without crashes”, but no app has been written yet."
+  },
+  "tip": "Find the sentence with the name. It usually comes first. Then link words like “their” to the sentence just before.",
+  "words": [
+   [
+    "feedback",
+    "comments that say what is good or bad"
+   ],
+   [
+    "crashes",
+    "times when a program suddenly stops"
+   ]
+  ]
+ },
+ "para-jumbles-2": {
+  "answer": "QSPR",
+  "ask": "Four sentences tell what happened when the rain came late. We must arrange them from cause to effect.",
+  "steps": [
+   "Q gives the basic event: the monsoon came three weeks late. It needs no other sentence, so it starts.",
+   "S says “By then, the seedlings had already dried up.” “By then” means by the time the late rain came. So S follows Q.",
+   "P says “As a result, many farmers lost their crop.” The result of dried seedlings is a lost crop. So P follows S.",
+   "R says the state has announced relief “for them”. “Them” means the farmers in P.",
+   "The order is QSPR: late rain, dried plants, lost crop, government help."
+  ],
+  "wrong": {
+   "PQSR": "PQSR starts with “As a result”, but there is nothing before it to be the cause.",
+   "QPSR": "QPSR says farmers lost the crop before telling us the seedlings had dried up, so the cause comes after the effect.",
+   "SQPR": "SQPR starts with “By then”, but no time has been mentioned yet."
+  },
+  "tip": "A sentence that begins with “As a result” or “By then” can never be first. Throw out those orders at once.",
+  "words": [
+   [
+    "monsoon",
+    "the rainy season"
+   ],
+   [
+    "seedlings",
+    "very young plants"
+   ],
+   [
+    "relief",
+    "help given to people in trouble"
+   ]
+  ]
+ },
+ "para-jumbles-3": {
+  "answer": "QPSR",
+  "ask": "Four sentences tell the story of an online tool made by a start-up. We must put them in order of time.",
+  "steps": [
+   "Q introduces the start-up and its tool. It uses “A”, which shows something new, so Q is first.",
+   "P says “However, the first version was slow”. “However” shows a problem after the good news of the launch.",
+   "S says the team fixed “these problems”. The problems are “slow and hard to use” in P, so S follows P.",
+   "R says “Today, millions of people use it”. “Today” is the present, so it ends the story.",
+   "The order is QPSR: launch, problems, fixing, success."
+  ],
+  "wrong": {
+   "QRPS": "QRPS puts today’s success before the problems of the first version.",
+   "PQSR": "PQSR starts with “However”, which needs an earlier idea to go against. It also talks of a first version before the tool is mentioned.",
+   "QSPR": "QSPR fixes “these problems” before any problem has been told to us."
+  },
+  "tip": "“These problems” must come right after the sentence that lists the problems. This one link removes most wrong orders.",
+  "words": [
+   [
+    "start-up",
+    "a new small company"
+   ],
+   [
+    "launched",
+    "started or released"
+   ]
+  ]
+ },
+ "para-jumbles-4": {
+  "answer": "SPQR",
+  "ask": "Four sentences tell about Meera and an old letter. We must put the events in the right order.",
+  "steps": [
+   "S names Meera and says she received a letter. A name and “a letter” show a beginning, so S is first.",
+   "P says “She kept the letter in a drawer for years.” “She” is Meera, and “the letter” is the one in S.",
+   "Q says “When she finally opened it”. “Finally” shows that opening comes after the long wait in P.",
+   "R says only one line could still be read. This is because the ink had faded in Q.",
+   "The order is SPQR: received, kept, opened, read one line."
+  ],
+  "wrong": {
+   "PSQR": "PSQR starts with “She” and “the letter” before we know who she is or which letter.",
+   "SQPR": "SQPR opens the letter first and then keeps it “for years”, so the word “finally” makes no sense.",
+   "SPRQ": "SPRQ reads the line before the letter is opened."
+  },
+  "tip": "You cannot read a letter before opening it. Use such common sense about time to remove orders quickly.",
+  "words": [
+   [
+    "faded",
+    "became light and hard to see"
+   ],
+   [
+    "drawer",
+    "a sliding box in a table or cupboard"
+   ]
+  ]
+ },
+ "para-jumbles-5": {
+  "answer": "SQPR",
+  "ask": "Four sentences explain how smart waste bins work. We must arrange them from the introduction to the result.",
+  "steps": [
+   "S introduces the topic: “The city has started using smart waste bins.” So S is first.",
+   "Q explains the first part of the system: a sensor on each bin measures how full it is.",
+   "P says “It then sends the data”. “It” is the sensor, and “the data” is what the sensor measured. So P follows Q.",
+   "R gives the final result: trucks go only to the bins that are full.",
+   "The order is SQPR: bins, sensor, sending data, trucks."
+  ],
+  "wrong": {
+   "QSPR": "QSPR puts “It then sends” after the city sentence, so “It” would mean the city and not the sensor.",
+   "SPQR": "SPQR says “It then sends the data” before any sensor or data has been mentioned.",
+   "SQRP": "SQRP sends trucks before the data has reached the server, so the steps are in the wrong order."
+  },
+  "tip": "“It then” means one action just finished. Put it right after the sentence that has the first action.",
+  "words": [
+   [
+    "sensor",
+    "a small device that measures something"
+   ],
+   [
+    "server",
+    "a main computer that stores data"
+   ]
+  ]
+ },
+ "para-jumbles-6": {
+  "answer": "RPQS",
+  "ask": "Four sentences explain why bamboo is used in building. We must join them in a logical order.",
+  "steps": [
+   "R names the subject, bamboo, and gives a fact: it is hollow inside. So R is first.",
+   "P says “This makes it lighter than steel”. “This” is the hollow inside, so P follows R.",
+   "Q says “Yet it can hold just as much weight.” “Yet” shows a surprise: it is light, but still strong.",
+   "S says “For this reason” builders use it. The reason is that it is light and strong, so S is last.",
+   "The order is RPQS."
+  ],
+  "wrong": {
+   "RQPS": "RQPS puts “Yet” just after “hollow inside”, so “just as much weight” has nothing to be compared with, because steel is not yet named.",
+   "PRQS": "PRQS starts with “This”, but there is nothing before it that “This” can point to.",
+   "SRPQ": "SRPQ starts with “For this reason” before any reason is given."
+  },
+  "tip": "“For this reason” usually closes a paragraph. “Yet” must follow an idea that it can go against.",
+  "words": [
+   [
+    "hollow",
+    "empty inside"
+   ],
+   [
+    "scaffolding",
+    "poles and boards on which builders stand"
+   ]
+  ]
+ },
+ "para-jumbles-7": {
+  "answer": "SQPR",
+  "ask": "Four sentences give a recipe. We must put the introduction first and then the cooking steps in order.",
+  "steps": [
+   "S says “This recipe takes only twenty minutes.” It introduces the recipe, so it can stand first. “This recipe” points to the text that follows.",
+   "The cooking words give the order: “First”, “Then”, “Finally”.",
+   "Q has “First”: heat the oil and fry the onions.",
+   "P has “Then”: add the rice and stir.",
+   "R has “Finally”: pour the water and cover the pan.",
+   "The order is SQPR."
+  ],
+  "wrong": {
+   "QPRS": "QPRS has the steps in order but leaves the introduction after “Finally”, where it breaks the ending.",
+   "SPQR": "SPQR says “Then add the rice” before the “First” step.",
+   "QSPR": "QSPR puts the introduction between “First” and “Then”, which cuts the steps apart."
+  },
+  "tip": "Mark the words First, Then and Finally. Keep them together and place the general sentence before them.",
+  "words": [
+   [
+    "stir",
+    "mix by moving a spoon round"
+   ]
+  ]
+ },
+ "para-jumbles-8": {
+  "answer": "PRQS",
+  "ask": "Four sentences tell why a new bridge was built and what changed after it. We must arrange them in order of time.",
+  "steps": [
+   "P gives the problem: the old bridge could not take heavy vehicles. It needs nothing before it, so it is first.",
+   "R says “So the council decided to build a new one.” “One” means a new bridge. This is the answer to the problem.",
+   "Q says “It opened last month”. “It” is the new bridge from R.",
+   "S gives the effect: travel time has “since” dropped by half. “Since” means since the opening.",
+   "The order is PRQS: problem, decision, opening, effect."
+  ],
+  "wrong": {
+   "PQRS": "PQRS says “It opened” right after the old bridge, as if the old bridge opened last month.",
+   "RPQS": "RPQS starts with “So”, which needs a reason before it.",
+   "PRSQ": "PRSQ says travel time has dropped before the new bridge has opened."
+  },
+  "tip": "Use the chain problem, solution, result. A sentence starting with “So” comes just after its reason.",
+  "words": [
+   [
+    "council",
+    "a group that runs a town"
+   ],
+   [
+    "since",
+    "from that time until now"
+   ]
+  ]
+ },
+ "para-jumbles-9": {
+  "answer": "QPSR",
+  "ask": "Four sentences talk about students who learn to code and often stop. We must put them in order.",
+  "steps": [
+   "Q introduces the people: thousands of students begin to learn coding. So Q is first.",
+   "P says “Many of them give up”. “Them” means the students in Q.",
+   "S says “The main reason is” that they start with theory alone. It gives the reason for giving up, so it follows P.",
+   "R talks about “Those who continue”. This is the contrast to those who give up, and it ends the paragraph well.",
+   "The order is QPSR."
+  ],
+  "wrong": {
+   "QRPS": "QRPS talks about those who continue first. Then “them” would point to them, and they cannot be the ones who give up.",
+   "PQSR": "PQSR starts with “Many of them” before we know who “them” is.",
+   "QSPR": "QSPR gives “The main reason” before saying what it is the reason for."
+  },
+  "tip": "“The main reason” must come after the fact that needs a reason. “Those who continue” comes after those who give up.",
+  "words": [
+   [
+    "theory",
+    "ideas learnt without practice"
+   ]
+  ]
+ }
+}

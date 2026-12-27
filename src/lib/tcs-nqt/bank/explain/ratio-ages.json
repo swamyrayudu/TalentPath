@@ -1,0 +1,1221 @@
+{
+ "ratio-ages-combining-1": {
+  "answer": "4 : 3",
+  "ask": "A to B is 2 : 5, and B to C is 10 : 3. We must find A to C.",
+  "steps": [
+   "B is in both ratios. It is 5 in the first and 10 in the second.",
+   "Make B the same. Multiply the first ratio by 2, so A : B = 4 : 10.",
+   "Now B : C = 10 : 3 also uses 10 for B.",
+   "So A : B : C = 4 : 10 : 3.",
+   "A : C = 4 : 3."
+  ],
+  "wrong": {
+   "3 : 4": "3 : 4 is the answer turned upside down. It is C : A.",
+   "2 : 3": "2 : 3 takes the first number of one ratio and the last of the other without making B equal.",
+   "4 : 5": "4 : 5 gives A : B after doubling A only. It does not use C at all."
+  },
+  "tip": "Multiply the fractions: A/C = A/B × B/C = 2/5 × 10/3 = 4/3.",
+  "words": [
+   [
+    "ratio",
+    "how two amounts compare"
+   ]
+  ]
+ },
+ "ratio-ages-combining-2": {
+  "answer": "15",
+  "ask": "Two numbers are in the ratio 3 : 5. After adding 10 to both, the ratio is 5 : 7. We must find the smaller number.",
+  "steps": [
+   "Write the numbers as 3x and 5x.",
+   "After adding 10, (3x + 10) : (5x + 10) = 5 : 7.",
+   "Cross multiply: 7 × (3x + 10) = 5 × (5x + 10).",
+   "So 21x + 70 = 25x + 50.",
+   "Then 4x = 20, so x = 5.",
+   "Smaller number = 3 × 5 = 15."
+  ],
+  "wrong": {
+   "9": "9 means the numbers are 9 and 15. Adding 10 gives 19 : 25, which is not 5 : 7.",
+   "12": "12 means the numbers are 12 and 20. Adding 10 gives 22 : 30, which is 11 : 15.",
+   "25": "25 is the bigger number, 5 × 5. The question asks for the smaller one."
+  },
+  "tip": "The gap stays the same. Both ratios differ by 2 parts, and each part rose by 2 = 10, so one part is 5.",
+  "words": [
+   [
+    "each",
+    "every one"
+   ]
+  ]
+ },
+ "ratio-ages-combining-3": {
+  "answer": "6 : 4 : 3",
+  "ask": "2 times A, 3 times B and 4 times C are all equal. We must find A : B : C.",
+  "steps": [
+   "Give the common value a handy number. 12 divides by 2, 3 and 4.",
+   "So let 2A = 3B = 4C = 12.",
+   "A = 12 ÷ 2 = 6.",
+   "B = 12 ÷ 3 = 4.",
+   "C = 12 ÷ 4 = 3.",
+   "A : B : C = 6 : 4 : 3."
+  ],
+  "wrong": {
+   "2 : 3 : 4": "2 : 3 : 4 just copies the numbers in front. The letter with the bigger number must be smaller.",
+   "4 : 3 : 2": "4 : 3 : 2 only reverses the order. Check: 2 × 4, 3 × 3 and 4 × 2 are not equal.",
+   "3 : 4 : 6": "3 : 4 : 6 is the answer backwards. It makes A the smallest, but A is the biggest."
+  },
+  "tip": "Take the LCM of the numbers and divide it by each one.",
+  "words": [
+   [
+    "LCM",
+    "the smallest number that all the given numbers divide into"
+   ]
+  ]
+ },
+ "ratio-ages-combining-4": {
+  "answer": "18 : 17",
+  "ask": "x : y is 3 : 4. We must find the ratio of (2x + 3y) to (3x + 2y).",
+  "steps": [
+   "In this kind of question we can use x = 3 and y = 4.",
+   "2x + 3y = 2 × 3 + 3 × 4 = 6 + 12 = 18.",
+   "3x + 2y = 3 × 3 + 2 × 4 = 9 + 8 = 17.",
+   "The ratio is 18 : 17."
+  ],
+  "wrong": {
+   "17 : 18": "17 : 18 is the ratio upside down.",
+   "6 : 5": "6 : 5 does not use the given x and y correctly. Putting 3 and 4 in gives 18 and 17.",
+   "9 : 8": "9 : 8 takes only the 3x and 2y values, 9 and 8, from the second bracket."
+  },
+  "tip": "When every term has x or y once, just put the ratio numbers in place of the letters.",
+  "words": [
+   [
+    "expression",
+    "a small piece of maths with letters and numbers"
+   ]
+  ]
+ },
+ "ratio-ages-combining-5": {
+  "answer": "16 : 35",
+  "ask": "We know A : B = 2 : 3, B : C = 4 : 5 and C : D = 6 : 7 for salaries. We must find A : D.",
+  "steps": [
+   "Write each ratio as a fraction: A/B = 2/3, B/C = 4/5, C/D = 6/7.",
+   "When we multiply them, B and C cancel and A/D is left.",
+   "A/D = 2/3 × 4/5 × 6/7.",
+   "Top: 2 × 4 × 6 = 48. Bottom: 3 × 5 × 7 = 105.",
+   "Divide both by 3: 48/105 = 16/35.",
+   "A : D = 16 : 35."
+  ],
+  "wrong": {
+   "2 : 7": "2 : 7 takes the first number of the first ratio and the last of the last one. The middle links are lost.",
+   "8 : 15": "8 : 15 is 2/3 × 4/5. It stops at C and forgets D.",
+   "12 : 25": "12 : 25 does not come from all three ratios. Multiplying all three gives 16 : 35."
+  },
+  "tip": "For a chain of ratios, multiply all left numbers and all right numbers.",
+  "words": [
+   [
+    "salary",
+    "money paid for work"
+   ]
+  ]
+ },
+ "ratio-ages-combining-6": {
+  "answer": "₹4,000",
+  "ask": "Incomes of A and B are 5 : 4 and expenses are 3 : 2. Each saves ₹1,600. We must find A’s income.",
+  "steps": [
+   "Saving = income − expense.",
+   "Let incomes be 5x and 4x, and expenses be 3y and 2y.",
+   "So 5x − 3y = 1,600 and 4x − 2y = 1,600.",
+   "Both are equal: 5x − 3y = 4x − 2y. This gives x = y.",
+   "Then 4x − 2x = 2x = 1,600, so x = 800.",
+   "A’s income = 5 × 800 = ₹4,000."
+  ],
+  "wrong": {
+   "₹3,200": "₹3,200 is 4 × 800, which is B’s income.",
+   "₹5,000": "₹5,000 uses x = 1,000. Then each would save ₹2,000, not ₹1,600.",
+   "₹8,000": "₹8,000 is 5 × 1,600. It takes one part as the saving, but one part is 800."
+  },
+  "tip": "Use different letters for incomes and expenses, because their parts may not be the same size.",
+  "words": [
+   [
+    "income",
+    "money earned"
+   ],
+   [
+    "expenses",
+    "money spent"
+   ]
+  ]
+ },
+ "ratio-ages-combining-7": {
+  "answer": "4",
+  "ask": "We take the same whole number from 15 and from 19. The new ratio must be less than 3 : 4. We must find the smallest such number.",
+  "steps": [
+   "3 : 4 = 0.75.",
+   "Now 15 ÷ 19 is about 0.79, which is bigger than 0.75.",
+   "Try 3: the ratio is 12 : 16 = 0.75. This is equal to 3 : 4, not less.",
+   "Try 4: the ratio is 11 : 15, about 0.73. This is less than 0.75.",
+   "So the smallest number is 4."
+  ],
+  "wrong": {
+   "3": "3 makes the ratio exactly 3 : 4. The question says it must be less.",
+   "5": "5 gives 10 : 14, which is less than 3 : 4, but it is not the smallest choice.",
+   "6": "6 also works, giving 9 : 13, but a smaller number already does the job."
+  },
+  "tip": "Read the words “smallest” and “less than” with care. The equal case does not count.",
+  "words": [
+   [
+    "subtracted",
+    "taken away"
+   ]
+  ]
+ },
+ "ratio-ages-combining-8": {
+  "answer": "5 : 2",
+  "ask": "(3a + 5b) : (3a − 5b) is 5 : 1. We must find a : b.",
+  "steps": [
+   "A ratio can be written as a fraction: (3a + 5b) ÷ (3a − 5b) = 5 ÷ 1.",
+   "Cross multiply: 3a + 5b = 5 × (3a − 5b).",
+   "So 3a + 5b = 15a − 25b.",
+   "Put b terms on one side and a terms on the other: 30b = 12a.",
+   "a/b = 30/12 = 5/2, so a : b = 5 : 2."
+  ],
+  "wrong": {
+   "2 : 5": "2 : 5 is the answer upside down. It is b : a.",
+   "5 : 3": "5 : 3 makes 3a − 5b = 15 − 15 = 0, and we cannot divide by zero.",
+   "3 : 2": "3 : 2 gives 19 : −1, which is not 5 : 1."
+  },
+  "tip": "Check the answer: a = 5 and b = 2 give 25 : 5 = 5 : 1.",
+  "words": [
+   [
+    "cross multiply",
+    "multiply the top of one side by the bottom of the other"
+   ]
+  ]
+ },
+ "ratio-ages-combining-9": {
+  "answer": "84",
+  "ask": "Boys to girls in a camp is 7 : 5. 6 boys leave and 8 girls come, and then both numbers are equal. We must find the total at first.",
+  "steps": [
+   "Let boys = 7x and girls = 5x.",
+   "After the change, boys = 7x − 6 and girls = 5x + 8.",
+   "These are equal: 7x − 6 = 5x + 8.",
+   "So 2x = 14 and x = 7.",
+   "Total at first = 7x + 5x = 12 × 7 = 84."
+  ],
+  "wrong": {
+   "72": "72 means x = 6. Then there are 36 boys and 38 girls after the change, which are not equal.",
+   "96": "96 means x = 8. Then there are 50 boys and 48 girls after the change.",
+   "108": "108 means x = 9. Then there are 57 boys and 53 girls after the change."
+  },
+  "tip": "The gap of 2 parts is closed by 6 + 8 = 14 children. One part is 7.",
+  "words": [
+   [
+    "camp",
+    "a place where a group stays for some days"
+   ]
+  ]
+ },
+ "ratio-ages-combining-10": {
+  "answer": "₹3,000",
+  "ask": "Half of A’s money, two-fifths of B’s and one-third of C’s are all equal. The total is ₹7,500. We must find C’s money.",
+  "steps": [
+   "Write it as A/2 = 2B/5 = C/3.",
+   "Let each of these equal k.",
+   "Then A = 2k, B = 5k/2 and C = 3k.",
+   "Multiply by 2 to remove the fraction: A : B : C = 4 : 5 : 6.",
+   "Total parts = 4 + 5 + 6 = 15, so one part = 7,500 ÷ 15 = 500.",
+   "C has 6 × 500 = ₹3,000."
+  ],
+  "wrong": {
+   "₹2,000": "₹2,000 is 4 parts, which is A’s money.",
+   "₹2,500": "₹2,500 is 5 parts, which is B’s money. It is also 7,500 ÷ 3.",
+   "₹3,500": "₹3,500 is 7 parts, but C has only 6 parts."
+  },
+  "tip": "Check: half of 2,000, two-fifths of 2,500 and one-third of 3,000 are all 1,000.",
+  "words": [
+   [
+    "share",
+    "the part that belongs to one person"
+   ]
+  ]
+ },
+ "ratio-ages-sharing-1": {
+  "answer": "₹1,500",
+  "ask": "₹4,500 is split among three in the ratio 2 : 3 : 4. We must find the middle share.",
+  "steps": [
+   "A ratio 2 : 3 : 4 means the money is cut into equal parts.",
+   "Total parts = 2 + 3 + 4 = 9.",
+   "One part = 4,500 ÷ 9 = ₹500.",
+   "The middle share has 3 parts: 3 × 500 = ₹1,500."
+  ],
+  "wrong": {
+   "₹1,000": "₹1,000 is 2 parts, the smallest share.",
+   "₹1,200": "₹1,200 is not a whole number of ₹500 parts, so no share can have this value.",
+   "₹2,000": "₹2,000 is 4 parts, the largest share."
+  },
+  "tip": "Find one part first. The middle share is also exactly one third of 4,500 here.",
+  "words": [
+   [
+    "share",
+    "the part one person gets"
+   ]
+  ]
+ },
+ "ratio-ages-sharing-2": {
+  "answer": "₹360",
+  "ask": "A gets 2/3 of B’s amount and B gets 1/4 of C’s amount. The total is ₹510. We must find C’s share.",
+  "steps": [
+   "A : B = 2 : 3.",
+   "B : C = 1 : 4.",
+   "B is 3 in the first and 1 in the second. Multiply the second by 3: B : C = 3 : 12.",
+   "So A : B : C = 2 : 3 : 12.",
+   "Total parts = 2 + 3 + 12 = 17, so one part = 510 ÷ 17 = 30.",
+   "C = 12 × 30 = ₹360."
+  ],
+  "wrong": {
+   "₹300": "₹300 is 10 parts of 30, but C has 12 parts.",
+   "₹340": "₹340 is two thirds of 510. It does not use the ratio of all three.",
+   "₹408": "₹408 is 4/5 of 510. It uses only B : C = 1 : 4 and forgets A."
+  },
+  "tip": "Make B the same number in both ratios before you join them. Here C is much the biggest."
+ },
+ "ratio-ages-sharing-3": {
+  "answer": "₹4,000",
+  "ask": "Two people share money as 3 : 7. One gets ₹1,600 more than the other. We must find the total.",
+  "steps": [
+   "The difference in parts is 7 − 3 = 4 parts.",
+   "These 4 parts equal ₹1,600.",
+   "One part = 1,600 ÷ 4 = ₹400.",
+   "Total parts = 3 + 7 = 10.",
+   "Total money = 10 × 400 = ₹4,000."
+  ],
+  "wrong": {
+   "₹3,200": "₹3,200 is 8 parts, but there are 10 parts in all.",
+   "₹4,800": "₹4,800 is 3 × 1,600. It multiplies the difference by a ratio number.",
+   "₹5,600": "₹5,600 is 14 parts. It doubles the 7 instead of adding 3 and 7."
+  },
+  "tip": "Total = difference × (sum of parts ÷ difference of parts) = 1,600 × 10/4.",
+  "words": [
+   [
+    "difference",
+    "how much more one is than the other"
+   ]
+  ]
+ },
+ "ratio-ages-sharing-4": {
+  "answer": "20",
+  "ask": "There are 40 coins, some ₹5 and some ₹2, worth ₹140 in all. We must find the number of ₹5 coins.",
+  "steps": [
+   "Suppose all 40 coins are ₹2. Their value is 40 × 2 = ₹80.",
+   "The real value is higher by 140 − 80 = ₹60.",
+   "Each time we change one ₹2 coin into a ₹5 coin, the value rises by 5 − 2 = ₹3.",
+   "So the number of ₹5 coins = 60 ÷ 3 = 20."
+  ],
+  "wrong": {
+   "15": "15 coins of ₹5 and 25 of ₹2 give 75 + 50 = ₹125, not ₹140.",
+   "24": "24 coins of ₹5 and 16 of ₹2 give 120 + 32 = ₹152.",
+   "25": "25 coins of ₹5 and 15 of ₹2 give 125 + 30 = ₹155."
+  },
+  "tip": "Assume all coins are the cheaper kind. Divide the extra money by the difference in coin values.",
+  "words": [
+   [
+    "worth",
+    "having a value of"
+   ]
+  ]
+ },
+ "ratio-ages-sharing-5": {
+  "answer": "₹540",
+  "ask": "₹1,980 is shared so that half of A’s share, one third of B’s and one sixth of C’s are equal. We must find B’s share.",
+  "steps": [
+   "Write A/2 = B/3 = C/6.",
+   "Let each of these equal k.",
+   "Then A = 2k, B = 3k and C = 6k.",
+   "So A : B : C = 2 : 3 : 6, which is 11 parts.",
+   "One part = 1,980 ÷ 11 = ₹180.",
+   "B = 3 × 180 = ₹540."
+  ],
+  "wrong": {
+   "₹360": "₹360 is 2 parts, which is A’s share.",
+   "₹660": "₹660 is 1,980 ÷ 3. It shares equally among the three.",
+   "₹1,080": "₹1,080 is 6 parts, which is C’s share."
+  },
+  "tip": "When half, one third and one sixth are equal, the ratio is just the bottom numbers 2 : 3 : 6."
+ },
+ "ratio-ages-sharing-6": {
+  "answer": "₹810",
+  "ask": "₹2,430 is split among A, B and C. After taking ₹5, ₹10 and ₹15 from their shares, the rest is in the ratio 3 : 4 : 5. We must find B’s first share.",
+  "steps": [
+   "Money taken away = 5 + 10 + 15 = ₹30.",
+   "Money left = 2,430 − 30 = ₹2,400.",
+   "Total parts = 3 + 4 + 5 = 12, so one part = 2,400 ÷ 12 = 200.",
+   "B’s left money = 4 × 200 = ₹800.",
+   "B’s first share had ₹10 more: 800 + 10 = ₹810."
+  ],
+  "wrong": {
+   "₹605": "₹605 is 3 × 200 + 5, which is A’s first share.",
+   "₹800": "₹800 is what B has after ₹10 is taken. We must add it back.",
+   "₹1,015": "₹1,015 is 5 × 200 + 15, which is C’s first share."
+  },
+  "tip": "Take out the extra amounts, share by ratio, then give each person their own amount back.",
+  "words": [
+   [
+    "taken away",
+    "removed"
+   ]
+  ]
+ },
+ "ratio-ages-sharing-7": {
+  "answer": "₹250",
+  "ask": "₹1,170 should be shared as 1/2 : 1/3 : 1/4, but it was shared as 2 : 3 : 4. We must find how much extra C got.",
+  "steps": [
+   "Clear the fractions by multiplying by 12: 1/2 : 1/3 : 1/4 = 6 : 4 : 3.",
+   "Right parts = 6 + 4 + 3 = 13, so one part = 1,170 ÷ 13 = 90.",
+   "C should get 3 × 90 = ₹270.",
+   "Wrong parts = 2 + 3 + 4 = 9, so one part = 1,170 ÷ 9 = 130.",
+   "C actually got 4 × 130 = ₹520.",
+   "Extra = 520 − 270 = ₹250."
+  ],
+  "wrong": {
+   "₹270": "₹270 is C’s correct share, not the extra.",
+   "₹280": "₹280 does not match. C got ₹520 and should have got ₹270, a gap of ₹250.",
+   "₹130": "₹130 is only one part of the wrong sharing."
+  },
+  "tip": "Find C’s right share and wrong share, then subtract. Never use 1/2 : 1/3 : 1/4 as 2 : 3 : 4.",
+  "words": [
+   [
+    "by mistake",
+    "wrongly"
+   ]
+  ]
+ },
+ "ratio-ages-sharing-8": {
+  "answer": "60",
+  "ask": "A box has ₹5, ₹2 and ₹1 coins. Their money values are in the ratio 5 : 4 : 3 and total ₹120. We must find the number of coins.",
+  "steps": [
+   "The ratio is about money value, not the count of coins.",
+   "Total parts = 5 + 4 + 3 = 12, so one part = 120 ÷ 12 = ₹10.",
+   "The values are ₹50, ₹40 and ₹30.",
+   "Number of ₹5 coins = 50 ÷ 5 = 10.",
+   "Number of ₹2 coins = 40 ÷ 2 = 20, and ₹1 coins = 30 ÷ 1 = 30.",
+   "Total coins = 10 + 20 + 30 = 60."
+  ],
+  "wrong": {
+   "12": "12 is the number of ratio parts, 5 + 4 + 3, not the number of coins.",
+   "45": "45 does not match. The coins counted one kind at a time are 10, 20 and 30.",
+   "75": "75 cannot be right, since the three counts add to only 60."
+  },
+  "tip": "Divide each value by its coin value to get the count.",
+  "words": [
+   [
+    "values",
+    "money worth"
+   ]
+  ]
+ },
+ "ratio-ages-sharing-9": {
+  "answer": "₹1,300",
+  "ask": "₹4,800 is shared. A gets the same as B and C together, and B gets ₹200 more than C. We must find B’s share.",
+  "steps": [
+   "A = B + C, and A + B + C = 4,800.",
+   "So A is exactly half: 4,800 ÷ 2 = 2,400.",
+   "B + C is the other half, 2,400.",
+   "B − C = 200.",
+   "B is the bigger one: (2,400 + 200) ÷ 2 = ₹1,300."
+  ],
+  "wrong": {
+   "₹1,100": "₹1,100 is C’s share, the smaller one.",
+   "₹1,200": "₹1,200 is half of 2,400. It forgets that B gets ₹200 more than C.",
+   "₹1,400": "₹1,400 adds the whole 200 to 1,200. Then C would be 1,000, a gap of 400."
+  },
+  "tip": "Bigger = (sum + difference) ÷ 2.",
+  "words": [
+   [
+    "together",
+    "added up"
+   ]
+  ]
+ },
+ "ratio-ages-sharing-10": {
+  "answer": "₹840",
+  "ask": "₹7,000 is paid to 2 men, 3 women and 4 children. A man gets 2 times a woman’s pay and a woman 3 times a child’s pay. We must find one woman’s pay.",
+  "steps": [
+   "Take a child’s pay as 1 share.",
+   "A woman gets 3 shares. A man gets 2 × 3 = 6 shares.",
+   "2 men = 12 shares, 3 women = 9 shares, 4 children = 4 shares.",
+   "Total = 12 + 9 + 4 = 25 shares.",
+   "One share = 7,000 ÷ 25 = 280.",
+   "A woman gets 3 × 280 = ₹840."
+  ],
+  "wrong": {
+   "₹280": "₹280 is what one child gets.",
+   "₹1,680": "₹1,680 is what one man gets, 6 × 280.",
+   "₹1,000": "₹1,000 does not fit. A child would get about ₹333 and the total would be far above ₹7,000."
+  },
+  "tip": "Start from the smallest earner as 1. Remember to multiply by the number of people.",
+  "words": [
+   [
+    "twice",
+    "two times"
+   ]
+  ]
+ },
+ "ratio-ages-proportion-1": {
+  "answer": "12",
+  "ask": "We must find the mean proportional between 9 and 16. It is the middle number x in 9 : x = x : 16.",
+  "steps": [
+   "From 9 : x = x : 16, cross multiply to get x × x = 9 × 16.",
+   "So x² = 144.",
+   "The square root of 144 is 12.",
+   "The mean proportional is 12."
+  ],
+  "wrong": {
+   "25": "25 is 9 + 16. We need multiplying, not adding.",
+   "13": "13 is close to the plain average 12.5. A mean proportional is not an average.",
+   "24": "24 is 2 × 12. It is bigger than both numbers, but the answer must lie between them."
+  },
+  "tip": "Mean proportional = √(a × b). Here 3 × 4 = 12.",
+  "words": [
+   [
+    "mean proportional",
+    "the middle number that keeps both ratios equal"
+   ]
+  ]
+ },
+ "ratio-ages-proportion-2": {
+  "answer": "18",
+  "ask": "We must find the third proportional to 8 and 12, that is x in 8 : 12 = 12 : x.",
+  "steps": [
+   "The second number, 12, is used two times.",
+   "Cross multiply: 8 × x = 12 × 12 = 144.",
+   "So x = 144 ÷ 8 = 18."
+  ],
+  "wrong": {
+   "16": "16 is 8 + 8. It adds the same amount, but proportion means the same multiplying.",
+   "20": "20 is 8 + 12. Adding the two numbers is not proportion.",
+   "24": "24 is 2 × 12. The step from 8 to 12 is 1.5 times, not 2 times."
+  },
+  "tip": "Third proportional = b × b ÷ a. From 8 to 12 is × 1.5, so from 12 is 18.",
+  "words": [
+   [
+    "third proportional",
+    "the next number in the same ratio"
+   ]
+  ]
+ },
+ "ratio-ages-proportion-3": {
+  "answer": "9",
+  "ask": "We are told x : 12 = 15 : 20. We must find x.",
+  "steps": [
+   "Write it as x/12 = 15/20.",
+   "Simplify 15/20 to 3/4.",
+   "So x = 12 × 3/4.",
+   "x = 9."
+  ],
+  "wrong": {
+   "8": "8 gives 8 : 12 = 2 : 3, but we need 3 : 4.",
+   "10": "10 gives 10 : 12 = 5 : 6, which is not 3 : 4.",
+   "16": "16 is 12 × 4/3. It turns the ratio upside down."
+  },
+  "tip": "15 : 20 is 3 : 4. Then x is three quarters of 12."
+ },
+ "ratio-ages-proportion-4": {
+  "answer": "2",
+  "ask": "We take the same number from 14, 17, 34 and 42. Then the four results must be in proportion. We must find that number.",
+  "steps": [
+   "In proportion means first : second = third : fourth.",
+   "Trying the options is fastest.",
+   "Take away 2: we get 12, 15, 32 and 40.",
+   "12 : 15 = 4 : 5 and 32 : 40 = 4 : 5.",
+   "Both ratios match, so the number is 2."
+  ],
+  "wrong": {
+   "1": "1 gives 13 : 16 and 33 : 41, which are not equal.",
+   "3": "3 gives 11 : 14 and 31 : 39, which are not equal.",
+   "4": "4 gives 10 : 13 and 30 : 38, which are not equal."
+  },
+  "tip": "Check options with: first × fourth = second × third. For 2: 12 × 40 = 15 × 32 = 480.",
+  "words": [
+   [
+    "proportional",
+    "the two ratios are equal"
+   ]
+  ]
+ },
+ "ratio-ages-proportion-5": {
+  "answer": "48",
+  "ask": "3 hens lay 3 eggs in 3 days. We must find the eggs from 12 hens in 12 days.",
+  "steps": [
+   "3 hens give 3 eggs in 3 days, so 1 hen gives 1 egg in 3 days.",
+   "In 12 days there are 12 ÷ 3 = 4 such periods.",
+   "So 1 hen gives 4 eggs in 12 days.",
+   "12 hens give 12 × 4 = 48 eggs."
+  ],
+  "wrong": {
+   "12": "12 copies the pattern 3, 3, 3 to 12, 12, 12. That ignores how hens lay.",
+   "36": "36 is 12 × 3. It gives each hen 3 eggs, but each gives 4.",
+   "144": "144 is 12 × 12. It assumes each hen lays one egg every day."
+  },
+  "tip": "Always find what 1 hen does in the given time first.",
+  "words": [
+   [
+    "at the same rate",
+    "with the same speed of work"
+   ]
+  ]
+ },
+ "ratio-ages-proportion-6": {
+  "answer": "37.5 sq km",
+  "ask": "On a map 1 cm means 2.5 km. A lake is 6 square cm on the map. We must find its true area.",
+  "steps": [
+   "The scale is for length. For area we must square it.",
+   "1 square cm on the map means 2.5 km × 2.5 km = 6.25 square km.",
+   "The lake covers 6 square cm.",
+   "Real area = 6 × 6.25 = 37.5 square km."
+  ],
+  "wrong": {
+   "15 sq km": "15 is 6 × 2.5. It uses the length scale only once, but area needs it twice.",
+   "18.75 sq km": "18.75 is half of 37.5. There is no reason to halve.",
+   "30 sq km": "30 is 6 × 5. It doubles 2.5 instead of squaring it."
+  },
+  "tip": "For area, square the map scale. For volume, cube it.",
+  "words": [
+   [
+    "stands for",
+    "means"
+   ],
+   [
+    "area",
+    "size of a flat surface"
+   ]
+  ]
+ },
+ "ratio-ages-proportion-7": {
+  "answer": "30 m",
+  "ask": "A boy of 1.5 m has a shadow of 2 m. A building has a shadow of 40 m at the same time. We must find its height.",
+  "steps": [
+   "At the same time, height ÷ shadow is the same for everything.",
+   "For the boy, 1.5 ÷ 2 = 0.75.",
+   "So building height = 0.75 × 40.",
+   "Height = 30 m."
+  ],
+  "wrong": {
+   "53 m": "53 m is about 40 × 2 ÷ 1.5. It turns the ratio upside down.",
+   "20 m": "20 m is half of 40. That would need the boy’s height to be half his shadow, or 1 m.",
+   "60 m": "60 m is 40 × 1.5. It forgets to divide by the shadow of 2 m."
+  },
+  "tip": "The boy is shorter than his shadow, so the building is also shorter than 40 m.",
+  "words": [
+   [
+    "casts a shadow",
+    "makes a dark shape on the ground"
+   ]
+  ]
+ },
+ "ratio-ages-proportion-8": {
+  "answer": "48%",
+  "ask": "A diamond’s value grows with the square of its weight. It breaks into pieces weighing 2 : 3. We must find the percent of value lost.",
+  "steps": [
+   "Take the weights as 2 and 3. The whole weight was 2 + 3 = 5.",
+   "Old value = 5² = 25 parts.",
+   "New value = 2² + 3² = 4 + 9 = 13 parts.",
+   "Loss = 25 − 13 = 12 parts.",
+   "Percent lost = 12 ÷ 25 × 100 = 48%."
+  ],
+  "wrong": {
+   "52%": "52% is 13 out of 25. That is the value left, not the value lost.",
+   "40%": "40% is the weight of the small piece out of the whole. It is not about value.",
+   "0%": "0% thinks no weight is lost, so no value is lost. But value depends on the square."
+  },
+  "tip": "For two pieces a and b, the loss is 2ab out of (a + b)². Here 12 out of 25.",
+  "words": [
+   [
+    "proportional to the square",
+    "grows like weight × weight"
+   ]
+  ]
+ },
+ "ratio-ages-proportion-9": {
+  "answer": "50",
+  "ask": "A wheel with 60 teeth turns a wheel with 48 teeth. The first turns 40 times. We must find the turns of the second.",
+  "steps": [
+   "Joined wheels push the same number of teeth past the meeting point.",
+   "Teeth passed by the first = 60 × 40 = 2,400.",
+   "The second has 48 teeth per turn.",
+   "Turns = 2,400 ÷ 48 = 50."
+  ],
+  "wrong": {
+   "32": "32 is 40 × 48 ÷ 60. It makes the smaller wheel turn slower, which is backwards.",
+   "48": "48 is just the number of teeth of the second wheel.",
+   "60": "60 is just the number of teeth of the first wheel."
+  },
+  "tip": "Teeth × turns is the same for both wheels. The smaller wheel always turns more.",
+  "words": [
+   [
+    "gear",
+    "a wheel with teeth that turns another wheel"
+   ]
+  ]
+ },
+ "ratio-ages-proportion-10": {
+  "answer": "12",
+  "ask": "18 is the mean proportional between 27 and an unknown number. We must find that number.",
+  "steps": [
+   "Mean proportional means 27 : 18 = 18 : x.",
+   "So 27 × x = 18 × 18.",
+   "18 × 18 = 324.",
+   "x = 324 ÷ 27 = 12."
+  ],
+  "wrong": {
+   "9": "9 is 27 − 18. It subtracts, but 27 × 9 = 243, not 324.",
+   "15": "15 gives 27 × 15 = 405, which is more than 324.",
+   "6": "6 gives 27 × 6 = 162, only half of 324."
+  },
+  "tip": "The step from 27 to 18 is × 2/3, so the next is 18 × 2/3 = 12.",
+  "words": [
+   [
+    "mean proportional",
+    "middle number of an equal ratio chain"
+   ]
+  ]
+ },
+ "ratio-ages-ages-1": {
+  "answer": "15",
+  "ask": "Ages of A and B are 4 : 3. After 6 years A will be 26. We must find B’s age today.",
+  "steps": [
+   "A’s age today = 26 − 6 = 20.",
+   "A is 4 parts of the ratio, so 4 parts = 20 and one part = 5.",
+   "B is 3 parts.",
+   "B = 3 × 5 = 15 years."
+  ],
+  "wrong": {
+   "12": "12 is 3 × 4. It multiplies ratio numbers and ignores A’s age.",
+   "18": "18 does not give 4 : 3 with 20, because 20 : 18 is 10 : 9.",
+   "20": "20 is A’s age today, not B’s."
+  },
+  "tip": "The 4 : 3 ratio is for today, so first bring 26 back to today.",
+  "words": [
+   [
+    "now",
+    "at present"
+   ]
+  ]
+ },
+ "ratio-ages-ages-2": {
+  "answer": "11 : 7",
+  "ask": "Two ages are 5 : 3 and add to 64. We must find their ratio after 4 years.",
+  "steps": [
+   "Total parts = 5 + 3 = 8, so one part = 64 ÷ 8 = 8.",
+   "Ages today are 5 × 8 = 40 and 3 × 8 = 24.",
+   "After 4 years they are 44 and 28.",
+   "44 : 28, divided by 4, is 11 : 7."
+  ],
+  "wrong": {
+   "5 : 3": "5 : 3 is today’s ratio. Adding years changes the ratio.",
+   "10 : 7": "10 : 7 is 40 : 28. It adds 4 to the younger person only.",
+   "3 : 2": "3 : 2 does not match 44 : 28, which is about 1.57 and not 1.5."
+  },
+  "tip": "Add the years to both people, then simplify.",
+  "words": [
+   [
+    "add up to",
+    "give this total"
+   ]
+  ]
+ },
+ "ratio-ages-ages-3": {
+  "answer": "40",
+  "ask": "5 years ago a man was 7 times his son’s age. After 5 years he will be 3 times. We must find his age now.",
+  "steps": [
+   "Let the son’s age 5 years ago be x. The man was 7x.",
+   "After 5 years from today is 10 years later than that time.",
+   "So 7x + 10 = 3 × (x + 10).",
+   "This gives 4x = 20, so x = 5.",
+   "Man then was 35, so now he is 35 + 5 = 40."
+  ],
+  "wrong": {
+   "35": "35 is his age 5 years ago.",
+   "45": "45 is his age 5 years from now.",
+   "42": "42 gives 37 five years ago, and 37 is not 7 times a whole age."
+  },
+  "tip": "Test the options. 40: five years ago 35 and son 5. In 5 years 45 and 15, which is 3 times.",
+  "words": [
+   [
+    "ago",
+    "before now"
+   ]
+  ]
+ },
+ "ratio-ages-ages-4": {
+  "answer": "3",
+  "ask": "A couple averaged 25 years when they married 5 years ago. Now the average of them and their child is 21. We must find the child’s age.",
+  "steps": [
+   "At marriage their total was 2 × 25 = 50.",
+   "In 5 years each grew 5 years, so the total is now 50 + 10 = 60.",
+   "With the child there are 3 people with average 21, total 3 × 21 = 63.",
+   "The child is 63 − 60 = 3 years old."
+  ],
+  "wrong": {
+   "1": "1 would make the family total 61, not 63.",
+   "2": "2 would make the family total 62, not 63.",
+   "4": "4 would make the total 64, so the average would be above 21."
+  },
+  "tip": "Add 5 years for each of the two parents, not just 5 in all.",
+  "words": [
+   [
+    "couple",
+    "husband and wife"
+   ]
+  ]
+ },
+ "ratio-ages-ages-5": {
+  "answer": "14",
+  "ask": "A father says he was as old as the son is now when the son was born. The father is 38. We must find the son’s age 5 years ago.",
+  "steps": [
+   "Let the son’s age now be s.",
+   "When the son was born, the father was 38 − s.",
+   "The father says this equals the son’s age now, so 38 − s = s.",
+   "So 2s = 38 and s = 19.",
+   "Five years ago the son was 19 − 5 = 14."
+  ],
+  "wrong": {
+   "19": "19 is the son’s age today, not five years ago.",
+   "33": "33 is the father’s age five years ago.",
+   "24": "24 is 19 + 5. It adds the years instead of taking them away."
+  },
+  "tip": "This sentence always means the son is half the father’s age.",
+  "words": [
+   [
+    "born",
+    "came into the world"
+   ]
+  ]
+ },
+ "ratio-ages-ages-6": {
+  "answer": "25",
+  "ask": "Anu is younger than Bala by the same amount that she is older than Chitra. Bala and Chitra total 50. We must find Anu’s age.",
+  "steps": [
+   "The story says Bala − Anu = Anu − Chitra.",
+   "So Anu is exactly in the middle of the two.",
+   "Adding gives Bala + Chitra = 2 × Anu.",
+   "50 = 2 × Anu, so Anu = 25."
+  ],
+  "wrong": {
+   "20": "20 would need Bala and Chitra to total 40.",
+   "30": "30 would need them to total 60.",
+   "24": "24 would need them to total 48."
+  },
+  "tip": "The middle one is half of the sum of the other two. You do not need their own ages.",
+  "words": [
+   [
+    "halfway",
+    "exactly in the middle"
+   ]
+  ]
+ },
+ "ratio-ages-ages-7": {
+  "answer": "36",
+  "ask": "8 years ago three friends’ ages added to 56. Today they are in the ratio 4 : 7 : 9. We must find the eldest.",
+  "steps": [
+   "Each friend has grown 8 years since then.",
+   "Three friends add 3 × 8 = 24.",
+   "Today’s total = 56 + 24 = 80.",
+   "Parts = 4 + 7 + 9 = 20, so one part = 80 ÷ 20 = 4.",
+   "The eldest has 9 parts: 9 × 4 = 36."
+  ],
+  "wrong": {
+   "28": "28 is 7 × 4, the middle friend.",
+   "45": "45 uses one part = 5, which would make the total 100, not 80.",
+   "27": "27 uses one part = 3, a total of 60. That adds only 4 to 56 instead of 24."
+  },
+  "tip": "Always add the years once for every person.",
+  "words": [
+   [
+    "eldest",
+    "oldest"
+   ]
+  ]
+ },
+ "ratio-ages-ages-8": {
+  "answer": "36",
+  "ask": "Rina is 7 years older than her brother. Their mother is 3 times the brother’s age. After 5 years all three total 82. We must find the mother’s age now.",
+  "steps": [
+   "Let the brother be b. Then Rina is b + 7 and the mother is 3b.",
+   "Five years later, each is 5 older. That adds 3 × 5 = 15.",
+   "Today’s total = 82 − 15 = 67.",
+   "So b + b + 7 + 3b = 67, which is 5b + 7 = 67.",
+   "5b = 60, so b = 12.",
+   "Mother = 3 × 12 = 36."
+  ],
+  "wrong": {
+   "39": "39 would make the brother 13, giving a total of 72 today, not 67.",
+   "42": "42 would make the brother 14, giving 77 today.",
+   "33": "33 would make the brother 11, giving 62 today."
+  },
+  "tip": "Bring the future total back to today first."
+ },
+ "ratio-ages-ages-9": {
+  "answer": "20",
+  "ask": "Swati’s age × Nisha’s age = 240. Also 2 × Swati’s age is 4 more than Nisha’s age. We must find Nisha’s age.",
+  "steps": [
+   "The second sentence gives 2S = N + 4, so N = 2S − 4.",
+   "Then S × N = 240. Testing values is easiest.",
+   "If N = 20, then 2S = 24 and S = 12.",
+   "Check: 12 × 20 = 240. It fits.",
+   "So Nisha is 20 years old."
+  ],
+  "wrong": {
+   "12": "12 is Swati’s age, not Nisha’s.",
+   "16": "16 would make S = 10, and 10 × 16 = 160, not 240.",
+   "24": "24 would make S = 14, and 14 × 24 = 336, not 240."
+  },
+  "tip": "Put each option into both sentences. Only one passes both.",
+  "words": [
+   [
+    "product",
+    "the answer of multiplying"
+   ]
+  ]
+ },
+ "ratio-ages-ages-10": {
+  "answer": "4",
+  "ask": "Five children are born 3 years apart and their ages add to 50. We must find the youngest.",
+  "steps": [
+   "The ages rise in equal steps of 3.",
+   "So the middle child has the average age: 50 ÷ 5 = 10.",
+   "The youngest is two steps below the middle: 2 × 3 = 6.",
+   "Youngest = 10 − 6 = 4."
+  ],
+  "wrong": {
+   "1": "1 is 3 steps of 3 below 10. There are only 2 children younger than the middle one.",
+   "7": "7 is just one step below. It is the second youngest.",
+   "10": "10 is the middle child’s age."
+  },
+  "tip": "Check the list 4, 7, 10, 13, 16. It adds to 50.",
+  "words": [
+   [
+    "apart",
+    "with this gap between them"
+   ]
+  ]
+ },
+ "ratio-ages-partnership-1": {
+  "answer": "2 : 1",
+  "ask": "A puts ₹6,000 for 12 months and B puts ₹9,000 for 4 months. We must find the profit ratio.",
+  "steps": [
+   "Profit depends on money and also time.",
+   "A’s share weight = 6,000 × 12 = 72,000.",
+   "B’s share weight = 9,000 × 4 = 36,000.",
+   "Ratio = 72,000 : 36,000 = 2 : 1."
+  ],
+  "wrong": {
+   "2 : 3": "2 : 3 is 6,000 : 9,000. It ignores the time.",
+   "3 : 2": "3 : 2 is 9,000 : 6,000. It ignores time and is reversed.",
+   "4 : 1": "4 : 1 does not come from the two products, which are only 2 times apart."
+  },
+  "tip": "Cancel first: 6 × 12 and 9 × 4 are 72 and 36.",
+  "words": [
+   [
+    "invests",
+    "puts money into a business"
+   ]
+  ]
+ },
+ "ratio-ages-partnership-2": {
+  "answer": "₹6,000",
+  "ask": "A starts with ₹5,000 for the year. B joins after 4 months with ₹4,500. The profit is ₹16,000. We must find B’s share.",
+  "steps": [
+   "A’s money stays 12 months. B joins late, so B has 12 − 4 = 8 months.",
+   "A: 5,000 × 12 = 60,000.",
+   "B: 4,500 × 8 = 36,000.",
+   "Ratio = 60 : 36 = 5 : 3, so 8 parts.",
+   "B = 16,000 × 3/8 = ₹6,000."
+  ],
+  "wrong": {
+   "₹7,200": "₹7,200 does not use 8 months. The correct ratio 5 : 3 gives B exactly 3/8.",
+   "₹8,000": "₹8,000 is half the profit, but the two shares are not equal.",
+   "₹5,000": "₹5,000 is not 3/8 of 16,000. It is only A’s starting money."
+  },
+  "tip": "Joined after 4 months means B worked 8 months, not 4.",
+  "words": [
+   [
+    "yearly",
+    "for one year"
+   ]
+  ]
+ },
+ "ratio-ages-partnership-3": {
+  "answer": "₹8,000",
+  "ask": "A, B and C invest in the ratio 2 : 3 : 5. C gets ₹2,400 more profit than A. We must find the total profit.",
+  "steps": [
+   "With the same time, profit follows the money ratio 2 : 3 : 5.",
+   "C minus A = 5 − 2 = 3 parts.",
+   "3 parts = 2,400, so one part = 800.",
+   "Total parts = 10, so total profit = 10 × 800 = ₹8,000."
+  ],
+  "wrong": {
+   "₹7,200": "₹7,200 is 3 × 2,400. It multiplies the difference by the parts difference instead of dividing.",
+   "₹9,600": "₹9,600 is 4 × 2,400 and does not match 10 parts.",
+   "₹12,000": "₹12,000 is 5 × 2,400. It treats 2,400 as 2 parts instead of 3."
+  },
+  "tip": "Total = difference × 10/3 here."
+ },
+ "ratio-ages-partnership-4": {
+  "answer": "₹12,800",
+  "ask": "A takes 10% of the profit for managing. The rest is shared 3 : 2. The profit is ₹20,000. We must find A’s total.",
+  "steps": [
+   "Managing fee = 10% of 20,000 = ₹2,000.",
+   "Money left = 20,000 − 2,000 = ₹18,000.",
+   "A’s part of this = 3/5 × 18,000 = ₹10,800.",
+   "A’s total = 10,800 + 2,000 = ₹12,800."
+  ],
+  "wrong": {
+   "₹10,800": "₹10,800 is only the share. It forgets the ₹2,000 fee.",
+   "₹12,000": "₹12,000 is 3/5 of the full 20,000. It ignores the fee.",
+   "₹14,000": "₹14,000 adds the fee to 12,000. It shares the fee money twice."
+  },
+  "tip": "Take out the fee first, share the rest, then give the fee back to the worker.",
+  "words": [
+   [
+    "managing",
+    "running the work"
+   ]
+  ]
+ },
+ "ratio-ages-partnership-5": {
+  "answer": "₹16,000",
+  "ask": "A puts ₹50,000 and takes half back after 6 months. B puts ₹40,000 all year. The profit is ₹31,000. We must find B’s share.",
+  "steps": [
+   "A has 50,000 for 6 months, then 25,000 for 6 months.",
+   "A’s weight in thousands = 50 × 6 + 25 × 6 = 450.",
+   "B’s weight = 40 × 12 = 480.",
+   "A : B = 450 : 480 = 15 : 16, a total of 31 parts.",
+   "B = 31,000 × 16/31 = ₹16,000."
+  ],
+  "wrong": {
+   "₹13,778": "₹13,778 comes from 50 : 40, which forgets that A took money out.",
+   "₹15,000": "₹15,000 is A’s share.",
+   "₹15,500": "₹15,500 is half of 31,000, but the weights are not equal."
+  },
+  "tip": "When money changes in the middle, work out each period separately and add.",
+  "words": [
+   [
+    "takes out",
+    "removes money"
+   ]
+  ]
+ },
+ "ratio-ages-partnership-6": {
+  "answer": "6",
+  "ask": "A puts ₹12,000 for the year. B joins later with ₹16,000. Profit is shared 3 : 2. We must find after how many months B joined.",
+  "steps": [
+   "A’s weight in thousands = 12 × 12 = 144.",
+   "Let B be in for m months. B’s weight = 16 × m.",
+   "144 : 16m = 3 : 2.",
+   "So 16m = 144 × 2 ÷ 3 = 96.",
+   "m = 96 ÷ 16 = 6 months.",
+   "So B joined after 12 − 6 = 6 months."
+  ],
+  "wrong": {
+   "4": "4 would give B 8 months, weight 128, and the ratio would be 9 : 8.",
+   "8": "8 would give B 4 months, weight 64, a ratio of 9 : 4.",
+   "3": "3 would give B 9 months, weight 144, a ratio of 1 : 1."
+  },
+  "tip": "Find B’s months first, then subtract from 12 to get the joining time.",
+  "words": [
+   [
+    "joins",
+    "comes into the business"
+   ]
+  ]
+ },
+ "ratio-ages-partnership-7": {
+  "answer": "₹2,250",
+  "ask": "Three farmers rent a field for ₹8,750. A keeps 10 oxen 7 months, B 12 oxen 5 months, C 15 oxen 3 months. We must find C’s rent.",
+  "steps": [
+   "Rent depends on oxen × months.",
+   "A = 10 × 7 = 70. B = 12 × 5 = 60. C = 15 × 3 = 45.",
+   "Total = 70 + 60 + 45 = 175.",
+   "One unit of rent = 8,750 ÷ 175 = ₹50.",
+   "C pays 45 × 50 = ₹2,250."
+  ],
+  "wrong": {
+   "₹3,500": "₹3,500 is 70 × 50, which is A’s rent.",
+   "₹3,000": "₹3,000 is 60 × 50, which is B’s rent.",
+   "₹1,750": "₹1,750 is 35 × 50 and does not match C’s 45 units."
+  },
+  "tip": "C has the most oxen but the shortest time, so C pays the least.",
+  "words": [
+   [
+    "oxen",
+    "male cattle used for farm work"
+   ],
+   [
+    "rent",
+    "money paid to use something"
+   ]
+  ]
+ },
+ "ratio-ages-partnership-8": {
+  "answer": "₹14,700",
+  "ask": "A, B and C invest ₹50,000. A puts ₹4,000 more than B, and B puts ₹5,000 more than C. The profit is ₹35,000. We must find A’s share.",
+  "steps": [
+   "Let C = x. Then B = x + 5,000 and A = x + 9,000.",
+   "Total: 3x + 14,000 = 50,000.",
+   "So 3x = 36,000 and x = 12,000.",
+   "A = 12,000 + 9,000 = ₹21,000.",
+   "A’s share of profit = 21,000 ÷ 50,000 × 35,000 = ₹14,700."
+  ],
+  "wrong": {
+   "₹11,900": "₹11,900 is B’s share, since B put in ₹17,000.",
+   "₹8,400": "₹8,400 is C’s share, since C put in ₹12,000.",
+   "₹15,400": "₹15,400 would need A to have invested ₹22,000, not ₹21,000."
+  },
+  "tip": "Start with the smallest investor as x. Profit per rupee is 35 ÷ 50 = 0.7, so A gets 0.7 × 21,000."
+ },
+ "ratio-ages-partnership-9": {
+  "answer": "₹15,000",
+  "ask": "5% of a profit goes to charity. The rest is shared 3 : 2 and A gets ₹8,550. We must find the total profit.",
+  "steps": [
+   "A gets 3 of 5 parts, or 3/5 of the money left.",
+   "Money left = 8,550 × 5 ÷ 3 = ₹14,250.",
+   "This is 100% − 5% = 95% of the total profit.",
+   "Total = 14,250 × 100 ÷ 95 = ₹15,000."
+  ],
+  "wrong": {
+   "₹14,250": "₹14,250 is the money left after charity, not the total.",
+   "₹13,500": "₹13,500 is 90% of 15,000. It does not match a 5% gift.",
+   "₹22,500": "₹22,500 gives a much bigger share to A: 3/5 of 95% of 22,500 is 12,825."
+  },
+  "tip": "Test 15,000: remove 750, leaving 14,250, and 3/5 of it is 8,550.",
+  "words": [
+   [
+    "charity",
+    "money given to help others"
+   ]
+  ]
+ },
+ "ratio-ages-partnership-10": {
+  "answer": "9",
+  "ask": "A and B invest money as 5 : 6 and share profit as 10 : 9. A’s money stayed 12 months. We must find B’s months.",
+  "steps": [
+   "Profit ratio = (money × months) of each.",
+   "A’s weight = 5 × 12 = 60.",
+   "B’s weight = 6 × m.",
+   "So 60 : 6m = 10 : 9.",
+   "10 parts are 60, so one part is 6, and 9 parts are 54.",
+   "m = 54 ÷ 6 = 9 months."
+  ],
+  "wrong": {
+   "8": "8 gives 60 : 48 = 5 : 4, not 10 : 9.",
+   "10": "10 gives 60 : 60 = 1 : 1.",
+   "6": "6 gives 60 : 36 = 5 : 3."
+  },
+  "tip": "Write money × time for both and match it with the profit ratio."
+ },
+ "ratio-ages-1": {
+  "answer": "9 : 10",
+  "ask": "A : B = 3 : 4 and B : C = 6 : 5. We must find A : C.",
+  "steps": [
+   "Multiply the fractions so that B cancels: A/C = A/B × B/C.",
+   "A/C = 3/4 × 6/5 = 18/20.",
+   "Simplify by 2 to get 9/10.",
+   "A : C = 9 : 10."
+  ],
+  "wrong": {
+   "3 : 5": "3 : 5 takes 3 from one ratio and 5 from the other without matching B.",
+   "18 : 25": "18 : 25 is 3 × 6 over 5 × 5. It uses the wrong bottom number.",
+   "4 : 5": "4 : 5 uses the B value of the first ratio with C, not A."
+  },
+  "tip": "B is 4 and 6, so make both 12: A : B : C = 9 : 12 : 10."
+ },
+ "ratio-ages-2": {
+  "answer": "₹3,600",
+  "ask": "₹7,800 is split in the ratio 1/2 : 1/3 : 1/4. We must find the biggest share.",
+  "steps": [
+   "Multiply each fraction by 12, the smallest number they all divide.",
+   "The ratio becomes 6 : 4 : 3.",
+   "Total parts = 13, so one part = 7,800 ÷ 13 = 600.",
+   "The largest share = 6 × 600 = ₹3,600."
+  ],
+  "wrong": {
+   "₹1,800": "₹1,800 is 3 × 600, the smallest share.",
+   "₹2,400": "₹2,400 is 4 × 600, the middle share.",
+   "₹3,900": "₹3,900 is half of 7,800. The 1/2 is a ratio number, not half of the money."
+  },
+  "tip": "Never treat 1/2 : 1/3 : 1/4 as 2 : 3 : 4. The biggest fraction gets the most.",
+  "words": [
+   [
+    "divided",
+    "shared out"
+   ]
+  ]
+ },
+ "ratio-ages-3": {
+  "answer": "40",
+  "ask": "A father is 4 times as old as his son. After 20 years he will be 2 times as old. We must find the father’s age now.",
+  "steps": [
+   "Let the son be s. The father is 4s.",
+   "After 20 years the son is s + 20 and the father 4s + 20.",
+   "So 4s + 20 = 2 × (s + 20).",
+   "4s + 20 = 2s + 40, so 2s = 20 and s = 10.",
+   "The father is 4 × 10 = 40."
+  ],
+  "wrong": {
+   "36": "36 makes the son 9. In 20 years 56 and 29, not double.",
+   "44": "44 makes the son 11. In 20 years 64 and 31, not double.",
+   "48": "48 makes the son 12. In 20 years 68 and 32, not double."
+  },
+  "tip": "Test options: son = father ÷ 4, then add 20 to both.",
+  "words": [
+   [
+    "present",
+    "now"
+   ]
+  ]
+ },
+ "ratio-ages-4": {
+  "answer": "48",
+  "ask": "Two ages are 5 : 7 now. 8 years ago they were 3 : 5. We must find the sum of the ages now.",
+  "steps": [
+   "Let the ages now be 5x and 7x.",
+   "Eight years ago they were 5x − 8 and 7x − 8.",
+   "So (5x − 8) : (7x − 8) = 3 : 5.",
+   "Cross multiply: 25x − 40 = 21x − 24, so 4x = 16 and x = 4.",
+   "Ages are 20 and 28, and the sum is 48."
+  ],
+  "wrong": {
+   "40": "40 means ages about 16.7 and 23.3. Eight years ago would not be 3 : 5.",
+   "44": "44 does not split into 12 equal whole parts, and x would give a wrong old ratio.",
+   "56": "56 means x = 4.67. Then the old ratio is not 3 : 5."
+  },
+  "tip": "The sum is 12x, so it should be a multiple of 12. Only 48 is.",
+  "words": [
+   [
+    "sum",
+    "total"
+   ]
+  ]
+ },
+ "ratio-ages-5": {
+  "answer": "126",
+  "ask": "A bag has ₹1, 50-paise and 25-paise coins in the ratio 5 : 6 : 8, worth ₹210. We must find the number of 50-paise coins.",
+  "steps": [
+   "Take one set of 5 one-rupee, 6 half-rupee and 8 quarter-rupee coins.",
+   "Value of the set = 5 × 1 + 6 × 0.5 + 8 × 0.25.",
+   "That is 5 + 3 + 2 = ₹10.",
+   "Number of sets = 210 ÷ 10 = 21.",
+   "50-paise coins = 6 × 21 = 126."
+  ],
+  "wrong": {
+   "105": "105 is 5 × 21, the number of ₹1 coins.",
+   "168": "168 is 8 × 21, the number of 25-paise coins.",
+   "210": "210 is the money in rupees, not a count of 50-paise coins."
+  },
+  "tip": "Turn coins into money first. 100 paise = ₹1.",
+  "words": [
+   [
+    "paise",
+    "small Indian money, 100 make one rupee"
+   ]
+  ]
+ }
+}

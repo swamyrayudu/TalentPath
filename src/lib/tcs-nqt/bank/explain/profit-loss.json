@@ -1,0 +1,1306 @@
+{
+ "profit-loss-basics-1": {
+  "answer": "12%",
+  "ask": "A chair costs ₹850 and sells for ₹952. We want the profit percent.",
+  "steps": [
+   "Profit = selling price − cost price.",
+   "Profit = 952 − 850 = 102.",
+   "Profit percent is measured on the cost price.",
+   "102 ÷ 850 × 100 = 12.",
+   "The profit is 12%."
+  ],
+  "wrong": {
+   "10%": "10% of 850 is only ₹85.",
+   "11%": "11% of 850 is ₹93.5, less than ₹102.",
+   "15%": "15% of 850 is ₹127.5, more than the real profit."
+  },
+  "tip": "10% is 85 and 2% is 17. Together 102.",
+  "words": [
+   [
+    "cost price",
+    "what you pay to buy"
+   ],
+   [
+    "selling price",
+    "what you get when you sell"
+   ]
+  ]
+ },
+ "profit-loss-basics-2": {
+  "answer": "₹600",
+  "ask": "A watch sells for ₹690 with a 15% profit. We want the cost.",
+  "steps": [
+   "The cost price is 100%.",
+   "With 15% profit the selling price is 115% of cost.",
+   "So 115% of cost = 690.",
+   "Cost = 690 × 100 ÷ 115 = 600.",
+   "The watch cost ₹600."
+  ],
+  "wrong": {
+   "₹586": "₹586 comes from taking 15% off 690. The percent is on the cost, not on 690.",
+   "₹575": "₹575 gives 575 × 1.15 = 661.25, not 690.",
+   "₹620": "₹620 gives 620 × 1.15 = 713."
+  },
+  "tip": "Divide by 1.15. Never take 15% off the selling price."
+ },
+ "profit-loss-basics-3": {
+  "answer": "₹660",
+  "ask": "Selling a table at ₹540 loses 10%. We want the price for a 10% gain.",
+  "steps": [
+   "A 10% loss means ₹540 is 90% of the cost.",
+   "Cost = 540 ÷ 0.9 = 600.",
+   "A 10% gain means selling at 110% of cost.",
+   "600 × 1.1 = 660.",
+   "Sell it at ₹660."
+  ],
+  "wrong": {
+   "₹594": "₹594 adds 10% to 540. The 10% must be taken on the cost.",
+   "₹600": "₹600 is the cost price, with no gain.",
+   "₹648": "₹648 is 540 × 1.2. It adds 20% to the loss price."
+  },
+  "tip": "Ratio of prices = 110 : 90, and 540 × 11 ÷ 9 = 660.",
+  "words": [
+   [
+    "loss",
+    "money lost"
+   ]
+  ]
+ },
+ "profit-loss-basics-4": {
+  "answer": "25%",
+  "ask": "Profit is 20% of the selling price. We want the profit percent on cost.",
+  "steps": [
+   "Let the selling price be ₹100.",
+   "Profit is 20% of it, which is ₹20.",
+   "Cost = 100 − 20 = ₹80.",
+   "Profit on cost = 20 ÷ 80 × 100 = 25.",
+   "So the answer is 25%."
+  ],
+  "wrong": {
+   "20%": "20% is on the selling price, not on the cost.",
+   "22%": "22% does not come from 20 ÷ 80.",
+   "30%": "30% of 80 is 24, not 20."
+  },
+  "tip": "1/5 of selling price equals 1/4 of cost."
+ },
+ "profit-loss-basics-5": {
+  "answer": "₹900",
+  "ask": "A radio is sold at 12% loss. Selling it ₹180 higher gives 8% profit. We want the cost.",
+  "steps": [
+   "The two selling prices are 88% and 108% of the cost.",
+   "The gap is 108 − 88 = 20% of the cost.",
+   "This gap equals ₹180.",
+   "So 20% = 180 and 100% = 180 × 5 = 900.",
+   "The radio cost ₹900."
+  ],
+  "wrong": {
+   "₹1,500": "₹1,500 gives a gap of ₹300.",
+   "₹792": "₹792 is 88% of 900, the loss price.",
+   "₹4,500": "₹4,500 takes 180 as 4% of cost, but the gap is 20%."
+  },
+  "tip": "Loss to gain means add the percents: 12 + 8."
+ },
+ "profit-loss-basics-6": {
+  "answer": "₹48",
+  "ask": "A dealer buys 100 kg at ₹30, pays ₹600 transport and loses 10% to spoiling. He wants 20% profit. We want the price per kg.",
+  "steps": [
+   "Buying cost = 100 × 30 = 3,000.",
+   "Total cost = 3,000 + 600 = 3,600.",
+   "Needed money = 3,600 × 1.2 = 4,320.",
+   "Good tomatoes = 90 kg.",
+   "Price per kg = 4,320 ÷ 90 = 48."
+  ],
+  "wrong": {
+   "₹36": "₹36 is 30 × 1.2. It ignores transport and spoiling.",
+   "₹40": "₹40 is 3,600 ÷ 90, which gives no profit.",
+   "₹44": "₹44 gives 90 × 44 = 3,960, only 10% profit."
+  },
+  "tip": "Total cost first, then add profit, then divide by the good kilos.",
+  "words": [
+   [
+    "spoil",
+    "go bad"
+   ]
+  ]
+ },
+ "profit-loss-basics-7": {
+  "answer": "₹50",
+  "ask": "A book sells for ₹75. The profit percent equals the cost in rupees. We want the cost.",
+  "steps": [
+   "Let the cost be c. The profit percent is also c.",
+   "Profit in rupees = c% of c = c × c ÷ 100.",
+   "So c + c²/100 = 75.",
+   "Try c = 50: 50 + 2,500 ÷ 100 = 75.",
+   "The book cost ₹50."
+  ],
+  "wrong": {
+   "₹25": "₹25 gives 25 + 6.25 = 31.25, not 75.",
+   "₹60": "₹60 gives 60 + 36 = 96, too high.",
+   "₹55": "₹55 gives 55 + 30.25 = 85.25, too high."
+  },
+  "tip": "Test the options. Only one makes 75."
+ },
+ "profit-loss-basics-8": {
+  "answer": "9%",
+  "ask": "Two-thirds of stock sells at 15% gain and one-third at 3% loss. We want the overall gain.",
+  "steps": [
+   "Take the stock cost as 300.",
+   "Two-thirds is 200, and 15% gain on it is 30.",
+   "One-third is 100, and 3% loss on it is 3.",
+   "Net gain = 30 − 3 = 27.",
+   "27 ÷ 300 × 100 = 9%."
+  ],
+  "wrong": {
+   "12%": "12% is 15 − 3. It ignores how big each part is.",
+   "6%": "6% is the plain average of 15 and −3, ignoring the sizes.",
+   "10%": "10% comes from 30 ÷ 300 and forgets the loss."
+  },
+  "tip": "(2 × 15 − 3) ÷ 3 = 9.",
+  "words": [
+   [
+    "stock",
+    "goods kept for sale"
+   ]
+  ]
+ },
+ "profit-loss-basics-9": {
+  "answer": "₹960",
+  "ask": "Profit at ₹832 equals loss at ₹448. We want the price for 50% profit.",
+  "steps": [
+   "The cost is exactly halfway between the two prices.",
+   "Cost = (832 + 448) ÷ 2 = 640.",
+   "A 50% profit means add half of the cost.",
+   "Half of 640 is 320.",
+   "Price = 640 + 320 = 960."
+  ],
+  "wrong": {
+   "₹920": "₹920 is not 1.5 times the cost 640.",
+   "₹1,060": "₹1,060 does not come from 640 × 1.5 = 960.",
+   "₹1,280": "₹1,280 is twice the cost, a 100% profit."
+  },
+  "tip": "Equal profit and loss means the cost is the average of the two prices.",
+  "words": [
+   [
+    "equal",
+    "the same amount"
+   ]
+  ]
+ },
+ "profit-loss-basics-10": {
+  "answer": "33.33%",
+  "ask": "A toy makes 20% profit. Cost drops 10% but price stays. We want the new profit percent.",
+  "steps": [
+   "Let the old cost be 100. The selling price is 120.",
+   "The new cost is 90.",
+   "The new profit = 120 − 90 = 30.",
+   "Profit percent = 30 ÷ 90 × 100 = 33.33.",
+   "So the answer is 33.33%."
+  ],
+  "wrong": {
+   "30%": "30% is 20 + 10, which adds the changes and keeps the old cost as base.",
+   "32%": "32% does not come from 30 ÷ 90.",
+   "11.11%": "11.11% is 10 ÷ 90, which is only the cost saving."
+  },
+  "tip": "New profit uses the new cost as its base."
+ },
+ "profit-loss-discount-1": {
+  "answer": "15%",
+  "ask": "A fan marked ₹800 sells for ₹680. We want the discount percent.",
+  "steps": [
+   "Discount = marked price − selling price.",
+   "800 − 680 = 120.",
+   "Discount percent is on the marked price.",
+   "120 ÷ 800 × 100 = 15.",
+   "The discount is 15%."
+  ],
+  "wrong": {
+   "12%": "12% of 800 is ₹96, less than ₹120.",
+   "18%": "18% of 800 is ₹144, which is more than the ₹120 taken off.",
+   "20%": "20% of 800 is ₹160, more than the real discount."
+  },
+  "tip": "10% of 800 is 80 and 5% is 40. Together 120.",
+  "words": [
+   [
+    "marked price",
+    "the price written on the tag"
+   ],
+   [
+    "discount",
+    "money taken off the price"
+   ]
+  ]
+ },
+ "profit-loss-discount-2": {
+  "answer": "₹800",
+  "ask": "An item costs ₹600. We want the marked price so 10% off still gives 20% profit.",
+  "steps": [
+   "Selling price for 20% profit = 600 × 1.2 = 720.",
+   "The selling price is 90% of the marked price after 10% off.",
+   "So 90% of marked = 720.",
+   "Marked = 720 ÷ 0.9 = 800.",
+   "Mark it at ₹800."
+  ],
+  "wrong": {
+   "₹720": "₹720 is the selling price, with no discount left to give.",
+   "₹780": "₹780 is 600 × 1.3. After 10% off it is ₹702, only 17% profit.",
+   "₹840": "₹840 after 10% off is ₹756, which is 26% profit."
+  },
+  "tip": "Go from cost to selling price, then up to the marked price."
+ },
+ "profit-loss-discount-3": {
+  "answer": "20%",
+  "ask": "Goods are marked 50% above cost and sold at 20% off. We want the profit percent.",
+  "steps": [
+   "Let the cost be 100. Marked price is 150.",
+   "20% of 150 is 30.",
+   "Selling price = 150 − 30 = 120.",
+   "Profit = 120 − 100 = 20.",
+   "The profit is 20%."
+  ],
+  "wrong": {
+   "25%": "25% does not come from 150 × 0.8 = 120.",
+   "30%": "30% is 50 − 20. The discount is on 150, not 100.",
+   "10%": "10% would need a selling price of 110, but it is 120."
+  },
+  "tip": "1.5 × 0.8 = 1.2."
+ },
+ "profit-loss-discount-4": {
+  "answer": "60%",
+  "ask": "After 25% discount there is still 20% profit. We want the profit with no discount.",
+  "steps": [
+   "Let the cost be 100.",
+   "Selling price with discount = 120.",
+   "This is 75% of the marked price.",
+   "Marked price = 120 ÷ 0.75 = 160.",
+   "With no discount the profit is 160 − 100 = 60, so 60%."
+  ],
+  "wrong": {
+   "45%": "45% is 25 + 20, which adds the two percents.",
+   "50%": "50% takes marked price as 150, which gives only 112.5 after 25% off.",
+   "55%": "55% does not match 120 ÷ 0.75 = 160."
+  },
+  "tip": "Undo the discount by dividing, not by adding."
+ },
+ "profit-loss-discount-5": {
+  "answer": "36%",
+  "ask": "Goods are marked 60% above cost. Half sell at full price, a quarter at 20% off, a quarter at 40% off. We want the profit.",
+  "steps": [
+   "Cost 100, marked price 160.",
+   "Half at full price gives 0.5 × 160 = 80.",
+   "A quarter at 20% off gives 0.25 × 128 = 32.",
+   "A quarter at 40% off gives 0.25 × 96 = 24.",
+   "Total = 80 + 32 + 24 = 136, so profit is 36%."
+  ],
+  "wrong": {
+   "40%": "40% does not come from 136 − 100.",
+   "30%": "30% takes the average discount wrongly. The true total is 136.",
+   "28%": "28% is 160 × 0.8 = 128, which applies 20% off to everything."
+  },
+  "tip": "Use cost 100 and add the money from each part."
+ },
+ "profit-loss-discount-6": {
+  "answer": "30%",
+  "ask": "A 10% discount still gives 17% profit. We want how far the marked price is above cost.",
+  "steps": [
+   "Let the cost be 100.",
+   "Selling price = 117.",
+   "This is 90% of the marked price.",
+   "Marked price = 117 ÷ 0.9 = 130.",
+   "So it is 30% above cost."
+  ],
+  "wrong": {
+   "27%": "27% is 17 + 10, which adds two percents on different bases.",
+   "28%": "28% gives 128 × 0.9 = 115.2, less than 117.",
+   "33%": "33% gives 133 × 0.9 = 119.7, more than 117."
+  },
+  "tip": "The answer is a bit above 17 + 10."
+ },
+ "profit-loss-discount-7": {
+  "answer": "₹1,200",
+  "ask": "Lata pays ₹1,062 after 25% discount and then 18% GST. We want the marked price.",
+  "steps": [
+   "GST is added last, so undo it first.",
+   "Price before GST = 1,062 ÷ 1.18 = 900.",
+   "This is after a 25% discount, so it is 75% of the marked price.",
+   "Marked price = 900 ÷ 0.75 = 1,200.",
+   "The marked price was ₹1,200."
+  ],
+  "wrong": {
+   "₹1,416": "₹1,416 is 1,062 ÷ 0.75. It forgets to remove the GST.",
+   "₹1,125": "₹1,125 is 900 × 1.25, which adds 25% instead of dividing by 0.75.",
+   "₹1,142": "₹1,142 takes 25 − 18 = 7% and divides 1,062 by 0.93."
+  },
+  "tip": "Undo the last step first.",
+  "words": [
+   [
+    "GST",
+    "a tax on goods"
+   ]
+  ]
+ },
+ "profit-loss-discount-8": {
+  "answer": "₹1,800",
+  "ask": "Raising the discount from 10% to 15% cuts profit by ₹90. We want the marked price.",
+  "steps": [
+   "The discount grows by 15 − 10 = 5%.",
+   "Both discounts are on the marked price.",
+   "So 5% of the marked price = 90.",
+   "Marked price = 90 × 20 = 1,800.",
+   "It is ₹1,800."
+  ],
+  "wrong": {
+   "₹900": "₹900 takes 5% as ₹45, which is not ₹90.",
+   "₹1,500": "₹1,500 has 5% equal to ₹75.",
+   "₹2,000": "₹2,000 has 5% equal to ₹100."
+  },
+  "tip": "5% is one twentieth, so multiply 90 by 20."
+ },
+ "profit-loss-discount-9": {
+  "answer": "₹20",
+  "ask": "Nisha can use ₹200 off and 10% off in either order on ₹2,000. We want the extra saving with the better order.",
+  "steps": [
+   "Coupon first: 2,000 − 200 = 1,800.",
+   "Then 10% off: 1,800 × 0.9 = 1,620.",
+   "Card first: 2,000 × 0.9 = 1,800.",
+   "Then coupon: 1,800 − 200 = 1,600.",
+   "The better order saves 1,620 − 1,600 = ₹20 more."
+  ],
+  "wrong": {
+   "₹0": "₹0 thinks the order does not matter. It does, because one is a percent.",
+   "₹10": "₹10 is half of the gap. The real gap is 10% of ₹200.",
+   "₹40": "₹40 doubles the gap."
+  },
+  "tip": "Use the percent first. The gap is 10% of the coupon.",
+  "words": [
+   [
+    "coupon",
+    "a ticket that gives money off"
+   ]
+  ]
+ },
+ "profit-loss-discount-10": {
+  "answer": "20%",
+  "ask": "A cooler is marked 25% above cost. We want the biggest discount with no loss.",
+  "steps": [
+   "Let the cost be 100. The marked price is 125.",
+   "No loss means selling at least at 100.",
+   "So the discount can be at most 25.",
+   "Discount percent is on the marked price: 25 ÷ 125 × 100 = 20.",
+   "The largest discount is 20%."
+  ],
+  "wrong": {
+   "25%": "25% of 125 is 31.25, giving 93.75, a loss.",
+   "15%": "15% is safe but not the largest.",
+   "18%": "18% is safe but still leaves some profit, so it is not the largest."
+  },
+  "tip": "A markup of 1/4 is removed by a discount of 1/5."
+ },
+ "profit-loss-successive-discounts-1": {
+  "answer": "40%",
+  "ask": "We want one discount equal to 20% and then 25%.",
+  "steps": [
+   "Start with ₹100.",
+   "20% off gives ₹80.",
+   "25% off ₹80 is ₹20, leaving ₹60.",
+   "The total discount is 100 − 60 = 40.",
+   "So it is 40%."
+  ],
+  "wrong": {
+   "45%": "45% adds 20 and 25, but the second discount is on a smaller price.",
+   "42%": "42% does not match 0.8 × 0.75 = 0.6.",
+   "38%": "38% is also not equal to 1 − 0.6."
+  },
+  "tip": "a + b − ab/100 = 45 − 5 = 40.",
+  "words": [
+   [
+    "successive",
+    "one after another"
+   ]
+  ]
+ },
+ "profit-loss-successive-discounts-2": {
+  "answer": "₹2,520",
+  "ask": "A ₹4,000 cycle has 30% off and then 10% off. We want the final price.",
+  "steps": [
+   "30% off leaves 70%.",
+   "4,000 × 0.7 = 2,800.",
+   "10% off the new price leaves 90%.",
+   "2,800 × 0.9 = 2,520.",
+   "The price is ₹2,520."
+  ],
+  "wrong": {
+   "₹2,400": "₹2,400 adds 30 and 10 to make 40% off.",
+   "₹2,800": "₹2,800 stops after the first discount.",
+   "₹2,680": "₹2,680 takes only ₹120 off 2,800, but 10% is ₹280."
+  },
+  "tip": "Total factor = 0.63, and 4,000 × 0.63 = 2,520."
+ },
+ "profit-loss-successive-discounts-3": {
+  "answer": "₹30",
+  "ask": "On ₹1,000 we compare one 35% discount with 20% then 15%.",
+  "steps": [
+   "One 35% discount gives 1,000 × 0.65 = 650.",
+   "20% off gives 800.",
+   "15% off 800 gives 680.",
+   "The difference is 680 − 650 = 30.",
+   "The single discount is better by ₹30."
+  ],
+  "wrong": {
+   "₹0": "₹0 thinks 20 + 15 is the same as 35.",
+   "₹20": "₹20 does not equal 680 − 650.",
+   "₹50": "₹50 is 5% of 1,000, but the real gap is 3%."
+  },
+  "tip": "The gap is 20 × 15 ÷ 100 = 3% of the price."
+ },
+ "profit-loss-successive-discounts-4": {
+  "answer": "27.1%",
+  "ask": "Three discounts of 10% are given. We want the single equal discount.",
+  "steps": [
+   "Each discount leaves 90%, a factor of 0.9.",
+   "0.9 × 0.9 = 0.81.",
+   "0.81 × 0.9 = 0.729.",
+   "So 72.9% of the price is left.",
+   "The discount is 100 − 72.9 = 27.1%."
+  ],
+  "wrong": {
+   "30%": "30% adds the three, which counts too much.",
+   "29%": "29% does not come from 1 − 0.729.",
+   "28%": "28% is close, but the exact value is 27.1%."
+  },
+  "tip": "The answer must be a little less than 30."
+ },
+ "profit-loss-successive-discounts-5": {
+  "answer": "₹60",
+  "ask": "A ₹8,000 fridge is in two shops with two discounts each. How much cheaper is the better one?",
+  "steps": [
+   "Shop A: 8,000 × 0.7 = 5,600, then 5,600 × 0.9 = 5,040.",
+   "Shop B: 8,000 × 0.75 = 6,000, then 6,000 × 0.85 = 5,100.",
+   "Shop A is cheaper.",
+   "The difference is 5,100 − 5,040 = 60.",
+   "So it is ₹60 cheaper."
+  ],
+  "wrong": {
+   "₹0": "₹0 thinks 30 + 10 and 25 + 15 are equal because both add to 40.",
+   "₹40": "₹40 does not match 5,100 − 5,040.",
+   "₹120": "₹120 doubles the true gap."
+  },
+  "tip": "Same sum, but the pair with a bigger product ab gives a smaller total discount."
+ },
+ "profit-loss-successive-discounts-6": {
+  "answer": "20%",
+  "ask": "Two equal discounts cut a price by 36%. We want each discount.",
+  "steps": [
+   "36% off means 64% is left.",
+   "Two equal factors multiply to 0.64.",
+   "0.8 × 0.8 = 0.64.",
+   "A factor of 0.8 means 20% off.",
+   "Each discount is 20%."
+  ],
+  "wrong": {
+   "18%": "18% is half of 36, but 0.82 × 0.82 = 0.6724, a 32.76% cut.",
+   "16%": "16% gives 0.84 × 0.84 = 0.7056, too little discount.",
+   "24%": "24% gives 0.76 × 0.76 = 0.5776, too much."
+  },
+  "tip": "Take the square root of what is left."
+ },
+ "profit-loss-successive-discounts-7": {
+  "answer": "15%",
+  "ask": "A ₹1,200 jacket gets 10% off and then a second discount to ₹918. We want the second discount.",
+  "steps": [
+   "After 10% off the price is 1,080.",
+   "The second discount takes 1,080 − 918 = 162.",
+   "The base is 1,080, not 1,200.",
+   "162 ÷ 1,080 × 100 = 15.",
+   "The second discount is 15%."
+  ],
+  "wrong": {
+   "13.5%": "13.5% is 162 ÷ 1,200, using the old price.",
+   "23.5%": "23.5% is the total discount, since 282 ÷ 1,200 = 23.5%.",
+   "12%": "12% of 1,080 is 129.6, which leaves 950.4, not 918."
+  },
+  "tip": "Always use the price just before the discount.",
+  "words": [
+   [
+    "counter",
+    "the place where you pay"
+   ]
+  ]
+ },
+ "profit-loss-successive-discounts-8": {
+  "answer": "50%",
+  "ask": "Discounts of 20% and 10% still give 8% profit. We want the mark-up above cost.",
+  "steps": [
+   "The customer pays 0.8 × 0.9 = 0.72 of the marked price.",
+   "Let cost be 100. Selling price is 108.",
+   "So 0.72 × marked = 108.",
+   "Marked = 108 ÷ 0.72 = 150.",
+   "The mark-up is 50%."
+  ],
+  "wrong": {
+   "38%": "38% is 30 + 8, which adds the percents.",
+   "40%": "40% gives 140 × 0.72 = 100.8, only 0.8% profit.",
+   "54%": "54% gives 154 × 0.72 = 110.88, too much profit."
+  },
+  "tip": "Mark-up factor = profit factor ÷ discount factor.",
+  "words": [
+   [
+    "mark up",
+    "raise the price above cost"
+   ]
+  ]
+ },
+ "profit-loss-successive-discounts-9": {
+  "answer": "40%",
+  "ask": "“Buy 3, get 1 free” and then 20% off on 4 shirts. We want the total discount.",
+  "steps": [
+   "Let one shirt cost ₹100. Four cost ₹400.",
+   "You pay for only 3 shirts: ₹300.",
+   "The member gets 20% off ₹300, which is ₹60.",
+   "The bill is ₹240.",
+   "The saving is 160 ÷ 400 = 40%."
+  ],
+  "wrong": {
+   "45%": "45% is 25 + 20, but the 20% is on a smaller bill.",
+   "25%": "25% is only the free shirt.",
+   "53%": "53% takes the free shirt as 33%, but 1 free out of 4 is 25%."
+  },
+  "tip": "Factor 0.75 × 0.8 = 0.6, so 40% off."
+ },
+ "profit-loss-successive-discounts-10": {
+  "answer": "₹4,000",
+  "ask": "A member gets 10% off then 5% more for cash, and pays ₹3,420. We want the first bill.",
+  "steps": [
+   "10% off leaves 90%.",
+   "5% off again leaves 95% of that.",
+   "Total factor = 0.9 × 0.95 = 0.855.",
+   "So bill × 0.855 = 3,420.",
+   "Bill = 3,420 ÷ 0.855 = 4,000."
+  ],
+  "wrong": {
+   "₹3,933": "₹3,933 is 3,420 × 1.15, which adds 15% back.",
+   "₹4,024": "₹4,024 is 3,420 ÷ 0.85, taking the total as 15% off.",
+   "₹3,800": "₹3,800 is 3,420 ÷ 0.9. It forgets the cash discount."
+  },
+  "tip": "The two discounts make 14.5%, not 15%."
+ },
+ "profit-loss-articles-1": {
+  "answer": "16.67%",
+  "ask": "The cost of 10 books equals the selling price of 12 books. We want the loss percent.",
+  "steps": [
+   "Let each book cost ₹12. Then 10 books cost ₹120.",
+   "So 12 books sell for ₹120, which is ₹10 each.",
+   "Each book loses 12 − 10 = ₹2.",
+   "Loss percent = 2 ÷ 12 × 100 = 16.67.",
+   "The loss is 16.67%."
+  ],
+  "wrong": {
+   "20%": "20% is 2 ÷ 10, which uses the selling count as base.",
+   "10%": "10% does not come from 2 ÷ 12.",
+   "12%": "12% copies the number 12 from the question."
+  },
+  "tip": "If more items are sold than bought for the same money, it is a loss: gap ÷ 12.",
+  "words": [
+   [
+    "cost price",
+    "buying price"
+   ]
+  ]
+ },
+ "profit-loss-articles-2": {
+  "answer": "25%",
+  "ask": "Lemons are bought 5 for ₹20 and sold 4 for ₹20. We want the profit percent.",
+  "steps": [
+   "Cost of one lemon = 20 ÷ 5 = ₹4.",
+   "Selling price of one lemon = 20 ÷ 4 = ₹5.",
+   "Profit on one = 5 − 4 = ₹1.",
+   "Profit percent on cost = 1 ÷ 4 × 100 = 25.",
+   "The profit is 25%."
+  ],
+  "wrong": {
+   "20%": "20% is 1 ÷ 5, using the selling price as base.",
+   "10%": "10% does not match ₹1 on ₹4.",
+   "15%": "15% also does not match ₹1 on ₹4."
+  },
+  "tip": "Find the price of one item first.",
+  "words": [
+   [
+    "at 5 for ₹20",
+    "five items cost ₹20"
+   ]
+  ]
+ },
+ "profit-loss-articles-3": {
+  "answer": "50%",
+  "ask": "A trader sells 33 m of cloth and gains the selling price of 11 m. We want the profit percent.",
+  "steps": [
+   "Money from 33 m = cost of 33 m + gain.",
+   "The gain is the selling price of 11 m.",
+   "So cost of 33 m = selling price of 33 − 11 = 22 m.",
+   "Profit % = 11 ÷ 22 × 100 = 50.",
+   "The profit is 50%."
+  ],
+  "wrong": {
+   "100%": "100% would mean the gain equals the cost of 33 m.",
+   "25%": "25% does not match 11 ÷ 22.",
+   "40%": "40% also does not match 11 ÷ 22."
+  },
+  "tip": "When gain is in selling price, divide by (metres sold − metres gained).",
+  "words": [
+   [
+    "gain",
+    "profit"
+   ]
+  ]
+ },
+ "profit-loss-articles-4": {
+  "answer": "20%",
+  "ask": "“Buy 4, get 1 free.” We want the discount percent.",
+  "steps": [
+   "You get 5 items.",
+   "You pay for only 4.",
+   "So 1 item of 5 is free.",
+   "Discount = 1 ÷ 5 × 100 = 20.",
+   "The discount is 20%."
+  ],
+  "wrong": {
+   "25%": "25% is 1 ÷ 4, which forgets the free item in the total.",
+   "15%": "15% does not match 1 in 5.",
+   "40%": "40% would mean 2 free items in 5."
+  },
+  "tip": "Discount = free ÷ (bought + free).",
+  "words": [
+   [
+    "free",
+    "you do not pay"
+   ]
+  ]
+ },
+ "profit-loss-articles-5": {
+  "answer": "8",
+  "ask": "Selling 12 pencils for ₹1 loses 20%. We want how many to sell for ₹1 to gain 20%.",
+  "steps": [
+   "A 20% loss means ₹1 is 80% of the cost of 12 pencils.",
+   "So 12 pencils cost 1 ÷ 0.8 = ₹1.25.",
+   "For 20% gain, ₹1 must be 120% of the cost.",
+   "The cost of pencils sold for ₹1 = 1 ÷ 1.2 = ₹0.833.",
+   "₹0.833 is two thirds of ₹1.25, and two thirds of 12 pencils is 8. So he should sell 8."
+  ],
+  "wrong": {
+   "6": "6 would give a gain of 60%, too high.",
+   "9": "9 would give a gain of only about 7%.",
+   "10": "10 pencils for ₹1 still loses about 4%."
+  },
+  "tip": "Number × factor stays the same: 12 × 0.8 = n × 1.2, so n = 8."
+ },
+ "profit-loss-articles-6": {
+  "answer": "4%",
+  "ask": "Equal lemons are bought at 2 for ₹1 and at 3 for ₹1, then sold at 5 for ₹2. We want the loss.",
+  "steps": [
+   "Take 30 lemons of each kind, a number both 2 and 3 divide.",
+   "First lot costs 30 ÷ 2 = ₹15. Second lot costs 30 ÷ 3 = ₹10.",
+   "Total cost = ₹25 for 60 lemons.",
+   "Selling 60 lemons at 5 for ₹2 gives 12 × 2 = ₹24.",
+   "Loss = ₹1 on ₹25, which is 4%."
+  ],
+  "wrong": {
+   "0%": "0% assumes 2 + 3 lemons for ₹2 is fair, but the mixed average cost is higher.",
+   "5%": "5% does not match 1 ÷ 25.",
+   "2%": "2% takes the loss on the wrong total."
+  },
+  "tip": "Mixing two rates with equal quantities and selling at the joint rate always gives a loss.",
+  "words": [
+   [
+    "equal number",
+    "the same count of each"
+   ]
+  ]
+ },
+ "profit-loss-articles-7": {
+  "answer": "8.33%",
+  "ask": "A stationer pays for 12 notebooks but gets 13, and sells each at the listed price. We want the profit.",
+  "steps": [
+   "Let the listed price be ₹1.",
+   "He pays for 12, so his cost is ₹12.",
+   "He sells all 13, getting ₹13.",
+   "Profit = 13 − 12 = ₹1.",
+   "Profit % = 1 ÷ 12 × 100 = 8.33."
+  ],
+  "wrong": {
+   "7.69%": "7.69% is 1 ÷ 13, using the sales as base.",
+   "12%": "12% copies the number 12 from the question.",
+   "13%": "13% copies the number 13."
+  },
+  "tip": "Profit % = free items ÷ paid items.",
+  "words": [
+   [
+    "stationer",
+    "a shop that sells paper and pens"
+   ]
+  ]
+ },
+ "profit-loss-articles-8": {
+  "answer": "8%",
+  "ask": "A shop buys 80 bulbs at ₹50 and 8 break. The rest sell at ₹60. We want the profit.",
+  "steps": [
+   "Cost = 80 × 50 = ₹4,000.",
+   "Good bulbs = 80 − 8 = 72.",
+   "Sales = 72 × 60 = ₹4,320.",
+   "Profit = 320.",
+   "Profit % = 320 ÷ 4,000 × 100 = 8."
+  ],
+  "wrong": {
+   "10%": "10% does not come from 320 ÷ 4,000.",
+   "12%": "12% does not match the profit of ₹320.",
+   "20%": "20% compares 60 with 50 and forgets the broken bulbs."
+  },
+  "tip": "Cost includes all 80 bulbs, even the broken ones.",
+  "words": [
+   [
+    "break",
+    "get damaged"
+   ]
+  ]
+ },
+ "profit-loss-articles-9": {
+  "answer": "25%",
+  "ask": "On 20 toys, the gain equals the cost of 5 toys. We want the profit percent.",
+  "steps": [
+   "Let one toy cost ₹1.",
+   "The cost of 20 toys is ₹20.",
+   "The gain is the cost of 5 toys, ₹5.",
+   "Profit % = 5 ÷ 20 × 100 = 25.",
+   "The profit is 25%."
+  ],
+  "wrong": {
+   "20%": "20% is 5 ÷ 25, using the selling value.",
+   "33.33%": "33.33% is 5 ÷ 15, taking 20 − 5 as cost.",
+   "16.67%": "16.67% does not come from 5 ÷ 20."
+  },
+  "tip": "Read if the gain is in cost price or selling price. Here it is cost, so base is 20.",
+  "words": [
+   [
+    "outlay",
+    "money spent"
+   ]
+  ]
+ },
+ "profit-loss-articles-10": {
+  "answer": "26%",
+  "ask": "Selling 10 pens at the marked rate equals the cost of 14 pens. Then a 10% discount is given. We want the real profit.",
+  "steps": [
+   "Marked price of 10 pens = cost of 14 pens.",
+   "So marked price = 1.4 × cost.",
+   "A 10% discount means multiply by 0.9.",
+   "1.4 × 0.9 = 1.26.",
+   "So the profit is 26%."
+  ],
+  "wrong": {
+   "30%": "30% is 40 − 10, which takes the discount on the cost.",
+   "36%": "36% takes 4 off 40. The discount is 14, not 4.",
+   "40%": "40% is the profit before the discount."
+  },
+  "tip": "Find the markup first, then apply the discount.",
+  "words": [
+   [
+    "marked rate",
+    "the listed price"
+   ]
+  ]
+ },
+ "profit-loss-two-items-1": {
+  "answer": "9%",
+  "ask": "Two plots sell for the same price, one at 30% gain and one at 30% loss. We want the overall loss.",
+  "steps": [
+   "When selling prices are equal and the percent is the same, there is always a loss.",
+   "Loss % = p² ÷ 100.",
+   "Here p = 30.",
+   "30 × 30 ÷ 100 = 9.",
+   "So the overall loss is 9%."
+  ],
+  "wrong": {
+   "0%": "0% thinks gain and loss cancel. But they are on different costs.",
+   "3%": "3% does not match 30² ÷ 100.",
+   "6%": "6% does not match 30² ÷ 100."
+  },
+  "tip": "Same selling price, same percent: always a loss of p²/100.",
+  "words": [
+   [
+    "plot",
+    "a piece of land"
+   ]
+  ]
+ },
+ "profit-loss-two-items-2": {
+  "answer": "₹1,600",
+  "ask": "Two TVs sell at ₹12,000 each, one at 25% gain, one at 25% loss. We want the loss in rupees.",
+  "steps": [
+   "TV one: cost = 12,000 ÷ 1.25 = 9,600.",
+   "TV two: cost = 12,000 ÷ 0.75 = 16,000.",
+   "Total cost = 25,600.",
+   "Total sales = 24,000.",
+   "Loss = 25,600 − 24,000 = ₹1,600."
+  ],
+  "wrong": {
+   "₹0": "₹0 thinks the gain and loss cancel.",
+   "₹1,500": "₹1,500 is 6.25% of 24,000, but the loss is on the cost 25,600.",
+   "₹1,200": "₹1,200 is 5% of 24,000, which has no base here."
+  },
+  "tip": "Loss % is 6.25% of total cost, not of sales."
+ },
+ "profit-loss-two-items-3": {
+  "answer": "5%",
+  "ask": "Two items cost the same. One gains 20%, the other loses 10%. We want the overall gain.",
+  "steps": [
+   "Let each cost ₹100.",
+   "The first gains ₹20.",
+   "The second loses ₹10.",
+   "Net gain = ₹10 on a total cost of ₹200.",
+   "10 ÷ 200 × 100 = 5%."
+  ],
+  "wrong": {
+   "8%": "8% does not match ₹10 on ₹200.",
+   "10%": "10% is 20 − 10, which forgets that the total cost is 200.",
+   "15%": "15% is (20 + 10) ÷ 2, which treats the loss as a gain."
+  },
+  "tip": "Same cost price: average the percents with their signs."
+ },
+ "profit-loss-two-items-4": {
+  "answer": "₹1,000",
+  "ask": "A sells to B at 20% gain, B sells to C at 25% gain, and C pays ₹1,500. We want A’s price.",
+  "steps": [
+   "A’s cost is P.",
+   "B pays 1.2 × P.",
+   "C pays 1.25 × 1.2 × P = 1.5 × P.",
+   "So 1.5 × P = 1,500.",
+   "P = ₹1,000."
+  ],
+  "wrong": {
+   "₹1,050": "₹1,050 gives 1,050 × 1.5 = 1,575, not 1,500.",
+   "₹1,100": "₹1,100 gives 1,650, too high.",
+   "₹1,200": "₹1,200 is 1,500 ÷ 1.25, which removes only B’s gain."
+  },
+  "tip": "Divide the last price by all the factors."
+ },
+ "profit-loss-two-items-5": {
+  "answer": "₹1,200",
+  "ask": "Two cycles cost ₹1,800 together. One loses 10%, the other gains 20%, with no net result. We want the cost of the losing one.",
+  "steps": [
+   "Loss on the first equals gain on the second.",
+   "So 10% of first = 20% of second.",
+   "That means first = 2 × second.",
+   "So the parts are 2 : 1 of 1,800.",
+   "First cost = 1,800 × 2 ÷ 3 = ₹1,200."
+  ],
+  "wrong": {
+   "₹600": "₹600 is the cost of the gaining cycle.",
+   "₹900": "₹900 splits the money equally. Then the gain would be bigger than the loss.",
+   "₹1,000": "₹1,000 gives loss 100 and gain 160, not equal."
+  },
+  "tip": "Smaller percent goes with the bigger cost."
+ },
+ "profit-loss-two-items-6": {
+  "answer": "₹5,000",
+  "ask": "A sells to B at 20% profit and B sells to C at 10% loss. C pays ₹5,400. We want A’s cost.",
+  "steps": [
+   "The factors are 1.2 and 0.9.",
+   "1.2 × 0.9 = 1.08.",
+   "So cost × 1.08 = 5,400.",
+   "Cost = 5,400 ÷ 1.08 = 5,000.",
+   "It cost A ₹5,000."
+  ],
+  "wrong": {
+   "₹4,860": "₹4,860 is 5,400 × 0.9. It applies a change to the final price.",
+   "₹4,909": "₹4,909 is 5,400 ÷ 1.1, adding 20 and −10.",
+   "₹5,500": "₹5,500 gives 5,500 × 1.08 = 5,940."
+  },
+  "tip": "Do not add 20 − 10. Multiply the factors."
+ },
+ "profit-loss-two-items-7": {
+  "answer": "A gain of ₹60",
+  "ask": "Two mixers sell at ₹1,080 each, one with 20% gain and one with 10% loss. We want the overall result.",
+  "steps": [
+   "Cost one = 1,080 ÷ 1.2 = 900.",
+   "Cost two = 1,080 ÷ 0.9 = 1,200.",
+   "Total cost = 2,100.",
+   "Total sales = 2,160.",
+   "Gain = ₹60."
+  ],
+  "wrong": {
+   "A gain of ₹108": "₹108 is 5% of 2,160, taking the average percent on sales.",
+   "A gain of ₹100": "₹100 does not match the totals, since 2,160 − 2,100 = 60.",
+   "A gain of ₹96": "₹96 does not follow from the two costs."
+  },
+  "tip": "Always find each cost first.",
+  "words": [
+   [
+    "mixer",
+    "a kitchen machine"
+   ]
+  ]
+ },
+ "profit-loss-two-items-8": {
+  "answer": "₹2,200",
+  "ask": "Mohan sells a ₹20,000 plot at 10% profit, then buys it back at Gopal’s 10% loss. We want Mohan’s gain.",
+  "steps": [
+   "Mohan sells at 20,000 × 1.1 = 22,000.",
+   "Gopal sells back at a 10% loss on 22,000.",
+   "Price back = 22,000 × 0.9 = 19,800.",
+   "Mohan has the plot again and also has 22,000 − 19,800 = 2,200.",
+   "So his gain is ₹2,200."
+  ],
+  "wrong": {
+   "₹0": "₹0 thinks 10% up and 10% down cancel. They are on different amounts.",
+   "₹200": "₹200 is 20,000 − 19,800. It forgets the first profit.",
+   "₹2,000": "₹2,000 is only the first profit."
+  },
+  "tip": "Count only money that goes in and comes out."
+ },
+ "profit-loss-two-items-9": {
+  "answer": "₹18,000",
+  "ask": "₹30,000 is spent on two items. One gains 15%, the other loses 5%, with 7% total gain. We want the cost of the first.",
+  "steps": [
+   "Think of the average of 15 and −5, which must be 7.",
+   "Distance from 15 to 7 is 8.",
+   "Distance from −5 to 7 is 12.",
+   "The amounts are in the ratio 12 : 8 = 3 : 2.",
+   "First item = 30,000 × 3 ÷ 5 = ₹18,000."
+  ],
+  "wrong": {
+   "₹12,000": "₹12,000 is the second item’s cost. The distances are swapped.",
+   "₹15,000": "₹15,000 gives a 5% total gain, not 7%.",
+   "₹20,000": "₹20,000 gives 3,000 − 500 = 2,500, about 8.33%."
+  },
+  "tip": "Alligation: cross the differences.",
+  "words": [
+   [
+    "overall",
+    "in total"
+   ]
+  ]
+ },
+ "profit-loss-two-items-10": {
+  "answer": "20%",
+  "ask": "A quarter of goods is sold at 20% loss. We want the gain on the rest to get 10% overall.",
+  "steps": [
+   "Let total cost be 100. The final sales must be 110.",
+   "A quarter costs 25 and sells at 25 × 0.8 = 20.",
+   "The rest must bring 110 − 20 = 90.",
+   "The rest cost 75.",
+   "90 ÷ 75 = 1.2, a gain of 20%."
+  ],
+  "wrong": {
+   "15%": "15% gives 75 × 1.15 = 86.25, total 106.25.",
+   "30%": "30% gives 97.5, total 117.5, more than needed.",
+   "40%": "40% gives 105, total 125, far too high."
+  },
+  "tip": "The loss part loses 5 out of 100, so the rest must earn 15 on 75."
+ },
+ "profit-loss-false-weight-1": {
+  "answer": "33.33%",
+  "ask": "A grocer sells at cost price but gives only 750 g for 1 kg. We want his gain.",
+  "steps": [
+   "He is paid for 1,000 g.",
+   "He gives only 750 g.",
+   "So he keeps 250 g.",
+   "His cost is for 750 g, so gain % = 250 ÷ 750 × 100.",
+   "That is 33.33%."
+  ],
+  "wrong": {
+   "25%": "25% is 250 ÷ 1,000, which uses the wrong base.",
+   "20%": "20% does not match 250 ÷ 750.",
+   "30%": "30% also does not match 250 ÷ 750."
+  },
+  "tip": "Divide the cheated grams by the grams really given.",
+  "words": [
+   [
+    "grocer",
+    "a shopkeeper who sells food"
+   ]
+  ]
+ },
+ "profit-loss-false-weight-2": {
+  "answer": "22.22%",
+  "ask": "A dealer raises price by 10% and also gives only 900 g for 1 kg. We want his gain.",
+  "steps": [
+   "Price factor is 1.1.",
+   "Weight factor is 1,000 ÷ 900.",
+   "Total factor = 1.1 × 1,000 ÷ 900 = 1.1 ÷ 0.9.",
+   "That is 1.2222.",
+   "So the gain is 22.22%."
+  ],
+  "wrong": {
+   "20%": "20% adds 10 + 10, but the weight gain is 11.11%.",
+   "21%": "21% takes 1.1 × 1.1, which treats the short weight as 10%.",
+   "11.11%": "11.11% is only the gain from short weight."
+  },
+  "tip": "Short weight of 100 g on 900 g given is 11.11%, not 10%."
+ },
+ "profit-loss-false-weight-3": {
+  "answer": "25%",
+  "ask": "A trader claims a 20% loss but gives only 640 g for 1 kg. We want his real gain.",
+  "steps": [
+   "A 20% loss on price gives a factor of 0.8.",
+   "He gives 640 g, a share of 0.64 of 1 kg.",
+   "Real factor = 0.8 ÷ 0.64.",
+   "That is 1.25.",
+   "So he gains 25%."
+  ],
+  "wrong": {
+   "16%": "16% is 36 − 20, adding the changes.",
+   "20%": "20% is the claimed loss turned into a gain.",
+   "36%": "36% is just 100 − 64, the short grams."
+  },
+  "tip": "Factor = price factor ÷ weight share.",
+  "words": [
+   [
+    "claims",
+    "says something is true"
+   ]
+  ]
+ },
+ "profit-loss-false-weight-4": {
+  "answer": "800 g",
+  "ask": "A dealer gains 25% by false weight while selling at cost price. We want the grams given per kg.",
+  "steps": [
+   "A 25% gain means the factor is 1.25.",
+   "Factor = 1,000 g ÷ grams given.",
+   "So grams = 1,000 ÷ 1.25.",
+   "That is 800 g.",
+   "He gives 800 g."
+  ],
+  "wrong": {
+   "750 g": "750 g gives a gain of 33.33%.",
+   "850 g": "850 g gives a gain of about 17.6%.",
+   "900 g": "900 g gives a gain of about 11.1%."
+  },
+  "tip": "A 25% gain is one quarter more, so he gives four fifths of 1 kg."
+ },
+ "profit-loss-false-weight-5": {
+  "answer": "22.22%",
+  "ask": "A dealer takes 1,100 g while buying and gives 900 g while selling, both as 1 kg. We want his profit.",
+  "steps": [
+   "He pays for 1 kg and gets 1,100 g.",
+   "He is paid for 1 kg and gives only 900 g.",
+   "So for each kg of money paid, he can sell 1,100 ÷ 900 kg.",
+   "That is 1.2222.",
+   "The profit is 22.22%."
+  ],
+  "wrong": {
+   "20%": "20% adds 10% and 10%, but they are not on the same base.",
+   "21%": "21% uses 1.1 × 1.1, which is wrong for the selling side.",
+   "10%": "10% counts only the buying cheat."
+  },
+  "tip": "Factor = taken when buying ÷ given when selling.",
+  "words": [
+   [
+    "dishonest",
+    "not honest"
+   ]
+  ]
+ },
+ "profit-loss-false-weight-6": {
+  "answer": "50%",
+  "ask": "A grocer raises price 20% and uses 800 g in place of 1 kg. We want his total profit.",
+  "steps": [
+   "Price factor = 1.2.",
+   "Weight share = 0.8.",
+   "Total factor = 1.2 ÷ 0.8.",
+   "That is 1.5.",
+   "So the profit is 50%."
+  ],
+  "wrong": {
+   "40%": "40% is 20 + 20, but the weight gain is 25%.",
+   "45%": "45% is 20 + 25, which forgets the gains multiply.",
+   "44%": "44% is 1.2 × 1.2, treating the weight gain as 20%."
+  },
+  "tip": "800 g sold as 1 kg is a 25% gain on its own."
+ },
+ "profit-loss-false-weight-7": {
+  "answer": "20%",
+  "ask": "A shop sells 10% below cost but its 1 kg packet holds 750 g. We want its real profit.",
+  "steps": [
+   "Price factor = 0.9.",
+   "Weight share = 0.75.",
+   "Real factor = 0.9 ÷ 0.75.",
+   "That is 1.2.",
+   "So the profit is 20%."
+  ],
+  "wrong": {
+   "15%": "15% is 25 − 10, which subtracts instead of dividing.",
+   "23%": "23% takes 33.33 − 10, which also subtracts.",
+   "25%": "25% is the short weight share only."
+  },
+  "tip": "Always divide the price factor by the weight share.",
+  "words": [
+   [
+    "packet",
+    "a small bag"
+   ]
+  ]
+ },
+ "profit-loss-false-weight-8": {
+  "answer": "20%",
+  "ask": "A milkman sells at cost but adds water and gains 25%. We want the percent of water in the mixture.",
+  "steps": [
+   "He gains by selling water at the milk price.",
+   "So for 100 parts of milk he adds 25 parts of water.",
+   "The mixture is 125 parts.",
+   "Water share = 25 ÷ 125 × 100.",
+   "That is 20%."
+  ],
+  "wrong": {
+   "25%": "25% is water compared with milk, not with the whole mixture.",
+   "15%": "15% does not match 25 out of 125.",
+   "30%": "30% does not match 25 out of 125."
+  },
+  "tip": "Gain % is water ÷ milk. Water in mixture is gain ÷ (100 + gain).",
+  "words": [
+   [
+    "mixture",
+    "two things mixed together"
+   ]
+  ]
+ },
+ "profit-loss-false-weight-9": {
+  "answer": "750 g",
+  "ask": "A dealer claims a 10% loss but really gains 20%. We want the grams given for 1 kg.",
+  "steps": [
+   "Real factor = price factor ÷ weight share.",
+   "1.2 = 0.9 ÷ share.",
+   "Share = 0.9 ÷ 1.2 = 0.75.",
+   "0.75 × 1,000 = 750 g.",
+   "He gives 750 g."
+  ],
+  "wrong": {
+   "700 g": "700 g gives 0.9 ÷ 0.7, about 28.6% gain.",
+   "800 g": "800 g gives only 12.5% gain.",
+   "900 g": "900 g gives no gain at all."
+  },
+  "tip": "Check: 90 ÷ 75 = 1.2.",
+  "words": [
+   [
+    "yet",
+    "but still"
+   ]
+  ]
+ },
+ "profit-loss-false-weight-10": {
+  "answer": "₹360",
+  "ask": "A dealer bills 45 kg at ₹80 but his “1 kg” is only 900 g. We want his extra money.",
+  "steps": [
+   "Each billed kg is short by 100 g.",
+   "For 45 kg the short amount is 45 × 100 g = 4,500 g.",
+   "That is 4.5 kg.",
+   "Its value = 4.5 × 80 = ₹360.",
+   "He makes ₹360 extra."
+  ],
+  "wrong": {
+   "₹400": "₹400 takes one ninth of the ₹3,600 bill. But one ninth is the gain measured on his own cost, not a share of the bill.",
+   "₹324": "₹324 takes 10% of 45 × 72, the wrong price.",
+   "₹450": "₹450 does not match 4.5 kg at ₹80."
+  },
+  "tip": "Extra money = missing weight × price. The bill is at cost price, so this is all profit.",
+  "words": [
+   [
+    "bill",
+    "ask to be paid"
+   ]
+  ]
+ },
+ "profit-loss-1": {
+  "answer": "25%",
+  "ask": "The cost of 15 articles equals the selling price of 12. We want the profit percent.",
+  "steps": [
+   "Let each selling price be ₹15 and each cost ₹12, because 15 × 12 = 12 × 15.",
+   "Profit on one = 15 − 12 = ₹3.",
+   "Profit % = 3 ÷ 12 × 100.",
+   "That is 25.",
+   "The profit is 25%."
+  ],
+  "wrong": {
+   "20%": "20% is 3 ÷ 15, using the selling price as base.",
+   "30%": "30% does not come from 3 ÷ 12.",
+   "15%": "15% copies the number 15."
+  },
+  "tip": "Profit % = (15 − 12) ÷ 12, divide by the number sold.",
+  "words": [
+   [
+    "articles",
+    "items"
+   ]
+  ]
+ },
+ "profit-loss-2": {
+  "answer": "19%",
+  "ask": "Goods are marked 40% above cost with 15% discount. We want the profit.",
+  "steps": [
+   "Let the cost be 100. Marked price is 140.",
+   "15% of 140 is 21.",
+   "Selling price = 140 − 21 = 119.",
+   "Profit = 119 − 100 = 19.",
+   "So the profit is 19%."
+  ],
+  "wrong": {
+   "25%": "25% is 40 − 15, but the discount is on 140.",
+   "21%": "21% is the discount amount, not the profit.",
+   "16%": "16% does not match 119."
+  },
+  "tip": "1.4 × 0.85 = 1.19."
+ },
+ "profit-loss-3": {
+  "answer": "₹1,800",
+  "ask": "A ₹2,500 jacket gets 20% off then 10% off. We want the final price.",
+  "steps": [
+   "First: 2,500 × 0.8 = 2,000.",
+   "Second: 10% of 2,000 is 200.",
+   "2,000 − 200 = 1,800.",
+   "The final price is ₹1,800."
+  ],
+  "wrong": {
+   "₹1,750": "₹1,750 takes 30% off in one step.",
+   "₹1,850": "₹1,850 takes only ₹150 as the second discount.",
+   "₹1,900": "₹1,900 takes ₹100 as the second discount, which is 4% of 2,500."
+  },
+  "tip": "0.8 × 0.9 = 0.72, so 2,500 × 0.72."
+ },
+ "profit-loss-4": {
+  "answer": "Loss of ₹2,000",
+  "ask": "Two laptops sell at ₹24,000 each, one at 20% gain and one at 20% loss. We want the result.",
+  "steps": [
+   "Cost one = 24,000 ÷ 1.2 = 20,000.",
+   "Cost two = 24,000 ÷ 0.8 = 30,000.",
+   "Total cost = 50,000.",
+   "Total sales = 48,000.",
+   "So there is a loss of ₹2,000."
+  ],
+  "wrong": {
+   "No gain, no loss": "No gain, no loss thinks the two 20% values cancel.",
+   "Gain of ₹2,000": "A gain of ₹2,000 gets the direction wrong. Sales are less than cost.",
+   "Loss of ₹1,000": "₹1,000 is half of the true loss."
+  },
+  "tip": "Loss % = 20² ÷ 100 = 4% of 50,000."
+ },
+ "profit-loss-5": {
+  "answer": "25%",
+  "ask": "A dealer sells at cost but gives 800 g for 1 kg. We want the gain percent.",
+  "steps": [
+   "He is paid for 1,000 g but gives 800 g.",
+   "He keeps 200 g.",
+   "His cost is for 800 g.",
+   "Gain % = 200 ÷ 800 × 100.",
+   "That is 25%."
+  ],
+  "wrong": {
+   "20%": "20% is 200 ÷ 1,000, the wrong base.",
+   "22%": "22% does not match 200 ÷ 800.",
+   "18%": "18% does not match 200 ÷ 800."
+  },
+  "tip": "Short grams ÷ grams given.",
+  "words": [
+   [
+    "claims",
+    "says"
+   ]
+  ]
+ }
+}

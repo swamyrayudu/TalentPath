@@ -1,0 +1,829 @@
+{
+ "simplification-order-1": {
+  "answer": "22",
+  "ask": "We must work out 48 ÷ 6 × 4 − 10 in the right order.",
+  "steps": [
+   "Divide and multiply come before plus and minus.",
+   "÷ and × have equal rank, so go left to right.",
+   "48 ÷ 6 = 8.",
+   "8 × 4 = 32.",
+   "32 − 10 = 22."
+  ],
+  "wrong": {
+   "−8": "−8 does the multiply first: 48 ÷ 24 = 2, then 2 − 10.",
+   "−48": "−48 takes 4 − 10 first and then multiplies 8 by it.",
+   "42": "42 is 32 + 10. The last sign is minus."
+  },
+  "tip": "Left to right for ÷ and ×. Never do × first only because of BODMAS letters.",
+  "words": [
+   [
+    "BODMAS",
+    "the order for solving: brackets first"
+   ]
+  ]
+ },
+ "simplification-order-2": {
+  "answer": "66",
+  "ask": "We solve 15 + 3 × [20 − (8 − 5)], starting from the inside brackets.",
+  "steps": [
+   "Inner bracket: 8 − 5 = 3.",
+   "Outer bracket: 20 − 3 = 17.",
+   "Multiply: 3 × 17 = 51.",
+   "Add: 15 + 51 = 66."
+  ],
+  "wrong": {
+   "306": "306 is (15 + 3) × 17. It adds before multiplying.",
+   "36": "36 is 15 + 3 × 7, where 7 = 20 − 8 − 5. The inner bracket sign was not handled.",
+   "72": "72 is 15 + 3 × 19. It would need the outer bracket to be 19, but it is 17."
+  },
+  "tip": "Always open the innermost bracket first.",
+  "words": [
+   [
+    "inner",
+    "inside"
+   ]
+  ]
+ },
+ "simplification-order-3": {
+  "answer": "1 11/24",
+  "ask": "We work out 7/8 − 1/4 + 5/6.",
+  "steps": [
+   "Make the bottoms the same. The smallest common bottom of 8, 4 and 6 is 24.",
+   "7/8 = 21/24, 1/4 = 6/24 and 5/6 = 20/24.",
+   "Go left to right: 21 − 6 = 15.",
+   "15 + 20 = 35, so we get 35/24.",
+   "35/24 = 1 11/24."
+  ],
+  "wrong": {
+   "1 5/24": "1 5/24 is 29/24. It comes from a wrong change of one fraction to 24ths.",
+   "−5/24": "−5/24 adds 1/4 and 5/6 first and takes both away. Only 1/4 is subtracted.",
+   "1 23/24": "1 23/24 is 47/24. It adds all three fractions and ignores the minus."
+  },
+  "tip": "The minus belongs only to the number right after it.",
+  "words": [
+   [
+    "LCM",
+    "the smallest number that all bottoms divide"
+   ]
+  ]
+ },
+ "simplification-order-4": {
+  "answer": "43",
+  "ask": "We solve 6 + 2³ × 5 − 12 ÷ 4.",
+  "steps": [
+   "Powers first: 2³ = 2 × 2 × 2 = 8.",
+   "Then multiply: 8 × 5 = 40.",
+   "Then divide: 12 ÷ 4 = 3.",
+   "Now 6 + 40 − 3 = 43."
+  ],
+  "wrong": {
+   "67": "67 adds 6 + 8 first, then multiplies by 5 and takes 3.",
+   "33": "33 takes 2³ as 6. It is 8, not 2 × 3.",
+   "8.5": "8.5 is (6 + 40 − 12) ÷ 4. It divides everything by 4."
+  },
+  "tip": "Power, then × and ÷, then + and −.",
+  "words": [
+   [
+    "power",
+    "the small raised number"
+   ]
+  ]
+ },
+ "simplification-order-5": {
+  "answer": "12,000",
+  "ask": "Two people solve 500 − 12 × 25 + 75. One follows BODMAS and one goes left to right. We find the gap.",
+  "steps": [
+   "Nikhil multiplies first: 12 × 25 = 300.",
+   "500 − 300 + 75 = 275.",
+   "Sara goes in order: 500 − 12 = 488.",
+   "488 × 25 = 12,200, and 12,200 + 75 = 12,275.",
+   "Difference = 12,275 − 275 = 12,000."
+  ],
+  "wrong": {
+   "12,275": "12,275 is Sara’s answer only.",
+   "12,150": "12,150 is a slip: it takes away 125 from 12,275, not 275.",
+   "12,550": "12,550 is 12,275 + 275. It adds the two answers instead of subtracting."
+  },
+  "tip": "Only the first part differs. Find each answer, then subtract.",
+  "words": [
+   [
+    "strictly",
+    "only in that way"
+   ]
+  ]
+ },
+ "simplification-order-6": {
+  "answer": "25/9",
+  "ask": "We solve a fraction inside a fraction: 2 + 1/(1 + 1/(3 + 1/2)).",
+  "steps": [
+   "Start at the bottom: 3 + 1/2 = 7/2.",
+   "1 ÷ 7/2 = 2/7.",
+   "Next: 1 + 2/7 = 9/7.",
+   "1 ÷ 9/7 = 7/9.",
+   "Last: 2 + 7/9 = 25/9."
+  ],
+  "wrong": {
+   "23/7": "23/7 is 2 + 9/7. It forgets to turn 9/7 upside down.",
+   "7/9": "7/9 is the fraction part only. The 2 must be added.",
+   "9/7": "9/7 is a middle step, not the end."
+  },
+  "tip": "Work from the bottom up, one level at a time.",
+  "words": [
+   [
+    "turned over",
+    "swap top and bottom"
+   ]
+  ]
+ },
+ "simplification-order-7": {
+  "answer": "14",
+  "ask": "A number is missing in 36 ÷ (? − 5) + 7 × 2 = 18. We must find it.",
+  "steps": [
+   "Multiply first: 7 × 2 = 14.",
+   "So 36 ÷ (? − 5) + 14 = 18.",
+   "36 ÷ (? − 5) = 4.",
+   "So ? − 5 = 36 ÷ 4 = 9.",
+   "? = 14."
+  ],
+  "wrong": {
+   "9": "9 is the value of ? − 5. Add 5 to it.",
+   "4": "4 is the value of 36 ÷ (? − 5), not the number.",
+   "13": "13 gives 36 ÷ 8 + 14 = 18.5, not 18."
+  },
+  "tip": "Put an option in and check which one gives 18.",
+  "words": [
+   [
+    "replace",
+    "put in place of"
+   ]
+  ]
+ },
+ "simplification-order-8": {
+  "answer": "58",
+  "ask": "We solve 80 − [35 − {18 − (9 − 4)}].",
+  "steps": [
+   "Smallest bracket: 9 − 4 = 5.",
+   "Next: 18 − 5 = 13.",
+   "Next: 35 − 13 = 22.",
+   "Last: 80 − 22 = 58."
+  ],
+  "wrong": {
+   "32": "32 is 80 − 35 − 13. It drops the sign change of the square bracket.",
+   "50": "50 is 80 − (35 − 5). It skips the 18.",
+   "22": "22 is the value of the square bracket. It still has to be taken from 80."
+  },
+  "tip": "Solve from the innermost bracket to the outer one.",
+  "words": [
+   [
+    "brackets",
+    "signs like ( ), { } and [ ]"
+   ]
+  ]
+ },
+ "simplification-order-9": {
+  "answer": "1 1/3",
+  "ask": "We find how many full glasses the poured juice equals.",
+  "steps": [
+   "Juice = 3 3/4 = 15/4 litres.",
+   "Poured = 2/5 × 15/4 = 3/2 litres.",
+   "One glass = 1 1/2 − 3/8 = 12/8 − 3/8 = 9/8 litres.",
+   "Times = poured ÷ glass = 3/2 ÷ 9/8.",
+   "= 3/2 × 8/9 = 4/3 = 1 1/3."
+  ],
+  "wrong": {
+   "1 11/16": "1 11/16 is 3/2 × 9/8. It multiplies instead of dividing.",
+   "3/4": "3/4 is 9/8 ÷ 3/2. The division is turned around.",
+   "2": "2 would need a glass of 3/4 litre, but it holds 9/8 litres."
+  },
+  "tip": "“How many times” means divide the first by the second.",
+  "words": [
+   [
+    "poured",
+    "put from the jug into glasses"
+   ]
+  ]
+ },
+ "simplification-order-10": {
+  "answer": "8 + (12 ÷ 4 − 2) × 3",
+  "ask": "Brackets are missing, and we must find where to put them so the value is 11.",
+  "steps": [
+   "Try 8 + (12 ÷ 4 − 2) × 3.",
+   "Inside: 12 ÷ 4 = 3, and 3 − 2 = 1.",
+   "1 × 3 = 3.",
+   "8 + 3 = 11. So 8 + (12 ÷ 4 − 2) × 3 is true."
+  ],
+  "wrong": {
+   "(8 + 12) ÷ 4 − 2 × 3": "(8 + 12) ÷ 4 − 2 × 3 gives 5 − 6 = −1.",
+   "8 + 12 ÷ (4 − 2) × 3": "8 + 12 ÷ (4 − 2) × 3 gives 8 + 6 × 3 = 26.",
+   "(8 + 12 ÷ 4 − 2) × 3": "(8 + 12 ÷ 4 − 2) × 3 gives 9 × 3 = 27."
+  },
+  "tip": "Test each option in turn. Stop at the one that gives 11.",
+  "words": [
+   [
+    "missing",
+    "not there"
+   ]
+  ]
+ },
+ "simplification-approximation-1": {
+  "answer": "300",
+  "ask": "We estimate 49.8% of 602 and pick the closest value.",
+  "steps": [
+   "49.8% is very near 50%, which is half.",
+   "602 is very near 600.",
+   "Half of 600 = 300.",
+   "So the nearest value is 300."
+  ],
+  "wrong": {
+   "240": "240 is 40% of 600, far below half.",
+   "360": "360 is 60% of 600.",
+   "120": "120 is 20% of 600."
+  },
+  "tip": "Round the percent and the number, then work in your head.",
+  "words": [
+   [
+    "nearest",
+    "closest"
+   ]
+  ]
+ },
+ "simplification-approximation-2": {
+  "answer": "50",
+  "ask": "We estimate 1,198 ÷ 24.1.",
+  "steps": [
+   "1,198 is about 1,200.",
+   "24.1 is about 24.",
+   "1,200 ÷ 24 = 50.",
+   "So the answer is about 50."
+  ],
+  "wrong": {
+   "40": "40 × 24 = 960, far below 1,198.",
+   "60": "60 × 24 = 1,440, much above 1,198.",
+   "5": "5 × 24 = 120. The decimal place is wrong."
+  },
+  "tip": "Check by multiplying back: 50 × 24 = 1,200.",
+  "words": [
+   [
+    "approximation",
+    "a close value, not exact"
+   ]
+  ]
+ },
+ "simplification-approximation-3": {
+  "answer": "400",
+  "ask": "We estimate 33.4% of 899 plus 12.4% of 801.",
+  "steps": [
+   "33.4% is about 1/3, and 899 is about 900.",
+   "1/3 of 900 = 300.",
+   "12.4% is about 1/8, and 801 is about 800.",
+   "1/8 of 800 = 100.",
+   "300 + 100 = 400."
+  ],
+  "wrong": {
+   "330": "330 is too low. The first part alone is about 300 and the second is about 100.",
+   "460": "460 would need a second part of 160, which is 20% of 800.",
+   "580": "580 is much too high. It is more than 50% of 899 plus 100."
+  },
+  "tip": "Learn 33.3% = 1/3 and 12.5% = 1/8.",
+  "words": [
+   [
+    "nearest",
+    "closest"
+   ]
+  ]
+ },
+ "simplification-approximation-4": {
+  "answer": "450",
+  "ask": "We estimate √2,498 + 19.9².",
+  "steps": [
+   "2,498 is about 2,500, and √2,500 = 50.",
+   "19.9 is about 20.",
+   "20² = 20 × 20 = 400.",
+   "50 + 400 = 450."
+  ],
+  "wrong": {
+   "90": "90 takes 20² as 40, which is 20 × 2. Then 50 + 40.",
+   "650": "650 would need a square root of 250, which is far too big.",
+   "540": "540 would need a second part of 490, but 20² is 400."
+  },
+  "tip": "Square means multiply by itself, never by 2.",
+  "words": [
+   [
+    "√",
+    "square root"
+   ]
+  ]
+ },
+ "simplification-approximation-5": {
+  "answer": "₹4,50,000",
+  "ask": "A shop sells about 397 kettles at ₹1,249 and pays about 9.8% for delivery. We find what is left. The years and workers are not needed.",
+  "steps": [
+   "Round 397 to 400 and ₹1,249 to ₹1,250.",
+   "Money collected = 400 × 1,250 = 5,00,000.",
+   "9.8% is about 10%, which is 50,000.",
+   "Money left = 5,00,000 − 50,000 = ₹4,50,000."
+  ],
+  "wrong": {
+   "₹5,00,000": "₹5,00,000 is all the money collected. Delivery was not taken off.",
+   "₹50,000": "₹50,000 is only the delivery fee.",
+   "₹5,50,000": "₹5,50,000 adds the fee instead of taking it away."
+  },
+  "tip": "Ignore details like 11 years and 6 workers.",
+  "words": [
+   [
+    "collected",
+    "got from buyers"
+   ]
+  ]
+ },
+ "simplification-approximation-6": {
+  "answer": "150",
+  "ask": "We estimate 16.6% of 1,805 × 4.98 ÷ 9.97.",
+  "steps": [
+   "16.6% is about 1/6.",
+   "1,805 is about 1,800, and 1/6 of it is 300.",
+   "4.98 is about 5, and 9.97 is about 10.",
+   "300 × 5 ÷ 10 = 150."
+  ],
+  "wrong": {
+   "300": "300 stops after the first step.",
+   "600": "600 is 300 × 2. It turns 5/10 upside down.",
+   "75": "75 is half of 150. It divides by 2 once too often."
+  },
+  "tip": "5 ÷ 10 is just one half.",
+  "words": [
+   [
+    "nearest",
+    "closest"
+   ]
+  ]
+ },
+ "simplification-approximation-7": {
+  "answer": "600",
+  "ask": "24.97% of a missing number equals about 61.2 + 88.9. We find the number.",
+  "steps": [
+   "61.2 + 88.9 = 150.1, about 150.",
+   "24.97% is about 25%, which is 1/4.",
+   "So 1/4 of the number = 150.",
+   "Number = 4 × 150 = 600."
+  ],
+  "wrong": {
+   "150": "150 is the right side only. It is one quarter of the number.",
+   "450": "450 is 3 × 150. A quarter needs 4 times.",
+   "38": "38 is 1/4 of 150. It goes the wrong way."
+  },
+  "tip": "The whole is bigger than the part, so multiply by 4.",
+  "words": [
+   [
+    "missing",
+    "not given"
+   ]
+  ]
+ },
+ "simplification-approximation-8": {
+  "answer": "160",
+  "ask": "We estimate √624.6 × 7.98 − 119.7 ÷ 3.02.",
+  "steps": [
+   "624.6 is about 625, and √625 = 25.",
+   "25 × 8 = 200.",
+   "119.7 ÷ 3.02 is about 120 ÷ 3 = 40.",
+   "200 − 40 = 160."
+  ],
+  "wrong": {
+   "27": "27 subtracts first: (200 − 120) ÷ 3 is about 27.",
+   "240": "240 adds 40 instead of subtracting it.",
+   "115": "115 does not match 200 − 40. It comes from a wrong root or order."
+  },
+  "tip": "Do × and ÷ before −.",
+  "words": [
+   [
+    "nearest",
+    "closest"
+   ]
+  ]
+ },
+ "simplification-approximation-9": {
+  "answer": "200",
+  "ask": "We estimate 0.98 × 5.02 ÷ 0.0249.",
+  "steps": [
+   "0.98 is about 1, and 5.02 is about 5.",
+   "0.0249 is about 0.025.",
+   "So we need 5 ÷ 0.025.",
+   "Multiply both by 1,000: 5,000 ÷ 25 = 200."
+  ],
+  "wrong": {
+   "20": "20 has the decimal point one place wrong.",
+   "2": "2 has it two places wrong. 0.025 is very small, so the answer is large.",
+   "2,000": "2,000 has it one place too far."
+  },
+  "tip": "0.025 is 1/40, so 5 ÷ 0.025 = 5 × 40.",
+  "words": [
+   [
+    "decimal",
+    "a number with a point"
+   ]
+  ]
+ },
+ "simplification-approximation-10": {
+  "answer": "₹2,000",
+  "ask": "Suresh rides 19.6 km each way on 24 days. We estimate his monthly petrol cost. The tank size is not needed.",
+  "steps": [
+   "Round 19.6 km to 20 km.",
+   "A day is to and back: 40 km.",
+   "A month = 40 × 24 = 960 km.",
+   "At about 50 km per litre, petrol = about 20 litres.",
+   "Cost = 20 × 100 = about ₹2,000."
+  ],
+  "wrong": {
+   "₹1,000": "₹1,000 counts only one way.",
+   "₹2,600": "₹2,600 needs about 25 litres, or about 1,250 km, which is too much.",
+   "₹1,500": "₹1,500 means about 15 litres, or 750 km, which is too little."
+  },
+  "tip": "Ignore the 5.3 litre tank. Count both ways.",
+  "words": [
+   [
+    "petrol",
+    "fuel for the scooter"
+   ]
+  ]
+ },
+ "simplification-roots-decimals-1": {
+  "answer": "8√2",
+  "ask": "We add √50 and √18.",
+  "steps": [
+   "Take out square numbers. 50 = 25 × 2, so √50 = 5√2.",
+   "18 = 9 × 2, so √18 = 3√2.",
+   "Both now have √2, so they can be added.",
+   "5√2 + 3√2 = 8√2."
+  ],
+  "wrong": {
+   "2√17": "2√17 is √68. It adds 50 and 18 under one root, which is not allowed.",
+   "2√2": "2√2 is 5√2 − 3√2. It subtracts.",
+   "15√2": "15√2 multiplies 5 by 3."
+  },
+  "tip": "Add roots only after they have the same number inside.",
+  "words": [
+   [
+    "surd",
+    "a root that does not come out even"
+   ]
+  ]
+ },
+ "simplification-roots-decimals-2": {
+  "answer": "4/11",
+  "ask": "We change 0.363636… into a fraction.",
+  "steps": [
+   "Let x = 0.363636…",
+   "Two digits repeat, so 100x = 36.363636…",
+   "Subtract x: 99x = 36.",
+   "x = 36/99. Divide both by 9: 4/11."
+  ],
+  "wrong": {
+   "9/25": "9/25 is 0.36 exactly, which stops.",
+   "2/5": "2/5 is 0.4, which is too big.",
+   "3/8": "3/8 is 0.375, which is not a repeating 36."
+  },
+  "tip": "Two repeating digits go over 99.",
+  "words": [
+   [
+    "recurring",
+    "repeating for ever"
+   ]
+  ]
+ },
+ "simplification-roots-decimals-3": {
+  "answer": "0.39",
+  "ask": "We add the square root of 0.0081 and the cube root of 0.027.",
+  "steps": [
+   "0.09 × 0.09 = 0.0081, so √0.0081 = 0.09.",
+   "0.3 × 0.3 × 0.3 = 0.027, so ∛0.027 = 0.3.",
+   "Now add: 0.09 + 0.3.",
+   "The sum is 0.39."
+  ],
+  "wrong": {
+   "1.2": "1.2 is 0.9 + 0.3. The square root of 0.0081 is 0.09, not 0.9.",
+   "0.12": "0.12 is 0.09 + 0.03. The cube root of 0.027 is 0.3, not 0.03.",
+   "0.93": "0.93 is 0.9 + 0.03. Both decimal points are in the wrong places."
+  },
+  "tip": "A square root halves the decimal places. A cube root takes one third of them.",
+  "words": [
+   [
+    "∛",
+    "cube root"
+   ]
+  ]
+ },
+ "simplification-roots-decimals-4": {
+  "answer": "2√3",
+  "ask": "We simplify 6/√3 so that no root is left at the bottom.",
+  "steps": [
+   "Multiply the top and bottom by √3.",
+   "Top = 6√3.",
+   "Bottom = √3 × √3 = 3.",
+   "6√3 ÷ 3 = 2√3."
+  ],
+  "wrong": {
+   "3√2": "3√2 is √18. But 6/√3 is √12.",
+   "2": "2 is 6 ÷ 3. It drops the root completely.",
+   "√2": "√2 does not fit. Its value is about 1.4, but 6/√3 is about 3.46."
+  },
+  "tip": "6/√3 = 2 × 3/√3 = 2√3.",
+  "words": [
+   [
+    "simplest form",
+    "the shortest way to write it"
+   ]
+  ]
+ },
+ "simplification-roots-decimals-5": {
+  "answer": "√7 + √3",
+  "ask": "We remove the roots from the bottom of 4/(√7 − √3).",
+  "steps": [
+   "Multiply top and bottom by √7 + √3. This is the partner with a plus sign.",
+   "The bottom becomes 7 − 3 = 4.",
+   "The top is 4(√7 + √3).",
+   "The 4s cancel, leaving √7 + √3."
+  ],
+  "wrong": {
+   "√7 − √3": "√7 − √3 keeps the minus sign. The top gets the partner √7 + √3.",
+   "4√7 + 4√3": "4√7 + 4√3 forgets to divide by the 4 at the bottom.",
+   "2√7 + 2√3": "2√7 + 2√3 divides by 2, not by 4."
+  },
+  "tip": "Change the middle sign, and the bottom becomes a − b.",
+  "words": [
+   [
+    "cancel",
+    "remove equal parts above and below"
+   ]
+  ]
+ },
+ "simplification-roots-decimals-6": {
+  "answer": "5/18",
+  "ask": "0.2777… has only 7 repeating. We write it as a fraction.",
+  "steps": [
+   "Let x = 0.2777…",
+   "10x = 2.777… and 100x = 27.777…",
+   "100x − 10x = 25, so 90x = 25.",
+   "x = 25/90 = 5/18."
+  ],
+  "wrong": {
+   "3/11": "3/11 is 0.272727…, where 27 repeats.",
+   "27/100": "27/100 is 0.27, which stops.",
+   "3/10": "3/10 is 0.3, which is too big."
+  },
+  "tip": "Shortcut: (27 − 2) over 90. One 9 for the repeating digit and one 0 for the other.",
+  "words": [
+   [
+    "repeats",
+    "comes again"
+   ]
+  ]
+ },
+ "simplification-roots-decimals-7": {
+  "answer": "5",
+  "ask": "We add many fractions of the same kind, from √16 to √81.",
+  "steps": [
+   "Take 1/(√16 + √17). Multiply top and bottom by √17 − √16.",
+   "The bottom is 17 − 16 = 1, so the term is √17 − √16.",
+   "Every term is like this: √18 − √17, and so on.",
+   "When added, the middle roots cancel.",
+   "Only √81 − √16 = 9 − 4 = 5 is left."
+  ],
+  "wrong": {
+   "13": "13 is 9 + 4. The last part is subtracted, not added.",
+   "1/13": "1/13 is 1/(9 + 4), treating it like one single term.",
+   "65": "65 is 81 − 16. It forgets the square roots."
+  },
+  "tip": "Only the first and last survive: √81 − √16.",
+  "words": [
+   [
+    "pattern",
+    "a repeating shape of numbers"
+   ]
+  ]
+ },
+ "simplification-roots-decimals-8": {
+  "answer": "₹6,480",
+  "ask": "A square plot has area 1,369 m². Wire goes round it 3 times, with a 4 m gate gap in each round, at ₹15 a metre. We find the cost.",
+  "steps": [
+   "Side of the square = √1,369 = 37 m, because 37 × 37 = 1,369.",
+   "Length of one full round = 4 × 37 = 148 m.",
+   "Take away the gate gap: 148 − 4 = 144 m.",
+   "Three rounds = 3 × 144 = 432 m.",
+   "Cost = 432 × 15 = ₹6,480."
+  ],
+  "wrong": {
+   "₹6,660": "₹6,660 is 444 × 15. It forgets the gate gaps.",
+   "₹6,600": "₹6,600 is 440 × 15. It takes away the gate only once, not in every round.",
+   "₹2,160": "₹2,160 is the cost of just one round, 144 × 15."
+  },
+  "tip": "A number ending in 9 has a root ending in 3 or 7. So try 37.",
+  "words": [
+   [
+    "plot",
+    "a piece of land; gate = a door in a fence"
+   ]
+  ]
+ },
+ "simplification-roots-decimals-9": {
+  "answer": "8",
+  "ask": "x = 4 − √15. We find x + 1/x.",
+  "steps": [
+   "1/x = 1 ÷ (4 − √15).",
+   "Multiply top and bottom by 4 + √15.",
+   "Bottom = 16 − 15 = 1.",
+   "So 1/x = 4 + √15.",
+   "Add: (4 − √15) + (4 + √15) = 8. The roots cancel."
+  ],
+  "wrong": {
+   "2√15": "2√15 is the size of 1/x − x. We need the sum.",
+   "4": "4 takes only one of the two fours.",
+   "1": "1 is x × 1/x, the product, not the sum."
+  },
+  "tip": "When the difference of squares is 1, then 1/x is the same with the sign changed, and the sum is twice 4.",
+  "words": [
+   [
+    "cancel",
+    "remove each other"
+   ]
+  ]
+ },
+ "simplification-roots-decimals-10": {
+  "answer": "2",
+  "ask": "We add the square roots of 0.444… and 1.777…, where the last digit repeats.",
+  "steps": [
+   "0.444… = 4/9, because one repeating digit goes over 9.",
+   "1.777… = 1 + 7/9 = 16/9.",
+   "√(4/9) = 2/3.",
+   "√(16/9) = 4/3.",
+   "2/3 + 4/3 = 6/3 = 2."
+  ],
+  "wrong": {
+   "√2.222…": "√2.222… adds the numbers first under one root. Roots cannot be joined like that.",
+   "1.333…": "1.333… is only √1.777…, the second part.",
+   "2.222…": "2.222… is the sum of the numbers without any root."
+  },
+  "tip": "Change repeating decimals to fractions before taking roots.",
+  "words": [
+   [
+    "repeats for ever",
+    "never stops"
+   ]
+  ]
+ },
+ "simplification-1": {
+  "answer": "21",
+  "ask": "We solve 48 ÷ 6 × 2 + 5 in the right order.",
+  "steps": [
+   "Division and multiplication come before addition.",
+   "They have equal rank, so go from left to right.",
+   "48 ÷ 6 = 8.",
+   "8 × 2 = 16.",
+   "16 + 5 = 21."
+  ],
+  "wrong": {
+   "9": "9 does 6 × 2 first: 48 ÷ 12 + 5.",
+   "56": "56 adds 2 + 5 first, then multiplies 8 by 7.",
+   "13": "13 is 8 + 5. It skips the multiplication by 2."
+  },
+  "tip": "For ÷ and ×, move left to right like reading.",
+  "words": [
+   [
+    "order",
+    "which step comes first"
+   ]
+  ],
+  "rules": [
+   "simplification/order/same-level-left-to-right"
+  ]
+ },
+ "simplification-2": {
+  "answer": "0.12",
+  "ask": "We find the square root of 0.0144, a number that times itself gives 0.0144.",
+  "steps": [
+   "Think of 144 first: 12 × 12 = 144.",
+   "0.0144 has 4 decimal places.",
+   "The root has half of them, so 2 places.",
+   "So the root is 0.12.",
+   "Check: 0.12 × 0.12 = 0.0144."
+  ],
+  "wrong": {
+   "1.2": "1.2 squared is 1.44, which is 100 times bigger.",
+   "0.012": "0.012 squared is 0.000144, which is 100 times smaller.",
+   "0.38": "0.38 squared is 0.1444, not 0.0144."
+  },
+  "tip": "Square root halves the number of decimal places.",
+  "words": [
+   [
+    "√",
+    "square root"
+   ]
+  ],
+  "rules": [
+   "simplification/roots-decimals/decimal-places-in-roots"
+  ]
+ },
+ "simplification-3": {
+  "answer": "360",
+  "ask": "We take 2/5 of 1,200, and then 3/4 of that result.",
+  "steps": [
+   "The word “of” means multiply.",
+   "2/5 of 1,200 = 1,200 ÷ 5 × 2 = 480.",
+   "3/4 of 480 = 480 ÷ 4 × 3 = 360.",
+   "So the answer is 360."
+  ],
+  "wrong": {
+   "480": "480 is only 2/5 of 1,200. The 3/4 was not taken.",
+   "900": "900 is 3/4 of 1,200. The 2/5 was not taken.",
+   "300": "300 is 1/4 of 1,200. It does not use both fractions."
+  },
+  "tip": "Cancel first: 3/4 × 2/5 = 3/10, and 3/10 of 1,200 = 360.",
+  "words": [
+   [
+    "of",
+    "times"
+   ]
+  ],
+  "rules": [
+   "simplification/order/bodmas"
+  ]
+ },
+ "simplification-4": {
+  "answer": "400",
+  "ask": "We find a rough value of 49.8% of 602 plus 19.9 × 5.1.",
+  "steps": [
+   "49.8% is about 50%, and 602 is about 600.",
+   "Half of 600 = 300.",
+   "19.9 is about 20 and 5.1 is about 5.",
+   "20 × 5 = 100.",
+   "300 + 100 = 400."
+  ],
+  "wrong": {
+   "350": "350 would mean the second part is only 50, but 20 × 5 is 100.",
+   "500": "500 would need a second part of 200, double the true value.",
+   "300": "300 is only the first part. The product was not added."
+  },
+  "tip": "Round each number to a friendly one before working.",
+  "words": [
+   [
+    "roughly",
+    "about, not exactly"
+   ]
+  ],
+  "rules": [
+   "simplification/approximation/round-to-friendly-numbers"
+  ]
+ },
+ "simplification-5": {
+  "answer": "6",
+  "ask": "Asha uses the normal order and her friend goes left to right. We find how far apart the two answers are.",
+  "steps": [
+   "Normal order: 7 ÷ 7 = 1 and 7 × 7 = 49.",
+   "7 + 1 + 49 − 7 = 50.",
+   "Left to right: 7 + 7 = 14, then 14 ÷ 7 = 2.",
+   "2 + 7 = 9, 9 × 7 = 63, 63 − 7 = 56.",
+   "Difference = 56 − 50 = 6."
+  ],
+  "wrong": {
+   "0": "0 thinks the order does not matter, but it does.",
+   "50": "50 is Asha’s answer, not the difference.",
+   "56": "56 is the friend’s answer, not the difference."
+  },
+  "tip": "Find each result, then subtract. The question asks “by how much”.",
+  "words": [
+   [
+    "differ",
+    "are not the same"
+   ]
+  ],
+  "rules": [
+   "simplification/order/bodmas",
+   "simplification/order/same-level-left-to-right"
+  ]
+ },
+ "simplification-6": {
+  "answer": "4/11",
+  "ask": "We write 0.363636… as the smallest possible fraction.",
+  "steps": [
+   "The two digits 36 repeat.",
+   "So the fraction is 36/99.",
+   "Both 36 and 99 divide by 9.",
+   "36/99 = 4/11."
+  ],
+  "wrong": {
+   "36/100": "36/100 is 0.36, which stops after two places.",
+   "9/25": "9/25 is the same as 36/100, so it also stops.",
+   "4/9": "4/9 is 0.444…, which repeats 4."
+  },
+  "tip": "Two repeating digits go over 99, then reduce.",
+  "words": [
+   [
+    "lowest terms",
+    "cannot be made smaller"
+   ]
+  ],
+  "rules": [
+   "simplification/roots-decimals/recurring-decimals"
+  ]
+ }
+}

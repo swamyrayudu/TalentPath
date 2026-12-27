@@ -1,0 +1,1242 @@
+{
+ "probability-basics-1": {
+  "answer": "1/3",
+  "ask": "A number from 1 to 30 is picked. We find the chance it is prime.",
+  "steps": [
+   "Probability = good outcomes ÷ all outcomes.",
+   "Primes up to 30: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29.",
+   "That is 10 primes.",
+   "10 ÷ 30 = 1/3."
+  ],
+  "wrong": {
+   "3/10": "3/10 counts 9 primes, missing one.",
+   "11/30": "11/30 counts 11, as if 1 were prime. It is not.",
+   "2/5": "2/5 counts 12, adding two numbers that are not prime."
+  },
+  "tip": "There are 10 primes up to 30. 1 is not a prime.",
+  "words": [
+   [
+    "prime",
+    "a number that only 1 and itself divide"
+   ]
+  ]
+ },
+ "probability-basics-2": {
+  "answer": "0.65",
+  "ask": "The chance of rain is 0.35. We find the chance of no rain.",
+  "steps": [
+   "Either it rains or it does not.",
+   "The two chances add to 1.",
+   "No rain = 1 − 0.35 = 0.65.",
+   "So the answer is 0.65."
+  ],
+  "wrong": {
+   "0.35": "0.35 is the chance of rain.",
+   "0.75": "0.75 comes from a subtraction slip, 1 − 0.25.",
+   "0.7": "0.7 is 2 × 0.35, not a subtraction from 1."
+  },
+  "tip": "Not = 1 − yes."
+ },
+ "probability-basics-3": {
+  "answer": "3/8",
+  "ask": "Odds in favour of a win are 3 : 5. We find the probability.",
+  "steps": [
+   "Odds 3 : 5 means 3 parts win and 5 parts do not.",
+   "All parts = 3 + 5 = 8.",
+   "Probability = 3 ÷ 8.",
+   "So it is 3/8."
+  ],
+  "wrong": {
+   "3/5": "3/5 divides wins by losses, but we need all parts.",
+   "5/8": "5/8 is the chance of losing.",
+   "2/5": "2/5 comes from 5 − 3 over 5, which has no meaning here."
+  },
+  "tip": "a : b in favour means a ÷ (a + b).",
+  "words": [
+   [
+    "odds",
+    "chances of winning compared with losing"
+   ]
+  ]
+ },
+ "probability-basics-4": {
+  "answer": "12/25",
+  "ask": "A number from 1 to 25 is picked. We find the chance it divides by 3 or 5.",
+  "steps": [
+   "Multiples of 3: 3, 6, 9, 12, 15, 18, 21, 24. That is 8.",
+   "Multiples of 5: 5, 10, 15, 20, 25. That is 5.",
+   "15 is in both lists, so count it once.",
+   "8 + 5 − 1 = 12.",
+   "Probability = 12/25."
+  ],
+  "wrong": {
+   "13/25": "13/25 counts 15 twice.",
+   "11/25": "11/25 takes away one too many.",
+   "8/25": "8/25 counts only the multiples of 3."
+  },
+  "tip": "A or B = A + B − both.",
+  "words": [
+   [
+    "divisible",
+    "divides with nothing left"
+   ]
+  ]
+ },
+ "probability-basics-5": {
+  "answer": "2/7",
+  "ask": "We find the chance that a leap year has 53 Sundays.",
+  "steps": [
+   "A leap year has 366 days.",
+   "366 = 52 × 7 + 2. So there are 52 Sundays and 2 extra days.",
+   "The extra pair can be: Sun-Mon, Mon-Tue, Tue-Wed, Wed-Thu, Thu-Fri, Fri-Sat, Sat-Sun.",
+   "Two of these 7 pairs contain a Sunday.",
+   "The chance is 2/7."
+  ],
+  "wrong": {
+   "1/7": "1/7 is the chance for a normal year with 1 extra day.",
+   "53/366": "53/366 compares Sundays with days, not with kinds of years.",
+   "3/7": "3/7 would need 3 pairs with a Sunday, but only 2 exist."
+  },
+  "tip": "Leap year: 2/7. Normal year: 1/7.",
+  "words": [
+   [
+    "leap year",
+    "a year with 366 days"
+   ]
+  ]
+ },
+ "probability-basics-6": {
+  "answer": "32/225",
+  "ask": "A 3-digit number is picked. We find the chance it divides by 7.",
+  "steps": [
+   "3-digit numbers are 100 to 999, that is 900.",
+   "First multiple of 7 is 105, and the last is 994.",
+   "Count = (994 − 105) ÷ 7 + 1.",
+   "889 ÷ 7 = 127, then 127 + 1 = 128.",
+   "Probability = 128/900 = 32/225."
+  ],
+  "wrong": {
+   "1/7": "1/7 is only a rough value, not the exact count.",
+   "127/900": "127/900 forgets to add 1 for the first number.",
+   "71/450": "71/450 is 142/900, which counts all multiples from 1 to 999."
+  },
+  "tip": "Count = (last − first) ÷ step + 1."
+ },
+ "probability-basics-7": {
+  "answer": "4/11",
+  "ask": "A letter is picked from PROBABILITY. We find the chance of a vowel.",
+  "steps": [
+   "The word has 11 letters: P, R, O, B, A, B, I, L, I, T, Y.",
+   "Vowels are O, A, I, I.",
+   "That is 4 letters. Y is not counted, as the question lists A, E, I, O, U.",
+   "Probability = 4/11."
+  ],
+  "wrong": {
+   "3/11": "3/11 counts I only once.",
+   "5/11": "5/11 also counts Y as a vowel.",
+   "4/9": "4/9 uses the 9 different letters as the total but still counts 4 vowels. Every written letter can be picked, so the total is 11."
+  },
+  "tip": "Count letters as they appear, repeats included.",
+  "words": [
+   [
+    "vowel",
+    "A, E, I, O or U"
+   ]
+  ]
+ },
+ "probability-basics-8": {
+  "answer": "19/100",
+  "ask": "Tickets 1 to 100, one is picked. We find the chance it contains the digit 3.",
+  "steps": [
+   "Numbers with 3 in the units place: 3, 13, 23 and so on to 93. That is 10.",
+   "Numbers with 3 in the tens place: 30 to 39. That is 10.",
+   "33 is in both, so count it once.",
+   "10 + 10 − 1 = 19.",
+   "Probability = 19/100."
+  ],
+  "wrong": {
+   "1/5": "1/5 counts 20, with 33 twice.",
+   "1/10": "1/10 counts only one of the two places.",
+   "11/100": "11/100 counts 10 units numbers and only one more."
+  },
+  "tip": "Numbers with a digit among 1 to 100: 19.",
+  "words": [
+   [
+    "drawn",
+    "taken out"
+   ]
+  ]
+ },
+ "probability-basics-9": {
+  "answer": "2/5",
+  "ask": "Five friends stand in a random line. We find the chance that Amit and Bala are side by side.",
+  "steps": [
+   "All orders: 5! = 120.",
+   "Tie Amit and Bala: 4 things in 4! = 24 ways.",
+   "They can swap: 2 ways. So 48 good ways.",
+   "Probability = 48/120 = 2/5."
+  ],
+  "wrong": {
+   "1/5": "1/5 forgets the swap, 24/120.",
+   "1/2": "1/2 is a guess that together and apart are equal.",
+   "1/10": "1/10 is the chance for one chosen pair of places among 10."
+  },
+  "tip": "Two people together in a line: 2 ÷ n.",
+  "words": [
+   [
+    "random",
+    "without any plan"
+   ]
+  ]
+ },
+ "probability-basics-10": {
+  "answer": "5/9",
+  "ask": "Two different numbers from 1 to 10 are picked. We find the chance their sum is odd.",
+  "steps": [
+   "A sum is odd only when one is odd and one is even.",
+   "There are 5 odd and 5 even numbers.",
+   "Good pairs = 5 × 5 = 25.",
+   "All pairs = 10 × 9 ÷ 2 = 45.",
+   "25/45 = 5/9."
+  ],
+  "wrong": {
+   "1/2": "1/2 is true if the same number could be picked twice.",
+   "4/9": "4/9 is the chance of an even sum, 20/45.",
+   "5/18": "5/18 is half of 5/9, which comes from counting all 90 ordered pairs against only 25."
+  },
+  "tip": "Odd + even = odd."
+ },
+ "probability-coins-1": {
+  "answer": "3/8",
+  "ask": "Three coins are tossed. We find the chance of exactly two heads.",
+  "steps": [
+   "Each coin has 2 results, so there are 2 × 2 × 2 = 8 outcomes.",
+   "Exactly two heads: HHT, HTH, THH.",
+   "That is 3 outcomes.",
+   "Probability = 3/8."
+  ],
+  "wrong": {
+   "1/2": "1/2 is the chance of at least two heads, 4/8.",
+   "1/4": "1/4 counts only 2 of the 3 outcomes.",
+   "2/3": "2/3 compares heads with coins, not outcomes."
+  },
+  "tip": "3C2 ÷ 2³ = 3/8.",
+  "words": [
+   [
+    "tossed",
+    "thrown into the air"
+   ]
+  ]
+ },
+ "probability-coins-2": {
+  "answer": "15/16",
+  "ask": "Four coins are tossed. We find the chance of at least one head.",
+  "steps": [
+   "All outcomes = 2⁴ = 16.",
+   "“No head” means all tails: only 1 outcome.",
+   "At least one head = 16 − 1 = 15 outcomes.",
+   "Probability = 15/16."
+  ],
+  "wrong": {
+   "1/16": "1/16 is the chance of no head.",
+   "7/8": "7/8 is the answer for 3 coins.",
+   "3/4": "3/4 is the answer for 2 coins."
+  },
+  "tip": "1 − 1/2ⁿ."
+ },
+ "probability-coins-3": {
+  "answer": "3/8",
+  "ask": "Four coins are tossed. We find the chance of exactly two heads.",
+  "steps": [
+   "All outcomes = 16.",
+   "Choose which 2 of 4 coins show heads: 4C2 = 6.",
+   "Probability = 6/16.",
+   "6/16 = 3/8."
+  ],
+  "wrong": {
+   "1/2": "1/2 assumes half the coins heads is half the time. It is less.",
+   "1/4": "1/4 is 4/16, the chance of exactly one head.",
+   "5/16": "5/16 is 5 outcomes, but there are 6."
+  },
+  "tip": "For 4 coins the counts are 1, 4, 6, 4, 1."
+ },
+ "probability-coins-4": {
+  "answer": "1/4",
+  "ask": "Three coins are tossed. We find the chance that all show the same side.",
+  "steps": [
+   "There are 8 outcomes.",
+   "Same side means HHH or TTT.",
+   "That is 2 outcomes.",
+   "Probability = 2/8 = 1/4."
+  ],
+  "wrong": {
+   "1/8": "1/8 counts only all heads.",
+   "3/8": "3/8 is the chance of exactly two heads.",
+   "1/2": "1/2 would need 4 of the 8 outcomes, but only 2 fit."
+  },
+  "tip": "All same = 2 ÷ 2ⁿ."
+ },
+ "probability-coins-5": {
+  "answer": "3/16",
+  "ask": "Five coins are tossed. We find the chance of at least 4 heads.",
+  "steps": [
+   "All outcomes = 2⁵ = 32.",
+   "Exactly 4 heads: 5C4 = 5 ways.",
+   "Exactly 5 heads: 1 way.",
+   "Total = 6, so probability = 6/32 = 3/16."
+  ],
+  "wrong": {
+   "5/32": "5/32 counts only exactly 4 heads.",
+   "1/32": "1/32 counts only all 5 heads.",
+   "1/8": "1/8 is 4/32, which is not the number of ways."
+  },
+  "tip": "“At least 4” means add 4 and 5."
+ },
+ "probability-coins-6": {
+  "answer": "1/8",
+  "ask": "A coin is tossed until a head comes. We find the chance that the first head is on the third toss.",
+  "steps": [
+   "For this, the first toss must be a tail, the second a tail and the third a head.",
+   "Each result has chance 1/2.",
+   "The tosses do not affect each other, so multiply.",
+   "1/2 × 1/2 × 1/2 = 1/8."
+  ],
+  "wrong": {
+   "3/8": "3/8 is the chance of exactly one head in 3 tosses in any order.",
+   "1/3": "1/3 treats the 3 tosses as equally likely places for the head.",
+   "1/4": "1/4 multiplies only two halves. There are three tosses."
+  },
+  "tip": "For a first head on toss n, the chance is 1 ÷ 2ⁿ.",
+  "words": [
+   [
+    "appears",
+    "shows up"
+   ]
+  ]
+ },
+ "probability-coins-7": {
+  "answer": "1/2",
+  "ask": "A coin is tossed 4 times. We find the chance that two heads never come together.",
+  "steps": [
+   "All results = 2⁴ = 16.",
+   "No head: TTTT, 1 way.",
+   "One head: it can be in any of 4 places, 4 ways.",
+   "Two heads not touching: HTHT, HTTH, THTH, 3 ways.",
+   "Three or more heads always have two together.",
+   "Good = 1 + 4 + 3 = 8, so chance = 8/16 = 1/2."
+  ],
+  "wrong": {
+   "3/8": "3/8 counts only 6 good results.",
+   "5/16": "5/16 counts only no head and one head.",
+   "7/16": "7/16 misses one of the three ways with two separate heads."
+  },
+  "tip": "Count by number of heads, one group at a time."
+ },
+ "probability-coins-8": {
+  "answer": "1/6",
+  "ask": "A coin and a dice are thrown. We find the chance of a head and a number above 4.",
+  "steps": [
+   "Chance of a head is 1/2.",
+   "Numbers greater than 4 are 5 and 6, so the chance is 2/6 = 1/3.",
+   "The two throws are independent, so multiply.",
+   "1/2 × 1/3 = 1/6."
+  ],
+  "wrong": {
+   "5/6": "5/6 is 1/2 + 1/3, adding instead of multiplying.",
+   "1/3": "1/3 is only the dice part.",
+   "1/4": "1/4 uses 3 numbers, counting 4 as greater than 4."
+  },
+  "tip": "“And” with separate things means multiply.",
+  "words": [
+   [
+    "dice",
+    "a small cube with numbers 1 to 6"
+   ]
+  ]
+ },
+ "probability-coins-9": {
+  "answer": "1/7",
+  "ask": "Three coins are tossed and we know at least one is a head. We find the chance all are heads.",
+  "steps": [
+   "All results: 8.",
+   "The clue removes TTT, leaving 7 results.",
+   "Only HHH has three heads.",
+   "Chance = 1/7."
+  ],
+  "wrong": {
+   "1/8": "1/8 ignores the clue and still uses all 8 results.",
+   "1/4": "1/4 comes from assuming one named coin is a head, but the clue names no coin.",
+   "3/7": "3/7 is the chance of exactly two heads with the clue."
+  },
+  "tip": "A clue shrinks the list. Count again from the new list."
+ },
+ "probability-coins-10": {
+  "answer": "4/9",
+  "ask": "A bent coin shows a head twice as often as a tail. It is tossed twice. We find the chance of exactly one head.",
+  "steps": [
+   "Head : tail = 2 : 1, so head = 2/3 and tail = 1/3.",
+   "Exactly one head means HT or TH.",
+   "HT = 2/3 × 1/3 = 2/9.",
+   "TH is the same, 2/9.",
+   "Total = 4/9."
+  ],
+  "wrong": {
+   "1/2": "1/2 is for a fair coin.",
+   "2/9": "2/9 counts only one of the two orders.",
+   "5/9": "5/9 is 1 − 4/9, the chance of not getting exactly one head."
+  },
+  "tip": "Two orders, so double 2/9.",
+  "words": [
+   [
+    "bent",
+    "no longer flat or straight"
+   ]
+  ]
+ },
+ "probability-dice-1": {
+  "answer": "1/6",
+  "ask": "Two dice are thrown. We find the chance of a double.",
+  "steps": [
+   "All results = 6 × 6 = 36.",
+   "A double means both show the same number.",
+   "These are 1-1, 2-2, up to 6-6, which is 6 results.",
+   "Chance = 6/36 = 1/6."
+  ],
+  "wrong": {
+   "1/12": "1/12 is 3/36, only three of the doubles.",
+   "1/36": "1/36 is the chance of one chosen double, like 6-6.",
+   "5/36": "5/36 misses one double."
+  },
+  "tip": "The second dice must match the first: 1 out of 6.",
+  "words": [
+   [
+    "double",
+    "the same number on both dice"
+   ]
+  ]
+ },
+ "probability-dice-2": {
+  "answer": "1/6",
+  "ask": "Two dice are thrown. We find the chance the sum is more than 9.",
+  "steps": [
+   "More than 9 means 10, 11 or 12.",
+   "Sum 10 has 3 ways, sum 11 has 2, sum 12 has 1.",
+   "Total ways = 6.",
+   "Chance = 6/36 = 1/6."
+  ],
+  "wrong": {
+   "5/18": "5/18 is 10 ways, which counts the sum 9 too.",
+   "1/12": "1/12 is 3 ways, which counts only the sum 10 and leaves out 11 and 12.",
+   "1/4": "1/4 is 9 ways and does not match the sums 10, 11 and 12."
+  },
+  "tip": "Remember the counts 1, 2, 3, 4, 5, 6, 5, 4, 3, 2, 1."
+ },
+ "probability-dice-3": {
+  "answer": "5/12",
+  "ask": "Two dice are thrown. We find the chance the sum is prime.",
+  "steps": [
+   "Possible prime sums are 2, 3, 5, 7 and 11.",
+   "Their ways are 1, 2, 4, 6 and 2.",
+   "Add: 1 + 2 + 4 + 6 + 2 = 15.",
+   "Chance = 15/36 = 5/12."
+  ],
+  "wrong": {
+   "7/18": "7/18 is 14 ways, which leaves out the sum 2.",
+   "1/2": "1/2 is 18 ways, the chance of an odd sum, which includes 9.",
+   "4/9": "4/9 is 16 ways, one more than the true count."
+  },
+  "tip": "2 is a prime too. Do not forget it."
+ },
+ "probability-dice-4": {
+  "answer": "11/36",
+  "ask": "Two dice are thrown. We find the chance that at least one shows 6.",
+  "steps": [
+   "It is easier to find the chance of no 6.",
+   "One dice shows no 6 in 5 out of 6 cases.",
+   "Two dice: 5/6 × 5/6 = 25/36.",
+   "At least one 6 = 1 − 25/36 = 11/36."
+  ],
+  "wrong": {
+   "1/3": "1/3 is 12/36. It counts 6-6 twice.",
+   "1/6": "1/6 is the chance for one dice only.",
+   "25/36": "25/36 is the chance of no 6."
+  },
+  "tip": "At least one = 1 − none."
+ },
+ "probability-dice-5": {
+  "answer": "3/4",
+  "ask": "Two dice are thrown and the numbers multiplied. We find the chance the product is even.",
+  "steps": [
+   "A product is odd only when both numbers are odd.",
+   "Chance of one odd number = 3/6 = 1/2.",
+   "Both odd = 1/2 × 1/2 = 1/4.",
+   "Even product = 1 − 1/4 = 3/4."
+  ],
+  "wrong": {
+   "1/2": "1/2 is the chance of an even sum, not an even product.",
+   "1/4": "1/4 is the chance of an odd product.",
+   "2/3": "2/3 does not come from 36 results: the count is 27, which is 3/4."
+  },
+  "tip": "One even number is enough to make a product even.",
+  "words": [
+   [
+    "product",
+    "the answer of multiplying"
+   ]
+  ]
+ },
+ "probability-dice-6": {
+  "answer": "1/4",
+  "ask": "Two dice are thrown. We find the chance the sum divides by 4.",
+  "steps": [
+   "Such sums are 4, 8 and 12.",
+   "Sum 4 has 3 ways.",
+   "Sum 8 has 5 ways and sum 12 has 1.",
+   "Total = 9, so chance = 9/36 = 1/4."
+  ],
+  "wrong": {
+   "1/3": "1/3 is 12 ways, which is too many.",
+   "2/9": "2/9 is 8 ways, leaving out the sum 12.",
+   "5/18": "5/18 is 10 ways, one more than the count."
+  },
+  "tip": "Use the pyramid of counts: 3 for 4, 5 for 8, 1 for 12."
+ },
+ "probability-dice-7": {
+  "answer": "1/72",
+  "ask": "Three dice are thrown. We find the chance the sum is 4.",
+  "steps": [
+   "All results = 6 × 6 × 6 = 216.",
+   "Each dice shows at least 1, so 4 needs 1, 1 and 2.",
+   "The 2 can be on any of the three dice: 3 ways.",
+   "Chance = 3/216 = 1/72."
+  ],
+  "wrong": {
+   "1/216": "1/216 counts only one order.",
+   "1/54": "1/54 is 4 ways, one too many.",
+   "1/36": "1/36 is 6 ways, as if all three numbers were different."
+  },
+  "tip": "Write the set, then count its orders."
+ },
+ "probability-dice-8": {
+  "answer": "1/2",
+  "ask": "The first dice shows 5. We find the chance the total is more than 8.",
+  "steps": [
+   "The first number is already known.",
+   "The total must be more than 8, so 5 + second > 8.",
+   "So the second number must be above 3: 4, 5 or 6.",
+   "Chance = 3/6 = 1/2."
+  ],
+  "wrong": {
+   "5/18": "5/18 is the chance of a total above 8 without knowing the first dice.",
+   "1/3": "1/3 counts only 5 and 6.",
+   "2/3": "2/3 counts 3 too, giving a total of 8, which is not more than 8."
+  },
+  "tip": "With a known first result, only the second dice matters."
+ },
+ "probability-dice-9": {
+  "answer": "5/12",
+  "ask": "Ravi and Sita each throw a dice. We find the chance Ravi gets the bigger number.",
+  "steps": [
+   "All results = 36.",
+   "Equal numbers: 6 cases.",
+   "The other 30 cases have one person bigger.",
+   "Both people are alike, so each wins in half: 15.",
+   "Chance = 15/36 = 5/12."
+  ],
+  "wrong": {
+   "1/2": "1/2 forgets the ties.",
+   "7/12": "7/12 is the chance that the number of Ravi is at least that of Sita.",
+   "1/3": "1/3 is 12 cases, too few."
+  },
+  "tip": "Remove ties, then halve.",
+  "words": [
+   [
+    "greater",
+    "bigger"
+   ]
+  ]
+ },
+ "probability-dice-10": {
+  "answer": "671/1296",
+  "ask": "A dice is thrown 4 times. We find the chance of at least one 6.",
+  "steps": [
+   "No 6 in one throw: 5/6.",
+   "No 6 in 4 throws: 5 × 5 × 5 × 5 = 625 out of 6⁴ = 1,296.",
+   "At least one 6 = 1 − 625/1296.",
+   "1,296 − 625 = 671, so the answer is 671/1296."
+  ],
+  "wrong": {
+   "2/3": "2/3 comes from adding 1/6 four times. It counts some results twice.",
+   "625/1296": "625/1296 is the chance of no 6.",
+   "1/1296": "1/1296 is the chance of 6 on all four throws."
+  },
+  "tip": "At least one = 1 − (5/6)⁴."
+ },
+ "probability-cards-1": {
+  "answer": "3/13",
+  "ask": "One card is drawn from 52. We find the chance it is a face card.",
+  "steps": [
+   "Face cards are jack, queen and king.",
+   "There are 4 suits, so 3 × 4 = 12 face cards.",
+   "Chance = 12/52.",
+   "12/52 = 3/13."
+  ],
+  "wrong": {
+   "4/13": "4/13 counts 16 cards, adding the aces.",
+   "1/4": "1/4 is 13 cards, one whole suit.",
+   "1/13": "1/13 is 4 cards, only one rank like kings."
+  },
+  "tip": "12 face cards out of 52.",
+  "words": [
+   [
+    "face card",
+    "jack, queen or king"
+   ],
+   [
+    "drawn",
+    "taken out"
+   ]
+  ]
+ },
+ "probability-cards-2": {
+  "answer": "7/13",
+  "ask": "One card is drawn. We find the chance it is red or a king.",
+  "steps": [
+   "Red cards = 26.",
+   "Kings = 4, but 2 of them are red.",
+   "Count the red kings once: 26 + 4 − 2 = 28.",
+   "Chance = 28/52 = 7/13."
+  ],
+  "wrong": {
+   "15/26": "15/26 is 30 cards, counting red kings twice.",
+   "1/2": "1/2 counts only red cards and leaves out black kings.",
+   "6/13": "6/13 is 24 cards, the chance of not getting these."
+  },
+  "tip": "A or B = A + B − both."
+ },
+ "probability-cards-3": {
+  "answer": "1/221",
+  "ask": "Two cards are drawn together. We find the chance both are aces.",
+  "steps": [
+   "All pairs: 52 × 51 ÷ 2 = 1,326.",
+   "There are 4 aces. Pairs of aces: 4 × 3 ÷ 2 = 6.",
+   "Chance = 6/1326.",
+   "This is 1/221."
+  ],
+  "wrong": {
+   "1/169": "1/169 is 1/13 × 1/13, as if the first card were put back.",
+   "1/13": "1/13 is the chance that one card is an ace.",
+   "2/221": "2/221 is double the right value, counting the pairs twice."
+  },
+  "tip": "Without putting back: 4/52 × 3/51."
+ },
+ "probability-cards-4": {
+  "answer": "1/17",
+  "ask": "Two cards are drawn together. We find the chance both are hearts.",
+  "steps": [
+   "First card a heart: 13/52 = 1/4.",
+   "Then 12 hearts remain in 51 cards: 12/51.",
+   "Multiply: 1/4 × 12/51 = 12/204.",
+   "12/204 = 1/17."
+  ],
+  "wrong": {
+   "1/16": "1/16 is 1/4 × 1/4, as if the first heart were put back.",
+   "1/4": "1/4 is the chance for only one card.",
+   "2/17": "2/17 is double, counting the order of the two cards twice."
+  },
+  "tip": "Multiply, with one heart and one card less."
+ },
+ "probability-cards-5": {
+  "answer": "9/13",
+  "ask": "One card is drawn. We find the chance it is not a heart and not a king.",
+  "steps": [
+   "Hearts = 13 and kings = 4.",
+   "The king of hearts is in both, so hearts or kings = 13 + 4 − 1 = 16.",
+   "Cards left = 52 − 16 = 36.",
+   "Chance = 36/52 = 9/13."
+  ],
+  "wrong": {
+   "35/52": "35/52 takes away 17, counting the king of hearts twice.",
+   "4/13": "4/13 is the chance of getting a heart or a king.",
+   "3/4": "3/4 takes away only the hearts."
+  },
+  "tip": "Neither = 1 − (either).",
+  "words": [
+   [
+    "neither",
+    "not this and not that"
+   ]
+  ]
+ },
+ "probability-cards-6": {
+  "answer": "4/663",
+  "ask": "Two cards are drawn one after the other with no return. First a king, then a queen.",
+  "steps": [
+   "First card a king: 4/52.",
+   "Now 51 cards remain, with all 4 queens.",
+   "Second a queen: 4/51.",
+   "4/52 × 4/51 = 16/2652 = 4/663."
+  ],
+  "wrong": {
+   "1/169": "1/169 uses 52 cards twice, as if the king were put back.",
+   "8/663": "8/663 doubles the answer, allowing queen first. The order is fixed here.",
+   "1/221": "1/221 is the chance of two aces or two kings, 12/2652."
+  },
+  "tip": "The order is given, so do not double."
+ },
+ "probability-cards-7": {
+  "answer": "13/102",
+  "ask": "Two cards are drawn together. We find the chance of one spade and one heart.",
+  "steps": [
+   "All pairs: 1,326.",
+   "Choose one spade from 13 and one heart from 13: 13 × 13 = 169.",
+   "Chance = 169/1326.",
+   "Divide both by 13: 13/102."
+  ],
+  "wrong": {
+   "1/8": "1/8 is 1/4 × 1/4 × 2, as if the first card were put back.",
+   "13/204": "13/204 counts only spade first then heart.",
+   "13/51": "13/51 is twice the answer, doubling once too much."
+  },
+  "tip": "One from each: multiply the counts.",
+  "words": [
+   [
+    "spade",
+    "the black leaf shaped suit"
+   ]
+  ]
+ },
+ "probability-cards-8": {
+  "answer": "1/10",
+  "ask": "Kings, queens and jacks are removed. We find the chance that a card drawn is an ace.",
+  "steps": [
+   "Removed cards: 3 ranks × 4 suits = 12.",
+   "Cards left = 52 − 12 = 40.",
+   "All 4 aces are still there.",
+   "Chance = 4/40 = 1/10."
+  ],
+  "wrong": {
+   "1/13": "1/13 is for the full pack of 52.",
+   "1/12": "1/12 is 4/48, removing only 4 cards.",
+   "1/9": "1/9 is 4/36, removing 16 cards."
+  },
+  "tip": "First find the new total."
+ },
+ "probability-cards-9": {
+  "answer": "1/3",
+  "ask": "Ria says the card is a face card. We find the chance it is a king.",
+  "steps": [
+   "Only face cards are possible now.",
+   "There are 12 face cards.",
+   "4 of them are kings.",
+   "Chance = 4/12 = 1/3."
+  ],
+  "wrong": {
+   "1/13": "1/13 is the chance before we hear the clue.",
+   "3/13": "3/13 is the chance of any face card from the full pack.",
+   "1/4": "1/4 would mean 4 ranks of face cards, but there are only 3."
+  },
+  "tip": "A clue makes the total smaller: 12, not 52."
+ },
+ "probability-cards-10": {
+  "answer": "2197/20825",
+  "ask": "Four cards are drawn together. We find the chance of one from each suit.",
+  "steps": [
+   "All ways: 52C4 = 2,70,725.",
+   "Choose one card from each suit: 13 × 13 × 13 × 13 = 28,561.",
+   "Chance = 28,561/2,70,725.",
+   "Divide both by 13 to get 2197/20825."
+  ],
+  "wrong": {
+   "1/256": "1/256 is (1/4)⁴, the chance of four cards of one chosen suit with return.",
+   "1/4": "1/4 is the chance for one card of one suit.",
+   "44/4165": "44/4165 is the chance that all four cards are of the same suit, the opposite idea."
+  },
+  "tip": "The answer is about 0.105, so tiny options can be rejected.",
+  "words": [
+   [
+    "suits",
+    "spades, hearts, diamonds and clubs"
+   ]
+  ]
+ },
+ "probability-balls-1": {
+  "answer": "2/3",
+  "ask": "A bag has 3 red, 4 green and 5 blue balls. We find the chance of not green.",
+  "steps": [
+   "All balls = 3 + 4 + 5 = 12.",
+   "Not green means red or blue.",
+   "That is 3 + 5 = 8 balls.",
+   "Chance = 8/12 = 2/3."
+  ],
+  "wrong": {
+   "1/3": "1/3 is the chance of green.",
+   "3/4": "3/4 is 9/12, counting one ball too many.",
+   "5/12": "5/12 is the chance of blue only."
+  },
+  "tip": "Not green = 1 − 4/12."
+ },
+ "probability-balls-2": {
+  "answer": "5/9",
+  "ask": "A bag has 5 white and 4 black balls. Two are drawn. We find the chance of one of each.",
+  "steps": [
+   "All pairs: 9 × 8 ÷ 2 = 36.",
+   "One white and one black: 5 × 4 = 20.",
+   "Chance = 20/36.",
+   "This is 5/9."
+  ],
+  "wrong": {
+   "4/9": "4/9 is the chance of two balls of the same colour, 16/36.",
+   "5/18": "5/18 counts only white first then black.",
+   "20/81": "20/81 puts the ball back and counts only one order."
+  },
+  "tip": "Different colours: multiply the two counts."
+ },
+ "probability-balls-3": {
+  "answer": "9/25",
+  "ask": "A bag has 6 red and 4 white balls. A ball is drawn, put back and drawn again. We find the chance both are red.",
+  "steps": [
+   "First draw red: 6/10.",
+   "The ball is put back, so the second draw is also 6/10.",
+   "Multiply: 6/10 × 6/10 = 36/100.",
+   "36/100 = 9/25."
+  ],
+  "wrong": {
+   "1/3": "1/3 is 6/10 × 5/9, the chance without putting back.",
+   "3/5": "3/5 is the chance of just one red draw.",
+   "4/25": "4/25 is the chance both are white."
+  },
+  "tip": "With return, simply square the chance."
+ },
+ "probability-balls-4": {
+  "answer": "3/7",
+  "ask": "A bag has 4 red and 4 blue balls. Two are drawn. We find the chance both have the same colour.",
+  "steps": [
+   "All pairs: 8 × 7 ÷ 2 = 28.",
+   "Two red: 4 × 3 ÷ 2 = 6.",
+   "Two blue: 6.",
+   "Chance = (6 + 6)/28 = 12/28 = 3/7."
+  ],
+  "wrong": {
+   "1/2": "1/2 would be true if the first ball were put back.",
+   "4/7": "4/7 is the chance of different colours.",
+   "3/14": "3/14 counts only two red."
+  },
+  "tip": "After the first ball, 3 of the 7 left match its colour."
+ },
+ "probability-balls-5": {
+  "answer": "3/11",
+  "ask": "A bag has 5 red, 4 blue and 3 green. Three are drawn. We find the chance of three colours.",
+  "steps": [
+   "All ways: 12C3 = 12 × 11 × 10 ÷ 6 = 220.",
+   "Choose one of each: 5 × 4 × 3 = 60.",
+   "Chance = 60/220.",
+   "This is 3/11."
+  ],
+  "wrong": {
+   "1/3": "1/3 comes from thinking the three colours are equally shared.",
+   "5/144": "5/144 is 60/1728, using 12 × 12 × 12 as if each ball were put back.",
+   "1/4": "1/4 is 55/220, which is not the count of 60."
+  },
+  "tip": "One of each: multiply the counts, divide by nC3."
+ },
+ "probability-balls-6": {
+  "answer": "11/24",
+  "ask": "One ball is drawn from each of two bags. We find the chance of the same colour.",
+  "steps": [
+   "Bag 1: white 4/6, black 2/6. Bag 2: white 3/8, black 5/8.",
+   "Both white: 4/6 × 3/8 = 1/4.",
+   "Both black: 2/6 × 5/8 = 5/24.",
+   "Add: 1/4 + 5/24 = 11/24."
+  ],
+  "wrong": {
+   "1/4": "1/4 counts only both white.",
+   "13/24": "13/24 is the chance of different colours.",
+   "1/2": "1/2 assumes same and different are equal."
+  },
+  "tip": "“Same colour” has two cases. Add them."
+ },
+ "probability-balls-7": {
+  "answer": "9/16",
+  "ask": "A coin picks a bag, then one ball is drawn. We find the chance it is red.",
+  "steps": [
+   "Each bag is picked with chance 1/2.",
+   "Bag 1 gives red 3/8. Bag 2 gives red 6/8.",
+   "Path 1: 1/2 × 3/8 = 3/16.",
+   "Path 2: 1/2 × 6/8 = 6/16.",
+   "Add: 9/16."
+  ],
+  "wrong": {
+   "5/8": "5/8 is the chance of a blue ball from Bag 1. It is not the chance of red over both bags.",
+   "9/32": "9/32 halves the answer one extra time.",
+   "1/2": "1/2 is only the coin chance."
+  },
+  "tip": "Find the average of the two bag chances: (3/8 + 6/8) ÷ 2."
+ },
+ "probability-balls-8": {
+  "answer": "8/15",
+  "ask": "10 bulbs have 3 faulty. Two are picked. We find the chance at least one is faulty.",
+  "steps": [
+   "All pairs: 10 × 9 ÷ 2 = 45.",
+   "Good bulbs = 7. Both good: 7 × 6 ÷ 2 = 21.",
+   "Chance of both good = 21/45 = 7/15.",
+   "At least one faulty = 1 − 7/15 = 8/15."
+  ],
+  "wrong": {
+   "7/15": "7/15 is the chance of no faulty bulb.",
+   "3/10": "3/10 is the chance for one bulb only.",
+   "1/15": "1/15 is the chance both are faulty, 3/45."
+  },
+  "tip": "At least one = 1 − none.",
+  "words": [
+   [
+    "faulty",
+    "broken or not working"
+   ]
+  ]
+ },
+ "probability-balls-9": {
+  "answer": "12",
+  "ask": "There are 6 red balls and some blue balls. Blue is twice as likely as red. We find the number of blue balls.",
+  "steps": [
+   "Each ball has the same chance of being picked.",
+   "So chances are in the ratio of the numbers of balls.",
+   "Blue chance = 2 × red chance.",
+   "So blue balls = 2 × 6 = 12."
+  ],
+  "wrong": {
+   "3": "3 is half of 6, which makes red twice as likely.",
+   "6": "6 gives equal chances for both colours.",
+   "18": "18 makes blue three times as likely as red."
+  },
+  "tip": "“Twice as likely” means twice as many balls."
+ },
+ "probability-balls-10": {
+  "answer": "5/8",
+  "ask": "One ball is removed without looking. We find the chance the next one is red.",
+  "steps": [
+   "There are 5 red and 3 black balls.",
+   "Case red removed: 5/8 × 4/7 = 20/56.",
+   "Case black removed: 3/8 × 5/7 = 15/56.",
+   "Add: 35/56 = 5/8.",
+   "Since we never see the first ball, the chance does not change."
+  ],
+  "wrong": {
+   "4/7": "4/7 assumes a red ball was removed.",
+   "5/7": "5/7 assumes a black ball was removed.",
+   "1/2": "1/2 treats red and black as equal, but there are more red."
+  },
+  "tip": "An unseen ball removed changes nothing: answer is 5/8."
+ },
+ "probability-independent-1": {
+  "answer": "11/12",
+  "ask": "A solves with chance 2/3 and B with 3/4. We find the chance at least one solves it.",
+  "steps": [
+   "Chance A fails = 1 − 2/3 = 1/3.",
+   "Chance B fails = 1 − 3/4 = 1/4.",
+   "Both fail = 1/3 × 1/4 = 1/12.",
+   "At least one solves = 1 − 1/12 = 11/12."
+  ],
+  "wrong": {
+   "1/2": "1/2 is 2/3 × 3/4, the chance that both solve.",
+   "5/6": "5/6 does not come from the two fail chances, which give 11/12.",
+   "1/12": "1/12 is the chance that nobody solves it."
+  },
+  "tip": "At least one = 1 − all fail."
+ },
+ "probability-independent-2": {
+  "answer": "7/20",
+  "ask": "A tells truth 3/4 of the time and B 4/5. We find the chance they disagree.",
+  "steps": [
+   "They disagree when one tells truth and the other lies.",
+   "A true, B lies: 3/4 × 1/5 = 3/20.",
+   "A lies, B true: 1/4 × 4/5 = 4/20.",
+   "Add: 7/20."
+  ],
+  "wrong": {
+   "3/20": "3/20 counts only the first case.",
+   "1/5": "1/5 is just the chance that B lies.",
+   "3/5": "3/5 is 3/4 × 4/5, the chance both tell the truth."
+  },
+  "tip": "Disagree = exactly one of them is truthful.",
+  "words": [
+   [
+    "contradict",
+    "say the opposite"
+   ]
+  ]
+ },
+ "probability-independent-3": {
+  "answer": "3/4",
+  "ask": "Three students solve with chances 1/2, 1/3 and 1/4. We find the chance the problem is solved.",
+  "steps": [
+   "Fail chances are 1/2, 2/3 and 3/4.",
+   "All fail = 1/2 × 2/3 × 3/4 = 1/4.",
+   "Solved means at least one succeeds.",
+   "1 − 1/4 = 3/4."
+  ],
+  "wrong": {
+   "1/24": "1/24 is the chance that all three solve it.",
+   "1/4": "1/4 is the chance that nobody solves it.",
+   "7/12": "7/12 is 1/3 + 1/4. Chances of different students cannot simply be added."
+  },
+  "tip": "“The problem is solved” means at least one solves it."
+ },
+ "probability-independent-4": {
+  "answer": "2/7",
+  "ask": "A husband is chosen with chance 1/7 and a wife with 1/5. We find the chance only one is chosen.",
+  "steps": [
+   "Husband only: 1/7 × 4/5 = 4/35.",
+   "Wife only: 6/7 × 1/5 = 6/35.",
+   "Add: 10/35.",
+   "10/35 = 2/7."
+  ],
+  "wrong": {
+   "1/35": "1/35 is the chance both are chosen.",
+   "11/35": "11/35 is the chance at least one is chosen, which includes both.",
+   "12/35": "12/35 is 1/7 + 1/5, which counts both twice."
+  },
+  "tip": "Only one = one yes and one no, two cases.",
+  "words": [
+   [
+    "selected",
+    "chosen"
+   ]
+  ]
+ },
+ "probability-independent-5": {
+  "answer": "17/24",
+  "ask": "Three machines work with chances 1/2, 2/3 and 3/4. We find the chance at least two work.",
+  "steps": [
+   "All three work: 1/2 × 2/3 × 3/4 = 6/24.",
+   "First two only: 1/2 × 2/3 × 1/4 = 2/24.",
+   "First and third only: 1/2 × 1/3 × 3/4 = 3/24.",
+   "Second and third only: 1/2 × 2/3 × 3/4 = 6/24.",
+   "Total = 17/24."
+  ],
+  "wrong": {
+   "1/4": "1/4 counts only all three working.",
+   "11/24": "11/24 counts only exactly two.",
+   "23/24": "23/24 is the chance that at least one works."
+  },
+  "tip": "At least two = exactly two plus all three."
+ },
+ "probability-independent-6": {
+  "answer": "4",
+  "ask": "Each shot hits with chance 1/4. We find the fewest shots so that the chance of a hit is above 2/3.",
+  "steps": [
+   "A miss has chance 3/4.",
+   "At least one hit = 1 − all misses, so all misses must be below 1/3.",
+   "3 shots: 27/64, about 0.42. This is above 0.33.",
+   "4 shots: 81/256, about 0.32. This is below 0.33.",
+   "So 4 shots are needed."
+  ],
+  "wrong": {
+   "3": "3 shots give a hit chance of about 0.58, below 0.67.",
+   "5": "5 works, but it is not the smallest number.",
+   "2": "2 shots give a chance of only 7/16."
+  },
+  "tip": "Multiply 3/4 until it falls under 1/3."
+ },
+ "probability-independent-7": {
+  "answer": "11/40",
+  "ask": "Rain has chance 1/4. A bus is late 1/2 of the time in rain and 1/5 without rain. We find the chance it is late.",
+  "steps": [
+   "No rain chance = 3/4.",
+   "Rain and late: 1/4 × 1/2 = 5/40.",
+   "No rain and late: 3/4 × 1/5 = 6/40.",
+   "Add: 11/40."
+  ],
+  "wrong": {
+   "7/10": "7/10 adds 1/2 and 1/5 without the rain chances.",
+   "7/20": "7/20 is the simple average of 1/2 and 1/5. Rain is not half the time.",
+   "1/8": "1/8 counts only the rain path."
+  },
+  "tip": "Weigh each late chance by the chance of that weather."
+ },
+ "probability-independent-8": {
+  "answer": "2/3",
+  "ask": "A and B toss a fair coin in turn, A first. The first head wins. We find the chance A wins.",
+  "steps": [
+   "A wins on toss 1 with chance 1/2.",
+   "If both first tosses are tails, chance 1/4, the game starts again.",
+   "So let p be the chance A wins: p = 1/2 + 1/4 × p.",
+   "3/4 × p = 1/2.",
+   "p = 2/3."
+  ],
+  "wrong": {
+   "1/2": "1/2 counts only the first toss, ignoring later turns.",
+   "3/4": "3/4 is the chance that somebody gets a head in the first two tosses. It is not the chance for A alone.",
+   "5/8": "5/8 stops after two turns of A, 1/2 + 1/8."
+  },
+  "tip": "In this fair coin game, going first gives twice the chance of the second player: 2 : 1.",
+  "words": [
+   [
+    "fair",
+    "both sides equally likely"
+   ]
+  ]
+ },
+ "probability-independent-9": {
+  "answer": "1/3",
+  "ask": "Two independent events. The first is 1/4 and at least one is 1/2. We find the second.",
+  "steps": [
+   "Neither happens with chance 1 − 1/2 = 1/2.",
+   "Neither = (not first) × (not second).",
+   "Not first = 3/4.",
+   "Not second = 1/2 ÷ 3/4 = 2/3.",
+   "Second = 1 − 2/3 = 1/3."
+  ],
+  "wrong": {
+   "1/4": "1/4 comes from 1/2 − 1/4. That forgets the overlap.",
+   "2/3": "2/3 is the chance that the second does not happen.",
+   "1/8": "1/8 is half of 1/4 and does not give a total of 1/2."
+  },
+  "tip": "Use the “neither” chance, it multiplies.",
+  "words": [
+   [
+    "independent",
+    "one does not change the other"
+   ]
+  ]
+ },
+ "probability-independent-10": {
+  "answer": "20/27",
+  "ask": "First to two games wins the match. A wins each game with chance 2/3. We find the chance A wins.",
+  "steps": [
+   "A wins 2-0: 2/3 × 2/3 = 4/9 = 12/27.",
+   "A wins 2-1: B wins one of the first two games.",
+   "Order BAA or ABA: each is 1/3 × 2/3 × 2/3 = 4/27.",
+   "Two orders give 8/27.",
+   "Total = 12/27 + 8/27 = 20/27."
+  ],
+  "wrong": {
+   "2/3": "2/3 is the chance for one game only.",
+   "4/9": "4/9 counts only the 2-0 win.",
+   "8/27": "8/27 counts only the 2-1 wins."
+  },
+  "tip": "A better player has a higher chance in a longer match, so the answer is above 2/3.",
+  "words": [
+   [
+    "match",
+    "a set of games"
+   ]
+  ]
+ },
+ "probability-1": {
+  "answer": "5/36",
+  "ask": "Two dice are thrown together. We must find the chance that the two numbers add up to 8.",
+  "steps": [
+   "Probability = good cases ÷ all cases.",
+   "Each die has 6 faces, so all cases = 6 × 6 = 36.",
+   "Now list the pairs that add to 8: (2,6), (3,5), (4,4), (5,3), (6,2). There are 5 pairs.",
+   "(2,6) and (6,2) count as different cases, because the two dice are different dice.",
+   "So the probability = 5/36."
+  ],
+  "wrong": {
+   "1/6": "1/6 is 6/36. Six ways is the count for a sum of 7, not 8.",
+   "7/36": "7/36 would need 7 pairs that make 8. There are only 5.",
+   "1/9": "1/9 is 4/36. This counts only 4 pairs, so one pair was missed."
+  },
+  "tip": "Learn the counts for sums 2 to 12: 1, 2, 3, 4, 5, 6, 5, 4, 3, 2, 1. Sum 8 has 5 ways.",
+  "words": [
+   [
+    "probability",
+    "the chance that something happens"
+   ]
+  ]
+ },
+ "probability-2": {
+  "answer": "5/14",
+  "ask": "A bag has 5 red and 3 blue balls, so 8 balls. We take two and do not put the first one back. We must find the chance that both are red.",
+  "steps": [
+   "For the first ball there are 5 red out of 8, so the chance is 5/8.",
+   "Suppose the first was red. Now 4 red balls remain out of 7 balls.",
+   "So the chance for the second red ball is 4/7.",
+   "Both things must happen, so we multiply: 5/8 × 4/7 = 20/56.",
+   "Cut top and bottom by 4 to get 5/14."
+  ],
+  "wrong": {
+   "25/64": "25/64 is 5/8 × 5/8. That is correct only if the first ball is put back.",
+   "5/28": "5/28 is half of the right value. This can happen if you divide by 2 for the order, which is not needed here.",
+   "3/28": "3/28 is 3/8 × 2/7. That is the chance that both balls are blue."
+  },
+  "tip": "“Without replacement” means both the top and the bottom number go down by 1 for the second ball.",
+  "words": [
+   [
+    "without replacement",
+    "the ball taken out is not put back"
+   ]
+  ]
+ },
+ "probability-3": {
+  "answer": "1/2",
+  "ask": "Three coins are tossed. We must find the chance of getting 2 heads or 3 heads.",
+  "steps": [
+   "Each coin can fall 2 ways, so all cases = 2 × 2 × 2 = 8.",
+   "“At least two” means two or more.",
+   "Exactly two heads: HHT, HTH, THH. That is 3 cases.",
+   "Exactly three heads: HHH. That is 1 case.",
+   "Good cases = 3 + 1 = 4.",
+   "Probability = 4/8 = 1/2."
+  ],
+  "wrong": {
+   "3/8": "3/8 counts only exactly two heads and forgets HHH.",
+   "1/4": "1/4 is 2/8. It counts only 2 good cases out of 8, so some were missed.",
+   "5/8": "5/8 would need 5 good cases. Listing them shows only 4."
+  },
+  "tip": "With 3 coins, “at least two heads” and “at least two tails” are equal and fill all cases. So each is 1/2.",
+  "words": [
+   [
+    "at least two",
+    "two or more; fair coin = head and tail are equally likely"
+   ]
+  ]
+ },
+ "probability-4": {
+  "answer": "4/13",
+  "ask": "We take one card from 52 cards. We must find the chance that it is a king or a heart.",
+  "steps": [
+   "A pack has 4 kings, one in each suit.",
+   "A pack has 13 hearts.",
+   "One card is both, the king of hearts. It was counted two times, so we take it away once.",
+   "Good cards = 4 + 13 − 1 = 16.",
+   "Probability = 16/52. Cut both by 4 to get 4/13."
+  ],
+  "wrong": {
+   "17/52": "17/52 is (4 + 13)/52. It counts the king of hearts twice.",
+   "1/4": "1/4 is 13/52. It counts only the hearts and forgets the other three kings.",
+   "3/13": "3/13 is 12/52. It counts only 12 good cards, for example the hearts without the king of hearts, and misses the kings."
+  },
+  "tip": "For “A or B”, add the two and then subtract the common part.",
+  "words": [
+   [
+    "pack",
+    "the full set of 52 playing cards"
+   ]
+  ]
+ },
+ "probability-5": {
+  "answer": "2/3",
+  "ask": "A and B try the same problem, each on their own. We must find the chance that at least one of them solves it.",
+  "steps": [
+   "The problem stays unsolved only if both fail.",
+   "Chance that A fails = 1 − 1/2 = 1/2.",
+   "Chance that B fails = 1 − 1/3 = 2/3.",
+   "Both fail = 1/2 × 2/3 = 1/3. We multiply because they work independently.",
+   "Solved = 1 − 1/3 = 2/3."
+  ],
+  "wrong": {
+   "1/6": "1/6 is 1/2 × 1/3. That is the chance that both solve it.",
+   "5/6": "5/6 is 1/2 + 1/3. Adding counts the case where both solve it two times.",
+   "1/3": "1/3 is the chance that both fail. You still have to take it away from 1."
+  },
+  "tip": "For “solved” or “at least one”, find the chance that nobody does it, then subtract from 1.",
+  "words": [
+   [
+    "independently",
+    "one person’s work does not change the other’s"
+   ]
+  ]
+ }
+}

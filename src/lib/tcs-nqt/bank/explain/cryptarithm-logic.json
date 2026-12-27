@@ -1,0 +1,861 @@
+{
+ "cryptarithm-logic-letter-sums-1": {
+  "answer": "72",
+  "ask": "XY plus its reverse is 99, and X minus Y is 5. Find XY.",
+  "steps": [
+   "XY = 10X + Y and YX = 10Y + X.",
+   "Adding gives 11X + 11Y = 99.",
+   "So X + Y = 9.",
+   "We know X − Y = 5.",
+   "Add the two: 2X = 14, so X = 7 and Y = 2.",
+   "The number is 72."
+  ],
+  "wrong": {
+   "27": "27 has the digits swapped, so X − Y would be negative.",
+   "63": "63 has a digit difference of 3, not 5.",
+   "83": "83 has a difference of 5, but 83 + 38 is 121, not 99."
+  },
+  "tip": "A number plus its reverse is 11 × (digit sum).",
+  "words": [
+   [
+    "reverse order",
+    "digits written backwards"
+   ]
+  ]
+ },
+ "cryptarithm-logic-letter-sums-2": {
+  "answer": "10101",
+  "ask": "Add the two binary numbers 1110 and 111.",
+  "steps": [
+   "Binary uses only 0 and 1. When 1 and 1 are added, we write 0 and carry 1.",
+   "Turn into normal numbers: 1110 = 8 + 4 + 2 = 14.",
+   "111 = 4 + 2 + 1 = 7.",
+   "Sum: 14 + 7 = 21.",
+   "21 = 16 + 4 + 1, which is written 10101."
+  ],
+  "wrong": {
+   "10011": "10011 is 19, a missed carry.",
+   "10111": "10111 is 23, two too many.",
+   "1221": "1221 is added like normal numbers. The digit 2 does not exist in binary."
+  },
+  "tip": "Convert to decimal, add, convert back.",
+  "words": [
+   [
+    "binary",
+    "the number system with only 0 and 1"
+   ]
+  ]
+ },
+ "cryptarithm-logic-letter-sums-3": {
+  "answer": "2",
+  "ask": "In XX + YY = ZXZ, each letter is a digit. Find X.",
+  "steps": [
+   "Two 2-digit numbers add to less than 200, so Z = 1.",
+   "The sum ends in Z = 1, so X + Y ends in 1.",
+   "X and Y both start a number, so neither is 0 and their sum cannot be 1. So X + Y = 11.",
+   "XX + YY = 11 × (X + Y) = 121.",
+   "So ZXZ = 121 and X = 2.",
+   "Check: 22 + 99 = 121."
+  ],
+  "wrong": {
+   "1": "1 is the value of Z, so X cannot also be 1.",
+   "9": "9 is the value of Y, the other digit.",
+   "3": "3 would need ZXZ = 131, which is not a multiple of 11."
+  },
+  "tip": "In a two number sum, the new first digit is always 1.",
+  "words": [
+   [
+    "stands for",
+    "means"
+   ]
+  ]
+ },
+ "cryptarithm-logic-letter-sums-4": {
+  "answer": "5",
+  "ask": "4K + K9 = 11L, where K and L are digits. Find L.",
+  "steps": [
+   "4K means 40 + K. K9 means 10K + 9.",
+   "11L means 110 + L.",
+   "So 40 + K + 10K + 9 = 110 + L.",
+   "This gives 11K = 61 + L.",
+   "The only multiple of 11 from 61 to 70 is 66, so K = 6 and L = 5.",
+   "Check: 46 + 69 = 115."
+  ],
+  "wrong": {
+   "6": "6 is the value of K, not L.",
+   "4": "4 would give 11K = 65, which 11 does not divide.",
+   "7": "7 would give 11K = 68, also not a multiple of 11."
+  },
+  "tip": "Put each option in and see if the sum works.",
+  "words": [
+   [
+    "digit",
+    "a single figure from 0 to 9"
+   ]
+  ]
+ },
+ "cryptarithm-logic-letter-sums-5": {
+  "answer": "8",
+  "ask": "AM + PM = ALL with different digits. Find P.",
+  "steps": [
+   "ALL is a new three digit number from two 2-digit numbers, so its first digit A = 1.",
+   "Tens: 1 + P, plus any carry, equals 10 + L.",
+   "L cannot be 1 since A is 1, so L = 0.",
+   "Units: M + M ends in 0, so M = 5 (M = 0 is taken by L). It carries 1.",
+   "Tens: 1 + P + 1 = 10, so P = 8.",
+   "Check: 15 + 85 = 100."
+  ],
+  "wrong": {
+   "9": "9 would give 15 + 95 = 110. The last two digits of 110 are not the same, so it does not fit ALL.",
+   "5": "5 is the value of M.",
+   "7": "7 would give 15 + 75 = 90, only two digits."
+  },
+  "tip": "Start with the first digit of the answer.",
+  "words": [
+   [
+    "carry",
+    "the 1 passed to the next column"
+   ]
+  ]
+ },
+ "cryptarithm-logic-letter-sums-6": {
+  "answer": "7",
+  "ask": "ALL + TEA = TREE. Find E.",
+  "steps": [
+   "TREE has four digits, so T = 1.",
+   "Tens column: L + E, plus carry, ends in E. So L is 0, or 9 with a carry.",
+   "If L = 0, then units 0 + A = E, so A = E, not allowed. So L = 9.",
+   "Hundreds: A + 1 + 1 must reach 10, so A is 8 (9 is taken). Then R = 0.",
+   "Units: 9 + 8 = 17, so E = 7.",
+   "Check: 899 + 178 = 1,077."
+  ],
+  "wrong": {
+   "8": "8 is the value of A.",
+   "9": "9 is the value of L.",
+   "0": "0 is the value of R."
+  },
+  "tip": "When a letter repeats in the sum and the answer, ask what adds nothing to it.",
+  "words": [
+   [
+    "repeated",
+    "used again"
+   ]
+  ]
+ },
+ "cryptarithm-logic-letter-sums-7": {
+  "answer": "10010",
+  "ask": "Add 1101 and 1011 parts, then remove 110. All are binary.",
+  "steps": [
+   "1101 = 8 + 4 + 1 = 13.",
+   "1011 = 8 + 2 + 1 = 11.",
+   "110 = 4 + 2 = 6.",
+   "Good parts = 13 + 11 − 6 = 18.",
+   "18 = 16 + 2, which is 10010."
+  ],
+  "wrong": {
+   "11000": "11000 is 24, the total made. The rejected parts are not removed.",
+   "11110": "11110 is 30, which comes from adding the rejected parts: 24 + 6.",
+   "10100": "10100 is 20, which would mean only 4 were rejected."
+  },
+  "tip": "Change everything to decimal first.",
+  "words": [
+   [
+    "rejected",
+    "not accepted"
+   ]
+  ]
+ },
+ "cryptarithm-logic-letter-sums-8": {
+  "answer": "X = 1 and Y = 1",
+  "ask": "In 1X01 + 11Y = 10100, find the binary digits X and Y.",
+  "steps": [
+   "10100 = 16 + 4 = 20.",
+   "1X01 is 9 if X = 0, and 13 if X = 1.",
+   "11Y is 6 if Y = 0, and 7 if Y = 1.",
+   "We need a total of 20.",
+   "Only 13 + 7 = 20.",
+   "So X = 1 and Y = 1."
+  ],
+  "wrong": {
+   "X = 1 and Y = 0": "X = 1, Y = 0 gives 13 + 6 = 19.",
+   "X = 0 and Y = 1": "X = 0, Y = 1 gives 9 + 7 = 16.",
+   "X = 0 and Y = 0": "X = 0, Y = 0 gives 9 + 6 = 15."
+  },
+  "tip": "Only four cases, so just try each one.",
+  "words": [
+   [
+    "stand for",
+    "mean"
+   ]
+  ]
+ },
+ "cryptarithm-logic-letter-sums-9": {
+  "answer": "11",
+  "ask": "PQ × 6 = QQQ with different digits P and Q. Find P + Q.",
+  "steps": [
+   "QQQ = 111 × Q.",
+   "PQ = 10P + Q.",
+   "So 6 × (10P + Q) = 111Q.",
+   "60P = 105Q, which gives 4P = 7Q.",
+   "With digits, P = 7 and Q = 4. Check: 74 × 6 = 444.",
+   "P + Q = 11."
+  ],
+  "wrong": {
+   "10": "10 does not fit, since no pair with sum 10 satisfies 4P = 7Q.",
+   "13": "13 also has no pair that satisfies 4P = 7Q.",
+   "9": "9 has none either. For example 63 × 6 = 378, not 333."
+  },
+  "tip": "A number with three same digits is a multiple of 111.",
+  "words": [
+   [
+    "digits the same",
+    "like 444"
+   ]
+  ]
+ },
+ "cryptarithm-logic-letter-sums-10": {
+  "answer": "6",
+  "ask": "Three times PQ is RPQ. Find P + Q + R.",
+  "steps": [
+   "PQ + PQ + PQ = RPQ.",
+   "RPQ = 100R + PQ.",
+   "Take one PQ from both sides: 2 × PQ = 100R.",
+   "So PQ = 50R.",
+   "PQ has two digits, so R = 1 and PQ = 50.",
+   "P + Q + R = 5 + 0 + 1 = 6. Check: 50 × 3 = 150."
+  ],
+  "wrong": {
+   "5": "5 counts only P and Q, which gives 5 + 0.",
+   "7": "7 does not fit, since R must be 1 and PQ must be 50.",
+   "15": "15 is 150 with the zero dropped. We must add the three digits 5, 0 and 1."
+  },
+  "tip": "Remove the repeated part from both sides.",
+  "words": [
+   [
+    "different digits",
+    "no two letters are the same number"
+   ]
+  ]
+ },
+ "cryptarithm-logic-pseudocode-1": {
+  "answer": "22",
+  "ask": "A loop adds some numbers to total. The loop starts at 1, goes up to 10 and jumps 3 each time. We must find the printed total.",
+  "steps": [
+   "“step 3” means i grows by 3 after every turn. So i takes the values 1, 4, 7 and 10.",
+   "The end value 10 is included. The next value would be 13, which is past 10, so the loop stops.",
+   "Turn 1: i = 1, total = 0 + 1 = 1.",
+   "Turn 2: i = 4, total = 1 + 4 = 5.",
+   "Turn 3: i = 7, total = 5 + 7 = 12.",
+   "Turn 4: i = 10, total = 12 + 10 = 22. The code prints 22."
+  ],
+  "wrong": {
+   "12": "12 is the total after three turns. It leaves out the last value, 10.",
+   "55": "55 is 1 + 2 + 3 and so on up to 10. It ignores “step 3”.",
+   "18": "18 does not match any stage of the trace. The totals are only 1, 5, 12 and 22."
+  },
+  "tip": "First write the list of values of i. Then just add the list.",
+  "words": [
+   [
+    "trace",
+    "follow the code line by line"
+   ]
+  ]
+ },
+ "cryptarithm-logic-pseudocode-2": {
+  "answer": "5",
+  "ask": "x starts at 100 and is halved again and again while it is bigger than 5. “div” throws away the fraction. We must find how many times the loop runs.",
+  "steps": [
+   "Before each turn we check x > 5. The loop runs only if this is true.",
+   "Turn 1: x = 100 div 2 = 50, count = 1.",
+   "Turn 2: x = 25, count = 2.",
+   "Turn 3: x = 25 div 2 = 12, count = 3.",
+   "Turn 4: x = 6, count = 4.",
+   "Turn 5: 6 > 5 is still true, so x = 6 div 2 = 3, count = 5.",
+   "Now 3 > 5 is false. The loop stops and prints 5."
+  ],
+  "wrong": {
+   "4": "4 stops when x becomes 6. But 6 is still greater than 5, so one more turn runs.",
+   "6": "6 runs the loop once more with x = 3, but 3 is not greater than 5.",
+   "3": "3 stops when x is 12, although 12 is clearly greater than 5."
+  },
+  "tip": "Write the chain 100, 50, 25, 12, 6, 3 and count the arrows.",
+  "words": [
+   [
+    "whole-number part",
+    "the answer without the fraction"
+   ]
+  ]
+ },
+ "cryptarithm-logic-pseudocode-3": {
+  "answer": "15",
+  "ask": "We have a = 8 and b = 5. There are two “if” checks. We must find what is printed at the end.",
+  "steps": [
+   "First check: is a > b? 8 > 5 is true.",
+   "So we do a = a − b = 8 − 5 = 3. The “else” part is skipped, so b stays 5.",
+   "Second check: is a > b? Now we use the new value, 3 > 5. This is false.",
+   "So the “else” line runs: print a × b.",
+   "a × b = 3 × 5 = 15. The code prints 15."
+  ],
+  "wrong": {
+   "40": "40 is 8 × 5. It uses the old value of a, but a has already changed to 3.",
+   "9": "9 is 8 + 1. It assumes the second check is still true with the old a.",
+   "4": "4 is 3 + 1. It runs “print a + 1”, but 3 is not greater than 5."
+  },
+  "tip": "As soon as a value changes, cross out the old one and write the new one.",
+  "words": [
+   [
+    "else",
+    "what to do when the check is false"
+   ]
+  ]
+ },
+ "cryptarithm-logic-pseudocode-4": {
+  "answer": "16",
+  "ask": "A is a list of five numbers. The first place is position 0. We must add A[1] to A[A[2]].",
+  "steps": [
+   "Write the positions under the values. Position 0 is 5, position 1 is 7, position 2 is 3, position 3 is 9, position 4 is 4.",
+   "A[1] is the item at position 1, which is 7.",
+   "For A[A[2]], solve the inside first. A[2] is 3.",
+   "So A[A[2]] means A[3], and A[3] is 9.",
+   "Now add: 7 + 9 = 16. The code prints 16."
+  ],
+  "wrong": {
+   "10": "10 is 7 + 3. It stops at A[2] and forgets to look up position 3.",
+   "12": "12 counts positions from 1. Then A[1] is 5, A[2] is 7, and A[7] does not even exist, so this count cannot work.",
+   "14": "14 is 5 + 9. It reads the first item for A[1], but A[1] is the second item, 7."
+  },
+  "tip": "Number the list 0, 1, 2, 3, 4 above the values before you read any index.",
+  "words": [
+   [
+    "position",
+    "the place number of an item in a list"
+   ]
+  ]
+ },
+ "cryptarithm-logic-pseudocode-5": {
+  "answer": "9",
+  "ask": "There is a loop inside a loop. The inner loop starts at j = i, not at 1. We count the pairs where i + j is even.",
+  "steps": [
+   "i + j is even when i and j are both odd or both even.",
+   "i = 1: j goes from 1 to 5. Even sums come with j = 1, 3, 5. count = 3.",
+   "i = 2: j goes from 2 to 5. j = 2, 4 work. count = 5.",
+   "i = 3: j goes from 3 to 5. j = 3, 5 work. count = 7.",
+   "i = 4: j goes from 4 to 5. Only j = 4 works. count = 8.",
+   "i = 5: j = 5 only, and it works. count = 9. The code prints 9."
+  ],
+  "wrong": {
+   "15": "15 is the total number of pairs the loops visit. It forgets the “even” check.",
+   "13": "13 lets j start at 1 every time. That counts the even sums among all 25 pairs.",
+   "4": "4 does not survive the trace. The rows i = 1 and i = 2 alone already give 5."
+  },
+  "tip": "Make one row for each i and note where j begins. That start value is the trap.",
+  "words": [
+   [
+    "even",
+    "can be divided by 2 with nothing left"
+   ]
+  ]
+ },
+ "cryptarithm-logic-pseudocode-6": {
+  "answer": "12",
+  "ask": "f is a function that calls itself. If n is below 3 it returns n. Otherwise it uses smaller values. We must find f(6).",
+  "steps": [
+   "The stopping cases are f(0) = 0, f(1) = 1 and f(2) = 2.",
+   "The rule is f(n) = f(n − 1) + 2 × f(n − 3). Build the values from small to big.",
+   "f(3) = f(2) + 2 × f(0) = 2 + 0 = 2.",
+   "f(4) = f(3) + 2 × f(1) = 2 + 2 = 4.",
+   "f(5) = f(4) + 2 × f(2) = 4 + 4 = 8.",
+   "f(6) = f(5) + 2 × f(3) = 8 + 4 = 12. The code prints 12."
+  ],
+  "wrong": {
+   "14": "14 does not follow the rule. f(6) needs f(5) = 8 plus twice f(3) = 2, and that is 12.",
+   "8": "8 is the value of f(5). It stops one step too early.",
+   "10": "10 is 8 + 2. It adds f(3) only once and forgets the “2 ×”."
+  },
+  "tip": "For such functions, fill a small table from f(0) upward. You never need to draw the whole tree of calls.",
+  "words": [
+   [
+    "function",
+    "a named block of code; recursion = a function calling itself"
+   ]
+  ]
+ },
+ "cryptarithm-logic-pseudocode-7": {
+  "answer": "3 2 1 1 2 3",
+  "ask": "show(n) prints n, then calls show(n − 1), then prints n again. We must find the full output of show(3).",
+  "steps": [
+   "show(3) prints 3, then pauses and calls show(2).",
+   "show(2) prints 2, then pauses and calls show(1).",
+   "show(1) prints 1, then calls show(0). show(0) does nothing because 0 > 0 is false.",
+   "Now we go back. show(1) does its second print: 1.",
+   "Then show(2) prints 2, and then show(3) prints 3.",
+   "Put together, the output is 3 2 1 1 2 3."
+  ],
+  "wrong": {
+   "3 2 1 3 2 1": "3 2 1 3 2 1 acts as if the second prints happen in the same order as the first. The last call to start is the first to finish.",
+   "3 3 2 2 1 1": "3 3 2 2 1 1 prints both lines together before the inner call. But the call sits between them.",
+   "1 2 3 3 2 1": "1 2 3 3 2 1 puts the call before the first print. Here the first print comes before the call."
+  },
+  "tip": "A print, call, print pattern always gives a mirror output: down and then back up.",
+  "words": [
+   [
+    "inner call",
+    "the call made from inside the function"
+   ]
+  ]
+ },
+ "cryptarithm-logic-pseudocode-8": {
+  "answer": "[2, 1, 5, 3, 8]",
+  "ask": "We go once through the list and compare each pair of neighbours. If the left one is bigger, we swap them.",
+  "steps": [
+   "Start: [2, 5, 1, 8, 3].",
+   "i = 0: compare 2 and 5. 2 is not bigger, so no change.",
+   "i = 1: compare 5 and 1. 5 is bigger, so swap: [2, 1, 5, 8, 3].",
+   "i = 2: compare 5 and 8. No change.",
+   "i = 3: compare 8 and 3. 8 is bigger, so swap: [2, 1, 5, 3, 8].",
+   "The loop ends here. It prints [2, 1, 5, 3, 8]."
+  ],
+  "wrong": {
+   "[1, 2, 3, 5, 8]": "[1, 2, 3, 5, 8] is the fully sorted list. One pass only moves the biggest number to the end.",
+   "[2, 1, 5, 8, 3]": "[2, 1, 5, 8, 3] is the list after i = 1. It misses the last swap of 8 and 3.",
+   "[2, 5, 1, 3, 8]": "[2, 5, 1, 3, 8] makes only the last swap and skips the swap of 5 and 1."
+  },
+  "tip": "This is one pass of bubble sort. After it, the largest item must be at the end.",
+  "words": [
+   [
+    "swap",
+    "exchange the places of two items"
+   ]
+  ]
+ },
+ "cryptarithm-logic-pseudocode-9": {
+  "answer": "37",
+  "ask": "The loop adds numbers to s. It skips multiples of 3 and stops fully once s is already above 30. We must find s.",
+  "steps": [
+   "The order inside the loop matters: first skip, then check s > 30, then add.",
+   "i = 1, 2: s = 1, then 3. i = 3 is skipped.",
+   "i = 4, 5: s = 7, then 12. i = 6 is skipped.",
+   "i = 7, 8: s = 19, then 27. i = 9 is skipped.",
+   "i = 10: 27 > 30 is false, so s = 27 + 10 = 37.",
+   "i = 11: 37 > 30 is true, so the loop stops. The code prints 37."
+  ],
+  "wrong": {
+   "36": "36 is 1 + 2 + 3 and so on up to 8. It adds multiples of 3 and stops once s passes 30.",
+   "27": "27 stops before adding 10. At that moment s is not yet above 30, so 10 is added.",
+   "48": "48 is 37 + 11. It adds 11 before checking s > 30, but the check comes first."
+  },
+  "tip": "The stop check looks at the old s, before the new number is added. So s can cross the limit once.",
+  "words": [
+   [
+    "divisible by 3",
+    "can be divided by 3 with nothing left"
+   ]
+  ]
+ },
+ "cryptarithm-logic-pseudocode-10": {
+  "answer": "15",
+  "ask": "We read the digits of 83672 from right to left. Even digits are added to p. Odd digits above 5 take 1 away. Other odd digits do nothing.",
+  "steps": [
+   "n mod 10 gives the last digit, and n div 10 removes it.",
+   "Turn 1: d = 2, even, p = 2.",
+   "Turn 2: d = 7, odd and above 5, p = 1.",
+   "Turn 3: d = 6, even, p = 7.",
+   "Turn 4: d = 3, odd and not above 5, p stays 7.",
+   "Turn 5: d = 8, even, p = 7 + 8 = 15. Now n = 0, so the code prints 15."
+  ],
+  "wrong": {
+   "16": "16 is 2 + 6 + 8. It forgets to take away 1 for the digit 7.",
+   "14": "14 takes away 1 for the 3 as well. But 3 is not greater than 5.",
+   "26": "26 is the sum of all five digits. It ignores both conditions."
+  },
+  "tip": "Write the digits in reverse and mark each one as plus, minus 1 or nothing.",
+  "words": [
+   [
+    "mod",
+    "remainder after division; digit = one figure of a number"
+   ]
+  ]
+ },
+ "cryptarithm-logic-truth-games-1": {
+  "answer": "3",
+  "ask": "There are 26 coins and one is heavier. We have only a two-pan balance. We need the fewest weighings that always work.",
+  "steps": [
+   "One weighing has three results: left side down, right side down, or level.",
+   "So split the coins into three nearly equal groups. Each weighing tells us which group has the heavy coin.",
+   "With 2 weighings we can handle at most 3 × 3 = 9 coins. That is too few.",
+   "With 3 weighings we can handle 3 × 3 × 3 = 27 coins. This covers 26.",
+   "For example, weigh 9 against 9, then 3 against 3, then 1 against 1. The answer is 3."
+  ],
+  "wrong": {
+   "5": "5 is what you get by cutting the coins into halves each time. Three groups are faster.",
+   "4": "4 weighings work but are not the smallest. 4 can handle up to 81 coins.",
+   "13": "13 weighs one coin against one coin, pair by pair. It is very slow."
+  },
+  "tip": "Remember 3, 9, 27, 81. Find the first one that is not less than the number of coins.",
+  "words": [
+   [
+    "pans",
+    "the two plates of a balance"
+   ]
+  ]
+ },
+ "cryptarithm-logic-truth-games-2": {
+  "answer": "Locker 2",
+  "ask": "Four lockers have one note each, and exactly one note is true. We must find where the key is.",
+  "steps": [
+   "Note 1 says “the key is in locker 4”. Note 4 is on locker 4 and says “the key is not in this locker”.",
+   "These two are exact opposites. So one of them must be true.",
+   "Only one note is true, so notes 2 and 3 must both be false.",
+   "Note 2 says “the key is not in this locker”. It is false, so the key is in locker 2.",
+   "Check: note 3 (locker 1) is false, note 1 is false, note 4 is true. Exactly one is true. The key is in Locker 2."
+  ],
+  "wrong": {
+   "Locker 1": "Locker 1 makes notes 2, 3 and 4 all true. That is three true notes.",
+   "Locker 4": "Locker 4 makes notes 1 and 2 true. That is two true notes.",
+   "Locker 3": "Locker 3 makes notes 2 and 4 true. Again two true notes."
+  },
+  "tip": "Look for two notes that say opposite things. The single true note is one of them, so all others are false.",
+  "words": [
+   [
+    "clash",
+    "cannot both be true"
+   ]
+  ]
+ },
+ "cryptarithm-logic-truth-games-3": {
+  "answer": "Meena tells the truth and Raj lies",
+  "ask": "Each person is either always truthful or always a liar. Meena says that at least one of Meena and Raj is a liar. We must find who is what.",
+  "steps": [
+   "Test first: suppose Meena is a liar.",
+   "Then “at least one of us is a liar” would be true, because Meena is one.",
+   "A liar cannot say a true sentence. So this case is impossible.",
+   "So Meena tells the truth.",
+   "Then the sentence is true: someone is a liar. It is not Meena, so it is Raj.",
+   "So Meena tells the truth and Raj lies."
+  ],
+  "wrong": {
+   "Meena lies and Raj tells the truth": "Meena lies and Raj tells the truth would make Meena’s sentence true, and a liar cannot say it.",
+   "Both tell the truth": "Both tell the truth would make the sentence false, so Meena would be lying.",
+   "Both lie": "Both lie would again make Meena’s sentence true, which a liar cannot say."
+  },
+  "tip": "Whoever says “at least one of us is a liar” is always truthful, and the other one lies.",
+  "words": [
+   [
+    "at least one",
+    "one or more"
+   ]
+  ]
+ },
+ "cryptarithm-logic-truth-games-4": {
+  "answer": "2",
+  "ask": "There are 22 sticks. Each turn you take 1, 2 or 3, and taking the last stick wins. We need the winning first move.",
+  "steps": [
+   "If it is the other player’s turn with 4 sticks left, you win. Whatever they take, you take the rest.",
+   "The same is true for 8, 12, 16 and 20. These multiples of 4 are safe numbers to leave.",
+   "4 comes from the largest take plus 1: 3 + 1 = 4.",
+   "22 ÷ 4 leaves a remainder of 2.",
+   "So take 2 first and leave 20.",
+   "After that, if the other player takes k, you take 4 − k. The answer is 2."
+  ],
+  "wrong": {
+   "1": "1 leaves 21. The other player takes 1, leaves 20 and now holds the winning position.",
+   "3": "3 leaves 19. The other player takes 3 and leaves 16 for you.",
+   "No first move is safe": "22 is not a multiple of 4, so a safe first move does exist."
+  },
+  "tip": "In this game, divide the total by 4 and take the remainder as your first move. If the remainder is 0, there is no winning first move.",
+  "words": [
+   [
+    "in turn",
+    "one after the other"
+   ]
+  ]
+ },
+ "cryptarithm-logic-truth-games-5": {
+  "answer": "11 minutes",
+  "ask": "80 packets, one is heavier. A weighing takes 2 minutes and there is a 1 minute break between weighings. We need the shortest sure time. The 8 boxes of 10 do not matter.",
+  "steps": [
+   "A balance has three results, so n weighings can handle up to 3ⁿ packets.",
+   "3 × 3 × 3 = 27 is less than 80, so 3 weighings are too few.",
+   "3 × 3 × 3 × 3 = 81 is enough, so we need 4 weighings. We may open boxes and group the packets freely.",
+   "Weighing time = 4 × 2 = 8 minutes.",
+   "There are only 3 breaks between 4 weighings: 3 × 1 = 3 minutes.",
+   "Total = 8 + 3 = 11 minutes."
+  ],
+  "wrong": {
+   "12 minutes": "12 minutes adds a break after the last weighing too. No break is needed there.",
+   "8 minutes": "8 minutes counts only the weighings and forgets the breaks.",
+   "20 minutes": "20 minutes is 7 weighings with 6 breaks, as if the packets are cut into halves each time. Three groups need only 4."
+  },
+  "tip": "First find the number of weighings, then add one break fewer than that.",
+  "words": [
+   [
+    "jeweller",
+    "a person who sells gold and jewels"
+   ]
+  ]
+ },
+ "cryptarithm-logic-truth-games-6": {
+  "answer": "Friday",
+  "ask": "Dev lies on Tuesday, Wednesday, Thursday. Ira lies on Thursday, Friday. Dev says “I lied yesterday” and Ira says “I will lie tomorrow”. We must find the day.",
+  "steps": [
+   "Dev’s words are true if yesterday was a lie day. If Dev speaks truth today, yesterday must be a lie day. That happens on Friday.",
+   "If Dev lies today, yesterday was really a truth day. That happens on Tuesday. So Dev fits Tuesday or Friday.",
+   "For Ira on a truth day, tomorrow must be a lie day. That happens on Wednesday.",
+   "On a lie day, tomorrow must really be a truth day. That happens on Friday. So Ira fits Wednesday or Friday.",
+   "The only common day is Friday."
+  ],
+  "wrong": {
+   "Tuesday": "Tuesday suits Dev, but Ira is truthful then and Wednesday is not an Ira lie day.",
+   "Wednesday": "Wednesday suits Ira, but Dev lies then and Tuesday was also a lie day, so Dev’s words would be true.",
+   "Thursday": "Thursday has both lying, yet Dev did lie on Wednesday, so Dev would be telling the truth."
+  },
+  "tip": "Test only the four options: check each day for both people.",
+  "words": [
+   [
+    "fits",
+    "agrees with all the facts"
+   ]
+  ]
+ },
+ "cryptarithm-logic-truth-games-7": {
+  "answer": "Charu",
+  "ask": "Four interns speak and exactly one statement is false. We must find who broke the printer.",
+  "steps": [
+   "Aditi says “Bhuvan or Charu”. Charu says “Aditi or Dinesh”.",
+   "There is one culprit, and these two pairs cover all four people without overlap. So exactly one of these two statements is true.",
+   "So the one false statement is either Aditi’s or Charu’s.",
+   "That means Bhuvan and Dinesh are both telling the truth.",
+   "Bhuvan’s truth clears Bhuvan and Dinesh. Dinesh’s truth clears Aditi.",
+   "Only Charu is left. Then Charu’s own statement is the false one, and the printer was broken by Charu."
+  ],
+  "wrong": {
+   "Aditi": "Aditi as culprit makes both Aditi’s and Dinesh’s statements false. That is two.",
+   "Dinesh": "Dinesh as culprit makes Aditi’s and Bhuvan’s statements false. That is two.",
+   "Bhuvan": "Bhuvan as culprit makes Bhuvan’s and Charu’s statements false. That is two."
+  },
+  "tip": "You can also just try each name and count the false statements. Stop when the count is one.",
+  "words": [
+   [
+    "intern",
+    "a trainee at work"
+   ]
+  ]
+ },
+ "cryptarithm-logic-truth-games-8": {
+  "answer": "4",
+  "ask": "There are 30 stones. Each turn you take 1 to 4. The person who takes the last stone loses. We need the winning first move.",
+  "steps": [
+   "You win if the other player is left with exactly 1 stone.",
+   "In two turns, you can always make the total taken equal to 5, because 4 + 1 = 5.",
+   "So the safe numbers to leave are 1, 6, 11, 16, 21 and 26.",
+   "These are multiples of 5 plus 1.",
+   "The largest safe number below 30 is 26.",
+   "So take 30 − 26 = 4 stones. After that, answer a take of k with 5 − k."
+  ],
+  "wrong": {
+   "1": "1 leaves 29. The other player takes 3 and gets to 26.",
+   "2": "2 leaves 28. The other player takes 2 and gets to 26.",
+   "3": "3 leaves 27. The other player takes 1 and gets to 26."
+  },
+  "tip": "When the last stone loses, keep one stone aside and play the normal game with the rest: 29 leaves remainder 4 on division by 5.",
+  "words": [
+   [
+    "take turns",
+    "play one after the other"
+   ]
+  ]
+ },
+ "cryptarithm-logic-truth-games-9": {
+  "answer": "Machine 7",
+  "ask": "Good bolts weigh 20 g. One machine makes bolts 2 g light. We take 1 bolt from machine 1, 2 from machine 2 and so on. The 55 bolts weigh 1,086 g. We must find the bad machine.",
+  "steps": [
+   "The number of bolts is 1 + 2 + 3 and so on up to 10, which is 55.",
+   "If all were good, they would weigh 55 × 20 = 1,100 g.",
+   "The real weight is less by 1,100 − 1,086 = 14 g.",
+   "Each bad bolt is 2 g short, so the number of bad bolts is 14 ÷ 2 = 7.",
+   "Only one machine gave 7 bolts. So Machine 7 is faulty."
+  ],
+  "wrong": {
+   "Machine 6": "Machine 6 would make the load 12 g short, giving 1,088 g.",
+   "Machine 8": "Machine 8 would make the load 16 g short, giving 1,084 g.",
+   "Machine 4": "Machine 4 would make the load 8 g short, giving 1,092 g."
+  },
+  "tip": "Machine number = missing weight ÷ fault of one bolt. Here 14 ÷ 2 = 7.",
+  "words": [
+   [
+    "faulty",
+    "not working properly"
+   ]
+  ]
+ },
+ "cryptarithm-logic-truth-games-10": {
+  "answer": "Only the fifth",
+  "ask": "Six people each always lie or always tell the truth. The person at place k says “exactly k of us are liars”. We must find who is truthful.",
+  "steps": [
+   "The six sentences give six different numbers of liars. Only one number can be correct.",
+   "So at most one person tells the truth.",
+   "Could nobody be truthful? Then there are 6 liars, and the sixth sentence would be true. That is a clash.",
+   "So exactly one person is truthful.",
+   "Then there are 6 − 1 = 5 liars.",
+   "The one who said “exactly five” is right. So only the fifth tells the truth."
+  ],
+  "wrong": {
+   "Only the first": "Only the first would mean five liars, but the first says there is one.",
+   "Only the sixth": "Only the sixth would mean five liars, but the sixth says there are six.",
+   "Nobody": "Nobody would mean six liars, and then the sixth person’s words would be true."
+  },
+  "tip": "In this puzzle with n people, the truth teller is always person number n − 1.",
+  "words": [
+   [
+    "in a line",
+    "standing one behind another"
+   ]
+  ]
+ },
+ "cryptarithm-logic-1": {
+  "answer": "12",
+  "ask": "AB and BA are two-digit numbers with the digits swapped. Their sum is 132. We need A + B.",
+  "steps": [
+   "AB does not mean A × B. It means 10 × A + B.",
+   "In the same way, BA means 10 × B + A.",
+   "Add them: AB + BA = 11 × A + 11 × B = 11 × (A + B).",
+   "So 11 × (A + B) = 132.",
+   "A + B = 132 ÷ 11 = 12. For example, 57 + 75 = 132."
+  ],
+  "wrong": {
+   "11": "11 gives a sum of 11 × 11 = 121, not 132.",
+   "13": "13 gives a sum of 11 × 13 = 143.",
+   "14": "14 gives a sum of 11 × 14 = 154."
+  },
+  "tip": "A number plus its reverse is always 11 times the sum of its digits.",
+  "words": [
+   [
+    "digit",
+    "a single figure from 0 to 9"
+   ]
+  ]
+ },
+ "cryptarithm-logic-2": {
+  "answer": "2",
+  "ask": "In SEND + MORE = MONEY every letter is a different digit. We need the digit for Y.",
+  "steps": [
+   "MONEY has five digits and the two words have four. The extra first digit is a carry, so M = 1.",
+   "S + 1 (plus any carry) must reach 10, so S is 8 or 9 and O is 0, since 1 is already used by M. If S were 8, a carry would force E = 9 and N = 0, the same as O. So S = 9.",
+   "In the hundreds column E + 0 gives N, so there is a carry and N = E + 1.",
+   "In the tens column N + R (plus any carry) gives E + 10. Since N = E + 1, R plus the carry is 9. S is already 9, so R = 8 and the carry is 1.",
+   "In the units column D + E = 10 + Y. The digits left are 2 to 7 and Y is at least 2, so D + E is at least 12. With N = E + 1, only E = 5 and D = 7 work. So N = 6 and Y = 2.",
+   "Check: 9567 + 1085 = 10652. So Y is 2."
+  ],
+  "wrong": {
+   "5": "5 is the value of E, not of Y.",
+   "7": "7 is the value of D, not of Y.",
+   "8": "8 is the value of R, not of Y."
+  },
+  "tip": "This is a famous puzzle. Remembering 9567 + 1085 = 10652 saves several minutes.",
+  "words": [
+   [
+    "carry",
+    "the 1 that moves to the next column"
+   ]
+  ]
+ },
+ "cryptarithm-logic-3": {
+  "answer": "11000",
+  "ask": "We must add two binary numbers, 1011 and 1101. Binary uses only 0 and 1.",
+  "steps": [
+   "In binary, 1 + 1 gives 10 (write 0, carry 1). And 1 + 1 + 1 gives 11 (write 1, carry 1).",
+   "Rightmost column: 1 + 1 gives 10. Write 0, carry 1.",
+   "Next: 1, 0 and the carried 1 give 10. Write 0, carry 1.",
+   "Next: 0, 1 and the carried 1 give 10. Write 0, carry 1.",
+   "Leftmost: 1, 1 and the carried 1 give 11. Write 11.",
+   "The result is 11000. Check in normal numbers: 11 + 13 = 24, and 24 is 11000."
+  ],
+  "wrong": {
+   "10110": "10110 is 22 in normal numbers, but the sum is 24.",
+   "11010": "11010 is 26, which is 2 too many.",
+   "10100": "10100 is 20, which shows that a carry was lost."
+  },
+  "tip": "Change to normal numbers: the sum is 24, which is even, so just find the option worth 16 + 8.",
+  "words": [
+   [
+    "binary",
+    "number system with only 0 and 1"
+   ]
+  ]
+ },
+ "cryptarithm-logic-4": {
+  "answer": "19",
+  "ask": "x starts at 5. The loop runs for i = 1, 2 and 3 and adds i × i each time. We need the final x.",
+  "steps": [
+   "i * i means i multiplied by i.",
+   "Turn i = 1: x = 5 + 1 = 6.",
+   "Turn i = 2: x = 6 + 4 = 10.",
+   "Turn i = 3: x = 10 + 9 = 19.",
+   "The print line is after the loop, so only the final value, 19, is printed."
+  ],
+  "wrong": {
+   "14": "14 is 1 + 4 + 9. It forgets that x starts at 5.",
+   "11": "11 is 5 + 1 + 2 + 3. It adds i instead of i × i.",
+   "18": "18 is 1 short. The additions are 1, 4 and 9 on top of 5, which make 19."
+  },
+  "tip": "Start value plus the sum of the squares: 5 + 14 = 19.",
+  "words": [
+   [
+    "loop",
+    "lines of code that repeat"
+   ]
+  ],
+  "rules": [
+   "cryptarithm-logic/pseudocode/trace-table"
+  ]
+ },
+ "cryptarithm-logic-5": {
+  "answer": "Only A",
+  "ask": "A says B is lying. B says both A and B tell the truth. We must find who is truthful.",
+  "steps": [
+   "Test first: suppose B tells the truth.",
+   "Then B’s words are right, so A also tells the truth.",
+   "But A says B is lying. A truthful A would make B a liar. This clashes.",
+   "So B is lying.",
+   "A said “B is lying”, and that is right. So A is truthful, and the answer is only A."
+  ],
+  "wrong": {
+   "Only B": "Only B cannot be, because B claims that A is truthful too. B alone would make that claim false.",
+   "Both": "Both cannot be true, since A calls B a liar.",
+   "Neither": "Neither fails because B is a liar, so A’s words “B is lying” are true."
+  },
+  "tip": "Start with the longer claim. If it breaks, the person who denies it is right.",
+  "words": [
+   [
+    "claim",
+    "something a person says is true"
+   ]
+  ],
+  "rules": [
+   "cryptarithm-logic/truth-games/assume-and-test"
+  ]
+ },
+ "cryptarithm-logic-6": {
+  "answer": "2",
+  "ask": "Eight coins look alike and one is heavier. We need the fewest balance weighings that always find it.",
+  "steps": [
+   "A balance can show three results, so split the coins into three groups: 3, 3 and 2.",
+   "Weigh 3 against 3.",
+   "If one side goes down, the heavy coin is among those 3. Weigh 1 against 1. The heavy side, or the third coin if level, is the answer.",
+   "If the first weighing is level, the coin is among the other 2. Weigh them against each other.",
+   "In every case we finish in 2 weighings."
+  ],
+  "wrong": {
+   "1": "1 weighing gives only three results, which cannot point out one coin among eight.",
+   "3": "3 weighings come from halving, 4 then 2 then 1. Three groups are better.",
+   "4": "4 weighings come from comparing the coins pair by pair."
+  },
+  "tip": "Up to 9 coins need only 2 weighings, because 3 × 3 = 9.",
+  "words": [
+   [
+    "fewest",
+    "smallest number"
+   ]
+  ]
+ }
+}

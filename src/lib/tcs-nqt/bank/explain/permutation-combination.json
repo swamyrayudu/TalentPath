@@ -1,0 +1,1268 @@
+{
+ "permutation-combination-counting-1": {
+  "answer": "125",
+  "ask": "We make 3-digit numbers from 1, 2, 3, 4, 5. A digit may be used again. We count the numbers.",
+  "steps": [
+   "There are three places: hundreds, tens and ones.",
+   "Each place can take any of the 5 digits, because repeats are allowed.",
+   "Steps done one after another are multiplied.",
+   "5 × 5 × 5 = 125."
+  ],
+  "wrong": {
+   "60": "60 is 5 × 4 × 3, which does not allow a digit to repeat.",
+   "100": "100 comes from 5 × 5 × 4, as if one place could not repeat.",
+   "243": "243 is 3⁵, the powers the wrong way round. It should be 5³."
+  },
+  "tip": "Choices to the power of places: 5³.",
+  "words": [
+   [
+    "repeat",
+    "use again"
+   ]
+  ]
+ },
+ "permutation-combination-counting-2": {
+  "answer": "96",
+  "ask": "We make 4-digit numbers from 0, 1, 2, 3, 4 with no digit used twice. We count them.",
+  "steps": [
+   "The first place cannot be 0, or the number would not have 4 digits. So it has 4 choices.",
+   "The second place may use 0 or any unused digit: 4 choices.",
+   "The third has 3 choices and the fourth has 2.",
+   "4 × 4 × 3 × 2 = 96."
+  ],
+  "wrong": {
+   "120": "120 is 5 × 4 × 3 × 2. It lets 0 be the first digit.",
+   "100": "100 comes from 5 × 5 × 4, which does not follow the no-repeat rule.",
+   "48": "48 comes from 4 × 4 × 3, leaving out the fourth place."
+  },
+  "tip": "Fill the place with the rule about 0 first."
+ },
+ "permutation-combination-counting-3": {
+  "answer": "60",
+  "ask": "We make odd 3-digit numbers from 1 to 6 without repeating. We count them.",
+  "steps": [
+   "An odd number ends in an odd digit. Fill the last place first.",
+   "It can be 1, 3 or 5, so 3 choices.",
+   "The first place has 5 digits left.",
+   "The middle place has 4 left.",
+   "Total = 3 × 5 × 4 = 60."
+  ],
+  "wrong": {
+   "120": "120 is all 3-digit numbers, 6 × 5 × 4, odd and even together.",
+   "48": "48 comes from 3 × 4 × 4, losing one choice in the first place.",
+   "90": "90 comes from 3 × 6 × 5, which lets digits repeat."
+  },
+  "tip": "Half of the 120 numbers are odd, as 3 of 6 digits are odd."
+ },
+ "permutation-combination-counting-4": {
+  "answer": "24",
+  "ask": "There are 4 shirts, 3 trousers and 2 pairs of shoes. We count the full outfits.",
+  "steps": [
+   "An outfit needs a shirt and trousers and shoes.",
+   "For each shirt there are 3 trousers: 4 × 3 = 12.",
+   "For each of these there are 2 shoes: 12 × 2 = 24.",
+   "So there are 24 outfits."
+  ],
+  "wrong": {
+   "9": "9 is 4 + 3 + 2. Adding is for choosing only one item.",
+   "12": "12 counts shirts and trousers but leaves out shoes.",
+   "18": "18 comes from no full product: it uses 3 × 3 × 2 with one shirt missing."
+  },
+  "tip": "“And” means multiply. “Or” means add.",
+  "words": [
+   [
+    "outfit",
+    "a full set of clothes"
+   ]
+  ]
+ },
+ "permutation-combination-counting-5": {
+  "answer": "18,000",
+  "ask": "A pass has two different letters from A to E, then a 3-digit number not starting with 0. We count the passes.",
+  "steps": [
+   "First letter: 5 choices. Second letter must differ: 4 choices. Letters = 20.",
+   "First digit cannot be 0: 9 choices.",
+   "The other two digits may be anything: 10 × 10 = 100.",
+   "Numbers = 9 × 100 = 900.",
+   "Total = 20 × 900 = 18,000."
+  ],
+  "wrong": {
+   "22,500": "22,500 is 25 × 900, which lets the two letters be the same.",
+   "20,000": "20,000 is 20 × 1,000, which lets the number start with 0.",
+   "12,960": "12,960 is 20 × 648, which does not let digits repeat."
+  },
+  "tip": "Count letters and digits separately, then multiply.",
+  "words": [
+   [
+    "parking pass",
+    "a card that allows you to park"
+   ]
+  ]
+ },
+ "permutation-combination-counting-6": {
+  "answer": "12",
+  "ask": "We make 4-digit numbers from 2, 3, 5, 7, 9 without repeats. We need numbers above 7,000 that divide by 5.",
+  "steps": [
+   "To divide by 5, the last digit must be 0 or 5. Here it must be 5.",
+   "To be above 7,000, the first digit must be 7 or 9: 2 choices.",
+   "Three digits remain for the second place.",
+   "Two digits remain for the third place.",
+   "Total = 2 × 3 × 2 = 12."
+  ],
+  "wrong": {
+   "24": "24 comes from letting the first digit be any of the 4 digits other than 5, so 4 × 3 × 2.",
+   "48": "48 is double 24 and ignores the rule about the first digit too.",
+   "18": "18 comes from 3 choices for the first digit, as if 5 could also start the number."
+  },
+  "tip": "Fill the strict places first: last, then first.",
+  "words": [
+   [
+    "divisible",
+    "can be divided with nothing left"
+   ]
+  ]
+ },
+ "permutation-combination-counting-7": {
+  "answer": "252",
+  "ask": "We count 3-digit numbers that contain at least one 7.",
+  "steps": [
+   "It is easier to count numbers with no 7 and subtract.",
+   "All 3-digit numbers: 100 to 999, which is 900.",
+   "With no 7: first digit 8 choices, not 0 and not 7. Other digits 9 each.",
+   "8 × 9 × 9 = 648.",
+   "900 − 648 = 252."
+  ],
+  "wrong": {
+   "271": "271 is the count of numbers with a 7 from 1 to 999, including one and two digit numbers.",
+   "300": "300 is how many times the digit 7 is written from 1 to 999. A number like 77 is counted twice.",
+   "280": "280 is how many times the digit 7 is written from 100 to 999. It counts digits, not numbers, so 777 is counted three times."
+  },
+  "tip": "“At least one” means total minus none."
+ },
+ "permutation-combination-counting-8": {
+  "answer": "20",
+  "ask": "All numbers from 1 to 100 are painted. We count how often the digit 5 is painted.",
+  "steps": [
+   "In the units place, 5 appears in 5, 15, 25 and so on up to 95. That is 10 times.",
+   "In the tens place, 5 appears in 50 to 59. That is 10 times.",
+   "The number 55 has two fives, and both are painted.",
+   "Total = 10 + 10 = 20."
+  ],
+  "wrong": {
+   "19": "19 comes from counting numbers that contain 5, which counts 55 only once.",
+   "11": "11 counts the units place and only one of the tens.",
+   "10": "10 counts only one of the two places."
+  },
+  "tip": "From 1 to 100 each digit from 1 to 9 appears 20 times.",
+  "words": [
+   [
+    "paint",
+    "write with colour"
+   ]
+  ]
+ },
+ "permutation-combination-counting-9": {
+  "answer": "1,023",
+  "ask": "A test has 5 questions with 4 options each. We count the ways to get at least one wrong.",
+  "steps": [
+   "Each question has 4 possible answers.",
+   "All ways = 4 × 4 × 4 × 4 × 4 = 1,024.",
+   "Only one way has every answer right.",
+   "At least one wrong = 1,024 − 1 = 1,023."
+  ],
+  "wrong": {
+   "1,024": "1,024 includes the one paper with everything right.",
+   "243": "243 is 3⁵, the number of ways to get every answer wrong.",
+   "20": "20 is 5 × 4. The choices must be multiplied for each question, not once."
+  },
+  "tip": "At least one = all − none."
+ },
+ "permutation-combination-counting-10": {
+  "answer": "66,660",
+  "ask": "We add all 4-digit numbers made from 1, 2, 3, 4, each used once.",
+  "steps": [
+   "There are 4 × 3 × 2 × 1 = 24 such numbers.",
+   "In each place, each digit appears 24 ÷ 4 = 6 times.",
+   "The sum of one place is 6 × (1 + 2 + 3 + 4) = 60.",
+   "The places are worth 1,000, 100, 10 and 1, together 1,111.",
+   "Total = 60 × 1,111 = 66,660."
+  ],
+  "wrong": {
+   "11,110": "11,110 is 10 × 1,111. It adds each digit only once in each place.",
+   "59,994": "59,994 is 54 × 1,111, which does not match 6 × 10 = 60.",
+   "26,664": "26,664 is 24 × 1,111. It uses the count of numbers instead of the digit total 60."
+  },
+  "tip": "Average number = 2,777.5. Times 24 numbers gives 66,660."
+ },
+ "permutation-combination-words-1": {
+  "answer": "60",
+  "ask": "We count the different orders of the letters in APPLE.",
+  "steps": [
+   "APPLE has 5 letters: A, P, P, L, E.",
+   "If all were different, there would be 5! = 120 orders.",
+   "The two Ps look the same. Swapping them makes no new word.",
+   "So divide by 2! = 2.",
+   "120 ÷ 2 = 60."
+  ],
+  "wrong": {
+   "120": "120 treats the two Ps as different.",
+   "24": "24 is 4!, as if APPLE had only 4 letters.",
+   "30": "30 divides 120 by 4, as if there were two pairs of equal letters."
+  },
+  "tip": "Divide by the factorial of each repeated letter.",
+  "words": [
+   [
+    "arranged",
+    "put in order"
+   ]
+  ]
+ },
+ "permutation-combination-words-2": {
+  "answer": "60",
+  "ask": "We count the different orders of BANANA.",
+  "steps": [
+   "BANANA has 6 letters: one B, three A and two N.",
+   "All 6! = 720 orders if the letters were different.",
+   "Divide by 3! = 6 for the As and by 2! = 2 for the Ns.",
+   "720 ÷ 12 = 60."
+  ],
+  "wrong": {
+   "120": "120 divides only by 6 and forgets the two Ns.",
+   "720": "720 treats every letter as different.",
+   "90": "90 comes from 720 ÷ 8, using wrong numbers for the repeats."
+  },
+  "tip": "Count each letter first: 1, 3, 2."
+ },
+ "permutation-combination-words-3": {
+  "answer": "60",
+  "ask": "We make 3-letter codes from TIGER with no letter repeated.",
+  "steps": [
+   "TIGER has 5 different letters.",
+   "The first place has 5 choices.",
+   "The second place has 4 and the third has 3.",
+   "5 × 4 × 3 = 60."
+  ],
+  "wrong": {
+   "10": "10 is the number of ways to choose 3 letters without order. A code cares about order.",
+   "125": "125 is 5 × 5 × 5, which lets letters repeat.",
+   "120": "120 is 5!, all orders of five letters."
+  },
+  "tip": "Code, word or rank means order matters."
+ },
+ "permutation-combination-words-4": {
+  "answer": "34,650",
+  "ask": "We count the different orders of MISSISSIPPI.",
+  "steps": [
+   "It has 11 letters: M once, I four times, S four times and P twice.",
+   "All orders of 11 different letters: 11! = 3,99,16,800.",
+   "Divide by 4! = 24 for I, by 4! = 24 for S and by 2! = 2 for P.",
+   "24 × 24 × 2 = 1,152.",
+   "3,99,16,800 ÷ 1,152 = 34,650."
+  ],
+  "wrong": {
+   "69,300": "69,300 forgets to divide by 2 for the two Ps.",
+   "11,550": "11,550 is one third of the right answer and comes from dividing by an extra 3.",
+   "39,600": "39,600 does not come from the correct divisor 1,152."
+  },
+  "tip": "Write the letter counts first: 1, 4, 4, 2, which add to 11."
+ },
+ "permutation-combination-words-5": {
+  "answer": "79",
+  "ask": "All orders of SMART are listed like a dictionary. We find the place of SMART.",
+  "steps": [
+   "Put the letters in order: A, M, R, S, T.",
+   "Words starting with A, M or R come before. Each group has 4! = 24 words, so 3 × 24 = 72.",
+   "Now words start with S. Those with second letter A come before SM: 3! = 6 words.",
+   "Next is SM. The first such word is SMA, then R, then T: SMART.",
+   "Position = 72 + 6 + 1 = 79."
+  ],
+  "wrong": {
+   "73": "73 counts the 72 words and then takes the very next one, which starts with SA.",
+   "78": "78 is the number of words before SMART. Add 1 for SMART itself.",
+   "85": "85 adds one extra group of 6, as if words with SR came first."
+  },
+  "tip": "Count the words before it, then add 1.",
+  "words": [
+   [
+    "dictionary order",
+    "the order of words in a dictionary"
+   ]
+  ]
+ },
+ "permutation-combination-words-6": {
+  "answer": "240",
+  "ask": "We count orders of NUMBER that start with a vowel.",
+  "steps": [
+   "NUMBER has 6 different letters. Its vowels are U and E.",
+   "The first place has 2 choices.",
+   "The other 5 letters fill the rest in 5! = 120 ways.",
+   "2 × 120 = 240."
+  ],
+  "wrong": {
+   "120": "120 fixes only one vowel at the start.",
+   "360": "360 uses 3 vowels, but there are only 2.",
+   "720": "720 is all the orders, with any first letter."
+  },
+  "tip": "2 vowels out of 6 letters is one third of 720.",
+  "words": [
+   [
+    "vowel",
+    "a, e, i, o or u"
+   ]
+  ]
+ },
+ "permutation-combination-words-7": {
+  "answer": "45,360",
+  "ask": "We count different orders of COMMITTEE.",
+  "steps": [
+   "It has 9 letters: C, O, M, M, I, T, T, E, E.",
+   "M, T and E each come twice.",
+   "All orders: 9! = 3,62,880.",
+   "Divide by 2 × 2 × 2 = 8.",
+   "3,62,880 ÷ 8 = 45,360."
+  ],
+  "wrong": {
+   "90,720": "90,720 divides by 4 only, so it forgets one pair.",
+   "1,81,440": "1,81,440 divides by 2 only, for one pair.",
+   "60,480": "60,480 divides by 6, which is for three equal letters, but here there are pairs."
+  },
+  "tip": "Count the pairs first, then divide by 2 for each."
+ },
+ "permutation-combination-words-8": {
+  "answer": "64",
+  "ask": "A signal uses 1, 2, 3 or all 4 different flags, one above another. We count the signals.",
+  "steps": [
+   "The order matters, because a different top flag means a different signal.",
+   "One flag: 4 ways. Two flags: 4 × 3 = 12.",
+   "Three flags: 4 × 3 × 2 = 24.",
+   "Four flags: 4 × 3 × 2 × 1 = 24.",
+   "Total = 4 + 12 + 24 + 24 = 64."
+  ],
+  "wrong": {
+   "24": "24 counts only signals with all 4 flags.",
+   "15": "15 counts groups of flags and ignores their order.",
+   "60": "60 leaves out the 4 signals with one flag."
+  },
+  "tip": "“One or more” means add every size.",
+  "words": [
+   [
+    "hoisting",
+    "pulling up a flag"
+   ]
+  ]
+ },
+ "permutation-combination-words-9": {
+  "answer": "576",
+  "ask": "MACHINE has 7 letters. The vowels must be in places 1, 3, 5 or 7. We count the orders.",
+  "steps": [
+   "The vowels are A, I, E, which is 3 letters. The others are M, C, H, N.",
+   "There are 4 odd places for 3 vowels: 4 × 3 × 2 = 24 ways.",
+   "4 places are left, one odd and three even.",
+   "The 4 consonants fill them in 4! = 24 ways.",
+   "Total = 24 × 24 = 576."
+  ],
+  "wrong": {
+   "144": "144 is 24 × 6, placing vowels in only 3 fixed places.",
+   "1,440": "1,440 comes from letting the vowels use 5 places, 60 × 24.",
+   "96": "96 is 24 × 4, which counts the consonants wrongly."
+  },
+  "tip": "Place the restricted letters first.",
+  "words": [
+   [
+    "consonant",
+    "a letter that is not a vowel"
+   ]
+  ]
+ },
+ "permutation-combination-words-10": {
+  "answer": "44",
+  "ask": "Five letters go into five addressed envelopes. We count ways where every letter is wrong.",
+  "steps": [
+   "All ways = 5! = 120.",
+   "Ways with every letter wrong follow a known list: 1 item gives 0, 2 give 1, 3 give 2, 4 give 9.",
+   "The next number uses the rule (n − 1) × (the last two added).",
+   "For 5: 4 × (9 + 2) = 44.",
+   "So the answer is 44 ways."
+  ],
+  "wrong": {
+   "119": "119 is 120 − 1. It removes only the one case where all are right.",
+   "24": "24 is 4!, the count when one letter is fixed.",
+   "96": "96 is 120 − 24, removing only the cases with one chosen letter right."
+  },
+  "tip": "Remember 1, 2, 9, 44 for 2, 3, 4 and 5 items.",
+  "words": [
+   [
+    "envelope",
+    "a paper cover for a letter"
+   ]
+  ]
+ },
+ "permutation-combination-together-1": {
+  "answer": "48",
+  "ask": "Five friends stand in a line and two must be side by side. We count the ways.",
+  "steps": [
+   "Tie the two friends into one block.",
+   "Now there are 4 things: the block and 3 friends.",
+   "They can stand in 4! = 24 ways.",
+   "Inside the block the two can swap: 2 ways.",
+   "Total = 24 × 2 = 48."
+  ],
+  "wrong": {
+   "24": "24 forgets the two ways inside the block.",
+   "72": "72 is the number of ways where the two are not together.",
+   "120": "120 is all the orders, with no rule."
+  },
+  "tip": "When exactly two people must be together in a line of n: (n − 1)! × 2."
+ },
+ "permutation-combination-together-2": {
+  "answer": "72",
+  "ask": "Five friends stand in a line and two of them must not be side by side. We count the ways.",
+  "steps": [
+   "All orders = 5! = 120.",
+   "Count the orders with the two together: tie them, 4! × 2 = 48.",
+   "Take these away: 120 − 48 = 72.",
+   "So there are 72 ways."
+  ],
+  "wrong": {
+   "48": "48 is the count with them together, the opposite of what is asked.",
+   "60": "60 is half of 120. Only 48 of the 120 orders have them together.",
+   "96": "96 is 120 − 24, forgetting the swap inside the block."
+  },
+  "tip": "Not together = all − together.",
+  "words": [
+   [
+    "refuse",
+    "say no"
+   ]
+  ]
+ },
+ "permutation-combination-together-3": {
+  "answer": "72",
+  "ask": "We arrange LEADER so that the vowels are side by side.",
+  "steps": [
+   "The letters are L, E, A, D, E, R. The vowels are E, A, E.",
+   "Tie the vowels into one block. Then there are 4 things: block, L, D, R.",
+   "They go in 4! = 24 ways.",
+   "Inside the block, E, A, E has 3! ÷ 2 = 3 orders, because the two Es are equal.",
+   "Total = 24 × 3 = 72."
+  ],
+  "wrong": {
+   "144": "144 is 24 × 6, treating the two Es as different.",
+   "36": "36 is half of 72 and divides by 2 twice.",
+   "24": "24 forgets the orders inside the vowel block."
+  },
+  "tip": "Check for repeated letters inside the block too."
+ },
+ "permutation-combination-together-4": {
+  "answer": "1,440",
+  "ask": "4 boys and 3 girls stand in a line with no two girls together. We count the ways.",
+  "steps": [
+   "Place the boys first: 4! = 24 ways.",
+   "The boys make 5 gaps, including both ends.",
+   "Each girl takes a different gap: 5 × 4 × 3 = 60 ways.",
+   "Total = 24 × 60 = 1,440."
+  ],
+  "wrong": {
+   "720": "720 is 24 × 30, which uses too few gap choices.",
+   "144": "144 is 24 × 6, fixing three gaps only.",
+   "5,040": "5,040 is 7!, all orders with no rule."
+  },
+  "tip": "For “no two together”, place the others first and use the gaps.",
+  "words": [
+   [
+    "gap",
+    "an empty space"
+   ]
+  ]
+ },
+ "permutation-combination-together-5": {
+  "answer": "1,728",
+  "ask": "4 maths, 3 physics and 2 chemistry books, all different, stay grouped by subject. We count the orders.",
+  "steps": [
+   "Treat each subject as one block. 3 blocks can be in 3! = 6 orders.",
+   "Maths books inside their block: 4! = 24.",
+   "Physics: 3! = 6. Chemistry: 2! = 2.",
+   "Inside all blocks: 24 × 6 × 2 = 288.",
+   "Total = 6 × 288 = 1,728."
+  ],
+  "wrong": {
+   "288": "288 forgets the order of the three subjects.",
+   "864": "864 is 3 × 288, using 3 instead of 3! for the blocks.",
+   "3,62,880": "3,62,880 is 9!, with no grouping at all."
+  },
+  "tip": "Block order × inside orders."
+ },
+ "permutation-combination-together-6": {
+  "answer": "36,000",
+  "ask": "DAUGHTER has 8 different letters. We count orders where the three vowels are not all together.",
+  "steps": [
+   "All orders = 8! = 40,320.",
+   "Count with A, U, E together: the block and 5 letters make 6 things, 6! = 720.",
+   "Inside the block, 3! = 6.",
+   "Together = 720 × 6 = 4,320.",
+   "Not all together = 40,320 − 4,320 = 36,000."
+  ],
+  "wrong": {
+   "4,320": "4,320 is the number where they are all together.",
+   "40,320": "40,320 is every order, with no rule.",
+   "14,400": "14,400 comes from the gap method, which counts orders where no two vowels touch. The question only forbids all three together."
+  },
+  "tip": "“Not all together” still allows two vowels side by side."
+ },
+ "permutation-combination-together-7": {
+  "answer": "1,152",
+  "ask": "4 boys and 4 girls stand in a line, taking turns. We count the ways.",
+  "steps": [
+   "The line is either B G B G B G B G or G B G B G B G B.",
+   "That is 2 patterns.",
+   "Boys fill their 4 places in 4! = 24 ways. Girls fill theirs in 24 ways.",
+   "Total = 2 × 24 × 24 = 1,152."
+  ],
+  "wrong": {
+   "576": "576 counts only one pattern.",
+   "40,320": "40,320 is 8!, all orders with no turns.",
+   "2,304": "2,304 counts 4 patterns, but there are only 2."
+  },
+  "tip": "Equal numbers taking turns: multiply by 2.",
+  "words": [
+   [
+    "alternate",
+    "one then the other, again and again"
+   ]
+  ]
+ },
+ "permutation-combination-together-8": {
+  "answer": "360",
+  "ask": "Six speakers talk in turn. Dr Sen must come before Dr Roy, not always just before. We count the orders.",
+  "steps": [
+   "All orders = 6! = 720.",
+   "In any order, either Sen is before Roy or Roy is before Sen.",
+   "By swapping the two, these two groups are equal in size.",
+   "So half have Sen first: 720 ÷ 2 = 360."
+  ],
+  "wrong": {
+   "120": "120 is 5!, which treats the two as one block with Sen just before.",
+   "240": "240 is one third of 720, but there are only two possible orders for two people.",
+   "600": "600 is 720 − 120, removing only some of the wrong orders."
+  },
+  "tip": "A before B: take half of all orders.",
+  "words": [
+   [
+    "necessarily",
+    "in every case"
+   ]
+  ]
+ },
+ "permutation-combination-together-9": {
+  "answer": "48",
+  "ask": "Seven friends of different heights stand in a row. The tallest is in the middle and the two shortest are at the ends. We count the ways.",
+  "steps": [
+   "The tallest has only 1 place, the 4th.",
+   "The two shortest take the two ends in 2 ways.",
+   "The other 4 friends fill the other 4 places in 4! = 24 ways.",
+   "Total = 2 × 24 = 48."
+  ],
+  "wrong": {
+   "24": "24 forgets that the two shortest can swap ends.",
+   "96": "96 counts the swap twice, 4 × 24.",
+   "240": "240 is 2 × 120, as if 5 friends were free instead of 4."
+  },
+  "tip": "Fill fixed places first, then count the free people."
+ },
+ "permutation-combination-together-10": {
+  "answer": "60",
+  "ask": "Three people sit in 7 seats in a row, no two next to each other. We count the ways.",
+  "steps": [
+   "There are 4 empty seats. Put them in a line.",
+   "They make 5 gaps, including both ends.",
+   "Each person takes a different gap, with their seat.",
+   "Choose 3 gaps in order: 5 × 4 × 3 = 60.",
+   "So there are 60 ways."
+  ],
+  "wrong": {
+   "10": "10 only chooses which seats, and forgets that the people are different.",
+   "210": "210 is 7 × 6 × 5, which lets people sit next to each other.",
+   "120": "120 is twice 60 and counts too many seat sets."
+  },
+  "tip": "Seats left empty create the gaps."
+ },
+ "permutation-combination-circular-1": {
+  "answer": "720",
+  "ask": "Seven people sit round a table. We count the ways.",
+  "steps": [
+   "In a circle, turning everyone one seat gives the same arrangement.",
+   "So fix one person to stop the turning.",
+   "The other 6 can sit in 6! ways.",
+   "6 × 5 × 4 × 3 × 2 × 1 = 720."
+  ],
+  "wrong": {
+   "5,040": "5,040 is 7!, which is for a straight line.",
+   "360": "360 also removes mirror images. That is used for necklaces, not tables.",
+   "840": "840 does not come from the circle rule, which gives (7 − 1)!."
+  },
+  "tip": "Round table = (n − 1)!."
+ },
+ "permutation-combination-circular-2": {
+  "answer": "60",
+  "ask": "Six different beads make a necklace. We count the ways.",
+  "steps": [
+   "In a circle there are (6 − 1)! = 5! = 120 orders.",
+   "A necklace can be turned over.",
+   "So an order and its mirror image are the same necklace.",
+   "120 ÷ 2 = 60."
+  ],
+  "wrong": {
+   "120": "120 does not count the turning over.",
+   "360": "360 is 6! ÷ 2, which forgets the circle.",
+   "720": "720 is 6!, the number for a straight line."
+  },
+  "tip": "Necklace or garland: (n − 1)! ÷ 2.",
+  "words": [
+   [
+    "beads",
+    "small balls with a hole"
+   ],
+   [
+    "necklace",
+    "a string worn round the neck"
+   ]
+  ]
+ },
+ "permutation-combination-circular-3": {
+  "answer": "12",
+  "ask": "Five people sit round a table and two of them must not sit together. We count the ways.",
+  "steps": [
+   "All round arrangements = (5 − 1)! = 24.",
+   "Tie the two together: 4 things in a circle give 3! = 6 ways.",
+   "They can swap, so together = 6 × 2 = 12.",
+   "Not together = 24 − 12 = 12."
+  ],
+  "wrong": {
+   "24": "24 is all arrangements, with no rule.",
+   "18": "18 is 24 − 6, which forgets the swap.",
+   "6": "6 is only the count with them tied without swapping."
+  },
+  "tip": "Seat one of them, then the other has 2 places away from him out of 4, and the rest 6 ways: 2 × 6 = 12."
+ },
+ "permutation-combination-circular-4": {
+  "answer": "144",
+  "ask": "4 men and 4 women sit round a table, one man, one woman and so on. We count the ways.",
+  "steps": [
+   "Seat the men first in a circle: (4 − 1)! = 6 ways.",
+   "Once the men sit, there are 4 gaps between them.",
+   "The women fill the 4 gaps in 4! = 24 ways. The gaps are now different places, so we do not divide again.",
+   "Total = 6 × 24 = 144."
+  ],
+  "wrong": {
+   "576": "576 is 24 × 24, treating the men as sitting in a straight line.",
+   "72": "72 halves the answer, as if turning the table over mattered. It does not for people.",
+   "288": "288 is 2 × 144, which counts two starting patterns. In a circle they are the same."
+  },
+  "tip": "Alternate in a circle: (n − 1)! × n!."
+ },
+ "permutation-combination-circular-5": {
+  "answer": "720",
+  "ask": "Eight people sit round a table. The host and hostess must face each other. We count the ways.",
+  "steps": [
+   "Fix the host in one seat. This removes the turning of the circle.",
+   "Only one seat is opposite him, so the hostess has 1 place.",
+   "The other 6 people fill 6 seats in 6! ways.",
+   "6! = 720."
+  ],
+  "wrong": {
+   "5,040": "5,040 is 7!, the round table count with no rule for the hostess.",
+   "1,440": "1,440 is 2 × 720. The host is already fixed, so the hostess has only one seat. There is no swap to count.",
+   "120": "120 is 5!, which leaves one guest out."
+  },
+  "tip": "Fix one, place the partner, then arrange the rest.",
+  "words": [
+   [
+    "opposite",
+    "facing, across the table"
+   ],
+   [
+    "hostess",
+    "the woman who gives the party"
+   ]
+  ]
+ },
+ "permutation-combination-circular-6": {
+  "answer": "12",
+  "ask": "Six friends sit round a table. Anil must have Bina and Chand on his two sides. We count the ways.",
+  "steps": [
+   "Make one block: Bina, Anil, Chand, or Chand, Anil, Bina.",
+   "So the block has 2 orders.",
+   "Now there are 4 things round the table: the block and 3 friends.",
+   "A circle of 4 has (4 − 1)! = 6 ways.",
+   "Total = 2 × 6 = 12."
+  ],
+  "wrong": {
+   "6": "6 forgets that Bina and Chand can swap sides.",
+   "24": "24 is 4!, treating the circle as a straight line without the swap.",
+   "48": "48 is 4! × 2, a straight line count with the swap."
+  },
+  "tip": "Tie the three people first, then use the round table rule.",
+  "words": [
+   [
+    "insists",
+    "says it must be so"
+   ]
+  ]
+ },
+ "permutation-combination-circular-7": {
+  "answer": "1,440",
+  "ask": "5 boys and 3 girls sit round a table with no two girls together. We count the ways.",
+  "steps": [
+   "Seat the boys first: (5 − 1)! = 24 ways.",
+   "In a circle, 5 boys make exactly 5 gaps.",
+   "The first girl has 5 gaps, the second 4 and the third 3.",
+   "So the girls can sit in 5 × 4 × 3 = 60 ways.",
+   "Total = 24 × 60 = 1,440."
+  ],
+  "wrong": {
+   "720": "720 is 24 × 30, using too few choices for the girls.",
+   "2,880": "2,880 is twice the answer, as if a circle had 6 gaps or were counted again.",
+   "144": "144 is 24 × 6, which only orders the girls in three fixed gaps."
+  },
+  "tip": "In a circle, gaps = number of people placed first."
+ },
+ "permutation-combination-circular-8": {
+  "answer": "1,51,200",
+  "ask": "Ten guests sit at two round tables, 6 at one and 4 at the other. We count the ways.",
+  "steps": [
+   "First choose who sits at the first table: 10C6 = 210 ways. The rest go to the second.",
+   "Seat 6 round the first table: 5! = 120.",
+   "Seat 4 round the second: 3! = 6.",
+   "Multiply: 210 × 120 × 6.",
+   "210 × 120 = 25,200 and 25,200 × 6 = 1,51,200."
+  ],
+  "wrong": {
+   "25,200": "25,200 forgets to seat the second table.",
+   "720": "720 is 120 × 6, with no choosing of the groups.",
+   "3,02,400": "3,02,400 doubles the answer, but the two tables have different sizes, so no extra swap."
+  },
+  "tip": "Choose first, then arrange each circle.",
+  "words": [
+   [
+    "seated",
+    "made to sit"
+   ]
+  ]
+ },
+ "permutation-combination-circular-9": {
+  "answer": "720",
+  "ask": "A necklace uses 8 different beads and the red one must be next to the blue one. We count the necklaces.",
+  "steps": [
+   "Join red and blue into one bead. Now there are 7 things.",
+   "In a circle they can go in (7 − 1)! = 720 ways.",
+   "Red and blue can be in 2 orders, so 720 × 2 = 1,440.",
+   "A necklace can be turned over, so divide by 2.",
+   "1,440 ÷ 2 = 720."
+  ],
+  "wrong": {
+   "1,440": "1,440 forgets that turning over gives the same necklace.",
+   "2,520": "2,520 is 7! ÷ 2, the count of all necklaces with no rule.",
+   "360": "360 divides by 2 but forgets the 2 orders of the pair."
+  },
+  "tip": "The × 2 for the pair and ÷ 2 for turning over cancel."
+ },
+ "permutation-combination-circular-10": {
+  "answer": "16",
+  "ask": "Three couples sit round a table and each husband sits next to his wife. We count the ways.",
+  "steps": [
+   "Make each couple one block. There are 3 blocks.",
+   "In a circle, 3 blocks go in (3 − 1)! = 2 ways.",
+   "Inside each block the two can swap: 2 ways.",
+   "For three blocks: 2 × 2 × 2 = 8.",
+   "Total = 2 × 8 = 16."
+  ],
+  "wrong": {
+   "12": "12 is 6 × 2, using 3! for the circle and only one swap.",
+   "48": "48 is 6 × 8, treating the circle as a line.",
+   "8": "8 counts only the swaps and forgets the order of couples."
+  },
+  "tip": "Couples in a circle: (n − 1)! × 2ⁿ.",
+  "words": [
+   [
+    "couple",
+    "a husband and wife"
+   ]
+  ]
+ },
+ "permutation-combination-selection-1": {
+  "answer": "66",
+  "ask": "We choose 2 captains from 12 players. The two have no order.",
+  "steps": [
+   "The first captain can be any of 12, the second any of 11.",
+   "That gives 12 × 11 = 132 ordered pairs.",
+   "Each pair is counted twice, as A then B and B then A.",
+   "So divide by 2: 132 ÷ 2 = 66."
+  ],
+  "wrong": {
+   "132": "132 counts order, but two captains have no first or second.",
+   "24": "24 is 12 × 2, which is not a way of choosing.",
+   "72": "72 is 12 × 6, not the 12 × 11 ÷ 2 count."
+  },
+  "tip": "Choose 2 from n is n × (n − 1) ÷ 2.",
+  "words": [
+   [
+    "captain",
+    "the leader of a team"
+   ]
+  ]
+ },
+ "permutation-combination-selection-2": {
+  "answer": "60",
+  "ask": "We choose 3 men from 5 and 2 women from 4.",
+  "steps": [
+   "Men: 5C3 = 5 × 4 × 3 ÷ 6 = 10 ways.",
+   "Women: 4C2 = 4 × 3 ÷ 2 = 6 ways.",
+   "We need men and women together, so multiply.",
+   "10 × 6 = 60."
+  ],
+  "wrong": {
+   "16": "16 is 10 + 6. “And” needs multiplying.",
+   "120": "120 is 10 × 12, counting the order of the women.",
+   "126": "126 is 9C5, which ignores the rule of 3 men and 2 women."
+  },
+  "tip": "Choose each group alone, then multiply."
+ },
+ "permutation-combination-selection-3": {
+  "answer": "121",
+  "ask": "We choose 4 from 5 boys and 4 girls with at least one girl.",
+  "steps": [
+   "All teams from 9 people: 9C4 = 126.",
+   "Teams with no girl use only boys: 5C4 = 5.",
+   "At least one girl = all − none.",
+   "126 − 5 = 121."
+  ],
+  "wrong": {
+   "126": "126 includes the teams with no girl.",
+   "125": "125 takes away only 1, but there are 5 all boy teams.",
+   "120": "120 takes away 6, as if there were 6 all boy teams."
+  },
+  "tip": "At least one = total minus none."
+ },
+ "permutation-combination-selection-4": {
+  "answer": "35",
+  "ask": "A team of 5 from 9. One person must be in and one must be out.",
+  "steps": [
+   "Put the required person in the team first. 4 places remain.",
+   "Remove the person who must stay out.",
+   "People left to choose from = 9 − 2 = 7.",
+   "7C4 = 35."
+  ],
+  "wrong": {
+   "56": "56 is 8C5, which only leaves one person out and does not fix the other.",
+   "70": "70 is 8C4, which forgets to remove the banned person.",
+   "21": "21 is 7C5, which forgets that one place is already filled."
+  },
+  "tip": "Fix the sure one, drop the banned one, then choose."
+ },
+ "permutation-combination-selection-5": {
+  "answer": "810",
+  "ask": "A team of 11 from 15 players has 5 bowlers among them. We need at least 4 bowlers.",
+  "steps": [
+   "There are 5 bowlers and 10 others.",
+   "Case 1: 4 bowlers and 7 others: 5C4 × 10C7 = 5 × 120 = 600.",
+   "Case 2: 5 bowlers and 6 others: 5C5 × 10C6 = 1 × 210 = 210.",
+   "Add the two cases: 600 + 210 = 810."
+  ],
+  "wrong": {
+   "600": "600 counts only 4 bowlers and forgets 5.",
+   "1,365": "1,365 is 15C11, any team with no rule.",
+   "1,200": "1,200 counts case 1 twice."
+  },
+  "tip": "“At least” means solve each case and add.",
+  "words": [
+   [
+    "bowler",
+    "a player who throws the ball in cricket"
+   ]
+  ]
+ },
+ "permutation-combination-selection-6": {
+  "answer": "110",
+  "ask": "A student answers 7 of 10 questions, at least 3 from the first 5.",
+  "steps": [
+   "The first 5 and last 5 are two groups. The student picks 7 in all.",
+   "3 from the first and 4 from the last: 10 × 5 = 50.",
+   "4 from the first and 3 from the last: 5 × 10 = 50.",
+   "5 from the first and 2 from the last: 1 × 10 = 10.",
+   "Total = 50 + 50 + 10 = 110."
+  ],
+  "wrong": {
+   "120": "120 is 10C7, with no rule. It includes choosing only 2 from the first 5.",
+   "100": "100 leaves out the case of all 5 from the first group.",
+   "50": "50 counts only one of the three cases."
+  },
+  "tip": "Or total 120 minus the case with 2 from the first, which is 10."
+ },
+ "permutation-combination-selection-7": {
+  "answer": "59",
+  "ask": "There are 4 same apples, 3 same mangoes and 2 same bananas. We count ways to take one or more fruits.",
+  "steps": [
+   "Same fruits look alike, so only the number taken matters.",
+   "Apples: 0 to 4, that is 5 choices.",
+   "Mangoes: 0 to 3, 4 choices. Bananas: 0 to 2, 3 choices.",
+   "All choices = 5 × 4 × 3 = 60.",
+   "Remove the choice of taking nothing: 60 − 1 = 59."
+  ],
+  "wrong": {
+   "60": "60 includes taking no fruit at all.",
+   "24": "24 is 4 × 3 × 2, forgetting the choice of taking none of a kind.",
+   "511": "511 is 2⁹ − 1, which treats all 9 fruits as different."
+  },
+  "tip": "(p + 1)(q + 1)(r + 1) − 1.",
+  "words": [
+   [
+    "identical",
+    "exactly the same"
+   ]
+  ]
+ },
+ "permutation-combination-selection-8": {
+  "answer": "462",
+  "ask": "12 students form two teams of 6 with no team names. We count the ways.",
+  "steps": [
+   "Choose 6 students for one team: 12C6 = 924.",
+   "The other 6 are the second team.",
+   "Choosing one half or the other gives the same split.",
+   "So divide by 2: 924 ÷ 2 = 462."
+  ],
+  "wrong": {
+   "924": "924 counts each split twice, as if teams were named.",
+   "132": "132 is 12 × 11, only choosing 2 students.",
+   "6,65,280": "6,65,280 is an ordered count of 6 students. Order does not matter in a team."
+  },
+  "tip": "Two equal groups without names: halve.",
+  "words": [
+   [
+    "split",
+    "divide into parts"
+   ]
+  ]
+ },
+ "permutation-combination-selection-9": {
+  "answer": "24",
+  "ask": "Choosing 10 people gives the same number of ways as choosing 14. We find the group size.",
+  "steps": [
+   "Choosing r is the same as leaving out n − r.",
+   "So nC10 = nC14 means 10 and 14 are partners.",
+   "Then 10 + 14 = n.",
+   "n = 24."
+  ],
+  "wrong": {
+   "14": "14 is one of the choosing numbers. 14C14 is 1, but 14C10 is 1,001.",
+   "28": "28 is 2 × 14, with no rule behind it.",
+   "20": "20 gives 20C10 much larger than 20C14."
+  },
+  "tip": "If nCa = nCb and a differs from b, then n = a + b."
+ },
+ "permutation-combination-selection-10": {
+  "answer": "15",
+  "ask": "7 same chocolates go to 3 children, each getting at least one.",
+  "steps": [
+   "Put the chocolates in a row.",
+   "There are 6 gaps between 7 chocolates.",
+   "Two cuts in two different gaps make 3 parts, one for each child.",
+   "Choose 2 gaps from 6: 6 × 5 ÷ 2 = 15."
+  ],
+  "wrong": {
+   "35": "35 is 7C3, choosing 3 chocolates out of 7.",
+   "36": "36 is 9C2, the count when a child may get none.",
+   "21": "21 is 7C2, using 7 gaps instead of 6."
+  },
+  "tip": "At least one each: (n − 1)C(r − 1)."
+ },
+ "permutation-combination-shapes-1": {
+  "answer": "12",
+  "ask": "Each pair shakes hands once, and there are 66 handshakes. We find the number of people.",
+  "steps": [
+   "With n people the handshakes are n × (n − 1) ÷ 2.",
+   "So n × (n − 1) = 66 × 2 = 132.",
+   "Two numbers next to each other that multiply to 132 are 12 and 11.",
+   "So there are 12 people."
+  ],
+  "wrong": {
+   "11": "11 people give only 55 handshakes.",
+   "13": "13 people give 78 handshakes.",
+   "33": "33 is half of 66. 33 people would give 528 handshakes."
+  },
+  "tip": "Double the number, then find two neighbours that multiply to it."
+ },
+ "permutation-combination-shapes-2": {
+  "answer": "35",
+  "ask": "A shape has 10 sides. We count its diagonals.",
+  "steps": [
+   "A diagonal joins two corners that are not neighbours.",
+   "From each corner, you cannot join itself or its 2 neighbours.",
+   "So each corner has 10 − 3 = 7 diagonals.",
+   "10 × 7 = 70, but each diagonal is counted from both ends.",
+   "70 ÷ 2 = 35."
+  ],
+  "wrong": {
+   "45": "45 is 10C2, all lines between corners, including the 10 sides.",
+   "30": "30 comes from 10 × 6 ÷ 2, removing one corner too many.",
+   "40": "40 comes from 10 × 8 ÷ 2, forgetting one neighbour."
+  },
+  "tip": "Lines minus sides: 45 − 10 = 35.",
+  "words": [
+   [
+    "diagonal",
+    "a line joining two corners that are not next to each other"
+   ],
+   [
+    "polygon",
+    "a flat shape with straight sides"
+   ]
+  ]
+ },
+ "permutation-combination-shapes-3": {
+  "answer": "56",
+  "ask": "There are 8 points with no three in a line. We count triangles.",
+  "steps": [
+   "A triangle needs any 3 of the points.",
+   "The order of the points does not matter.",
+   "8C3 = 8 × 7 × 6 ÷ 6.",
+   "This is 56."
+  ],
+  "wrong": {
+   "28": "28 is 8C2, the number of lines.",
+   "24": "24 is 8 × 3, which is not a way of choosing.",
+   "336": "336 is 8 × 7 × 6 without dividing by 6 for order."
+  },
+  "tip": "Triangle = choose 3."
+ },
+ "permutation-combination-shapes-4": {
+  "answer": "116",
+  "ask": "There are 10 points and 4 of them lie on one line. We count triangles.",
+  "steps": [
+   "Choosing any 3 of 10 points gives 10C3 = 120.",
+   "Three points on one line make no triangle.",
+   "The 4 points on the line give 4C3 = 4 bad sets.",
+   "120 − 4 = 116."
+  ],
+  "wrong": {
+   "120": "120 does not remove the sets on the line.",
+   "114": "114 takes away 6, the number of pairs on the line, not triples.",
+   "110": "110 takes away 10, as if 5 points were on the line."
+  },
+  "tip": "Remove the choose 3 of the line points."
+ },
+ "permutation-combination-shapes-5": {
+  "answer": "204",
+  "ask": "We count every square, of all sizes, on an 8 × 8 chessboard.",
+  "steps": [
+   "Squares of side 1: 8 × 8 = 64.",
+   "Squares of side 2 can start in 7 × 7 = 49 places.",
+   "Side 3 gives 36, then 25, 16, 9, 4 and 1.",
+   "Add: 64 + 49 + 36 + 25 + 16 + 9 + 4 + 1 = 204."
+  ],
+  "wrong": {
+   "64": "64 counts only the small squares.",
+   "65": "65 adds just the one big square.",
+   "1,296": "1,296 is the number of all rectangles, not only squares."
+  },
+  "tip": "Sum of squares 1² to 8² = 8 × 9 × 17 ÷ 6 = 204."
+ },
+ "permutation-combination-shapes-6": {
+  "answer": "35",
+  "ask": "Asha walks 4 blocks east and 3 north, only those ways. We count routes.",
+  "steps": [
+   "Every route has 7 steps: 4 east and 3 north.",
+   "A route is fixed by choosing which 3 steps go north.",
+   "7C3 = 7 × 6 × 5 ÷ 6.",
+   "This is 35."
+  ],
+  "wrong": {
+   "12": "12 is 4 × 3, which does not count the order of steps.",
+   "7": "7 is only the number of steps.",
+   "5,040": "5,040 is 7!, treating all steps as different."
+  },
+  "tip": "Routes = (m + n)! ÷ (m! × n!).",
+  "words": [
+   [
+    "grid",
+    "lines crossing to make squares"
+   ],
+   [
+    "route",
+    "a way to go"
+   ]
+  ]
+ },
+ "permutation-combination-shapes-7": {
+  "answer": "59",
+  "ask": "8 teams play each other twice. Then there are two semi-finals and a final. We count all matches.",
+  "steps": [
+   "Each pair of 8 teams: 8 × 7 ÷ 2 = 28.",
+   "They play twice: 28 × 2 = 56.",
+   "Then come 2 semi-finals and 1 final: 3 matches.",
+   "Total = 56 + 3 = 59."
+  ],
+  "wrong": {
+   "31": "31 counts each pair only once: 28 + 3.",
+   "56": "56 leaves out the 3 knock-out matches.",
+   "115": "115 counts the league twice over, 112 + 3."
+  },
+  "tip": "League first, then add knock-out matches.",
+  "words": [
+   [
+    "league",
+    "every team plays the others"
+   ]
+  ]
+ },
+ "permutation-combination-shapes-8": {
+  "answer": "150",
+  "ask": "6 parallel lines cross 5 other parallel lines. We count parallelograms.",
+  "steps": [
+   "A parallelogram needs 2 lines from each set.",
+   "From 6 lines, 2 can be chosen in 15 ways.",
+   "From 5 lines, 2 can be chosen in 10 ways.",
+   "Multiply: 15 × 10 = 150."
+  ],
+  "wrong": {
+   "30": "30 is 6 × 5, the number of crossing points.",
+   "20": "20 counts only small pieces, (6 − 1) × (5 − 1).",
+   "300": "300 is 30 × 10, counting order in one of the choices."
+  },
+  "tip": "nC2 × mC2.",
+  "words": [
+   [
+    "parallel",
+    "lines that never meet"
+   ],
+   [
+    "parallelogram",
+    "a four sided shape with opposite sides parallel"
+   ]
+  ]
+ },
+ "permutation-combination-shapes-9": {
+  "answer": "30",
+  "ask": "Five couples meet. Men shake hands with everyone but their own wives. Women do not shake hands with women. We count handshakes.",
+  "steps": [
+   "Man with man: 5 × 4 ÷ 2 = 10.",
+   "Man with woman: each man greets 4 women, not his wife.",
+   "That is 5 × 4 = 20.",
+   "Total = 10 + 20 = 30."
+  ],
+  "wrong": {
+   "45": "45 is every pair among 10 people.",
+   "40": "40 is 45 − 5, removing only the couples and not the women pairs.",
+   "35": "35 is 45 − 10, removing women pairs but not the couples."
+  },
+  "tip": "45 total − 10 women pairs − 5 couples = 30."
+ },
+ "permutation-combination-shapes-10": {
+  "answer": "63",
+  "ask": "64 players play knock-out. A loser goes home. We count matches.",
+  "steps": [
+   "Each match removes exactly one player.",
+   "Only one winner stays at the end.",
+   "So 64 − 1 = 63 players must be removed.",
+   "That needs 63 matches."
+  ],
+  "wrong": {
+   "32": "32 is only the first round.",
+   "64": "64 would remove everyone, leaving no winner.",
+   "2,016": "2,016 is 64 × 63 ÷ 2, the count when everyone plays everyone."
+  },
+  "tip": "Knock-out matches = players − 1.",
+  "words": [
+   [
+    "tournament",
+    "a contest with many matches"
+   ]
+  ]
+ },
+ "permutation-combination-1": {
+  "answer": "180",
+  "ask": "We count the orders of the letters in LETTER.",
+  "steps": [
+   "LETTER has 6 letters: L, E, T, T, E, R.",
+   "E comes twice and T comes twice.",
+   "All orders are 6! = 720.",
+   "Divide by 2 for the Es and 2 for the Ts.",
+   "720 ÷ 4 = 180."
+  ],
+  "wrong": {
+   "90": "90 divides by 8, one extra halving.",
+   "360": "360 halves only once.",
+   "720": "720 treats all letters as different."
+  },
+  "tip": "Each repeated pair halves the count."
+ },
+ "permutation-combination-2": {
+  "answer": "120",
+  "ask": "A committee of 5 comes from 6 men and 4 women with exactly 2 women.",
+  "steps": [
+   "Exactly 2 women means 3 men.",
+   "Women: 4C2 = 6 ways.",
+   "Men: 6C3 = 20 ways.",
+   "6 × 20 = 120."
+  ],
+  "wrong": {
+   "60": "60 halves the answer, using 6C3 as 10.",
+   "180": "180 comes from 12 × 15, using ordered women and 6C2.",
+   "252": "252 is 10C5, with no rule about women."
+  },
+  "tip": "Fill each group, then multiply.",
+  "words": [
+   [
+    "committee",
+    "a small group chosen to do a job"
+   ]
+  ]
+ },
+ "permutation-combination-3": {
+  "answer": "45",
+  "ask": "10 people each shake hands once with every other person.",
+  "steps": [
+   "A handshake needs 2 people.",
+   "Choose 2 from 10: 10 × 9 ÷ 2.",
+   "This is 45.",
+   "We divide by 2 because one handshake belongs to two people."
+  ],
+  "wrong": {
+   "36": "36 is the number for 9 people.",
+   "50": "50 is 10 × 5, a rough count, not 10 × 9 ÷ 2.",
+   "90": "90 counts each handshake twice."
+  },
+  "tip": "n(n − 1) ÷ 2."
+ },
+ "permutation-combination-4": {
+  "answer": "24",
+  "ask": "We make 3-digit even numbers from 1, 2, 3, 4, 5 without repeats.",
+  "steps": [
+   "An even number ends in 2 or 4. So the last place has 2 choices.",
+   "The first place has 4 digits left.",
+   "The middle place has 3 left.",
+   "2 × 4 × 3 = 24."
+  ],
+  "wrong": {
+   "12": "12 uses only one even digit.",
+   "36": "36 is the odd count, 3 × 4 × 3.",
+   "48": "48 is 2 × 4 × 3 doubled, which counts too many."
+  },
+  "tip": "Fill the strict place first."
+ },
+ "permutation-combination-5": {
+  "answer": "48",
+  "ask": "Six people sit round a table and two must sit together.",
+  "steps": [
+   "Make the pair one block. There are 5 things.",
+   "In a circle they go in (5 − 1)! = 24 ways.",
+   "The pair can swap: 2 ways.",
+   "24 × 2 = 48."
+  ],
+  "wrong": {
+   "24": "24 forgets the swap.",
+   "60": "60 is half of 120 and does not fit the circle rule.",
+   "120": "120 is 5!, all round orders without the rule."
+  },
+  "tip": "(n − 2)! × 2 = 4! × 2."
+ }
+}

@@ -1,0 +1,868 @@
+{
+ "number-theory-remainders-1": {
+  "answer": "5",
+  "ask": "We add the factorials from 1! to 75!. We must find the remainder when this big sum is divided by 7. (n! means 1 × 2 × 3 up to n.)",
+  "steps": [
+   "7! contains 7 as one of its numbers, so 7! is divisible by 7.",
+   "Every bigger factorial (8!, 9!, up to 75!) also contains 7. So all of them leave remainder 0.",
+   "Only 1! to 6! matter. Their values are 1, 2, 6, 24, 120 and 720.",
+   "Add them: 1 + 2 + 6 + 24 + 120 + 720 = 873.",
+   "7 × 124 = 868, and 873 − 868 = 5. So the remainder is 5."
+  ],
+  "wrong": {
+   "6": "6 is what you get if 6! = 720 is left out. Then the sum is 153, and 153 leaves 6.",
+   "2": "2 does not fit. The early sum 873 is 5 more than 868, a multiple of 7, not 2 more.",
+   "0": "0 is the remainder of the large factorials only. The first six terms still leave something behind."
+  },
+  "tip": "In a factorial sum, stop at the first factorial that contains the divisor. All later terms can be thrown away.",
+  "words": [
+   [
+    "factorial",
+    "the product of all whole numbers from 1 up to that number"
+   ],
+   [
+    "remainder",
+    "what is left over after dividing"
+   ]
+  ]
+ },
+ "number-theory-remainders-2": {
+  "answer": "43",
+  "ask": "We need the last two digits of 7 multiplied by itself 183 times.",
+  "steps": [
+   "Write the powers of 7 and keep only the last two digits: 7¹ gives 07, 7² gives 49, 7³ gives 43, 7⁴ gives 01.",
+   "After 01 the next one is 07 again. So the endings repeat in a cycle of 4.",
+   "Find where 183 falls in the cycle. 4 × 45 = 180, and 183 − 180 = 3.",
+   "So 7¹⁸³ ends like 7³, the third value in the cycle.",
+   "The last two digits are 43."
+  ],
+  "wrong": {
+   "07": "07 is the first value of the cycle. It would be right if the remainder were 1.",
+   "49": "49 is the second value. You get it if you take the remainder as 2.",
+   "01": "01 is the fourth value, used only when the power is a multiple of 4. 183 is not."
+  },
+  "tip": "For powers of 7, just divide the power by 4. The remainder 1, 2, 3, 0 gives 07, 49, 43, 01.",
+  "words": [
+   [
+    "cycle",
+    "a pattern that repeats again and again"
+   ]
+  ]
+ },
+ "number-theory-remainders-3": {
+  "answer": "3",
+  "ask": "We must find what is left when 3 multiplied by itself 40 times is divided by 13.",
+  "steps": [
+   "Look for a small power of 3 that is close to a multiple of 13.",
+   "3³ = 27, and 27 = 2 × 13 + 1. So 3³ leaves remainder 1.",
+   "A remainder of 1 is very useful, because 1 multiplied any number of times stays 1.",
+   "Break 40 into threes: 40 = 3 × 13 + 1.",
+   "So 3⁴⁰ = (3³)¹³ × 3. The bracket part leaves 1¹³ = 1.",
+   "What is left is 1 × 3 = 3. The remainder is 3."
+  ],
+  "wrong": {
+   "1": "1 is the remainder of 3³⁹ only. It forgets the one extra 3 left over.",
+   "9": "9 is what you get if two 3s are left over, but 40 leaves only 1 when divided by 3.",
+   "12": "12 means remainder −1. No step here gives −1, because the powers of 3 leave only 3, 9 and 1."
+  },
+  "tip": "First hunt for a power that leaves 1 or −1. Then divide the big power by that small power.",
+  "words": [
+   [
+    "power",
+    "how many times a number is multiplied by itself"
+   ]
+  ]
+ },
+ "number-theory-remainders-4": {
+  "answer": "32",
+  "ask": "We want the smallest number that leaves 2 after dividing by 5, and leaves 4 after dividing by 7.",
+  "steps": [
+   "Start with the rule for 7, because its jumps are bigger. The numbers that leave 4 are 4, 11, 18, 25, 32, 39.",
+   "Now test each one with 5. A number that leaves 2 for 5 must end in 2 or 7.",
+   "4, 11, 18 and 25 do not end in 2 or 7.",
+   "32 ends in 2. Check: 32 = 5 × 6 + 2 and 32 = 7 × 4 + 4.",
+   "So the smallest such number is 32."
+  ],
+  "wrong": {
+   "18": "18 leaves 4 for 7, but it leaves 3 for 5, not 2.",
+   "37": "37 leaves 2 for 5, but it leaves 2 for 7, not 4.",
+   "67": "67 fits both rules, since it is 32 + 35. But it is not the smallest one."
+  },
+  "tip": "Test the options from the smallest upwards and stop at the first one that fits both rules.",
+  "words": [
+   [
+    "smallest positive",
+    "the least number that is more than zero"
+   ]
+  ]
+ },
+ "number-theory-remainders-5": {
+  "answer": "32",
+  "ask": "We must find the remainder when 2⁷⁵ is divided by 33.",
+  "steps": [
+   "Look for a power of 2 that is next to 33. 2⁵ = 32, which is 1 less than 33.",
+   "So 32 leaves the same remainder as −1 when divided by 33.",
+   "Split the power into fives: 75 = 5 × 15. So 2⁷⁵ = (2⁵)¹⁵.",
+   "This leaves (−1)¹⁵. An odd power of −1 is −1.",
+   "A remainder cannot be negative, so add 33: 33 − 1 = 32. The remainder is 32."
+  ],
+  "wrong": {
+   "1": "1 would need an even number of fives. There are 15, which is odd, so the sign stays minus.",
+   "31": "31 is 33 − 2. It does not come from −1, which gives 33 − 1.",
+   "2": "2 would need one extra 2 left over, but 75 divides exactly by 5."
+  },
+  "tip": "When a power is one less than the divisor, call it −1. Then only check if the outer power is odd or even.",
+  "words": [
+   [
+    "divisor",
+    "the number you divide by"
+   ]
+  ]
+ },
+ "number-theory-remainders-6": {
+  "answer": "07",
+  "ask": "N is the sum of the factorials from 1! to 20!. We need the last two digits of 7 raised to the power N.",
+  "steps": [
+   "The last two digits of powers of 7 repeat every 4 steps: 07, 49, 43, 01.",
+   "So we only need the remainder of N when divided by 4. We do not need N itself.",
+   "4! = 24 is divisible by 4. All bigger factorials contain 4, so they are divisible by 4 too.",
+   "Only 1! + 2! + 3! = 1 + 2 + 6 = 9 matters.",
+   "9 = 2 × 4 + 1, so N leaves remainder 1.",
+   "Remainder 1 means the first value of the cycle. The last two digits are 07."
+  ],
+  "wrong": {
+   "49": "49 is for a remainder of 2. Here the remainder is 1.",
+   "43": "43 is for a remainder of 3, which you get by taking 1 + 2 = 3 and leaving out 3!.",
+   "01": "01 is for a power that divides exactly by 4. N is odd, so it cannot."
+  },
+  "tip": "For a huge power, ask only what the power leaves when divided by the cycle length.",
+  "words": [
+   [
+    "factorial",
+    "the product of all whole numbers from 1 up to that number"
+   ],
+   [
+    "cycle",
+    "a pattern that repeats"
+   ]
+  ]
+ },
+ "number-theory-remainders-7": {
+  "answer": "227",
+  "ask": "The number of guests is between 200 and 300. With tables of 8, there are 3 extra guests. With tables of 11, there are 7 extra guests. The price of a plate is not needed.",
+  "steps": [
+   "So the number leaves 3 when divided by 8, and 7 when divided by 11.",
+   "List numbers that leave 7 for 11: 7, 18, 29, 40, 51.",
+   "Test them with 8. 51 = 8 × 6 + 3, so 51 fits both rules.",
+   "The LCM of 8 and 11 is 88. Adding 88 keeps both remainders the same.",
+   "The numbers that fit are 51, 139, 227, 315.",
+   "Only 227 lies between 200 and 300. There are 227 guests."
+  ],
+  "wrong": {
+   "235": "235 leaves 3 for 8, but it leaves 4 for 11, not 7.",
+   "249": "249 leaves 7 for 11, but it leaves 1 for 8, not 3.",
+   "271": "271 leaves 7 for 8 and 7 for 11. The rule for 8 fails."
+  },
+  "tip": "In the exam, divide each option by 8 and by 11. Only one option passes both tests.",
+  "words": [
+   [
+    "LCM",
+    "the smallest number that both numbers divide exactly"
+   ]
+  ]
+ },
+ "number-theory-remainders-8": {
+  "answer": "3",
+  "ask": "A number is made of fifty 7s in a row. We need its remainder when divided by 37.",
+  "steps": [
+   "Note that 999 = 37 × 27. So 1,000 leaves remainder 1 when divided by 37.",
+   "Because of this, we may cut the number into blocks of three digits from the right and add the blocks.",
+   "Each full block is 777 = 37 × 21, so it leaves remainder 0.",
+   "50 = 3 × 16 + 2. So there are 16 full blocks and two 7s left over.",
+   "The leftover part is 77.",
+   "77 = 37 × 2 + 3. So the remainder is 3."
+  ],
+  "wrong": {
+   "0": "0 would be true for 48 or 51 sevens. With 50, two sevens are left over.",
+   "7": "7 is the answer when only one 7 is left over, but here two are left.",
+   "21": "21 is the value of 777 ÷ 37. It is a quotient, not a remainder."
+  },
+  "tip": "Any three equal digits, like 777, divide exactly by 37. Just count the digits left over after groups of three.",
+  "words": [
+   [
+    "exactly 50 times",
+    "the digit 7 appears 50 times, no more and no less"
+   ]
+  ]
+ },
+ "number-theory-remainders-9": {
+  "answer": "0",
+  "ask": "We add 17²³ and 19²³. We need the remainder when this sum is divided by 18.",
+  "steps": [
+   "Compare both bases with 18. 17 is 1 less than 18, so it acts like −1.",
+   "19 is 1 more than 18, so it acts like +1.",
+   "So 17²³ leaves the same as (−1)²³. The power 23 is odd, so this is −1.",
+   "19²³ leaves the same as 1²³, which is 1.",
+   "Add them: −1 + 1 = 0. The remainder is 0."
+  ],
+  "wrong": {
+   "2": "2 comes from taking (−1)²³ as +1. That is true only for an even power.",
+   "1": "1 is the part from 19²³ alone. It forgets the −1 from the other term.",
+   "17": "17 is what 17²³ leaves alone, because −1 is the same as 17. The second term is missing."
+  },
+  "tip": "aⁿ + bⁿ is always divisible by a + b when n is odd. Here 17 + 19 = 36, which 18 divides.",
+  "words": [
+   [
+    "base",
+    "the number that is being raised to a power"
+   ]
+  ]
+ },
+ "number-theory-remainders-10": {
+  "answer": "57",
+  "ask": "We add three powers of 7 and need the last two digits of the total.",
+  "steps": [
+   "The last two digits of powers of 7 repeat in fours: 07, 49, 43, 01.",
+   "40 divides exactly by 4, so 7⁴⁰ ends like 7⁴, that is 01.",
+   "The next power, 7⁴¹, starts the cycle again and ends in 07.",
+   "7⁴² ends in 49.",
+   "Add the endings: 01 + 07 + 49 = 57.",
+   "The last two digits are 57."
+  ],
+  "wrong": {
+   "99": "99 comes from using the wrong part of the cycle: 07 + 49 + 43 = 99. That starts at 7¹ instead of 7⁴.",
+   "51": "51 comes from 01 + 07 + 43 = 51, which skips 49.",
+   "93": "93 comes from 49 + 43 + 01 = 93. That starts the cycle at the second value."
+  },
+  "tip": "A power of 7 with a power that is a multiple of 4 ends in 01. Start counting from there.",
+  "words": [
+   [
+    "multiple",
+    "a number you get by multiplying, like 40 = 4 × 10"
+   ]
+  ]
+ },
+ "number-theory-factors-factorials-1": {
+  "answer": "32",
+  "ask": "130! is the product of all numbers from 1 to 130. We must find how many times 5 divides it.",
+  "steps": [
+   "Each multiple of 5 up to 130 gives one 5. The count is 130 ÷ 5 = 26.",
+   "Multiples of 25 give a second 5. There are 5 of them: 25, 50, 75, 100, 125.",
+   "125 gives a third 5, because 125 = 5 × 5 × 5. That is 1 more.",
+   "Add them: 26 + 5 + 1 = 32.",
+   "So the highest power of 5 is 32."
+  ],
+  "wrong": {
+   "26": "26 counts only one 5 from each multiple of 5. The extra 5s in 25 and 125 are missed.",
+   "31": "31 counts 26 and 5 but forgets the third 5 inside 125.",
+   "33": "33 counts one 5 too many. 130 is not big enough for another multiple of 125."
+  },
+  "tip": "Keep dividing by 5 and add the whole parts: 26, then 5, then 1.",
+  "words": [
+   [
+    "highest power",
+    "the biggest number of 5s that can be taken out"
+   ]
+  ]
+ },
+ "number-theory-factors-factorials-2": {
+  "answer": "12",
+  "ask": "We look at all the numbers that divide 360. We count only those that are also multiples of 6.",
+  "steps": [
+   "Break 360 into primes: 360 = 2³ × 3² × 5.",
+   "A factor takes some 2s, some 3s and maybe the 5.",
+   "To be a multiple of 6, it must have at least one 2 and at least one 3.",
+   "So the power of 2 can be 1, 2 or 3 (3 choices). The power of 3 can be 1 or 2 (2 choices).",
+   "The 5 can be taken or not taken (2 choices).",
+   "Multiply the choices: 3 × 2 × 2 = 12."
+  ],
+  "wrong": {
+   "24": "24 is the number of all factors of 360, with no condition: 4 × 3 × 2 = 24.",
+   "8": "8 does not fit. There are 3 choices for the 2s, so the count must be 3 × 2 × 2.",
+   "18": "18 comes from allowing zero 3s: 3 × 3 × 2 = 18. Such a factor may not divide by 3."
+  },
+  "tip": "Another way: 360 ÷ 6 = 60, and the number of factors of 60 is the answer, which is 12.",
+  "words": [
+   [
+    "factor",
+    "a number that divides another number exactly"
+   ]
+  ]
+ },
+ "number-theory-factors-factorials-3": {
+  "answer": "6⁹",
+  "ask": "We must multiply together every number that divides 36.",
+  "steps": [
+   "The factors of 36 are 1, 2, 3, 4, 6, 9, 12, 18 and 36. There are 9 of them.",
+   "Pair them so that each pair gives 36: (1, 36), (2, 18), (3, 12), (4, 9).",
+   "That is 4 pairs. The number 6 is left alone, because 6 × 6 = 36.",
+   "The product is 36⁴ × 6.",
+   "Since 36 = 6², we get 36⁴ = 6⁸.",
+   "Then 6⁸ × 6 = 6⁹."
+  ],
+  "wrong": {
+   "6⁸": "6⁸ is only the four pairs. It forgets the single factor 6.",
+   "6¹⁸": "6¹⁸ is 36⁹. It uses 36 as many times as there are factors, without halving.",
+   "36⁹": "36⁹ also uses the full count of 9. The power should be half of 9."
+  },
+  "tip": "Product of all factors = N raised to (number of factors ÷ 2). Here it is 36 raised to 4.5, which is 6⁹.",
+  "words": [
+   [
+    "product",
+    "the answer of a multiplication"
+   ]
+  ]
+ },
+ "number-theory-factors-factorials-4": {
+  "answer": "9",
+  "ask": "We must find how many times 4 divides 20!, the product of 1 to 20.",
+  "steps": [
+   "4 is not a prime number. 4 = 2 × 2. So first count the 2s in 20!.",
+   "Multiples of 2 give 10 twos. Multiples of 4 give 5 more.",
+   "Multiples of 8 give 2 more, and 16 gives 1 more.",
+   "Total twos: 10 + 5 + 2 + 1 = 18.",
+   "Each 4 uses two 2s, so 18 ÷ 2 = 9.",
+   "The highest power of 4 is 9."
+  ],
+  "wrong": {
+   "5": "5 only counts the numbers that divide by 4 (20 ÷ 4). It misses 4s made from other 2s.",
+   "6": "6 comes from 20 ÷ 4 plus 20 ÷ 16. That method works only for primes, and 4 is not a prime.",
+   "18": "18 is the number of 2s. It still has to be halved to make 4s."
+  },
+  "tip": "For 4, 8, 9 and so on, count the prime first and then make full groups.",
+  "words": [
+   [
+    "prime",
+    "a number with only two factors, 1 and itself"
+   ]
+  ]
+ },
+ "number-theory-factors-factorials-5": {
+  "answer": "12",
+  "ask": "We multiply all numbers from 51 to 100. We must count the zeros at the end of the answer.",
+  "steps": [
+   "One end zero comes from one pair of 2 and 5. There are many more 2s than 5s, so count the 5s.",
+   "The product from 51 to 100 equals 100! divided by 50!.",
+   "Number of 5s in 100!: 20 + 4 = 24.",
+   "Number of 5s in 50!: 10 + 2 = 12.",
+   "The 5s left: 24 − 12 = 12.",
+   "So there are 12 zeros at the end."
+  ],
+  "wrong": {
+   "10": "10 counts only one 5 from each multiple of 5 between 51 and 100. It misses the extra 5s in 75 and 100.",
+   "11": "11 finds only one of the two extra 5s. Both 75 and 100 have a second 5.",
+   "24": "24 is the number of zeros in 100! itself. The part from 1 to 50 must be removed."
+  },
+  "tip": "In a long run of numbers like this there are more 2s than 5s. Then take the zeros of 100! and subtract the zeros of 50!.",
+  "words": [
+   [
+    "product",
+    "the answer of a multiplication"
+   ]
+  ]
+ },
+ "number-theory-factors-factorials-6": {
+  "answer": "12",
+  "ask": "We must find how many times 8 divides 40!.",
+  "steps": [
+   "8 = 2 × 2 × 2, so first count the 2s in 40!.",
+   "Divide 40 by 2, 4, 8, 16 and 32 and keep whole parts: 20, 10, 5, 2, 1.",
+   "Total twos: 20 + 10 + 5 + 2 + 1 = 38.",
+   "Each 8 needs three 2s.",
+   "38 = 3 × 12 + 2. So we can make 12 full groups, and two 2s are left.",
+   "The highest power of 8 is 12."
+  ],
+  "wrong": {
+   "13": "13 rounds 38 ÷ 3 up. A 13th group would need 39 twos, but there are only 38.",
+   "38": "38 is the number of 2s, not the number of 8s.",
+   "5": "5 is only the count of numbers that divide by 8 (40 ÷ 8). It misses 8s built from smaller numbers."
+  },
+  "tip": "Count the 2s, divide by 3 and drop the remainder. Always round down.",
+  "words": [
+   [
+    "full set",
+    "a group that has all three 2s"
+   ]
+  ]
+ },
+ "number-theory-factors-factorials-7": {
+  "answer": "8",
+  "ask": "N = 2⁴ × 3³ × 5². We count the factors that divide by 10 but do not divide by 4.",
+  "steps": [
+   "A factor is made by choosing how many 2s, 3s and 5s to take.",
+   "To divide by 10, it needs at least one 2 and at least one 5.",
+   "To not divide by 4, it must not have two 2s. So it has exactly one 2: 1 choice.",
+   "The 3s are free: 0, 1, 2 or 3, which is 4 choices.",
+   "The 5s can be 1 or 2: 2 choices.",
+   "Multiply: 1 × 4 × 2 = 8."
+  ],
+  "wrong": {
+   "32": "32 is the count of all multiples of 10: 4 × 4 × 2 = 32. It forgets to remove multiples of 4.",
+   "12": "12 comes from letting the 5s have 3 choices, with zero 5s: 1 × 4 × 3 = 12. Then 10 does not divide it.",
+   "16": "16 allows two choices for the 2s: 2 × 4 × 2 = 16. Only one 2 is allowed."
+  },
+  "tip": "Turn each condition into a limit on one prime. Then multiply the number of choices.",
+  "words": [
+   [
+    "not multiples of 4",
+    "numbers that 4 does not divide exactly"
+   ]
+  ]
+ },
+ "number-theory-factors-factorials-8": {
+  "answer": "6",
+  "ask": "Guard number k checks every room that is a multiple of k. We count the rooms from 1 to 200 that get exactly 3 guards.",
+  "steps": [
+   "Guard k checks a room only when k is a factor of the room number.",
+   "So we need room numbers with exactly 3 factors.",
+   "Only the square of a prime has exactly 3 factors. For example, 9 has 1, 3 and 9.",
+   "Primes whose square is at most 200 are 2, 3, 5, 7, 11 and 13. The next one, 17² = 289, is too big.",
+   "The rooms are 4, 9, 25, 49, 121 and 169.",
+   "So 6 rooms are checked by exactly 3 guards."
+  ],
+  "wrong": {
+   "14": "14 counts all squares up to 200 (1 to 196). Squares like 16 or 36 have more than 3 factors.",
+   "5": "5 stops at 11² = 121 and misses 13² = 169.",
+   "46": "46 is the number of primes up to 200. A prime room gets only 2 guards."
+  },
+  "tip": "Exactly 2 factors means prime. Exactly 3 factors means square of a prime.",
+  "words": [
+   [
+    "safety drill",
+    "a practice for an emergency"
+   ]
+  ]
+ },
+ "number-theory-factors-factorials-9": {
+  "answer": "24",
+  "ask": "If we multiply all the factors of N, we get N⁴. We must find the smallest such N.",
+  "steps": [
+   "The product of all factors is N raised to (number of factors ÷ 2).",
+   "So the number of factors ÷ 2 = 4. N must have exactly 8 factors.",
+   "A number has 8 factors if it looks like p⁷, p³ × q, or p × q × r, where p, q, r are primes.",
+   "The smallest of each kind: 2⁷ = 128, then 2³ × 3 = 24, then 2 × 3 × 5 = 30.",
+   "The smallest of these is 24.",
+   "So N is 24."
+  ],
+  "wrong": {
+   "16": "16 has only 5 factors: 1, 2, 4, 8, 16. Its product is not 16⁴.",
+   "30": "30 also has 8 factors, but 24 is smaller.",
+   "12": "12 has only 6 factors, so its product is 12³."
+  },
+  "tip": "Turn the power into a factor count: double it. Then check the options from small to large.",
+  "words": [
+   [
+    "smallest whole number",
+    "the least number with no fraction part"
+   ]
+  ]
+ },
+ "number-theory-factors-factorials-10": {
+  "answer": "5",
+  "ask": "A program looks at n from 1 to 200. It prints n when n! ends in 23 or 24 zeros. We count the printed values.",
+  "steps": [
+   "The number of end zeros in n! is the number of 5s in n!.",
+   "The count goes up only when n is a multiple of 5.",
+   "For 99!: 19 + 3 = 22 zeros. So n from 95 to 99 give 22 zeros.",
+   "For 100!: 20 + 4 = 24 zeros, because 100 brings two 5s. So the count jumps over 23.",
+   "24 zeros stay for n = 100, 101, 102, 103 and 104. At 105 the count becomes 25.",
+   "So 5 values are printed."
+  ],
+  "wrong": {
+   "10": "10 assumes that both 23 and 24 happen five times each. But no factorial ends in exactly 23 zeros.",
+   "1": "1 counts only n = 100. The next four numbers add no new 5, so they also have 24 zeros.",
+   "2": "2 counts the two zero counts, 23 and 24, and not the values of n."
+  },
+  "tip": "At multiples of 25 the zero count jumps by 2 or more, so some counts are skipped.",
+  "words": [
+   [
+    "ends in zeros",
+    "has zeros as its last digits"
+   ]
+  ]
+ },
+ "number-theory-digits-equations-1": {
+  "answer": "15",
+  "ask": "We must count the pairs of positive whole numbers (x, y) with 1/x + 1/y = 1/12. Ordered means (x, y) and (y, x) count as different.",
+  "steps": [
+   "Multiply both sides by 12xy. We get 12y + 12x = xy.",
+   "Rearrange: xy − 12x − 12y = 0.",
+   "Add 144 to both sides: (x − 12)(y − 12) = 144.",
+   "So x − 12 can be any factor of 144, and then y − 12 is fixed.",
+   "144 = 2⁴ × 3², so it has 5 × 3 = 15 factors.",
+   "So there are 15 ordered pairs."
+  ],
+  "wrong": {
+   "8": "8 is about half of 15. It treats (x, y) and (y, x) as the same pair.",
+   "6": "6 is the number of factors of 12 itself. We need the factors of 12².",
+   "12": "12 comes from 4 × 3 = 12, using the powers 4 and 2 wrongly. We must add 1 to each power."
+  },
+  "tip": "For 1/x + 1/y = 1/n, the answer is the number of factors of n².",
+  "words": [
+   [
+    "ordered pair",
+    "two numbers where the order matters"
+   ]
+  ]
+ },
+ "number-theory-digits-equations-2": {
+  "answer": "642",
+  "ask": "A book has pages 1 to 250. We count all the digits used to print these page numbers.",
+  "steps": [
+   "Split the pages by how many digits each number has.",
+   "Pages 1 to 9: 9 pages with 1 digit each = 9 digits.",
+   "Pages 10 to 99: 90 pages with 2 digits each = 180 digits.",
+   "Pages 100 to 250: the count is 250 − 99 = 151 pages.",
+   "They use 151 × 3 = 453 digits.",
+   "Total: 9 + 180 + 453 = 642."
+  ],
+  "wrong": {
+   "750": "750 treats every page as a three digit number: 250 × 3 = 750.",
+   "639": "639 counts 150 three digit pages instead of 151. Both 100 and 250 must be counted.",
+   "732": "732 comes from counting 181 three digit pages, as if only 69 pages were shorter."
+  },
+  "tip": "To count from a to b, do b − a + 1. The extra 1 is easy to forget.",
+  "words": [
+   [
+    "digit",
+    "one of the signs 0 to 9"
+   ]
+  ]
+ },
+ "number-theory-digits-equations-3": {
+  "answer": "3",
+  "ask": "x and y are positive whole numbers with 2x + 3y = 24. We count the possible pairs.",
+  "steps": [
+   "24 is even and 2x is even. So 3y must also be even.",
+   "That means y must be even. Try y = 2, 4, 6, 8.",
+   "y = 2 gives 2x = 18, so x = 9.",
+   "y = 4 gives x = 6. y = 6 gives x = 3.",
+   "y = 8 gives x = 0. Zero is not positive, so we stop.",
+   "The pairs are (9, 2), (6, 4) and (3, 6). There are 3 pairs."
+  ],
+  "wrong": {
+   "5": "5 counts both end cases, where x = 0 or y = 0. Zero is not allowed.",
+   "4": "4 counts the pair with x = 0. Only positive numbers are allowed.",
+   "8": "8 is just 24 ÷ 3. Not every value of y gives a whole number for x."
+  },
+  "tip": "Once you find one answer, x goes down by 3 each time y goes up by 2.",
+  "words": [
+   [
+    "positive",
+    "more than zero"
+   ]
+  ]
+ },
+ "number-theory-digits-equations-4": {
+  "answer": "2",
+  "ask": "The square of x minus the square of y is 35. We count the pairs of positive whole numbers.",
+  "steps": [
+   "Use the rule x² − y² = (x − y)(x + y).",
+   "So two numbers, x − y and x + y, must multiply to 35.",
+   "x + y is the bigger one. The ways are 1 × 35 and 5 × 7.",
+   "For 1 and 35: x = (1 + 35) ÷ 2 = 18 and y = 18 − 1 = 17.",
+   "For 5 and 7: x = (5 + 7) ÷ 2 = 6 and y = 6 − 5 = 1.",
+   "So there are 2 pairs."
+  ],
+  "wrong": {
+   "1": "1 finds only the small pair from 5 × 7 and forgets 1 × 35.",
+   "4": "4 is the number of factors of 35. Factors are used two at a time.",
+   "3": "3 does not fit, because 35 can be split in only two ways."
+  },
+  "tip": "For an odd number, count the pairs of two different factors that multiply to it. Each pair gives one answer.",
+  "words": [
+   [
+    "square",
+    "a number multiplied by itself"
+   ]
+  ]
+ },
+ "number-theory-digits-equations-5": {
+  "answer": "4",
+  "ask": "Meena spends exactly ₹230 on pens at ₹15 and notebooks at ₹20, with at least one of each. We count the ways. The bag is free, so ignore it.",
+  "steps": [
+   "Let p be the pens and n the notebooks. Then 15p + 20n = 230.",
+   "Divide everything by 5: 3p + 4n = 46.",
+   "Find one answer. If p = 2, then 4n = 40, so n = 10.",
+   "Now raise p by 4 and lower n by 3 each time. This keeps the total the same.",
+   "The pairs are (2, 10), (6, 7), (10, 4), (14, 1).",
+   "The next one needs a negative n. So there are 4 ways."
+  ],
+  "wrong": {
+   "3": "3 misses one of the end pairs, such as 14 pens and 1 notebook.",
+   "5": "5 counts one impossible pair, where the notebooks would become negative.",
+   "11": "11 is close to the number of different notebook counts from 1 to 11. Most of them leave money over."
+  },
+  "tip": "Make the equation small first. Then step through the answers instead of testing every number.",
+  "words": [
+   [
+    "at least one",
+    "one or more"
+   ]
+  ]
+ },
+ "number-theory-digits-equations-6": {
+  "answer": "225",
+  "ask": "We count the numbers from 100 to 999 in which the digit 5 appears only once.",
+  "steps": [
+   "There are three places: hundreds, tens and units. Put the single 5 in one place at a time.",
+   "5 in the first place: the other two can be any digit except 5. That gives 9 × 9 = 81.",
+   "5 in the middle: the first digit cannot be 0 or 5, so it has 8 choices. The last has 9.",
+   "This gives 8 × 9 = 72.",
+   "5 in the last place also gives 72.",
+   "Total: 81 + 72 + 72 = 225."
+  ],
+  "wrong": {
+   "243": "243 uses 81 for all three places. It forgets that the first digit cannot be 0.",
+   "252": "252 is the count of numbers with at least one 5. It includes numbers like 55 in two places.",
+   "216": "216 uses 72 for all three places. When 5 is first, there are 81 choices."
+  },
+  "tip": "Always treat the first place separately, because it can never be 0.",
+  "words": [
+   [
+    "exactly one place",
+    "only once, not twice or three times"
+   ]
+  ]
+ },
+ "number-theory-digits-equations-7": {
+  "answer": "423",
+  "ask": "Page numbers from 1 up to the last page use 1,161 digits in all. We must find the last page number.",
+  "steps": [
+   "Pages 1 to 9 use 9 digits.",
+   "Pages 10 to 99 are 90 pages × 2 = 180 digits.",
+   "Together that is 9 + 180 = 189 digits.",
+   "Digits left for three digit pages: 1,161 − 189 = 972.",
+   "Number of three digit pages: 972 ÷ 3 = 324.",
+   "Total pages: 99 + 324 = 423."
+  ],
+  "wrong": {
+   "387": "387 is 1,161 ÷ 3. It treats every page as a three digit number.",
+   "324": "324 is only the number of three digit pages. The first 99 pages are missing.",
+   "424": "424 counts one page too many. It adds 100 to 324, but only 99 pages come before."
+  },
+  "tip": "Remember 189 digits are used up to page 99. Subtract it, divide by 3 and add 99.",
+  "words": [
+   [
+    "numbered pages",
+    "pages that carry a number"
+   ]
+  ]
+ },
+ "number-theory-digits-equations-8": {
+  "answer": "3",
+  "ask": "Two different pumps fill a tank together in 8 hours. Each alone takes a whole number of hours. We count the possible pairs of times.",
+  "steps": [
+   "In one hour, their work adds up: 1/x + 1/y = 1/8.",
+   "This changes to (x − 8)(y − 8) = 64.",
+   "64 = 2⁶ has 7 factors: 1, 2, 4, 8, 16, 32, 64. So there are 7 ordered pairs.",
+   "One of them is x = y = 16. The pumps must not be equal, so remove it: 7 − 1 = 6.",
+   "Order does not matter, so halve: 6 ÷ 2 = 3.",
+   "The pairs are (9, 72), (10, 40) and (12, 24). There are 3."
+  ],
+  "wrong": {
+   "7": "7 is the count of all ordered pairs, including the equal pair and both orders.",
+   "6": "6 removes the equal pair but still counts each pair twice.",
+   "4": "4 halves the pairs but keeps (16, 16), where the pumps are equally fast."
+  },
+  "tip": "Read the last line carefully. “Order does not matter” means halve, and “not equal” means drop the middle pair.",
+  "words": [
+   [
+    "equally fast",
+    "taking the same time"
+   ]
+  ]
+ },
+ "number-theory-digits-equations-9": {
+  "answer": "8",
+  "ask": "We add a two digit number to its reverse, like 47 + 74. We count the numbers for which the total is a perfect square.",
+  "steps": [
+   "Let the digits be a and b. The number is 10a + b and the reverse is 10b + a.",
+   "The total is 11a + 11b = 11 × (a + b).",
+   "For this to be a square, a + b must give another 11. So a + b = 11.",
+   "The digit sum is at most 18, so 11 is the only choice.",
+   "The numbers are 29, 38, 47, 56, 65, 74, 83, 92.",
+   "That is 8 numbers."
+  ],
+  "wrong": {
+   "9": "9 counts one extra pair. A first digit of 1 would need a second digit of 10.",
+   "4": "4 counts a number and its reverse, like 29 and 92, as one. They are two different numbers.",
+   "10": "10 is too many. The first digit can only be 2 to 9, which is 8 choices."
+  },
+  "tip": "A number plus its reverse is always 11 × (digit sum).",
+  "words": [
+   [
+    "perfect square",
+    "a number like 121 = 11 × 11"
+   ]
+  ]
+ },
+ "number-theory-digits-equations-10": {
+  "answer": "196",
+  "ask": "Two square floors use the same square tile. The big floor needs 60 more tiles. We want the largest possible tile count of the small floor.",
+  "steps": [
+   "Let the sides be x and y tiles. Then x² − y² = 60.",
+   "So (x − y)(x + y) = 60.",
+   "The two brackets are both odd or both even. Their product 60 is even, so both are even.",
+   "The even pairs are 2 × 30 and 6 × 10.",
+   "For 2 × 30: x = 16 and y = 14. For 6 × 10: x = 8 and y = 2.",
+   "The largest small floor has 14² = 196 tiles."
+  ],
+  "wrong": {
+   "256": "256 is 16², the tile count of the larger floor.",
+   "4": "4 is 2², the smaller floor in the other case. It is the smallest choice, not the largest.",
+   "144": "144 would need 144 + 60 = 204 tiles for the big floor, and 204 is not a square."
+  },
+  "tip": "The largest squares come when the two brackets are farthest apart.",
+  "words": [
+   [
+    "without cutting",
+    "using only whole tiles"
+   ]
+  ]
+ },
+ "number-theory-1": {
+  "answer": "9",
+  "ask": "We add the factorials from 1! to 50! and divide by 24. We need the remainder.",
+  "steps": [
+   "4! = 1 × 2 × 3 × 4 = 24. So 4! divides exactly by 24.",
+   "Every bigger factorial contains 4!, so it also divides exactly by 24.",
+   "Only the first three terms can leave something.",
+   "1! + 2! + 3! = 1 + 2 + 6 = 9.",
+   "9 is smaller than 24, so the remainder is 9."
+  ],
+  "wrong": {
+   "1": "1 is only 1!. It forgets 2! and 3!.",
+   "3": "3 is only 1! + 2!. The term 3! = 6 is left out.",
+   "0": "0 is what the large terms leave. The three small terms still remain."
+  },
+  "tip": "Find the first factorial that the divisor goes into. Add only the terms before it.",
+  "words": [
+   [
+    "onwards",
+    "from that point and after"
+   ]
+  ]
+ },
+ "number-theory-2": {
+  "answer": "49",
+  "ask": "We need the last two digits of 7²⁰²⁶.",
+  "steps": [
+   "The last two digits of powers of 7 repeat: 07, 49, 43, 01.",
+   "The cycle has 4 values, so divide the power by 4.",
+   "2026 = 4 × 506 + 2. The remainder is 2.",
+   "So 7²⁰²⁶ ends like 7².",
+   "7² = 49, so the last two digits are 49."
+  ],
+  "wrong": {
+   "07": "07 is for remainder 1. The remainder here is 2.",
+   "43": "43 is for remainder 3, which would fit a power like 2027.",
+   "01": "01 is for remainder 0, but 2026 does not divide exactly by 4."
+  },
+  "tip": "To divide by 4, use only the last two digits of the power. 26 leaves 2.",
+  "words": [
+   [
+    "cycle",
+    "a pattern that repeats"
+   ]
+  ]
+ },
+ "number-theory-3": {
+  "answer": "120",
+  "ask": "From 1 to 300, we count numbers that divide by 3 or by 5, but not by both.",
+  "steps": [
+   "Multiples of 3: 300 ÷ 3 = 100.",
+   "Multiples of 5: 300 ÷ 5 = 60.",
+   "Numbers that divide by both are multiples of 15: 300 ÷ 15 = 20.",
+   "These 20 are inside the 100 and also inside the 60.",
+   "We want none of them, so subtract them twice: 100 + 60 − 2 × 20 = 120.",
+   "The answer is 120."
+  ],
+  "wrong": {
+   "100": "100 counts only the multiples of 3.",
+   "140": "140 subtracts the common 20 only once: 100 + 60 − 20 = 140. That means 3 or 5 or both.",
+   "160": "160 just adds 100 and 60 and subtracts nothing."
+  },
+  "tip": "Draw two circles that overlap. “Not both” means the middle part is thrown out completely.",
+  "words": [
+   [
+    "but not both",
+    "numbers that divide by only one of the two"
+   ]
+  ]
+ },
+ "number-theory-4": {
+  "answer": "9",
+  "ask": "We count ordered pairs of positive whole numbers (x, y) with 1/x + 1/y = 1/6.",
+  "steps": [
+   "Multiply both sides by 6xy: 6y + 6x = xy.",
+   "Rearrange and add 36: (x − 6)(y − 6) = 36.",
+   "So x − 6 can be any factor of 36.",
+   "36 = 2² × 3², so it has 3 × 3 = 9 factors.",
+   "Each factor gives one pair, such as (7, 42) or (12, 12).",
+   "So there are 9 pairs."
+  ],
+  "wrong": {
+   "4": "4 is just 2 × 2, the two powers multiplied without adding 1.",
+   "6": "6 is the number on the right side, not a count of pairs.",
+   "8": "8 leaves out the equal pair (12, 12). It is allowed."
+  },
+  "tip": "The answer is the number of factors of n², here the factors of 36.",
+  "words": [
+   [
+    "integer",
+    "a whole number"
+   ]
+  ]
+ },
+ "number-theory-5": {
+  "answer": "300",
+  "ask": "We write every number from 1 to 1000 and count how many times the digit 7 is written.",
+  "steps": [
+   "Think of the numbers as 000 to 999. The number 1000 has no 7.",
+   "There are 1,000 such numbers, each with 3 places, so 3,000 digits are written.",
+   "Every digit from 0 to 9 appears equally often.",
+   "So 7 appears 3,000 ÷ 10 = 300 times.",
+   "The answer is 300."
+  ],
+  "wrong": {
+   "271": "271 is the count of numbers that contain a 7. A number like 77 has two 7s.",
+   "301": "301 adds one extra 7 for 1000, but 1000 has no 7.",
+   "330": "330 counts some 7s twice, for example in 77 or 777."
+  },
+  "tip": "From 1 to 100 a digit like 7 appears 20 times. From 1 to 1000 it appears 300 times.",
+  "words": [
+   [
+    "listing",
+    "writing one after another"
+   ]
+  ],
+  "rules": [
+   "number-theory/digits-equations/count-place-by-place"
+  ]
+ },
+ "number-theory-6": {
+  "answer": "22",
+  "ask": "We must find how many times 6 divides 50!.",
+  "steps": [
+   "6 = 2 × 3, so each 6 needs one 2 and one 3.",
+   "3 is rarer than 2 in a factorial, so only count the 3s.",
+   "Multiples of 3: 50 ÷ 3 gives a whole part of 16.",
+   "Multiples of 9 give 5 more, and 27 gives 1 more.",
+   "Total: 16 + 5 + 1 = 22.",
+   "So the largest power of 6 is 22."
+  ],
+  "wrong": {
+   "16": "16 counts only one 3 from each multiple of 3.",
+   "20": "20 does not count all the extra 3s. There are 5 multiples of 9 and one of 27.",
+   "24": "24 is more than the number of 3s that 50! has, which is 22."
+  },
+  "tip": "In a factorial, for 6 = 2 × 3 or 10 = 2 × 5, count only the bigger prime.",
+  "words": [
+   [
+    "largest power",
+    "the biggest number of 6s that can be taken out"
+   ]
+  ]
+ }
+}

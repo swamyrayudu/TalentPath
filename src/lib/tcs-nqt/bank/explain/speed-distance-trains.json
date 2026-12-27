@@ -1,0 +1,1209 @@
+{
+ "speed-distance-trains-basics-1": {
+  "answer": "20 m/s",
+  "ask": "A speed is given as 72 km/h. We must write it in metres per second.",
+  "steps": [
+   "1 km is 1,000 m and 1 hour is 3,600 seconds.",
+   "So 1 km/h = 1,000 ÷ 3,600 = 5/18 m/s.",
+   "To change km/h to m/s, multiply by 5/18.",
+   "First 72 ÷ 18 = 4. Then 4 × 5 = 20.",
+   "The speed is 20 m/s."
+  ],
+  "wrong": {
+   "15 m/s": "15 m/s is 54 km/h, because 15 × 18 ÷ 5 = 54.",
+   "18 m/s": "18 comes from 72 ÷ 4. The right factor is 5/18, not 1/4.",
+   "25 m/s": "25 m/s is 90 km/h, not 72."
+  },
+  "tip": "Remember that 18 km/h is 5 m/s. Since 72 is four times 18, the answer is four times 5."
+ },
+ "speed-distance-trains-basics-2": {
+  "answer": "90 km/h",
+  "ask": "A speed is given as 25 m/s. We must write it in kilometres per hour.",
+  "steps": [
+   "In one hour there are 3,600 seconds, so the object goes 25 × 3,600 = 90,000 m.",
+   "90,000 m is 90,000 ÷ 1,000 = 90 km.",
+   "So the speed is 90 km/h.",
+   "The short rule is to multiply m/s by 18/5: 25 ÷ 5 = 5, and 5 × 18 = 90 km/h."
+  ],
+  "wrong": {
+   "80 km/h": "80 comes from a wrong factor of 16/5. The right factor is 18/5.",
+   "75 km/h": "75 comes from multiplying by 3 only. The factor is 3.6.",
+   "100 km/h": "100 comes from multiplying by 4. That is too big."
+  },
+  "tip": "The number in km/h is always bigger than in m/s. Multiply by 3.6."
+ },
+ "speed-distance-trains-basics-3": {
+  "answer": "5 hours",
+  "ask": "The distance is 210 km and the speed is 42 km/h. We must find the time taken.",
+  "steps": [
+   "The rule is distance = speed × time.",
+   "To find time, divide distance by speed.",
+   "Time = 210 ÷ 42.",
+   "42 × 5 = 210, so the time is 5 hours."
+  ],
+  "wrong": {
+   "4 hours": "In 4 hours only 42 × 4 = 168 km are covered.",
+   "6 hours": "In 6 hours the distance would be 42 × 6 = 252 km, which is too far.",
+   "7 hours": "In 7 hours the distance would be 42 × 7 = 294 km, much more than 210."
+  },
+  "tip": "Check by multiplying: speed × your answer must give the distance.",
+  "words": [
+   [
+    "cover",
+    "travel a distance"
+   ]
+  ]
+ },
+ "speed-distance-trains-basics-4": {
+  "answer": "4 km",
+  "ask": "A person walks at 5 km/h for 48 minutes. We must find the distance.",
+  "steps": [
+   "The speed is per hour, so change the time into hours.",
+   "48 minutes = 48 ÷ 60 = 0.8 hour.",
+   "Distance = speed × time.",
+   "Distance = 5 × 0.8 = 4 km."
+  ],
+  "wrong": {
+   "3 km": "3 km would take 36 minutes at this speed.",
+   "5 km": "5 km needs a full 60 minutes, but the person has only 48.",
+   "6 km": "6 km would need 72 minutes, which is longer than the walk."
+  },
+  "tip": "5 km in 60 minutes is 1 km in 12 minutes. 48 ÷ 12 = 4 km."
+ },
+ "speed-distance-trains-basics-5": {
+  "answer": "80 km/h",
+  "ask": "A 600 km trip is partly by train and partly by car. With 120 km by train it takes 8 hours. With 200 km by train it takes 20 minutes more. We must find the car speed.",
+  "steps": [
+   "In the second trip, 200 − 120 = 80 km move from the car to the train. This adds 20 minutes, so the train is slower than the car.",
+   "Let the train speed be t and the car speed be c. First trip: 120 ÷ t + 480 ÷ c = 8.",
+   "Second trip: 200 ÷ t + 400 ÷ c = 8 1/3, because 20 minutes is 1/3 hour.",
+   "Try 80 km/h for the car. Then 480 ÷ 80 = 6, so 120 ÷ t = 2 and t = 60.",
+   "Check the second trip: 200 ÷ 60 + 400 ÷ 80 = 3 1/3 + 5 = 8 1/3. It fits.",
+   "So the car speed is 80 km/h."
+  ],
+  "wrong": {
+   "60 km/h": "At 60 km/h the car needs all 8 hours for 480 km. No time is left for the train.",
+   "75 km/h": "At 75 km/h the train speed comes to 75 too. Then both trips would take 8 hours.",
+   "90 km/h": "At 90 km/h the train speed is 45, and the second trip takes about 8.89 hours, not 8 1/3."
+  },
+  "tip": "In such questions, put each option in the first sentence and check it with the second."
+ },
+ "speed-distance-trains-basics-6": {
+  "answer": "19 minutes",
+  "ask": "Walking one way and riding the other takes 37 minutes. Walking both ways takes 55 minutes. We must find the time to ride both ways.",
+  "steps": [
+   "Call one walk W and one ride R. Then W + R = 37.",
+   "Walking both ways is 2W = 55.",
+   "Double the first line: 2W + 2R = 74.",
+   "Take away the walking: 2R = 74 − 55 = 19.",
+   "Riding both ways takes 19 minutes."
+  ],
+  "wrong": {
+   "18 minutes": "18 comes from 55 − 37. That is only the difference between a walk and a ride.",
+   "27 minutes": "27.5 minutes is one walk, so 27 is near one walk and not two rides.",
+   "21 minutes": "21 does not satisfy the lines. It would make 2W equal to 53, not 55."
+  },
+  "tip": "Twice the mixed trip = both walking + both riding.",
+  "words": [
+   [
+    "riding",
+    "travelling on a vehicle or a horse"
+   ]
+  ]
+ },
+ "speed-distance-trains-basics-7": {
+  "answer": "3.3 km",
+  "ask": "Thunder is heard 10 seconds after the lightning is seen. Sound travels 330 m each second. We must find the distance.",
+  "steps": [
+   "Light reaches us almost at once, so the 10 seconds is the time the sound takes.",
+   "Distance = speed × time.",
+   "Distance = 330 × 10 = 3,300 m.",
+   "1 km is 1,000 m, so 3,300 ÷ 1,000 = 3.3 km."
+  ],
+  "wrong": {
+   "33 km": "33 km comes from a wrong change of units. 3,300 m is only 3.3 km.",
+   "0.33 km": "0.33 km is 330 m, the distance sound travels in only 1 second.",
+   "3 km": "3 km is a rounded figure. Sound travels 3,300 m, not 3,000 m."
+  },
+  "tip": "Sound goes about 1 km in 3 seconds.",
+  "words": [
+   [
+    "thunder",
+    "the loud sound after lightning"
+   ]
+  ]
+ },
+ "speed-distance-trains-basics-8": {
+  "answer": "60 minutes",
+  "ask": "A flight of 600 km lost 200 km/h of speed because of bad weather and took 30 minutes longer. We must find the normal time.",
+  "steps": [
+   "Try the option of 60 minutes, which is 1 hour. The normal speed is 600 ÷ 1 = 600 km/h.",
+   "In bad weather the speed is 600 − 200 = 400 km/h.",
+   "The new time is 600 ÷ 400 = 1.5 hours = 90 minutes.",
+   "The extra time is 90 − 60 = 30 minutes, which matches the question.",
+   "So the normal time is 60 minutes."
+  ],
+  "wrong": {
+   "45 minutes": "At 45 minutes the speed is 800, then 600. The new time is 60, so the delay is only 15 minutes.",
+   "75 minutes": "At 75 minutes the speed is 480, then 280. The delay is about 54 minutes.",
+   "90 minutes": "At 90 minutes the speed is 400, then 200. The delay is 90 minutes."
+  },
+  "tip": "Testing options is much faster than solving an equation here."
+ },
+ "speed-distance-trains-basics-9": {
+  "answer": "52.8 km/h",
+  "ask": "A wheel is 70 cm wide and turns 400 times a minute. We must find the speed of the vehicle in km/h.",
+  "steps": [
+   "In one turn the vehicle moves one circumference, the distance round the wheel.",
+   "Circumference = π × diameter = 22/7 × 70 = 220 cm = 2.2 m.",
+   "In one minute it moves 2.2 × 400 = 880 m.",
+   "In one hour it moves 880 × 60 = 52,800 m.",
+   "52,800 ÷ 1,000 = 52.8, so the speed is 52.8 km/h."
+  ],
+  "wrong": {
+   "26.4 km/h": "26.4 is half of the right speed. It comes from taking 35 cm as the width of the wheel.",
+   "88 km/h": "88 comes from multiplying 880 by 100 and dividing by 1,000. An hour has 60 minutes, not 100.",
+   "105.6 km/h": "105.6 comes from using 70 cm as the radius, which doubles the answer."
+  },
+  "tip": "70 cm across means diameter, not radius.",
+  "words": [
+   [
+    "circumference",
+    "the distance round a circle"
+   ]
+  ]
+ },
+ "speed-distance-trains-basics-10": {
+  "answer": "4 times",
+  "ask": "A cyclist rides two thirds of the way, then his tyre bursts and he walks the rest. The walk takes twice as long as the ride. We must compare the two speeds.",
+  "steps": [
+   "Take the whole journey as 3 km. He rides 2 km and walks 1 km.",
+   "Let the ride take 1 hour. Then the walk takes 2 hours.",
+   "Riding speed = 2 ÷ 1 = 2 km/h.",
+   "Walking speed = 1 ÷ 2 = 0.5 km/h.",
+   "2 ÷ 0.5 = 4, so he rides 4 times as fast as he walks."
+  ],
+  "wrong": {
+   "2 times": "2 is only the ratio of the distances, 2 km to 1 km. It ignores the time.",
+   "3 times": "3 is the number of equal parts in the journey, not the speed ratio.",
+   "6 times": "6 comes from using all 3 parts of the distance for the ride."
+  },
+  "tip": "Speed ratio = distance ratio × reverse time ratio = 2 × 2 = 4.",
+  "words": [
+   [
+    "burst",
+    "suddenly break open"
+   ]
+  ]
+ },
+ "speed-distance-trains-average-1": {
+  "answer": "72 km/h",
+  "ask": "A bus goes at 60 km/h and comes back at 90 km/h over the same road. We must find the average speed.",
+  "steps": [
+   "Average speed = total distance ÷ total time.",
+   "Take the one way distance as 180 km.",
+   "Going takes 180 ÷ 60 = 3 hours. Coming back takes 180 ÷ 90 = 2 hours.",
+   "Total = 360 km in 5 hours.",
+   "Average = 360 ÷ 5 = 72 km/h."
+  ],
+  "wrong": {
+   "70 km/h": "70 does not come from the totals. It would need 360 km in more than 5 hours.",
+   "75 km/h": "75 is the simple average of 60 and 90. The bus spends more time at 60, so the answer is lower.",
+   "80 km/h": "80 is pulled towards 90, but more time is spent at the slow speed."
+  },
+  "tip": "For equal distances use 2 × 60 × 90 ÷ 150 = 72.",
+  "words": [
+   [
+    "returns",
+    "comes back"
+   ]
+  ]
+ },
+ "speed-distance-trains-average-2": {
+  "answer": "56 km/h",
+  "ask": "A car goes 2 hours at 50 km/h and then 3 hours at 60 km/h. We must find the average speed.",
+  "steps": [
+   "Average speed = total distance ÷ total time.",
+   "First part: 50 × 2 = 100 km.",
+   "Second part: 60 × 3 = 180 km.",
+   "Total distance is 280 km and total time is 5 hours.",
+   "Average = 280 ÷ 5 = 56 km/h."
+  ],
+  "wrong": {
+   "54 km/h": "54 would give only 270 km in 5 hours, not 280.",
+   "55 km/h": "55 is the simple average of 50 and 60. The car spends more time at 60.",
+   "58 km/h": "58 would give 290 km in 5 hours, which is too much."
+  },
+  "tip": "The answer lies nearer to the speed driven for longer, which is 60."
+ },
+ "speed-distance-trains-average-3": {
+  "answer": "30 km/h",
+  "ask": "A trip has three equal distances driven at 20, 30 and 60 km/h. We must find the average speed.",
+  "steps": [
+   "Take each part as 60 km, because 60 divides by all three speeds.",
+   "The times are 60 ÷ 20 = 3, 60 ÷ 30 = 2 and 60 ÷ 60 = 1 hours.",
+   "Total time = 6 hours.",
+   "Total distance = 3 × 60 = 180 km.",
+   "Average = 180 ÷ 6 = 30 km/h."
+  ],
+  "wrong": {
+   "35 km/h": "35 does not come from total distance over total time.",
+   "32 km/h": "32 would need 180 km in less than 6 hours.",
+   "40 km/h": "40 is above even the simple average of the three speeds. Slow parts take more time and pull the average down."
+  },
+  "tip": "Take a distance that all speeds divide. Then add the times."
+ },
+ "speed-distance-trains-average-4": {
+  "answer": "60 km/h",
+  "ask": "Half of a journey is done at 40 km/h. We must find the speed for the other half so that the average is 48 km/h.",
+  "steps": [
+   "Take each half as 120 km, so the whole journey is 240 km.",
+   "At 48 km/h the whole journey should take 240 ÷ 48 = 5 hours.",
+   "The first half takes 120 ÷ 40 = 3 hours.",
+   "So the second half has 5 − 3 = 2 hours.",
+   "Speed = 120 ÷ 2 = 60 km/h."
+  ],
+  "wrong": {
+   "54 km/h": "At 54 km/h the second half takes about 2.22 hours, and the average is below 48.",
+   "56 km/h": "56 comes from 48 + 8, the simple average idea. It takes more than 2 hours.",
+   "64 km/h": "At 64 km/h the second half takes less than 2 hours, so the average goes above 48."
+  },
+  "tip": "Do not use the simple average 40 + x = 96. Use times instead."
+ },
+ "speed-distance-trains-average-5": {
+  "answer": "33 1/3 km/h",
+  "ask": "A bus covers 1/3, 1/4 and 5/12 of a route at 25, 30 and 50 km/h. We must find the average speed.",
+  "steps": [
+   "Take the route as 300 km.",
+   "The three parts are 100 km, 75 km and 125 km.",
+   "Times are 100 ÷ 25 = 4 h, 75 ÷ 30 = 2.5 h and 125 ÷ 50 = 2.5 h.",
+   "Total time = 4 + 2.5 + 2.5 = 9 h.",
+   "Average = 300 ÷ 9 = 33 1/3 km/h."
+  ],
+  "wrong": {
+   "35 km/h": "35 is the simple average of 25, 30 and 50, which is 35. It ignores the distances and times.",
+   "36 2/3 km/h": "36 2/3 comes from weighting the speeds by distance, not by time.",
+   "30 km/h": "30 would need 10 hours for 300 km, but the bus needs 9."
+  },
+  "tip": "Average speed is never found by weighting with distance. Find the time of each part.",
+  "words": [
+   [
+    "remaining",
+    "what is left"
+   ]
+  ]
+ },
+ "speed-distance-trains-average-6": {
+  "answer": "65 km/h",
+  "ask": "A driver goes 40 minutes at 60 km/h, rests 20 minutes, then drives 1 hour at 90 km/h. We must find the average speed including the rest.",
+  "steps": [
+   "First part: 40 minutes is 2/3 hour, so 60 × 2/3 = 40 km.",
+   "Second part: 90 × 1 = 90 km.",
+   "Total distance = 130 km.",
+   "Total time = 40 + 20 + 60 = 120 minutes = 2 hours.",
+   "Average = 130 ÷ 2 = 65 km/h."
+  ],
+  "wrong": {
+   "75 km/h": "75 is the simple average of 60 and 90. It ignores both time and rest.",
+   "78 km/h": "78 comes from 130 km in 100 minutes, leaving out the rest.",
+   "70 km/h": "70 does not come from 130 km over 2 hours."
+  },
+  "tip": "When the question says “including the rest”, count the rest time, but no extra distance."
+ },
+ "speed-distance-trains-average-7": {
+  "answer": "6 km",
+  "ask": "Meera walks up a hill at 2 km/h and down the same way at 6 km/h. The total time is 4 hours. We must find the distance to the top.",
+  "steps": [
+   "Take the distance to the top as d km.",
+   "Time up = d ÷ 2 and time down = d ÷ 6.",
+   "Total: d ÷ 2 + d ÷ 6 = 4.",
+   "Multiply everything by 6: 3d + d = 24.",
+   "So 4d = 24 and d = 6 km."
+  ],
+  "wrong": {
+   "8 km": "For 8 km the time is 4 hours up and 1 hour 20 minutes down, more than 4 hours.",
+   "12 km": "12 km is the total walk, up and down. The question asks only the way to the top.",
+   "16 km": "16 comes from average speed 4 times 4 hours. The real average is 3 km/h."
+  },
+  "tip": "Average speed = 2 × 2 × 6 ÷ 8 = 3. Total walk = 12 km, so one way is 6 km."
+ },
+ "speed-distance-trains-average-8": {
+  "answer": "6.67 km/h",
+  "ask": "Car P drives half the distance at 80 and half at 40. Car Q drives half the time at 80 and half at 40. We must find how much higher the average of Q is.",
+  "steps": [
+   "For equal distances, take 80 km each. P needs 1 hour and then 2 hours.",
+   "P average = 160 ÷ 3 = 53.33 km/h.",
+   "For equal times, take 1 hour each. Q goes 80 + 40 = 120 km in 2 hours.",
+   "Q average = 120 ÷ 2 = 60 km/h.",
+   "Difference = 60 − 53.33 = 6.67 km/h."
+  ],
+  "wrong": {
+   "0 km/h": "0 assumes both averages are the same. P spends more time at the slow speed.",
+   "10 km/h": "10 would need P to average 50, but P averages 53.33.",
+   "13.33 km/h": "13.33 is 53.33 − 40, which compares P with the slow speed."
+  },
+  "tip": "Equal time gives the simple average. Equal distance gives 2xy ÷ (x + y)."
+ },
+ "speed-distance-trains-average-9": {
+  "answer": "35 km/h",
+  "ask": "A family wants 50 km/h over 5 hours. The first 3 hours are at 60 km/h. We must find the speed needed in the last 2 hours.",
+  "steps": [
+   "Total distance wanted = 50 × 5 = 250 km.",
+   "Done in 3 hours = 60 × 3 = 180 km.",
+   "Distance left = 250 − 180 = 70 km.",
+   "Time left = 2 hours, so speed = 70 ÷ 2 = 35 km/h."
+  ],
+  "wrong": {
+   "40 km/h": "40 comes from 100 − 60, as if the two times were equal. They are 3 and 2 hours.",
+   "45 km/h": "At 45 km/h the total is 270 km, so the average is 54, above the goal.",
+   "30 km/h": "At 30 km/h the total is 240 km, and the average is only 48."
+  },
+  "tip": "Think in surplus. The family is 10 km/h ahead for 3 hours, that is 30 km, so it can go 15 below 50 for 2 hours."
+ },
+ "speed-distance-trains-average-10": {
+  "answer": "It cannot be done",
+  "ask": "Ravi wants 60 km/h average over 120 km. He did the first 60 km at 30 km/h. We must find the speed for the rest.",
+  "steps": [
+   "To average 60 km/h over 120 km, the total time must be 120 ÷ 60 = 2 hours.",
+   "The first 60 km at 30 km/h takes 60 ÷ 30 = 2 hours.",
+   "All 2 hours are already used.",
+   "He would need to cover 60 km in zero time, so it cannot be done."
+  ],
+  "wrong": {
+   "90 km/h": "90 comes from 30 and 90 having a simple average of 60. That works only for equal times. At 90 the total time is 2 h 40 min.",
+   "120 km/h": "At 120 km/h the last half takes 0.5 hour. The total is 2.5 hours, and the average is 48.",
+   "100 km/h": "At 100 km/h the last half takes 36 minutes, so the total is still more than 2 hours."
+  },
+  "tip": "Always compare the time allowed with the time already used."
+ },
+ "speed-distance-trains-late-early-1": {
+  "answer": "48 minutes",
+  "ask": "A worker moves at 4/5 of the usual speed and is 12 minutes late. We must find the usual time.",
+  "steps": [
+   "Speed and time move in opposite ways for the same distance.",
+   "If the speed becomes 4/5, the time becomes 5/4 of usual.",
+   "The extra time is 5/4 − 1 = 1/4 of the usual time.",
+   "So 1/4 of the usual time is 12 minutes.",
+   "Usual time = 12 × 4 = 48 minutes."
+  ],
+  "wrong": {
+   "36 minutes": "36 comes from 12 × 3. The extra part is 1/4, not 1/3.",
+   "60 minutes": "60 is the slow time, 48 + 12, not the usual time.",
+   "40 minutes": "40 would give an extra of 10 minutes, not 12."
+  },
+  "tip": "Speed 4/5 means late by 1/4 of the usual time: multiply the delay by 4.",
+  "words": [
+   [
+    "usual",
+    "normal, everyday"
+   ]
+  ]
+ },
+ "speed-distance-trains-late-early-2": {
+  "answer": "5 km",
+  "ask": "At 4 km/h the student is 5 minutes late. At 5 km/h the student is 10 minutes early. We must find the distance.",
+  "steps": [
+   "The two times differ by 5 + 10 = 15 minutes, which is 1/4 hour.",
+   "Take the distance as d km.",
+   "Time difference: d ÷ 4 − d ÷ 5 = 1/4.",
+   "The left side is d ÷ 20.",
+   "So d ÷ 20 = 1/4 and d = 5 km."
+  ],
+  "wrong": {
+   "4 km": "For 4 km the difference is 60 − 48 = 12 minutes, not 15.",
+   "6 km": "For 6 km the difference is 90 − 72 = 18 minutes, not 15.",
+   "3 km": "For 3 km the difference is 45 − 36 = 9 minutes, too small."
+  },
+  "tip": "Late and early times are added. Then use 4 × 5 ÷ (5 − 4) × 1/4 = 5."
+ },
+ "speed-distance-trains-late-early-3": {
+  "answer": "12 minutes",
+  "ask": "A train goes 50 km/h without stops and 40 km/h with stops. We must find the minutes it stops each hour.",
+  "steps": [
+   "In one hour it should cover 50 km, but it covers only 40 km.",
+   "The lost distance is 50 − 40 = 10 km.",
+   "The train runs at 50 km/h when moving. So 10 km takes 10 ÷ 50 = 1/5 hour.",
+   "1/5 of 60 minutes = 12 minutes."
+  ],
+  "wrong": {
+   "10 minutes": "10 comes from the 10 km lost. It is a distance, not minutes.",
+   "15 minutes": "15 comes from 10 ÷ 40 of an hour. You must divide by the running speed 50.",
+   "20 minutes": "20 comes from 60 ÷ 3 and does not fit the loss of 10 km."
+  },
+  "tip": "Stop time = loss of speed ÷ faster speed × 60."
+ },
+ "speed-distance-trains-late-early-4": {
+  "answer": "50 km/h",
+  "ask": "Driving 10 km/h faster cuts a 300 km trip by 1 hour. We must find the first speed.",
+  "steps": [
+   "Let us test the option 50 km/h.",
+   "Old time = 300 ÷ 50 = 6 hours.",
+   "New speed = 50 + 10 = 60 km/h.",
+   "New time = 300 ÷ 60 = 5 hours.",
+   "The saving is 1 hour, so the original speed is 50 km/h."
+  ],
+  "wrong": {
+   "40 km/h": "At 40, the times are 7.5 and 6 hours, a saving of 1.5 hours.",
+   "60 km/h": "At 60, the times are 5 and about 4.29 hours, a saving of only 0.71 hour.",
+   "45 km/h": "At 45, the times are about 6.67 and 5.45 hours, a saving of 1.21 hours."
+  },
+  "tip": "Test the option that gives whole number times first."
+ },
+ "speed-distance-trains-late-early-5": {
+  "answer": "6 km",
+  "ask": "A man walks 2/3 of the way at 4 km/h and the rest at 5 km/h. The total time is 1 hour 24 minutes. We must find the distance.",
+  "steps": [
+   "1 hour 24 minutes = 1.4 hours.",
+   "Take the distance as d. Then 2d/3 is at 4 km/h and d/3 at 5 km/h.",
+   "First time = 2d ÷ 12 = d ÷ 6. Second time = d ÷ 15.",
+   "Total: d ÷ 6 + d ÷ 15 = 7d ÷ 30.",
+   "So 7d ÷ 30 = 1.4, which gives d = 1.4 × 30 ÷ 7 = 6 km."
+  ],
+  "wrong": {
+   "5 km": "For 5 km the time is 1 hour 10 minutes, too short.",
+   "7 km": "For 7 km the time is about 1 hour 38 minutes, too long.",
+   "8 km": "For 8 km the time is about 1 hour 52 minutes, much too long."
+  },
+  "tip": "Check an option: for 6 km, 4 km at 4 takes 1 hour and 2 km at 5 takes 24 minutes."
+ },
+ "speed-distance-trains-late-early-6": {
+  "answer": "12 km/h",
+  "ask": "At 10 km/h Sunil arrives at 2 pm and at 15 km/h at noon. We must find the speed to arrive at 1 pm.",
+  "steps": [
+   "The two arrival times differ by 2 hours.",
+   "Take the distance as d: d ÷ 10 − d ÷ 15 = 2.",
+   "The left side is d ÷ 30, so d = 60 km.",
+   "At 10 km/h the trip takes 6 hours, so he starts at 8 am.",
+   "To arrive at 1 pm he has 5 hours.",
+   "Speed = 60 ÷ 5 = 12 km/h."
+  ],
+  "wrong": {
+   "12.5 km/h": "12.5 is the simple average of 10 and 15. It arrives before 1 pm, at 12:48.",
+   "13 km/h": "At 13 km/h he needs about 4.6 hours and arrives around 12:37.",
+   "11 km/h": "At 11 km/h he needs about 5.45 hours and arrives around 1:27."
+  },
+  "tip": "For the middle arrival time the answer is 2 × 10 × 15 ÷ 25 = 12, not 12.5."
+ },
+ "speed-distance-trains-late-early-7": {
+  "answer": "48 km/h",
+  "ask": "After a fault a train runs at 3/4 speed. It is 35 minutes late. If the fault came 24 km later, it would be 25 minutes late. We must find the usual speed.",
+  "steps": [
+   "The only change between the two cases is a stretch of 24 km.",
+   "In the first case this stretch is run slowly. In the second it is run at normal speed.",
+   "The slow speed costs 35 − 25 = 10 minutes over these 24 km.",
+   "At 3/4 speed the time is 4/3 of normal, so the extra is 1/3 of normal time.",
+   "So 1/3 of the normal time = 10 minutes and normal time = 30 minutes.",
+   "Usual speed = 24 km in half an hour = 48 km/h."
+  ],
+  "wrong": {
+   "36 km/h": "36 is 3/4 of 48. That is the speed after the fault.",
+   "60 km/h": "At 60 km/h the delay over 24 km is 8 minutes, not 10.",
+   "72 km/h": "At 72 km/h the delay over 24 km is under 7 minutes."
+  },
+  "tip": "Look only at the part that differs between the two cases.",
+  "words": [
+   [
+    "fault",
+    "something broken"
+   ],
+   [
+    "farther",
+    "at a greater distance"
+   ]
+  ]
+ },
+ "speed-distance-trains-late-early-8": {
+  "answer": "180 minutes",
+  "ask": "Kavya drives 20% faster than usual and saves 30 minutes. We must find the usual time.",
+  "steps": [
+   "20% faster means the speed is 6/5 of usual.",
+   "For the same distance the time becomes 5/6 of usual.",
+   "So the saving is 1 − 5/6 = 1/6 of the usual time.",
+   "1/6 of the usual time = 30 minutes.",
+   "Usual time = 30 × 6 = 180 minutes."
+  ],
+  "wrong": {
+   "150 minutes": "150 comes from 30 × 5. That is the new faster time.",
+   "120 minutes": "120 gives a saving of 20 minutes, not 30.",
+   "144 minutes": "With 144 minutes as the usual time, the new time is 120 minutes. That saves only 24 minutes, not 30."
+  },
+  "tip": "A 20% rise in speed does not mean a 20% fall in time."
+ },
+ "speed-distance-trains-late-early-9": {
+  "answer": "50",
+  "ask": "The husband usually reaches Leela at 5 pm. One day she finishes at 4 pm and walks. They meet and get home 20 minutes early. We must find how long she walked.",
+  "steps": [
+   "The car saved 20 minutes because it did not go to the office.",
+   "It saved the same time going and returning, so 10 minutes each way.",
+   "So he met her 10 minutes before the normal 5 pm, at 4:50 pm.",
+   "She started walking at 4 pm.",
+   "Walking time = 4:00 to 4:50 = 50 minutes."
+  ],
+  "wrong": {
+   "40": "40 comes from taking away all 20 minutes from 60. The saving is split over two directions.",
+   "30": "30 comes from 20 plus 10 and does not use the start time of 4 pm.",
+   "20": "20 is the time saved by the car, not her walking time."
+  },
+  "tip": "Halve the time saved, then subtract it from the usual meeting time."
+ },
+ "speed-distance-trains-late-early-10": {
+  "answer": "5 km/h",
+  "ask": "Over 30 km Ravi takes 2 hours more than Tarun. With double speed Ravi would take 1 hour less than Tarun. We must find the speed of Ravi.",
+  "steps": [
+   "Take the time of Tarun as T. Ravi takes T + 2.",
+   "With double speed Ravi takes T − 1.",
+   "So doubling saves (T + 2) − (T − 1) = 3 hours.",
+   "Doubling the speed halves the time. So 3 hours is half of his time.",
+   "His time is 6 hours.",
+   "Speed = 30 ÷ 6 = 5 km/h."
+  ],
+  "wrong": {
+   "4 km/h": "At 4 km/h he takes 7.5 hours and saves 3.75 hours by doubling, not 3.",
+   "6 km/h": "At 6 km/h he takes 5 hours and saves 2.5 hours.",
+   "7 km/h": "At 7 km/h he takes about 4.29 hours and saves only about 2.14 hours."
+  },
+  "tip": "Double speed saves half the time. Add 2 and 1 to get that half."
+ },
+ "speed-distance-trains-trains-1": {
+  "answer": "72 km/h",
+  "ask": "A train 180 m long passes a pole in 9 seconds. We must find its speed.",
+  "steps": [
+   "To pass a pole, the train must cover its own length, 180 m.",
+   "Speed = distance ÷ time = 180 ÷ 9 = 20 m/s.",
+   "Change to km/h by multiplying by 18/5.",
+   "20 × 18 ÷ 5 = 72 km/h."
+  ],
+  "wrong": {
+   "60 km/h": "60 km/h is about 16.7 m/s and would need almost 11 seconds.",
+   "80 km/h": "80 km/h is about 22.2 m/s and would need only about 8 seconds.",
+   "54 km/h": "54 km/h is 15 m/s and would need 12 seconds."
+  },
+  "tip": "Find m/s first, then use × 3.6."
+ },
+ "speed-distance-trains-trains-2": {
+  "answer": "24 seconds",
+  "ask": "A 250 m train at 90 km/h crosses a 350 m bridge. We must find the time.",
+  "steps": [
+   "90 km/h = 90 × 5 ÷ 18 = 25 m/s.",
+   "To cross fully, the train must cover the bridge and its own length.",
+   "Distance = 250 + 350 = 600 m.",
+   "Time = 600 ÷ 25 = 24 seconds."
+  ],
+  "wrong": {
+   "10 seconds": "10 seconds is only the time for the train length, 250 ÷ 25.",
+   "14 seconds": "14 seconds uses only the bridge, 350 ÷ 25. The train length is missing.",
+   "30 seconds": "30 seconds would mean a distance of 750 m, which is more than 600."
+  },
+  "tip": "Bridge or platform: add both lengths. Pole: use only the train."
+ },
+ "speed-distance-trains-trains-3": {
+  "answer": "150 m",
+  "ask": "A train passes a pole in 15 seconds and a 100 m platform in 25 seconds. We must find its length.",
+  "steps": [
+   "For the pole the train covers only its own length.",
+   "For the platform it covers its length plus 100 m.",
+   "The extra 25 − 15 = 10 seconds are for the extra 100 m.",
+   "Speed = 100 ÷ 10 = 10 m/s.",
+   "Length = 10 × 15 = 150 m."
+  ],
+  "wrong": {
+   "100 m": "100 is the platform length, not the train.",
+   "125 m": "125 would need a speed of 8.33 m/s from the pole, and then the platform time would be 27 seconds.",
+   "200 m": "200 would give a speed of 13.33 m/s and a platform time of 22.5 seconds."
+  },
+  "tip": "Subtract the times to remove the train length and find the speed."
+ },
+ "speed-distance-trains-trains-4": {
+  "answer": "200 m",
+  "ask": "A train crosses platforms of 160 m in 18 seconds and 220 m in 21 seconds. We must find its length.",
+  "steps": [
+   "The second platform is 220 − 160 = 60 m longer.",
+   "It takes 21 − 18 = 3 seconds more.",
+   "Speed = 60 ÷ 3 = 20 m/s.",
+   "In 18 seconds the train covers 20 × 18 = 360 m.",
+   "This is train plus platform, so the length is 360 − 160 = 200 m."
+  ],
+  "wrong": {
+   "180 m": "180 does not fit: 180 + 160 = 340 m would need 17 seconds.",
+   "220 m": "220 is just the second platform. 220 + 160 = 380 m would need 19 seconds.",
+   "240 m": "240 would give 400 m for the first platform, which needs 20 seconds."
+  },
+  "tip": "Speed = difference of platforms ÷ difference of times."
+ },
+ "speed-distance-trains-trains-5": {
+  "answer": "50.4",
+  "ask": "A train passes a 162 m platform in 18 seconds and a 120 m platform in 15 seconds. We must find its speed in km/h.",
+  "steps": [
+   "The platforms differ by 162 − 120 = 42 m.",
+   "The times differ by 18 − 15 = 3 seconds.",
+   "Speed = 42 ÷ 3 = 14 m/s.",
+   "In km/h it is 14 × 18 ÷ 5 = 50.4 km/h."
+  ],
+  "wrong": {
+   "14": "14 is the speed in m/s. The question wants km/h.",
+   "54": "54 km/h is 15 m/s, but the speed found is 14 m/s.",
+   "32.4": "32.4 is 9 m/s, which comes from 162 ÷ 18. That forgets the train length."
+  },
+  "tip": "Always read the unit asked for before choosing."
+ },
+ "speed-distance-trains-trains-6": {
+  "answer": "500 m",
+  "ask": "An 800 m train at 78 km/h crosses a tunnel in 1 minute. We must find the tunnel length.",
+  "steps": [
+   "78 km/h means 78,000 m in 60 minutes.",
+   "In 1 minute it covers 78,000 ÷ 60 = 1,300 m.",
+   "To cross completely, this distance = train length + tunnel length.",
+   "Tunnel = 1,300 − 800 = 500 m."
+  ],
+  "wrong": {
+   "1,300 m": "1,300 is the whole distance. The train length must be taken away.",
+   "650 m": "650 comes from halving 1,300, which works only if train and tunnel were equal.",
+   "550 m": "550 would mean a distance of 1,350 m, but the train covers 1,300 m."
+  },
+  "tip": "Speed in km/h × 1,000 ÷ 60 gives metres per minute.",
+  "words": [
+   [
+    "tunnel",
+    "a long passage under a hill"
+   ]
+  ]
+ },
+ "speed-distance-trains-trains-7": {
+  "answer": "60 km/h",
+  "ask": "Poles are 50 m apart. The passenger goes from the 1st to the 21st pole in 1 minute. We must find the speed.",
+  "steps": [
+   "Between 21 poles there are only 20 gaps.",
+   "Distance = 20 × 50 = 1,000 m.",
+   "So the train covers 1 km in 1 minute.",
+   "In 60 minutes it covers 60 km.",
+   "Speed = 60 km/h."
+  ],
+  "wrong": {
+   "63 km/h": "63 comes from counting 21 gaps, 21 × 50 = 1,050 m in a minute.",
+   "54 km/h": "54 comes from 18 gaps, 900 m in a minute, which is not the case here.",
+   "50 km/h": "50 is the gap between poles, not the speed."
+  },
+  "tip": "Poles counted minus 1 = number of gaps.",
+  "words": [
+   [
+    "stopwatch",
+    "a watch that measures time taken"
+   ]
+  ]
+ },
+ "speed-distance-trains-trains-8": {
+  "answer": "750 m",
+  "ask": "A train at 90 km/h crosses a platform of its own length in 1 minute. We must find the train length.",
+  "steps": [
+   "90 km/h = 90 × 5 ÷ 18 = 25 m/s.",
+   "In 60 seconds it covers 25 × 60 = 1,500 m.",
+   "This equals train length plus platform length.",
+   "Both are equal, so the train is 1,500 ÷ 2 = 750 m."
+  ],
+  "wrong": {
+   "1,500 m": "1,500 is train and platform together.",
+   "900 m": "900 comes from multiplying 90 by 10, which does not use metres per second.",
+   "375 m": "375 comes from halving twice."
+  },
+  "tip": "When lengths are equal, halve the distance covered."
+ },
+ "speed-distance-trains-trains-9": {
+  "answer": "15",
+  "ask": "A 200 m train at 72 km/h goes through a 500 m tunnel. We must find how long the whole train is inside.",
+  "steps": [
+   "72 km/h = 72 × 5 ÷ 18 = 20 m/s.",
+   "The whole train is inside from the moment its back enters.",
+   "It stays fully inside until its front reaches the exit.",
+   "In that time it moves 500 − 200 = 300 m.",
+   "Time = 300 ÷ 20 = 15 seconds."
+  ],
+  "wrong": {
+   "25": "25 seconds is the time for only the tunnel length, 500 ÷ 20.",
+   "35": "35 seconds adds the lengths, 700 ÷ 20. That is the time to cross the whole tunnel.",
+   "10": "10 seconds is the time for only the train length, 200 ÷ 20."
+  },
+  "tip": "Fully inside: subtract the lengths. Crossing fully: add them."
+ },
+ "speed-distance-trains-trains-10": {
+  "answer": "48",
+  "ask": "An engine alone runs at 42 km/h. Wagons cut the speed in proportion to the square root of their number. With 9 wagons it runs 24 km/h. We must find the most wagons it can pull.",
+  "steps": [
+   "With 9 wagons the speed drops by 42 − 24 = 18 km/h.",
+   "The drop = k × √n. So 18 = k × √9 = k × 3, and k = 6.",
+   "The engine stops when the drop is the full 42: 6 × √n = 42.",
+   "√n = 7, so n = 49. With 49 wagons the speed is zero and it does not move.",
+   "So the largest number it can pull is 48."
+  ],
+  "wrong": {
+   "49": "49 makes the speed exactly zero, so the engine cannot pull them.",
+   "50": "With 50 wagons the drop is more than 42, so the engine cannot move.",
+   "36": "36 wagons give a drop of 36 and a speed of 6. It can still pull more."
+  },
+  "tip": "Find the number that gives zero speed, then take one less.",
+  "words": [
+   [
+    "proportional",
+    "grows at the same rate"
+   ],
+   [
+    "wagons",
+    "the carriages that carry goods"
+   ]
+  ]
+ },
+ "speed-distance-trains-relative-1": {
+  "answer": "50 seconds",
+  "ask": "Trains of 150 m and 100 m move the same way at 80 and 62 km/h. We must find the time for the fast one to pass the slow one.",
+  "steps": [
+   "Same direction: subtract the speeds: 80 − 62 = 18 km/h.",
+   "18 km/h = 18 × 5 ÷ 18 = 5 m/s.",
+   "To pass fully, the distance is both lengths: 150 + 100 = 250 m.",
+   "Time = 250 ÷ 5 = 50 seconds."
+  ],
+  "wrong": {
+   "25 seconds": "25 seconds comes from a speed of 10 m/s, which is double the real gap speed.",
+   "40 seconds": "40 would cover only 200 m, less than the two lengths.",
+   "60 seconds": "60 seconds would cover 300 m, more than needed."
+  },
+  "tip": "Passing a moving train: add the lengths, and use the difference or sum of speeds."
+ },
+ "speed-distance-trains-relative-2": {
+  "answer": "3 hours",
+  "ask": "Two cars 300 km apart drive towards each other at 45 and 55 km/h. We must find when they meet.",
+  "steps": [
+   "Coming towards each other, the gap closes at both speeds together.",
+   "Closing speed = 45 + 55 = 100 km/h.",
+   "Time = 300 ÷ 100 = 3 hours."
+  ],
+  "wrong": {
+   "2 hours": "In 2 hours they cover only 200 km, so 100 km of gap remains.",
+   "4 hours": "In 4 hours they would cover 400 km, more than the gap.",
+   "5 hours": "5 hours gives 500 km, far past the meeting point."
+  },
+  "tip": "Towards each other: add. Same direction: subtract."
+ },
+ "speed-distance-trains-relative-3": {
+  "answer": "6 minutes",
+  "ask": "A thief runs at 8 km/h and is 200 m ahead. The officer runs at 10 km/h. We must find the chase time.",
+  "steps": [
+   "Both run the same way, so the gap closes at 10 − 8 = 2 km/h.",
+   "200 m = 0.2 km.",
+   "Time = 0.2 ÷ 2 = 0.1 hour.",
+   "0.1 × 60 = 6 minutes."
+  ],
+  "wrong": {
+   "4 minutes": "In 4 minutes the gap closes by only about 133 m.",
+   "5 minutes": "In 5 minutes the gap closes by about 167 m, so he is still ahead.",
+   "8 minutes": "8 minutes would close 267 m, more than the gap."
+  },
+  "tip": "A gap of 200 m at 2 km/h: 1 km needs 30 minutes, so 0.2 km needs 6.",
+  "words": [
+   [
+    "chase",
+    "running after someone"
+   ]
+  ]
+ },
+ "speed-distance-trains-relative-4": {
+  "answer": "50 km/h",
+  "ask": "A 125 m train passes a man, running the same way at 5 km/h, in 10 seconds. We must find the train speed.",
+  "steps": [
+   "The man is very short, so the train covers 125 m relative to him.",
+   "Relative speed = 125 ÷ 10 = 12.5 m/s.",
+   "In km/h this is 12.5 × 18 ÷ 5 = 45 km/h.",
+   "Same direction means relative speed = train − man.",
+   "Train speed = 45 + 5 = 50 km/h."
+  ],
+  "wrong": {
+   "45 km/h": "45 is the relative speed. The speed of the man must be added.",
+   "40 km/h": "40 comes from subtracting 5 from 45. That is for opposite directions.",
+   "55 km/h": "55 comes from adding 10 to 45, the man speed counted twice."
+  },
+  "tip": "Same direction: train speed = relative speed + man speed."
+ },
+ "speed-distance-trains-relative-5": {
+  "answer": "10:00 am",
+  "ask": "P and Q are 110 km apart. A train leaves P at 7 am at 20 km/h. Another leaves Q at 8 am at 25 km/h. We must find the meeting time.",
+  "steps": [
+   "From 7 am to 8 am only the first train runs. It covers 20 km.",
+   "Distance left at 8 am = 110 − 20 = 90 km.",
+   "Now both move towards each other: 20 + 25 = 45 km/h.",
+   "Time = 90 ÷ 45 = 2 hours.",
+   "8 am + 2 hours = 10:00 am."
+  ],
+  "wrong": {
+   "9:30 am": "At 9:30 am they have covered 20 + 67.5 = 87.5 km, not 110.",
+   "10:30 am": "At 10:30 am they would have covered more than 110 km, so they already passed.",
+   "9:00 am": "9:00 am gives only 65 km covered."
+  },
+  "tip": "First remove the head start, then use the sum of speeds."
+ },
+ "speed-distance-trains-relative-6": {
+  "answer": "50 km",
+  "ask": "Two trains 60 km apart move towards each other at 30 km/h each. A bird flies back and forth at 50 km/h until they meet. We must find how far it flies.",
+  "steps": [
+   "The trains close the gap at 30 + 30 = 60 km/h.",
+   "They meet after 60 ÷ 60 = 1 hour.",
+   "The bird flies without stopping for that whole hour.",
+   "Distance = speed × time = 50 × 1 = 50 km."
+  ],
+  "wrong": {
+   "60 km": "60 is the starting gap between the trains, not the bird distance.",
+   "100 km": "100 comes from doubling 50. The bird flies for only 1 hour.",
+   "30 km": "30 is what one train travels in that hour."
+  },
+  "tip": "Do not add up each flight. Just find the total flying time."
+ },
+ "speed-distance-trains-relative-7": {
+  "answer": "4 : 3",
+  "ask": "Two trains start from A and B towards each other. After meeting they need 9 and 16 hours to finish. We must find the ratio of their speeds.",
+  "steps": [
+   "The rule is speed of A : speed of B = √(time of B) : √(time of A), where times are counted after meeting.",
+   "A takes 9 hours after meeting and B takes 16 hours.",
+   "Ratio = √16 : √9.",
+   "√16 = 4 and √9 = 3.",
+   "The ratio is 4 : 3."
+  ],
+  "wrong": {
+   "3 : 4": "3 : 4 is reversed. A needs less time after meeting, so A is faster.",
+   "16 : 9": "16 : 9 forgets to take the square roots.",
+   "9 : 16": "9 : 16 uses the times directly and also the wrong way round."
+  },
+  "tip": "The train that needs less time after meeting is faster, so put the bigger number first."
+ },
+ "speed-distance-trains-relative-8": {
+  "answer": "12",
+  "ask": "Two equal trains pass a pole in 10 and 15 seconds. We must find the time to cross each other going opposite ways.",
+  "steps": [
+   "Take the length of each train as 30 m.",
+   "Speeds are 30 ÷ 10 = 3 m/s and 30 ÷ 15 = 2 m/s.",
+   "Crossing each other, the distance is 30 + 30 = 60 m.",
+   "Opposite directions, so the speed is 3 + 2 = 5 m/s.",
+   "Time = 60 ÷ 5 = 12 seconds."
+  ],
+  "wrong": {
+   "25": "25 is 10 + 15. Times cannot be added.",
+   "13": "13 is near the average 12.5, but average of the times is not used.",
+   "6": "6 comes from using only one train length, 30 ÷ 5."
+  },
+  "tip": "For equal lengths the answer is 2 × 10 × 15 ÷ (10 + 15) = 12."
+ },
+ "speed-distance-trains-relative-9": {
+  "answer": "62 km/h",
+  "ask": "A man in a train at 50 km/h sees a 280 m goods train coming the other way pass in 9 seconds. We must find the goods train speed.",
+  "steps": [
+   "The relative speed is 280 ÷ 9 m/s.",
+   "In km/h: 280 ÷ 9 × 18 ÷ 5 = 112 km/h.",
+   "Opposite directions, so the relative speed is the sum of both speeds.",
+   "Goods train speed = 112 − 50 = 62 km/h."
+  ],
+  "wrong": {
+   "112 km/h": "112 is the relative speed. The man’s train speed must be taken away.",
+   "58 km/h": "58 would give a relative speed of 108 km/h, and the pass would take more than 9 seconds.",
+   "68 km/h": "68 would give a relative speed of 118 km/h, so the pass would take less than 9 seconds."
+  },
+  "tip": "280 × 18 ÷ (9 × 5) is easy: 280 ÷ 5 = 56 and 56 × 2 = 112.",
+  "words": [
+   [
+    "goods train",
+    "a train that carries things, not people"
+   ]
+  ]
+ },
+ "speed-distance-trains-relative-10": {
+  "answer": "5:00 pm",
+  "ask": "A thief leaves at 2:30 pm at 60 km/h. The owner starts at 3:00 pm at 75 km/h on the same road. We must find the time of catching.",
+  "steps": [
+   "The thief drives alone from 2:30 to 3:00, which is half an hour.",
+   "In that time he covers 60 × 0.5 = 30 km.",
+   "Both go the same way, so the gap closes at 75 − 60 = 15 km/h.",
+   "Time to close 30 km = 30 ÷ 15 = 2 hours.",
+   "3:00 pm + 2 hours = 5:00 pm."
+  ],
+  "wrong": {
+   "4:30 pm": "At 4:30 pm the owner has driven 112.5 km and the thief 120 km, so he is still behind.",
+   "5:30 pm": "5:30 pm is after the catch. It comes from adding the 2 hours plus the extra half hour.",
+   "4:00 pm": "At 4:00 pm the gap is still 15 km."
+  },
+  "tip": "Catch time = head start distance ÷ speed difference, counted from when the chaser starts.",
+  "words": [
+   [
+    "stolen",
+    "taken without permission"
+   ]
+  ]
+ },
+ "speed-distance-trains-races-1": {
+  "answer": "10 m/s",
+  "ask": "In a 200 m race A wins by 20 m. B runs at 9 m/s. We must find the speed of A.",
+  "steps": [
+   "When A finishes 200 m, B is 20 m behind, so B has run 180 m.",
+   "Time of B = 180 ÷ 9 = 20 seconds.",
+   "A ran 200 m in the same 20 seconds.",
+   "Speed of A = 200 ÷ 20 = 10 m/s."
+  ],
+  "wrong": {
+   "8 m/s": "8 m/s is slower than B, but A wins the race.",
+   "11 m/s": "11 m/s would take about 18.2 seconds, so B would have run only about 164 m.",
+   "12 m/s": "12 m/s would take about 16.7 seconds, so B would be 50 m behind."
+  },
+  "tip": "“A beats B by 20 m” means both ran for the same time, and B covered 20 m less.",
+  "words": [
+   [
+    "beats",
+    "wins against"
+   ]
+  ]
+ },
+ "speed-distance-trains-races-2": {
+  "answer": "190 m",
+  "ask": "In a 1 km race, A beats B by 100 m and B beats C by 100 m. We must find how much A beats C.",
+  "steps": [
+   "When A runs 1,000 m, B runs 900 m.",
+   "When B runs 1,000 m, C runs 900 m. So C does 9/10 of what B does.",
+   "When B runs 900 m, C runs 900 × 9 ÷ 10 = 810 m.",
+   "So when A finishes, C is at 810 m.",
+   "A beats C by 1,000 − 810 = 190 m."
+  ],
+  "wrong": {
+   "200 m": "200 comes from adding 100 and 100. The second 100 m is out of 1,000, but B runs only 900.",
+   "180 m": "180 comes from doubling 90, but the first gap is the full 100 m.",
+   "210 m": "210 comes from adding 10 extra instead of taking 10 away."
+  },
+  "tip": "Multiply the fractions: 0.9 × 0.9 = 0.81 of the race for C."
+ },
+ "speed-distance-trains-races-3": {
+  "answer": "40 seconds",
+  "ask": "Two people run opposite ways on a 400 m track at 6 and 4 m/s. We must find when they first meet.",
+  "steps": [
+   "They start together and move away from each other round the circle.",
+   "They meet when together they have covered one full round, 400 m.",
+   "Opposite directions: add speeds, 6 + 4 = 10 m/s.",
+   "Time = 400 ÷ 10 = 40 seconds."
+  ],
+  "wrong": {
+   "50 seconds": "50 would need a combined speed of 8 m/s.",
+   "80 seconds": "80 is twice the answer. That is the second meeting.",
+   "200 seconds": "200 comes from subtracting the speeds, 400 ÷ 2, which is for the same direction."
+  },
+  "tip": "Opposite on a track: add speeds. Same way: subtract.",
+  "words": [
+   [
+    "track",
+    "the running path"
+   ]
+  ]
+ },
+ "speed-distance-trains-races-4": {
+  "answer": "200 seconds",
+  "ask": "Two people run the same way on a 600 m track at 8 and 5 m/s. We must find when the fast one first catches the slow one.",
+  "steps": [
+   "To catch from behind, the fast runner must gain one full round, 600 m.",
+   "Each second the faster gains 8 − 5 = 3 m.",
+   "Time = 600 ÷ 3 = 200 seconds."
+  ],
+  "wrong": {
+   "120 seconds": "120 seconds is the lap time of the slower runner, 600 ÷ 5. It is not the catch time.",
+   "150 seconds": "150 would mean a gain of 4 m each second.",
+   "300 seconds": "300 would mean a gain of 2 m each second."
+  },
+  "tip": "Same direction on a circle: track length ÷ difference of speeds."
+ },
+ "speed-distance-trains-races-5": {
+  "answer": "33",
+  "ask": "In a 200 m race A beats B by 35 m, or 7 seconds. We must find the time taken by A.",
+  "steps": [
+   "When A finishes, B still has 35 m to go.",
+   "B needs 7 seconds to run those 35 m.",
+   "Speed of B = 35 ÷ 7 = 5 m/s.",
+   "Time of B for 200 m = 200 ÷ 5 = 40 seconds.",
+   "A is 7 seconds faster: 40 − 7 = 33 seconds."
+  ],
+  "wrong": {
+   "28": "28 comes from 35 − 7. It mixes metres and seconds.",
+   "35": "35 is the lead in metres, not the time.",
+   "40": "40 is the time of B, the slower runner."
+  },
+  "tip": "The loser covers the metre gap in the second gap. That gives the loser speed at once."
+ },
+ "speed-distance-trains-races-6": {
+  "answer": "200 m",
+  "ask": "A runs 1 2/3 times as fast as B and gives B an 80 m start. We must find the race length for a dead heat.",
+  "steps": [
+   "1 2/3 = 5/3, so A runs 5 m while B runs 3 m.",
+   "In that time A gains 5 − 3 = 2 parts.",
+   "A must gain the 80 m start. So 2 parts = 80 m and 1 part = 40 m.",
+   "A runs 5 parts = 5 × 40 = 200 m.",
+   "The finishing line is 200 m from the start of A."
+  ],
+  "wrong": {
+   "120 m": "120 is the distance B runs, 3 parts. The question asks from the start of A.",
+   "160 m": "160 comes from 80 × 2. It does not use the ratio 5 to 3.",
+   "240 m": "240 comes from 80 × 3. A would run 240 and B only 144, and 80 + 144 is 224."
+  },
+  "tip": "Check: A runs 200 while B runs 120, and 80 + 120 = 200.",
+  "words": [
+   [
+    "start",
+    "a head start in distance"
+   ]
+  ]
+ },
+ "speed-distance-trains-races-7": {
+  "answer": "12",
+  "ask": "Three people walk round a 12 km path at 3, 7 and 13 km/h from one point. We must find when all are back together at the start.",
+  "steps": [
+   "Each must finish whole rounds at that moment.",
+   "Test 12 hours. The walks are 36 km, 84 km and 156 km.",
+   "These are 3, 7 and 13 full rounds. So all are at the start.",
+   "Is there an earlier time? 3, 7 and 13 have no common factor above 1. So the three round counts cannot all be halved or divided.",
+   "The answer is 12 hours."
+  ],
+  "wrong": {
+   "4": "After 4 hours the second has walked 28 km, which is not a whole number of rounds.",
+   "24": "24 hours works too, but it is the second time, not the first.",
+   "6": "After 6 hours the first has walked 18 km, which is one and a half rounds."
+  },
+  "tip": "With whole speeds, the time is track length ÷ HCF of the speeds. Here 12 ÷ 1 = 12.",
+  "words": [
+   [
+    "island",
+    "land with water all around"
+   ]
+  ]
+ },
+ "speed-distance-trains-races-8": {
+  "answer": "6",
+  "ask": "Two joggers run opposite ways on a 500 m track at 3 and 2 m/s. We must count how often they meet in 10 minutes.",
+  "steps": [
+   "Opposite ways, so add speeds: 3 + 2 = 5 m/s.",
+   "They meet every time they cover 500 m together: 500 ÷ 5 = 100 seconds.",
+   "10 minutes = 600 seconds.",
+   "Meetings = 600 ÷ 100 = 6, at 100, 200, 300, 400, 500 and 600 seconds."
+  ],
+  "wrong": {
+   "5": "5 leaves out the meeting at exactly 600 seconds, which is still inside 10 minutes.",
+   "7": "7 counts the start too, but the question says not to.",
+   "12": "12 comes from a meeting every 50 seconds, which would need a combined speed of 10 m/s."
+  },
+  "tip": "Change minutes to seconds before dividing.",
+  "words": [
+   [
+    "joggers",
+    "people running slowly"
+   ]
+  ]
+ },
+ "speed-distance-trains-races-9": {
+  "answer": "A wins by 1 m",
+  "ask": "A beats B by 10 m in 100 m. Next, A starts 10 m behind the line at the same speeds. We must find the result.",
+  "steps": [
+   "When A runs 100 m, B runs 90 m. So B covers 0.9 of what A covers.",
+   "Now A must run 110 m and B runs 100 m.",
+   "When A finishes 110 m, B has run 110 × 0.9 = 99 m.",
+   "B still has 1 m to go.",
+   "So A wins by 1 m."
+  ],
+  "wrong": {
+   "They finish together": "A tie would need B to run 100 m in that time, but B covers only 99.",
+   "B wins by 1 m": "B runs only 99 m, so B cannot be ahead.",
+   "A wins by 10 m": "10 m was the old gap. The extra 10 m of running takes away most of it."
+  },
+  "tip": "The two meet 10 m before the finish. The faster one then pulls ahead for the last part."
+ },
+ "speed-distance-trains-races-10": {
+  "answer": "100",
+  "ask": "Over 500 m, A needs 40 seconds and B needs 50 seconds. We must find the winning gap in metres.",
+  "steps": [
+   "Speed of B = 500 ÷ 50 = 10 m/s.",
+   "A finishes after 40 seconds.",
+   "In 40 seconds B runs 10 × 40 = 400 m.",
+   "Gap = 500 − 400 = 100 m."
+  ],
+  "wrong": {
+   "80": "80 comes from a speed of 8 m/s for B, which would need 62.5 seconds for the race.",
+   "125": "125 comes from using the speed of A, 12.5 m/s, for the 10 extra seconds.",
+   "10": "10 is the time gap in seconds, not metres."
+  },
+  "tip": "The gap is how far the slower runs in the time he is late: 10 × 10 = 100."
+ },
+ "speed-distance-trains-1": {
+  "answer": "72 km/h",
+  "ask": "A 240 m train passes a pole in 12 seconds. We must find its speed.",
+  "steps": [
+   "To pass a pole the train covers its own length, 240 m.",
+   "Speed = 240 ÷ 12 = 20 m/s.",
+   "Change to km/h: 20 × 18 ÷ 5 = 72 km/h.",
+   "The speed is 72 km/h."
+  ],
+  "wrong": {
+   "60 km/h": "60 km/h would need about 14.4 seconds to pass the pole.",
+   "80 km/h": "80 km/h would need about 10.8 seconds.",
+   "90 km/h": "90 km/h is 25 m/s and would need only 9.6 seconds."
+  },
+  "tip": "20 m/s is 72 km/h. This pair comes often, so remember it."
+ },
+ "speed-distance-trains-2": {
+  "answer": "30 s",
+  "ask": "A 150 m train at 54 km/h crosses a 300 m platform. We must find the time.",
+  "steps": [
+   "54 km/h = 54 × 5 ÷ 18 = 15 m/s.",
+   "It must cover platform plus train: 300 + 150 = 450 m.",
+   "Time = 450 ÷ 15 = 30 s."
+  ],
+  "wrong": {
+   "25 s": "25 s would cover only 375 m, short of 450.",
+   "35 s": "35 s would cover 525 m, more than needed.",
+   "40 s": "40 s would cover 600 m, which is far too much."
+  },
+  "tip": "Using only 300 gives 20 s. Remember to add the train length."
+ },
+ "speed-distance-trains-3": {
+  "answer": "48 km/h",
+  "ask": "A car goes at 40 km/h and comes back at 60 km/h. We must find the average speed.",
+  "steps": [
+   "Take the one way distance as 120 km.",
+   "Going takes 3 hours and coming back takes 2 hours.",
+   "Total distance = 240 km in 5 hours.",
+   "Average = 240 ÷ 5 = 48 km/h."
+  ],
+  "wrong": {
+   "50 km/h": "50 is the simple average. The car spends more time at 40, so the average is lower.",
+   "52 km/h": "52 is nearer to 60, but more time is spent at the slower speed.",
+   "45 km/h": "45 would need 240 km in about 5.33 hours, not 5."
+  },
+  "tip": "For equal distances use 2 × 40 × 60 ÷ 100 = 48."
+ },
+ "speed-distance-trains-4": {
+  "answer": "10 s",
+  "ask": "Trains of 120 m and 180 m run towards each other at 42 and 66 km/h. We must find the time to cross.",
+  "steps": [
+   "Opposite directions, so add speeds: 42 + 66 = 108 km/h.",
+   "108 km/h = 108 × 5 ÷ 18 = 30 m/s.",
+   "Distance = both lengths = 120 + 180 = 300 m.",
+   "Time = 300 ÷ 30 = 10 s."
+  ],
+  "wrong": {
+   "8 s": "8 s would cover only 240 m, less than 300.",
+   "12 s": "12 s would cover 360 m, more than 300.",
+   "15 s": "15 s would cover 450 m, far more than both lengths."
+  },
+  "tip": "Opposite ways: add speeds. Crossing: add lengths."
+ },
+ "speed-distance-trains-5": {
+  "answer": "50 min",
+  "ask": "A student walks at 5/6 of the usual speed and is 10 minutes late. We must find the usual time.",
+  "steps": [
+   "If speed is 5/6 of usual, time is 6/5 of usual.",
+   "The extra time is 6/5 − 1 = 1/5 of the usual time.",
+   "So 1/5 of the usual time = 10 minutes.",
+   "Usual time = 10 × 5 = 50 min."
+  ],
+  "wrong": {
+   "40 min": "40 min would give a delay of only 8 minutes.",
+   "55 min": "55 min would give a delay of 11 minutes.",
+   "60 min": "60 min is the slow time, 50 + 10, not the usual one."
+  },
+  "tip": "Speed a/(a+1) of usual means usual time = delay × a. Here 10 × 5."
+ }
+}

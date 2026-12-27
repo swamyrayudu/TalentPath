@@ -6,6 +6,7 @@ import { RotateCcw } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { LoginNote, useLogin } from '@/components/tcs-nqt/login';
 import { QuestionCard, sharesContext } from '@/components/tcs-nqt/question-card';
+import { usePracticeStore } from '@/components/tcs-nqt/practice-store';
 import { useSheetProgress } from '@/components/dsa/use-sheet-progress';
 import type { NqtQuestion } from '@/lib/tcs-nqt/types';
 
@@ -16,7 +17,7 @@ function LevelHeading({ exam }: { exam: boolean }) {
       <p className="mt-0.5 text-sm text-muted-foreground">
         {exam
           ? 'Longer and trickier, like the real test. Read twice and watch for details you do not need.'
-          : 'Short questions to check that you know the formula.'}
+          : 'Short questions to check that you know the idea.'}
       </p>
     </div>
   );
@@ -26,12 +27,16 @@ function LevelHeading({ exam }: { exam: boolean }) {
 export function TopicQuiz({
   questions,
   progressKey,
+  page,
 }: {
   questions: NqtQuestion[];
   progressKey: string;
+  /** This page, for the list of mistakes. */
+  page: { title: string; href: string };
 }) {
   const { progress, setStatus } = useSheetProgress();
   const { signedIn } = useLogin();
+  const { addMistakes } = usePracticeStore();
   const [answers, setAnswers] = useState<Record<string, number>>({});
 
   const answered = questions.filter((q) => answers[q.id] !== undefined).length;
@@ -43,6 +48,7 @@ export function TopicQuiz({
   const choose = (question: NqtQuestion, option: number) => {
     const next = { ...answers, [question.id]: option };
     setAnswers(next);
+    if (option !== question.answer) addMistakes([{ question, ...page }]);
 
     // A topic already marked done stays done, even on a weaker second try.
     if (progress[progressKey] === 'solved') return;

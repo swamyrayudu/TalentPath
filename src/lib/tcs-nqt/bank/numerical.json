@@ -1,0 +1,1171 @@
+[
+ {
+  "topic": "simplification",
+  "slug": "order",
+  "title": "Order of operations",
+  "formulas": [
+   {
+    "label": "BODMAS",
+    "text": "Brackets, powers and “of”, then ÷ and ×, then + and −"
+   },
+   {
+    "label": "Same level, left to right",
+    "text": "÷ and × share one level, and + and − share one level"
+   },
+   {
+    "label": "Inside bracket first",
+    "text": "( ) then { } then [ ]. A minus outside changes every sign inside"
+   },
+   {
+    "label": "Fraction towers",
+    "text": "Start at the bottom, and turn over once at each step"
+   }
+  ],
+  "example": {
+   "question": "What is 60 − [4 × {15 − (9 − 2)} ÷ 2] + 6?",
+   "steps": [
+    "9 − 2 = 7, and 15 − 7 = 8.",
+    "4 × 8 ÷ 2 = 16.",
+    "60 − 16 + 6 = 50."
+   ],
+   "answer": "50",
+   "rules": [
+    "Inside bracket first",
+    "Same level, left to right",
+    "BODMAS"
+   ]
+  },
+  "questions": [
+   {
+    "question": "What is 48 ÷ 6 × 4 − 10?",
+    "options": [
+     "22",
+     "−8",
+     "−48",
+     "42"
+    ],
+    "answer": 0,
+    "why": "÷ and × are done from left to right: 48 ÷ 6 = 8 and 8 × 4 = 32. Then 32 − 10 = 22.",
+    "rules": [
+     "Same level, left to right"
+    ]
+   },
+   {
+    "question": "What is 15 + 3 × [20 − (8 − 5)]?",
+    "options": [
+     "66",
+     "306",
+     "36",
+     "72"
+    ],
+    "answer": 0,
+    "why": "8 − 5 = 3, 20 − 3 = 17 and 3 × 17 = 51. Then 15 + 51 = 66.",
+    "rules": [
+     "Inside bracket first",
+     "BODMAS"
+    ]
+   },
+   {
+    "question": "What is 7/8 − 1/4 + 5/6?",
+    "options": [
+     "1 11/24",
+     "1 5/24",
+     "−5/24",
+     "1 23/24"
+    ],
+    "answer": 0,
+    "why": "With 24 below: 21/24 − 6/24 + 20/24 = 35/24 = 1 11/24. Adding 1/4 and 5/6 first and then subtracting gives the wrong −5/24.",
+    "rules": [
+     "Same level, left to right"
+    ]
+   },
+   {
+    "question": "What is 6 + 2³ × 5 − 12 ÷ 4?",
+    "options": [
+     "43",
+     "67",
+     "33",
+     "8.5"
+    ],
+    "answer": 0,
+    "why": "2³ = 8, 8 × 5 = 40 and 12 ÷ 4 = 3. So 6 + 40 − 3 = 43. Taking 2³ as 6 gives the wrong 33.",
+    "rules": [
+     "BODMAS"
+    ]
+   },
+   {
+    "question": "Nikhil enters 500 − 12 × 25 + 75 into a calculator that follows BODMAS. Sara uses an old calculator that works strictly from left to right, one sign after another. What is the difference between their two answers?",
+    "options": [
+     "12,000",
+     "12,275",
+     "12,150",
+     "12,550"
+    ],
+    "answer": 0,
+    "why": "Nikhil: 12 × 25 = 300, and 500 − 300 + 75 = 275. Sara: 488 × 25 = 12,200, and 12,200 + 75 = 12,275. The difference is 12,000.",
+    "level": "exam",
+    "rules": [
+     "BODMAS",
+     "Same level, left to right"
+    ]
+   },
+   {
+    "question": "What is the value of 2 + 1/(1 + 1/(3 + 1/2))?",
+    "options": [
+     "25/9",
+     "23/7",
+     "7/9",
+     "9/7"
+    ],
+    "answer": 0,
+    "why": "3 + 1/2 = 7/2. Turned over: 2/7. 1 + 2/7 = 9/7. Turned over: 7/9. 2 + 7/9 = 25/9.",
+    "level": "exam",
+    "rules": [
+     "Fraction towers"
+    ]
+   },
+   {
+    "question": "Which number should replace the question mark?\n36 ÷ (? − 5) + 7 × 2 = 18",
+    "options": [
+     "14",
+     "9",
+     "4",
+     "13"
+    ],
+    "answer": 0,
+    "why": "7 × 2 = 14, so 36 ÷ (? − 5) = 4. Then ? − 5 = 9, so the number is 14.",
+    "level": "exam",
+    "rules": [
+     "BODMAS"
+    ]
+   },
+   {
+    "question": "What is 80 − [35 − {18 − (9 − 4)}]?",
+    "options": [
+     "58",
+     "32",
+     "50",
+     "22"
+    ],
+    "answer": 0,
+    "why": "9 − 4 = 5, 18 − 5 = 13, 35 − 13 = 22 and 80 − 22 = 58.",
+    "level": "exam",
+    "rules": [
+     "Inside bracket first"
+    ]
+   },
+   {
+    "question": "A jug has 3 3/4 litres of juice, and 2/5 of this juice is poured into glasses. A full glass holds (1 1/2 − 3/8) litres. The poured juice is how many times a full glass?",
+    "options": [
+     "1 1/3",
+     "1 11/16",
+     "3/4",
+     "2"
+    ],
+    "answer": 0,
+    "why": "2/5 of 15/4 = 3/2 litres is poured. One glass holds 3/2 − 3/8 = 9/8 litres. 3/2 ÷ 9/8 = 3/2 × 8/9 = 4/3 = 1 1/3.",
+    "level": "exam",
+    "rules": [
+     "BODMAS"
+    ]
+   },
+   {
+    "question": "Brackets are missing from 8 + 12 ÷ 4 − 2 × 3 = 11. Which of these makes it true?",
+    "options": [
+     "(8 + 12) ÷ 4 − 2 × 3",
+     "8 + 12 ÷ (4 − 2) × 3",
+     "8 + (12 ÷ 4 − 2) × 3",
+     "(8 + 12 ÷ 4 − 2) × 3"
+    ],
+    "answer": 2,
+    "why": "12 ÷ 4 − 2 = 1, 1 × 3 = 3 and 8 + 3 = 11. The other three give −1, 26 and 27.",
+    "level": "exam",
+    "rules": [
+     "BODMAS",
+     "Inside bracket first"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "simplification",
+  "slug": "approximation",
+  "title": "Approximation",
+  "formulas": [
+   {
+    "label": "Round to friendly numbers",
+    "text": "Change each number to a near one that is easy, then work it out"
+   },
+   {
+    "label": "Percent as a fraction",
+    "text": "33.3% ≈ 1/3, 12.5% = 1/8, 16.7% ≈ 1/6, 25% = 1/4"
+   },
+   {
+    "label": "Balance the rounding",
+    "text": "× : one up, one down. ÷ : both up or both down"
+   },
+   {
+    "label": "Watch the decimal point",
+    "text": "Dividing by a number below 1 makes the answer bigger"
+   }
+  ],
+  "example": {
+   "question": "About how much is 24.9% of 1,604 + √899?",
+   "steps": [
+    "24.9% is about 1/4, and 1,604 is about 1,600. So the first part is about 400.",
+    "√899 is about √900 = 30.",
+    "400 + 30 = 430."
+   ],
+   "answer": "430",
+   "rules": [
+    "Percent as a fraction",
+    "Round to friendly numbers"
+   ]
+  },
+  "questions": [
+   {
+    "question": "Which value is nearest to 49.8% of 602?",
+    "options": [
+     "300",
+     "240",
+     "360",
+     "120"
+    ],
+    "answer": 0,
+    "why": "49.8% is about half, and 602 is about 600. Half of 600 is 300.",
+    "rules": [
+     "Percent as a fraction"
+    ]
+   },
+   {
+    "question": "Which value is nearest to 1,198 ÷ 24.1?",
+    "options": [
+     "50",
+     "40",
+     "60",
+     "5"
+    ],
+    "answer": 0,
+    "why": "1,200 ÷ 24 = 50.",
+    "rules": [
+     "Round to friendly numbers"
+    ]
+   },
+   {
+    "question": "Which value is nearest to 33.4% of 899 + 12.4% of 801?",
+    "options": [
+     "400",
+     "330",
+     "460",
+     "580"
+    ],
+    "answer": 0,
+    "why": "1/3 of 900 = 300, and 1/8 of 800 = 100. The sum is 400.",
+    "rules": [
+     "Percent as a fraction"
+    ]
+   },
+   {
+    "question": "Which value is nearest to √(2,498) + 19.9²?",
+    "options": [
+     "450",
+     "90",
+     "650",
+     "540"
+    ],
+    "answer": 0,
+    "why": "√2,500 = 50 and 20² = 400. The sum is 450. The answer 90 comes from 20 × 2 in place of 20 × 20.",
+    "rules": [
+     "Round to friendly numbers"
+    ]
+   },
+   {
+    "question": "A shop in Jaipur sold 397 kettles at ₹1,249 each. It opened 11 years ago and has 6 workers. It paid 9.8% of the money it collected to a delivery company. About how much money was left?",
+    "options": [
+     "₹4,50,000",
+     "₹5,00,000",
+     "₹50,000",
+     "₹5,50,000"
+    ],
+    "answer": 0,
+    "why": "400 × 1,250 = 5,00,000. About 10% of it, 50,000, went to the delivery company. 5,00,000 − 50,000 = ₹4,50,000.",
+    "level": "exam",
+    "rules": [
+     "Round to friendly numbers"
+    ]
+   },
+   {
+    "question": "Which value is nearest to 16.6% of 1,805 × 4.98 ÷ 9.97?",
+    "options": [
+     "150",
+     "300",
+     "600",
+     "75"
+    ],
+    "answer": 0,
+    "why": "1/6 of 1,800 = 300. 300 × 5 ÷ 10 = 150.",
+    "level": "exam",
+    "rules": [
+     "Percent as a fraction",
+     "Round to friendly numbers"
+    ]
+   },
+   {
+    "question": "Which number is nearest to the missing one?\n24.97% of ? = 61.2 + 88.9",
+    "options": [
+     "600",
+     "150",
+     "450",
+     "38"
+    ],
+    "answer": 0,
+    "why": "61.2 + 88.9 is about 150. If 1/4 of the number is 150, the number is 4 × 150 = 600. The answer 38 comes from taking 1/4 of 150.",
+    "level": "exam",
+    "rules": [
+     "Percent as a fraction"
+    ]
+   },
+   {
+    "question": "Which value is nearest to √(624.6) × 7.98 − 119.7 ÷ 3.02?",
+    "options": [
+     "160",
+     "27",
+     "240",
+     "115"
+    ],
+    "answer": 0,
+    "why": "25 × 8 = 200 and 120 ÷ 3 = 40. 200 − 40 = 160. The division must be done before the subtraction.",
+    "level": "exam",
+    "rules": [
+     "Round to friendly numbers"
+    ]
+   },
+   {
+    "question": "Which value is nearest to 0.98 × 5.02 ÷ 0.0249?",
+    "options": [
+     "200",
+     "20",
+     "2",
+     "2,000"
+    ],
+    "answer": 0,
+    "why": "1 × 5 ÷ 0.025 = 5,000 ÷ 25 = 200. Dividing by a small decimal makes the answer bigger.",
+    "level": "exam",
+    "rules": [
+     "Watch the decimal point"
+    ]
+   },
+   {
+    "question": "Suresh rides his scooter to his office, 19.6 km away, and back home again on 24 days a month. The scooter runs 48.7 km on one litre of petrol, and its tank holds 5.3 litres. Petrol costs ₹102.4 a litre. About how much does he spend on petrol for these rides in a month?",
+    "options": [
+     "₹2,000",
+     "₹1,000",
+     "₹2,600",
+     "₹1,500"
+    ],
+    "answer": 0,
+    "why": "He rides about 2 × 20 × 24 = 960 km. At nearly 50 km a litre, that is about 20 litres, and 20 × 100 = ₹2,000. The answer ₹1,000 forgets the ride back home.",
+    "level": "exam",
+    "rules": [
+     "Round to friendly numbers",
+     "Balance the rounding"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "simplification",
+  "slug": "roots-decimals",
+  "title": "Roots, recurring decimals and surds",
+  "formulas": [
+   {
+    "label": "Take out squares",
+    "text": "√72 = √(36 × 2) = 6√2"
+   },
+   {
+    "label": "Clear the root below",
+    "text": "1/(√a − √b) = (√a + √b) ÷ (a − b)"
+   },
+   {
+    "label": "Recurring decimals",
+    "text": "0.363636… = 36/99, and 0.2777… = (27 − 2)/90"
+   },
+   {
+    "label": "Decimal places in roots",
+    "text": "A square root halves the decimal places, a cube root cuts them to a third"
+   }
+  ],
+  "example": {
+   "question": "What is √75 + 6/√3 − √0.09?",
+   "steps": [
+    "√75 = √(25 × 3) = 5√3.",
+    "6/√3 = 6√3/3 = 2√3.",
+    "√0.09 = 0.3.",
+    "The sum is 7√3 − 0.3."
+   ],
+   "answer": "7√3 − 0.3",
+   "rules": [
+    "Take out squares",
+    "Clear the root below",
+    "Decimal places in roots"
+   ]
+  },
+  "questions": [
+   {
+    "question": "What is √50 + √18?",
+    "options": [
+     "8√2",
+     "2√17",
+     "2√2",
+     "15√2"
+    ],
+    "answer": 0,
+    "why": "√50 = 5√2 and √18 = 3√2. 5√2 + 3√2 = 8√2. Adding 50 and 18 under one root is wrong.",
+    "rules": [
+     "Take out squares"
+    ]
+   },
+   {
+    "question": "Which fraction is equal to 0.363636…, where 36 repeats for ever?",
+    "options": [
+     "4/11",
+     "9/25",
+     "2/5",
+     "3/8"
+    ],
+    "answer": 0,
+    "why": "36/99 = 4/11. The fraction 9/25 is only 0.36.",
+    "rules": [
+     "Recurring decimals"
+    ]
+   },
+   {
+    "question": "What is √0.0081 + ∛0.027?",
+    "options": [
+     "0.39",
+     "1.2",
+     "0.12",
+     "0.93"
+    ],
+    "answer": 0,
+    "why": "√0.0081 = 0.09, because 0.09 × 0.09 = 0.0081. ∛0.027 = 0.3. The sum is 0.39.",
+    "rules": [
+     "Decimal places in roots"
+    ]
+   },
+   {
+    "question": "What is 6/√3 in its simplest form?",
+    "options": [
+     "2√3",
+     "3√2",
+     "2",
+     "√2"
+    ],
+    "answer": 0,
+    "why": "Multiply above and below by √3: 6√3/3 = 2√3.",
+    "rules": [
+     "Clear the root below"
+    ]
+   },
+   {
+    "question": "What is 4/(√7 − √3) in its simplest form?",
+    "options": [
+     "√7 + √3",
+     "√7 − √3",
+     "4√7 + 4√3",
+     "2√7 + 2√3"
+    ],
+    "answer": 0,
+    "why": "Multiply above and below by √7 + √3. Below you get 7 − 3 = 4, and it cancels the 4 above.",
+    "level": "exam",
+    "rules": [
+     "Clear the root below"
+    ]
+   },
+   {
+    "question": "In the decimal 0.2777…, only the 7 repeats for ever. Which fraction is it equal to?",
+    "options": [
+     "5/18",
+     "3/11",
+     "27/100",
+     "3/10"
+    ],
+    "answer": 0,
+    "why": "(27 − 2)/90 = 25/90 = 5/18. The fraction 27/99 = 3/11 is 0.272727…, which is a different number.",
+    "level": "exam",
+    "rules": [
+     "Recurring decimals"
+    ]
+   },
+   {
+    "question": "Here is a sum of many fractions that follow the same pattern:\n1/(√16 + √17) + 1/(√17 + √18) + … + 1/(√80 + √81)\nWhat is its value?",
+    "options": [
+     "5",
+     "13",
+     "1/13",
+     "65"
+    ],
+    "answer": 0,
+    "why": "1/(√16 + √17) = √17 − √16, and so on. In the sum, all the middle roots cancel. √81 − √16 = 9 − 4 = 5.",
+    "level": "exam",
+    "rules": [
+     "Clear the root below"
+    ]
+   },
+   {
+    "question": "A square plot has an area of 1,369 square metres. The owner puts 3 rounds of wire around it, but leaves a gap of 4 metres for the gate in every round. The wire costs ₹15 a metre. How much does the wire cost?",
+    "options": [
+     "₹6,480",
+     "₹6,660",
+     "₹6,600",
+     "₹2,160"
+    ],
+    "answer": 0,
+    "why": "√1,369 = 37, because 37 × 37 = 1,369. One round is 4 × 37 − 4 = 144 m. Three rounds are 432 m, and 432 × 15 = ₹6,480.",
+    "level": "exam",
+    "rules": [
+     "Take out squares"
+    ]
+   },
+   {
+    "question": "If x = 4 − √15, what is x + 1/x?",
+    "options": [
+     "8",
+     "2√15",
+     "4",
+     "1"
+    ],
+    "answer": 0,
+    "why": "1/x = (4 + √15) ÷ (16 − 15) = 4 + √15. Add x = 4 − √15, and the roots cancel: 4 + 4 = 8.",
+    "level": "exam",
+    "rules": [
+     "Clear the root below"
+    ]
+   },
+   {
+    "question": "What is √0.444… + √1.777…? In each number, the last digit shown repeats for ever.",
+    "options": [
+     "2",
+     "√2.222…",
+     "1.333…",
+     "2.222…"
+    ],
+    "answer": 0,
+    "why": "0.444… = 4/9, and its root is 2/3. 1.777… = 16/9, and its root is 4/3. 2/3 + 4/3 = 2.",
+    "level": "exam",
+    "rules": [
+     "Recurring decimals",
+     "Take out squares"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "statistics",
+  "slug": "centre",
+  "title": "Mean, median and mode",
+  "formulas": [
+   {
+    "label": "Mean",
+    "text": "Sum of all values ÷ number of values"
+   },
+   {
+    "label": "Median",
+    "text": "Put in order, then take the middle. For an even count, take the mean of the two middle values"
+   },
+   {
+    "label": "Mode",
+    "text": "The value that comes most often"
+   },
+   {
+    "label": "Mode from mean and median",
+    "text": "Mode ≈ 3 × median − 2 × mean"
+   }
+  ],
+  "example": {
+   "question": "The values 6, 3, 9, 3, 12, 9, 3, 11 are given. What is the median, and what is the mode?",
+   "steps": [
+    "In order: 3, 3, 3, 6, 9, 9, 11, 12.",
+    "There are 8 values, so take the 4th and 5th: (6 + 9) ÷ 2 = 7.5.",
+    "3 comes most often, three times."
+   ],
+   "answer": "Median 7.5, mode 3",
+   "rules": [
+    "Median",
+    "Mode"
+   ]
+  },
+  "questions": [
+   {
+    "question": "What is the median of 16, 9, 14, 25, 11, 21, 17?",
+    "options": [
+     "16",
+     "25",
+     "17",
+     "14"
+    ],
+    "answer": 0,
+    "why": "In order: 9, 11, 14, 16, 17, 21, 25. The 4th of the 7 values is 16. Without putting them in order you would get 25.",
+    "rules": [
+     "Median"
+    ]
+   },
+   {
+    "question": "A shop sold ten pairs of shoes in these sizes: 7, 8, 6, 8, 9, 7, 8, 10, 7, 8. What is the mode?",
+    "options": [
+     "8",
+     "4",
+     "7",
+     "7.8"
+    ],
+    "answer": 0,
+    "why": "Size 8 was sold 4 times, more than any other. The mode is the size, 8, not the count, 4.",
+    "rules": [
+     "Mode"
+    ]
+   },
+   {
+    "question": "What is the median of 12, 30, 18, 24, 15, 22?",
+    "options": [
+     "20",
+     "21",
+     "18",
+     "22"
+    ],
+    "answer": 0,
+    "why": "In order: 12, 15, 18, 22, 24, 30. The middle two are 18 and 22: (18 + 22) ÷ 2 = 20.",
+    "rules": [
+     "Median"
+    ]
+   },
+   {
+    "question": "The mean of a set of data is 24 and the median is 26. What is the mode, by the empirical relation between the three?",
+    "options": [
+     "30",
+     "20",
+     "28",
+     "25"
+    ],
+    "answer": 0,
+    "why": "Mode = 3 × median − 2 × mean = 78 − 48 = 30.",
+    "rules": [
+     "Mode from mean and median"
+    ]
+   },
+   {
+    "question": "What is the median number of days of leave for these 30 employees?",
+    "options": [
+     "1.5",
+     "2.5",
+     "1",
+     "2"
+    ],
+    "answer": 0,
+    "why": "Count from the left: 6 people took 0 days, and the next 9 took 1 day. So the 15th person took 1 day and the 16th took 2. (1 + 2) ÷ 2 = 1.5.",
+    "table": {
+     "caption": "Days of leave taken in March by 30 employees",
+     "head": [
+      "Days of leave",
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "rows": [
+      [
+       "Employees",
+       "6",
+       "9",
+       "5",
+       "4",
+       "3",
+       "3"
+      ]
+     ]
+    },
+    "level": "exam",
+    "rules": [
+     "Median"
+    ]
+   },
+   {
+    "question": "By about how much is the mean number of days of leave more than the mode?",
+    "options": [
+     "0.93",
+     "1.93",
+     "0.43",
+     "1.50"
+    ],
+    "answer": 0,
+    "why": "The sum is 0 + 9 + 10 + 12 + 12 + 15 = 58 days, so the mean is 58 ÷ 30 = 1.93. The mode is 1, because 9 people took 1 day. The difference is 0.93.",
+    "table": {
+     "caption": "Days of leave taken in March by 30 employees",
+     "head": [
+      "Days of leave",
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "rows": [
+      [
+       "Employees",
+       "6",
+       "9",
+       "5",
+       "4",
+       "3",
+       "3"
+      ]
+     ]
+    },
+    "level": "exam",
+    "rules": [
+     "Mean",
+     "Mode"
+    ]
+   },
+   {
+    "question": "The monthly pay of the eight people in a small firm, in thousand rupees, is 18, 20, 20, 21, 22, 23, 24 and 140. The last one is the owner. A newspaper wants one number that shows what a usual person there earns. Which number is the best choice?",
+    "options": [
+     "The median, ₹21,500",
+     "The mean, ₹36,000",
+     "The range, ₹1,22,000",
+     "The largest value, ₹1,40,000"
+    ],
+    "answer": 0,
+    "why": "The owner’s ₹1,40,000 pulls the mean up to ₹36,000, and nobody else earns even ₹25,000. The middle of the 4th and 5th values, ₹21,500, is close to what most people earn.",
+    "level": "exam",
+    "rules": [
+     "Median",
+     "Mean"
+    ]
+   },
+   {
+    "question": "The numbers 8, 11, 12, x, x + 4, 26, 27, 32 are in rising order, and their median is 18. What is their mean?",
+    "options": [
+     "19",
+     "18",
+     "16",
+     "20"
+    ],
+    "answer": 0,
+    "why": "The middle two are x and x + 4, so the median is x + 2 = 18 and x = 16. The sum is 8 + 11 + 12 + 16 + 20 + 26 + 27 + 32 = 152, and 152 ÷ 8 = 19.",
+    "level": "exam",
+    "rules": [
+     "Median",
+     "Mean"
+    ]
+   },
+   {
+    "question": "Five whole numbers have a mean of 12 and a median of 11. Their only mode is 8. What is the largest value that any of the five numbers can have?",
+    "options": [
+     "21",
+     "22",
+     "20",
+     "25"
+    ],
+    "answer": 0,
+    "why": "In order they are 8, 8, 11, p, q. The sum is 60, so p + q = 33. If p were 11, there would be two modes, 8 and 11. So p is at least 12, and q is at most 21.",
+    "level": "exam",
+    "rules": [
+     "Mode",
+     "Median",
+     "Mean"
+    ]
+   },
+   {
+    "question": "Seven scores are 9, 4, 7, x, 4, 9 and 6. The only mode of the seven scores is 9. What is the median?",
+    "options": [
+     "7",
+     "6",
+     "9",
+     "6.5"
+    ],
+    "answer": 0,
+    "why": "4 and 9 both come twice, so x must be 9 to make 9 the only mode. In order: 4, 4, 6, 7, 9, 9, 9. The middle value is 7.",
+    "level": "exam",
+    "rules": [
+     "Mode",
+     "Median"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "statistics",
+  "slug": "changes",
+  "title": "What happens when the data changes",
+  "formulas": [
+   {
+    "label": "Add the same number",
+    "text": "Mean, median and mode move by that number. Range and standard deviation stay the same"
+   },
+   {
+    "label": "Multiply by the same number",
+    "text": "Mean, median, range and standard deviation × k, for a positive k. Variance × k²"
+   },
+   {
+    "label": "One value changes",
+    "text": "Mean moves by change ÷ n. The median moves only if the middle changes"
+   },
+   {
+    "label": "A value joins or leaves",
+    "text": "Find the new sum and the new count, then divide"
+   }
+  ],
+  "example": {
+   "question": "The mean of 10 daily sales is 50 and the standard deviation is 6. Every value is doubled, and then 5 is added. What are the new mean and standard deviation?",
+   "steps": [
+    "Mean: 50 × 2 + 5 = 105.",
+    "Standard deviation: 6 × 2 = 12. Adding 5 does not change it."
+   ],
+   "answer": "Mean 105, standard deviation 12",
+   "rules": [
+    "Add the same number",
+    "Multiply by the same number"
+   ]
+  },
+  "questions": [
+   {
+    "question": "The marks of a class have a mean of 32 and a standard deviation of 4. Every student now gets 5 grace marks. What are the new mean and standard deviation?",
+    "options": [
+     "37 and 4",
+     "37 and 9",
+     "32 and 4",
+     "32 and 9"
+    ],
+    "answer": 0,
+    "why": "Every mark goes up by 5, so the mean becomes 37. The gaps between the marks stay the same, so the standard deviation stays 4.",
+    "rules": [
+     "Add the same number"
+    ]
+   },
+   {
+    "question": "The variance of a set of numbers is 4. Every number is multiplied by 3. What is the new variance?",
+    "options": [
+     "36",
+     "12",
+     "4",
+     "7"
+    ],
+    "answer": 0,
+    "why": "The gaps become 3 times as big, and variance uses squared gaps. 4 × 3² = 36.",
+    "rules": [
+     "Multiply by the same number"
+    ]
+   },
+   {
+    "question": "Nine different numbers have a median of 40. The largest of them, 75, is changed to 99. What is the new median?",
+    "options": [
+     "40",
+     "64",
+     "42.7",
+     "52"
+    ],
+    "answer": 0,
+    "why": "The largest number stays at the end of the line, so the middle number is still 40.",
+    "rules": [
+     "One value changes"
+    ]
+   },
+   {
+    "question": "The mean of 8 numbers is 25. Later it is found that one number, 35, was wrongly written as 19. What is the correct mean?",
+    "options": [
+     "27",
+     "41",
+     "23",
+     "26"
+    ],
+    "answer": 0,
+    "why": "The sum is too small by 35 − 19 = 16. 16 ÷ 8 = 2, so the correct mean is 25 + 2 = 27.",
+    "rules": [
+     "One value changes"
+    ]
+   },
+   {
+    "question": "The daily temperature in Nagpur in a week had a mean of 30°C and a standard deviation of 5°C. A report changes every reading to Fahrenheit with F = 1.8 × C + 32. What is the standard deviation in Fahrenheit?",
+    "options": [
+     "9",
+     "41",
+     "37",
+     "5"
+    ],
+    "answer": 0,
+    "why": "Adding 32 does not change the gaps. Multiplying by 1.8 does: 5 × 1.8 = 9. The mean is not needed.",
+    "level": "exam",
+    "rules": [
+     "Multiply by the same number",
+     "Add the same number"
+    ]
+   },
+   {
+    "question": "In a company the mean monthly pay is ₹20,000 and the standard deviation is ₹3,000. From April, every employee first gets a 10% rise, and then a travel allowance of ₹500 is added to the new pay. What will the standard deviation of the monthly pay be?",
+    "options": [
+     "₹3,300",
+     "₹3,800",
+     "₹3,500",
+     "₹3,000"
+    ],
+    "answer": 0,
+    "why": "A 10% rise multiplies every gap by 1.1: 3,000 × 1.1 = 3,300. The ₹500 is the same for everyone, so it does not change the gaps.",
+    "level": "exam",
+    "rules": [
+     "Multiply by the same number",
+     "Add the same number"
+    ]
+   },
+   {
+    "question": "Tanvi’s scores in seven matches are 41, 12, 20, 26, 15, 22 and 18. The match in which she made 41 is cancelled, so that score is removed. By how much does the median of her scores fall?",
+    "options": [
+     "1",
+     "2",
+     "0",
+     "3.2"
+    ],
+    "answer": 0,
+    "why": "In order: 12, 15, 18, 20, 22, 26, 41, so the median is 20. Without 41 there are six scores, and the median is (18 + 20) ÷ 2 = 19. It falls by 1.",
+    "level": "exam",
+    "rules": [
+     "A value joins or leaves"
+    ]
+   },
+   {
+    "question": "Five numbers are not all equal. A sixth number, equal to their mean, is added to them. What happens to the mean and the standard deviation (divide by the number of values)?",
+    "options": [
+     "The mean stays the same and the standard deviation falls",
+     "The mean stays the same and the standard deviation rises",
+     "The mean and the standard deviation both stay the same",
+     "The mean rises and the standard deviation stays the same"
+    ],
+    "answer": 0,
+    "why": "The new number has a gap of 0 from the mean. So the sum of squared gaps stays the same, but it is now divided by 6 and not by 5.",
+    "level": "exam",
+    "rules": [
+     "A value joins or leaves"
+    ]
+   },
+   {
+    "question": "Farida works at a help desk. She writes that 20 calls took 45 minutes on average. Then she finds a mistake: one call took 36 minutes, but she wrote 63. She also finds two more calls, of 40 and 55 minutes, which she had left out. What is the correct mean time of all 22 calls, in minutes?",
+    "options": [
+     "44",
+     "43.65",
+     "48.4",
+     "46.45"
+    ],
+    "answer": 0,
+    "why": "The old sum is 20 × 45 = 900. Take away 27 for the mistake: 873. Add 40 + 55 = 95: 968. Then 968 ÷ 22 = 44.",
+    "level": "exam",
+    "rules": [
+     "One value changes",
+     "A value joins or leaves"
+    ]
+   },
+   {
+    "question": "Each number x in a set is replaced by 10 − 2x. The standard deviation of the old set is 3. What is the standard deviation of the new set?",
+    "options": [
+     "6",
+     "−6",
+     "4",
+     "16"
+    ],
+    "answer": 0,
+    "why": "The 10 only moves the numbers. Multiplying by −2 makes every gap 2 times as big: 3 × 2 = 6. A standard deviation is never negative.",
+    "level": "exam",
+    "rules": [
+     "Multiply by the same number",
+     "Add the same number"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "statistics",
+  "slug": "spread",
+  "title": "Range, variance and standard deviation",
+  "formulas": [
+   {
+    "label": "Range",
+    "text": "Largest value − smallest value"
+   },
+   {
+    "label": "Population variance",
+    "text": "Mean of the squared gaps from the mean. Standard deviation = √variance"
+   },
+   {
+    "label": "Short way for variance",
+    "text": "Variance = mean of the squares − square of the mean"
+   },
+   {
+    "label": "Coefficient of variation",
+    "text": "Standard deviation ÷ mean × 100. Lower means steadier"
+   }
+  ],
+  "example": {
+   "question": "What is the population standard deviation of 4, 8, 6, 2, 5 and 5?",
+   "steps": [
+    "The mean is 30 ÷ 6 = 5.",
+    "The gaps are −1, 3, 1, −3, 0 and 0, and their squares add up to 1 + 9 + 1 + 9 = 20.",
+    "The variance is 20 ÷ 6 = 3.33.",
+    "The standard deviation is √3.33 = 1.83."
+   ],
+   "answer": "About 1.83",
+   "rules": [
+    "Population variance"
+   ]
+  },
+  "questions": [
+   {
+    "question": "The lowest temperatures in Leh on five nights were −3°C, 7°C, 2°C, −8°C and 5°C. What is the range?",
+    "options": [
+     "15°C",
+     "1°C",
+     "10°C",
+     "13°C"
+    ],
+    "answer": 0,
+    "why": "The largest value is 7 and the smallest is −8. 7 − (−8) = 15.",
+    "rules": [
+     "Range"
+    ]
+   },
+   {
+    "question": "What is the population variance (divide by n) of 2, 4, 6, 8 and 10?",
+    "options": [
+     "8",
+     "10",
+     "40",
+     "2.8"
+    ],
+    "answer": 0,
+    "why": "The mean is 6. The squared gaps are 16, 4, 0, 4 and 16, with sum 40. 40 ÷ 5 = 8. The answer 10 comes from dividing by 4.",
+    "rules": [
+     "Population variance"
+    ]
+   },
+   {
+    "question": "The mean of a set of numbers is 11, and the mean of their squares is 130. What is the standard deviation?",
+    "options": [
+     "3",
+     "9",
+     "119",
+     "10.9"
+    ],
+    "answer": 0,
+    "why": "Variance = 130 − 11² = 130 − 121 = 9. The standard deviation is √9 = 3.",
+    "rules": [
+     "Short way for variance"
+    ]
+   },
+   {
+    "question": "Ten numbers have a population standard deviation (divide by n) of 6. What is the sum of the squares of their gaps from the mean?",
+    "options": [
+     "360",
+     "60",
+     "36",
+     "324"
+    ],
+    "answer": 0,
+    "why": "The variance is 6² = 36. It is the sum of the squared gaps divided by 10, so the sum is 36 × 10 = 360.",
+    "rules": [
+     "Population variance"
+    ]
+   },
+   {
+    "question": "In a cricket season, Arun’s mean score is 50 with a standard deviation of 10. Bala’s mean score is 40 with a standard deviation of 6. Arun also hit more sixes. The coach wants the more consistent batter. Whom should he choose, by the coefficient of variation?",
+    "options": [
+     "Bala, because his is 15%",
+     "Arun, because his is 20%",
+     "Bala, because his is 6%",
+     "Arun, because his is 10%"
+    ],
+    "answer": 0,
+    "why": "Arun: 10 ÷ 50 = 20%. Bala: 6 ÷ 40 = 15%. The lower one is steadier. The sixes and the higher mean do not matter here.",
+    "level": "exam",
+    "rules": [
+     "Coefficient of variation"
+    ]
+   },
+   {
+    "question": "An engineer checks 12 steel rods. The sum of their lengths is 60 cm, and the sum of the squares of their lengths is 348 cm². What is the population standard deviation (divide by n) of the lengths?",
+    "options": [
+     "2 cm",
+     "4 cm",
+     "5.4 cm",
+     "24 cm"
+    ],
+    "answer": 0,
+    "why": "The mean of the squares is 348 ÷ 12 = 29. The mean is 60 ÷ 12 = 5, and 5² = 25. The variance is 29 − 25 = 4, so the standard deviation is 2 cm.",
+    "level": "exam",
+    "rules": [
+     "Short way for variance"
+    ]
+   },
+   {
+    "question": "The range of the numbers 14, 9, x, 21 and 17 is 16. There are two possible values of x. What is their sum?",
+    "options": [
+     "30",
+     "25",
+     "20",
+     "34"
+    ],
+    "answer": 0,
+    "why": "Without x, the range is 21 − 9 = 12. So x is the new largest value, 9 + 16 = 25, or the new smallest value, 21 − 16 = 5. 25 + 5 = 30.",
+    "level": "exam",
+    "rules": [
+     "Range"
+    ]
+   },
+   {
+    "question": "Each of these sets has a mean of 10. Which set has the largest standard deviation?",
+    "options": [
+     "10, 10, 10, 10",
+     "8, 9, 11, 12",
+     "4, 10, 10, 16",
+     "5, 5, 15, 15"
+    ],
+    "answer": 3,
+    "why": "The squared gaps add up to 0, 10, 72 and 100. The set 5, 5, 15, 15 has the largest sum. The set 4, 10, 10, 16 has a larger range, but two of its values are exactly on the mean.",
+    "level": "exam",
+    "rules": [
+     "Population variance",
+     "Range"
+    ]
+   },
+   {
+    "question": "Two batches of students took the same test, and both batches had a mean of 50 marks. The first batch has 10 students and a variance of 4. The second batch has 15 students and a variance of 9. All variances here are population variances (divide by n). What is the variance of all 25 students together?",
+    "options": [
+     "7",
+     "6.5",
+     "13",
+     "2.6"
+    ],
+    "answer": 0,
+    "why": "Both means are 50, so the gaps from the mean do not change. The squared gaps add up to 10 × 4 + 15 × 9 = 175, and 175 ÷ 25 = 7. The plain average, 6.5, ignores the sizes of the batches.",
+    "level": "exam",
+    "rules": [
+     "Population variance"
+    ]
+   },
+   {
+    "question": "Five parcels were weighed. Four of them are 3 kg below, 1 kg above, 4 kg above and 4 kg below the mean of all five. The slip for the fifth parcel is lost. What is the population variance (divide by n) of the five weights, in kg²?",
+    "options": [
+     "9.2",
+     "8.4",
+     "10.5",
+     "11.5"
+    ],
+    "answer": 0,
+    "why": "All the gaps must add up to 0. −3 + 1 + 4 − 4 = −2, so the fifth gap is +2. The squares are 9 + 1 + 16 + 16 + 4 = 46, and 46 ÷ 5 = 9.2.",
+    "level": "exam",
+    "rules": [
+     "Population variance"
+    ]
+   }
+  ]
+ }
+]

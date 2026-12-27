@@ -1,0 +1,1071 @@
+{
+ "idioms-voice-speech-idioms-1": {
+  "answer": "Very easy",
+  "ask": "We must find the meaning of the idiom “a piece of cake” in “The first test was a piece of cake”.",
+  "steps": [
+   "An idiom is a group of words with a special meaning that is different from the plain words.",
+   "Eating a piece of cake is pleasant and takes no effort.",
+   "So the idiom means something that is very simple to do.",
+   "In the sentence, the first test was not difficult at all.",
+   "The answer is Very easy."
+  ],
+  "wrong": {
+   "Very short": "Very short is about time or length. A short test can still be hard.",
+   "Very sweet": "Very sweet takes the word “cake” word by word, but a test has no taste.",
+   "Very costly": "Very costly means expensive. The idiom says nothing about money."
+  },
+  "tip": "Never read an idiom word by word. Think of the feeling it gives.",
+  "words": [
+   [
+    "idiom",
+    "a phrase with a special meaning"
+   ]
+  ]
+ },
+ "idioms-voice-speech-idioms-2": {
+  "answer": "To get strangers talking",
+  "ask": "We must find what “to break the ice” means.",
+  "steps": [
+   "When strangers meet, everyone is often quiet and shy, as if frozen.",
+   "Someone says a friendly word or tells a joke to remove this stiffness.",
+   "Breaking the “ice” means starting a friendly talk.",
+   "For example, “The game helped to break the ice at the party.”",
+   "The answer is To get strangers talking."
+  ],
+  "wrong": {
+   "To end a long friendship": "To end a long friendship is the opposite idea, because breaking the ice begins friendly contact.",
+   "To make a costly mistake": "To make a costly mistake comes from the word “break”. No damage is meant.",
+   "To cool down after a fight": "To cool down after a fight comes from the word “ice”. The idiom is not about anger."
+  },
+  "tip": "Picture two new classmates. The first “hello” breaks the ice.",
+  "words": [
+   [
+    "strangers",
+    "people who do not know each other"
+   ]
+  ]
+ },
+ "idioms-voice-speech-idioms-3": {
+  "answer": "Postponed",
+  "ask": "We must find the meaning of “put off” in “The match was put off because of rain”.",
+  "steps": [
+   "“Put off” is a phrasal verb: a verb and a small word with a new meaning.",
+   "It means to move an event to a later time.",
+   "Rain often stops a match for the day, and it is played later.",
+   "The word for moving something to later is “postponed”.",
+   "The answer is Postponed."
+  ],
+  "wrong": {
+   "Cancelled": "Cancelled means it will not happen at all. That is “called off”.",
+   "Shortened": "Shortened means made less long. That is “cut short”.",
+   "Continued": "Continued means went on. That is “carried on”."
+  },
+  "tip": "Put off means later. Call off means never.",
+  "words": [
+   [
+    "postponed",
+    "moved to a later time"
+   ]
+  ]
+ },
+ "idioms-voice-speech-idioms-4": {
+  "answer": "Slightly ill",
+  "ask": "We must find the meaning of “under the weather” in “I am feeling a little under the weather today”.",
+  "steps": [
+   "This is an idiom, so it is not really about rain or sun.",
+   "It describes a person’s health.",
+   "It means feeling a bit sick, not very badly.",
+   "The words “a little” and “feeling” agree with a small illness.",
+   "The answer is Slightly ill."
+  ],
+  "wrong": {
+   "Very worried": "Very worried is about the mind and fear, not health.",
+   "Wet and cold": "Wet and cold takes the word “weather” word by word.",
+   "Short of money": "Short of money is a different idea, often said as “hard up”."
+  },
+  "tip": "When “under the weather” comes with “feeling”, think of health.",
+  "words": [
+   [
+    "ill",
+    "sick"
+   ]
+  ]
+ },
+ "idioms-voice-speech-idioms-5": {
+  "answer": "Do the unpleasant job bravely",
+  "ask": "Nobody wanted to give bad news to the director, but Leela decided to “bite the bullet”. We must find the meaning.",
+  "steps": [
+   "“Nobody wanted to tell” shows that the task was unpleasant.",
+   "“But” shows that Leela did something different from the others.",
+   "To bite the bullet means to face a hard job with courage because it must be done.",
+   "So Leela told the director the bad news herself.",
+   "The answer is Do the unpleasant job bravely."
+  ],
+  "wrong": {
+   "Hide the bad news from him": "Hide the bad news from him goes against the word “but”. That would be doing what the others did.",
+   "Blame another person for it": "Blame another person for it is not part of this idiom, and the story names no one to blame.",
+   "Wait for a much better time": "Wait for a much better time is putting the job off, not facing it."
+  },
+  "tip": "The word “but” tells you that the next action is the opposite of avoiding.",
+  "words": [
+   [
+    "director",
+    "a top manager"
+   ],
+   [
+    "bravely",
+    "without fear"
+   ]
+  ]
+ },
+ "idioms-voice-speech-idioms-6": {
+  "answer": "Cancelled",
+  "ask": "A sales team planned a trip, then an urgent order came. We must find the meaning of “called off”. The van and caps are extra details.",
+  "steps": [
+   "The team had planned and booked everything.",
+   "Then the manager spoke about urgent work.",
+   "“Call off” means to decide that a planned event will not happen.",
+   "Nothing in the story gives a new date for the trip.",
+   "The answer is Cancelled."
+  ],
+  "wrong": {
+   "Postponed": "Postponed means moved to a later date. That is “put off”, and no new date is given.",
+   "Announced": "Announced means told to everyone. The trip was stopped, not declared.",
+   "Shortened": "Shortened means made smaller in time. The trip did not take place at all."
+  },
+  "tip": "Learn the pair: call off is cancel, put off is postpone.",
+  "words": [
+   [
+    "urgent",
+    "needing quick action"
+   ]
+  ]
+ },
+ "idioms-voice-speech-idioms-7": {
+  "answer": "up with",
+  "ask": "We must fill the blank in “I cannot put ______ this noise any longer.”",
+  "steps": [
+   "The speaker is leaving for a quieter room, so the noise is hard to bear.",
+   "We need a phrasal verb that means to bear or tolerate.",
+   "“Put up with” has this meaning.",
+   "Full sentence: “I cannot put up with this noise any longer.”",
+   "The answer is up with."
+  ],
+  "wrong": {
+   "off with": "“put off with” does not give the meaning of bearing noise. “Put off” means to delay or to discourage.",
+   "out with": "“put out with” does not work here. “Put out” means to stop a fire or light.",
+   "up for": "“put up for” means to offer something, as in “put up for sale”."
+  },
+  "tip": "“Put up with” equals “tolerate”. Learn it as one block.",
+  "words": [
+   [
+    "tolerate",
+    "accept something unpleasant"
+   ]
+  ]
+ },
+ "idioms-voice-speech-idioms-8": {
+  "answer": "Try harder to improve",
+  "ask": "A student’s marks have dropped. We must find what “pull your socks up” means.",
+  "steps": [
+   "The first part says the marks have gone down.",
+   "The second part says “so you must”, which gives advice for this problem.",
+   "“Pull your socks up” means make a greater effort to improve.",
+   "The idiom is not really about clothing.",
+   "The answer is Try harder to improve."
+  ],
+  "wrong": {
+   "Dress in a smarter way": "Dress in a smarter way takes “socks” word by word.",
+   "Change your subjects": "Change your subjects is a big step that the idiom does not mention.",
+   "Take a short rest": "Take a short rest goes against the idea of working harder."
+  },
+  "tip": "Read the reason before the idiom. Falling marks call for more effort.",
+  "words": [
+   [
+    "term",
+    "a part of the school year"
+   ],
+   [
+    "effort",
+    "hard work"
+   ]
+  ]
+ },
+ "idioms-voice-speech-idioms-9": {
+  "answer": "Get enough money for his needs",
+  "ask": "Raghav has many money problems with his bakery. We must find what “make ends meet” means.",
+  "steps": [
+   "He pays the whole rent alone and flour costs more.",
+   "He sells his scooter and takes a second job to get money.",
+   "“Barely” means only just. He could only just manage.",
+   "To make ends meet means to earn enough to pay for basic needs.",
+   "The answer is Get enough money for his needs."
+  ],
+  "wrong": {
+   "Finish all his work on time": "Finish all his work on time is about time, but the story is about money.",
+   "Bring his family together again": "Bring his family together again takes “meet” word by word. No family problem is mentioned.",
+   "Find a new partner for the shop": "Find a new partner for the shop is not said. He solves the problem with a second job."
+  },
+  "tip": "Words like rent, price and job point to a money idiom.",
+  "words": [
+   [
+    "barely",
+    "only just"
+   ]
+  ]
+ },
+ "idioms-voice-speech-idioms-10": {
+  "answer": "You hit the nail on the head: the cable was the real problem.",
+  "ask": "Four sentences use idioms. We must find the one where the meaning fits the rest of the sentence.",
+  "steps": [
+   "“Hit the nail on the head” means to say exactly what is right.",
+   "In “You hit the nail on the head: the cable was the real problem”, the second part proves that the guess was right.",
+   "So this sentence is used well.",
+   "The correct sentence is “You hit the nail on the head: the cable was the real problem.”"
+  ],
+  "wrong": {
+   "He spilled the beans, so the surprise stayed a secret.": "“spilled the beans” means told a secret, so the surprise could not stay secret.",
+   "She turned a deaf ear and followed every word of my advice.": "“turned a deaf ear” means refused to listen, so she could not follow every word of advice.",
+   "The task was a tall order, so we finished it in a minute.": "“a tall order” means a very hard task, so it would not be done in a minute."
+  },
+  "tip": "Put the meaning in place of the idiom. If the sentence argues with itself, it is wrong.",
+  "words": [
+   [
+    "cable",
+    "a wire that carries power or signal"
+   ]
+  ]
+ },
+ "idioms-voice-speech-voice-1": {
+  "answer": "Rice is grown by farmers in this district.",
+  "ask": "We must change “Farmers grow rice in this district” into the passive.",
+  "steps": [
+   "In the passive, the thing that receives the action comes first: “Rice”.",
+   "The rule: passive = object + form of “be” + third form of the verb + by the doer.",
+   "“Grow” is present simple, so “be” is “is”.",
+   "The third form of “grow” is “grown”.",
+   "Full sentence: “Rice is grown by farmers in this district.”"
+  ],
+  "wrong": {
+   "Rice was grown by farmers in this district.": "“was grown” moves the sentence into the past.",
+   "Rice is being grown by farmers in this district.": "“is being grown” means the action is going on now, which matches “are growing”, not “grow”.",
+   "Rice has grown by farmers in this district.": "“has grown by farmers” has no “been”, so it is not passive."
+  },
+  "tip": "Keep the same time as the first sentence. Change only who comes first.",
+  "words": [
+   [
+    "passive",
+    "a form where the receiver of the action is the subject"
+   ],
+   [
+    "district",
+    "an area of a state"
+   ]
+  ]
+ },
+ "idioms-voice-speech-voice-2": {
+  "answer": "Two men were arrested by the police.",
+  "ask": "We must change “The police arrested two men” into the passive.",
+  "steps": [
+   "The receiver of the action is “two men”, so it comes first.",
+   "“Arrested” is past simple, so the form of “be” is “was” or “were”.",
+   "“Two men” is plural, so we use “were”.",
+   "The third form of “arrest” is “arrested”.",
+   "Full sentence: “Two men were arrested by the police.”"
+  ],
+  "wrong": {
+   "Two men was arrested by the police.": "“was arrested” uses the singular “was” with two men.",
+   "Two men are arrested by the police.": "“are arrested” changes the past into the present.",
+   "Two men had arrested the police.": "“had arrested the police” turns the meaning round, so the men arrest the police."
+  },
+  "tip": "Check two things: the time of the verb and the number of the new subject.",
+  "words": [
+   [
+    "arrested",
+    "caught by the police"
+   ]
+  ]
+ },
+ "idioms-voice-speech-voice-3": {
+  "answer": "The report will be written by her.",
+  "ask": "We must change “She will write the report” into the passive.",
+  "steps": [
+   "The receiver, “the report”, comes first.",
+   "The rule for “will”: will + be + third form.",
+   "The third form of “write” is “written”.",
+   "“She” moves to the end as “by her”.",
+   "Full sentence: “The report will be written by her.”"
+  ],
+  "wrong": {
+   "The report will be wrote by her.": "“will be wrote” uses the second form, but the passive needs “written”.",
+   "The report would be written by her.": "“would be written” changes “will” to “would” without any reason.",
+   "The report will written by her.": "“will written” leaves out “be”, so the sentence is not passive."
+  },
+  "tip": "Write, wrote, written. The passive always takes the last one.",
+  "words": [
+   [
+    "report",
+    "a written account"
+   ]
+  ]
+ },
+ "idioms-voice-speech-voice-4": {
+  "answer": "The gate must be locked by you.",
+  "ask": "We must change “You must lock the gate” into the passive.",
+  "steps": [
+   "The receiver, “the gate”, comes first.",
+   "After a helping word like “must”, the rule is must + be + third form.",
+   "The third form of “lock” is “locked”.",
+   "“You” becomes “by you” at the end.",
+   "Full sentence: “The gate must be locked by you.”"
+  ],
+  "wrong": {
+   "The gate must locked by you.": "“must locked” leaves out “be”.",
+   "The gate must have locked by you.": "“must have locked” has no “be” and also talks about the past.",
+   "The gate must be lock by you.": "“must be lock” uses the plain verb, but we need “locked”."
+  },
+  "tip": "must be, can be, should be, then the third form.",
+  "words": [
+   [
+    "lock",
+    "close with a key"
+   ]
+  ]
+ },
+ "idioms-voice-speech-voice-5": {
+  "answer": "The invitations have been sent by them.",
+  "ask": "We must change “They have sent the invitations” into the passive.",
+  "steps": [
+   "The receiver, “the invitations”, comes first.",
+   "The rule for “have sent”: have been + third form.",
+   "“Invitations” is plural, so we keep “have”.",
+   "The third form of “send” is “sent”.",
+   "Full sentence: “The invitations have been sent by them.”"
+  ],
+  "wrong": {
+   "The invitations has been sent by them.": "“has been sent” uses “has” with a plural subject.",
+   "The invitations have sent by them.": "“have sent” without “been” says the invitations sent something.",
+   "The invitations are being sent by them.": "“are being sent” means the sending is going on now, but it is already done."
+  },
+  "tip": "has or have + verb in the active becomes has or have + been + verb in the passive.",
+  "words": [
+   [
+    "invitations",
+    "cards or messages that ask people to come"
+   ]
+  ]
+ },
+ "idioms-voice-speech-voice-6": {
+  "answer": "the pump was being repaired by the plumber",
+  "ask": "A plumber was repairing a pump when the speaker left. We only need to change “the plumber was repairing the pump” into the passive. The other details are background.",
+  "steps": [
+   "The receiver, “the pump”, comes first.",
+   "“Was repairing” shows an action going on in the past.",
+   "The rule: was + being + third form.",
+   "The third form is “repaired”, and the doer goes after “by”.",
+   "Result: “the pump was being repaired by the plumber”."
+  ],
+  "wrong": {
+   "the pump was repaired by the plumber": "“was repaired” shows a finished action, but the work was still going on.",
+   "the pump had been repaired by the plumber": "“had been repaired” means the repair was complete before that time.",
+   "the pump is being repaired by the plumber": "“is being repaired” moves the action to now."
+  },
+  "tip": "Active “was doing” becomes passive “was being done”.",
+  "words": [
+   [
+    "plumber",
+    "a person who repairs water pipes"
+   ]
+  ]
+ },
+ "idioms-voice-speech-voice-7": {
+  "answer": "Let the lights be switched off.",
+  "ask": "We must change the order “Switch off the lights” into the passive.",
+  "steps": [
+   "This sentence is a command. It has no subject.",
+   "The rule for orders: Let + object + be + third form.",
+   "The object is “the lights” and the third form is “switched off”.",
+   "After “let” we do not use “to”.",
+   "Full sentence: “Let the lights be switched off.”"
+  ],
+  "wrong": {
+   "Let the lights to be switched off.": "“Let the lights to be” adds “to” after “let”.",
+   "The lights are being switched off.": "“The lights are being switched off” only tells what is happening. It is no longer an order.",
+   "Let the lights switched off.": "“Let the lights switched off” leaves out “be”."
+  },
+  "tip": "For orders, remember “Let it be done”.",
+  "words": [
+   [
+    "command",
+    "an order"
+   ]
+  ]
+ },
+ "idioms-voice-speech-voice-8": {
+  "answer": "The old man was looked after by the nurse.",
+  "ask": "We must change “The nurse looked after the old man” into the passive.",
+  "steps": [
+   "“Looked after” means took care of. The two words work as one verb.",
+   "The receiver, “the old man”, comes first.",
+   "The past form of “be” for one person is “was”.",
+   "We keep “after” with “looked” and then add “by”.",
+   "Full sentence: “The old man was looked after by the nurse.”"
+  ],
+  "wrong": {
+   "The old man was looked by the nurse.": "“was looked by” drops “after”, so the meaning of care is lost.",
+   "The old man was looked after the nurse.": "“looked after the nurse” drops “by”, so the old man seems to care for the nurse.",
+   "The old man is looked after by the nurse.": "“is looked after” changes the past into the present."
+  },
+  "tip": "Two small words in a row, “after by”, are correct here.",
+  "words": [
+   [
+    "looked after",
+    "took care of"
+   ]
+  ]
+ },
+ "idioms-voice-speech-voice-9": {
+  "answer": "By whom was this code written?",
+  "ask": "We must change the question “Who wrote this code?” into the passive.",
+  "steps": [
+   "“Who” is the doer, so it becomes “By whom”.",
+   "“Wrote” is past, so the form of “be” is “was”.",
+   "In a question, “was” comes before the subject “this code”.",
+   "The third form of “write” is “written”.",
+   "Full sentence: “By whom was this code written?”"
+  ],
+  "wrong": {
+   "By whom this code was written?": "“By whom this code was written?” keeps the statement order, but a question needs “was” first.",
+   "By whom was this code wrote?": "“written” is needed, not “wrote”, after “was”.",
+   "By whom is this code written?": "“is this code written” changes the past into the present."
+  },
+  "tip": "Who becomes “By whom”, then the helping word, then the subject.",
+  "words": [
+   [
+    "code",
+    "the lines of a computer program"
+   ]
+  ]
+ },
+ "idioms-voice-speech-voice-10": {
+  "answer": "Your claim of ₹4,500 has been approved by the finance head.",
+  "ask": "We read an email from the accounts team. We must put its first line, “The finance head has approved your claim of ₹4,500”, into the passive.",
+  "steps": [
+   "The receiver is “your claim of ₹4,500”, so it comes first.",
+   "“Has approved” is present perfect.",
+   "The rule: has + been + third form.",
+   "The doer goes after “by”: “by the finance head”.",
+   "Full sentence: “Your claim of ₹4,500 has been approved by the finance head.”"
+  ],
+  "wrong": {
+   "Your claim of ₹4,500 is being approved by the finance head.": "“is being approved” means the approval is still going on, but it is complete.",
+   "Your claim of ₹4,500 will be approved by the finance head.": "“will be approved” moves the approval to the future.",
+   "Your claim of ₹4,500 has approved the finance head.": "“has approved the finance head” says the claim approved the head, which is the wrong way round."
+  },
+  "tip": "Use only the sentence the question asks for. Look for “been” after “has”.",
+  "words": [
+   [
+    "claim",
+    "a request for money"
+   ],
+   [
+    "approved",
+    "agreed to"
+   ]
+  ]
+ },
+ "idioms-voice-speech-speech-1": {
+  "answer": "Ravi said that he was tired.",
+  "ask": "Ravi said, “I am tired.” We must report this in our own words.",
+  "steps": [
+   "“I” means Ravi, so it becomes “he”.",
+   "The reporting verb “said” is past, so “am” goes back to “was”.",
+   "We can join the two parts with “that”.",
+   "Full sentence: “Ravi said that he was tired.”"
+  ],
+  "wrong": {
+   "Ravi said that I was tired.": "“I was tired” says that the speaker of the report was tired, not Ravi.",
+   "Ravi told that he was tired.": "“told that” has no person after “told”. We say “told me that”.",
+   "Ravi said that he had tired.": "“had tired” is wrong, because “tired” is a describing word that needs “was”."
+  },
+  "tip": "Change the person first, then move the tense one step back.",
+  "words": [
+   [
+    "reported speech",
+    "telling what someone said without the exact words"
+   ]
+  ]
+ },
+ "idioms-voice-speech-speech-2": {
+  "answer": "The teacher told us to open our books.",
+  "ask": "The teacher gave the order “Open your books” to us. We must report it.",
+  "steps": [
+   "This is a command, not a statement.",
+   "The rule: told + person + to + verb.",
+   "The person is “us”.",
+   "“Your books” means our books.",
+   "Full sentence: “The teacher told us to open our books.”"
+  ],
+  "wrong": {
+   "The teacher told us open our books.": "“told us open” leaves out “to”.",
+   "The teacher said us to open our books.": "“said us” is not English. “Said” needs “to” before a person.",
+   "The teacher told us that open our books.": "“told us that open” uses “that” before an order, which does not work."
+  },
+  "tip": "For orders, use “told someone to do something”.",
+  "words": [
+   [
+    "command",
+    "an order"
+   ]
+  ]
+ },
+ "idioms-voice-speech-speech-3": {
+  "answer": "Mina asked me where I lived.",
+  "ask": "Mina asked me, “Where do you live?” We must report the question.",
+  "steps": [
+   "Keep the question word “where”.",
+   "A reported question uses statement order: subject before verb.",
+   "“Do” disappears and “live” moves back to “lived”.",
+   "“You” means me, so it becomes “I”.",
+   "Full sentence: “Mina asked me where I lived.”"
+  ],
+  "wrong": {
+   "Mina asked me where did I live.": "“did I live” keeps the question order, which is not allowed in reported speech.",
+   "Mina asked me where do I live.": "“do I live” keeps “do” and the present tense.",
+   "Mina asked me that where I lived.": "“that where” uses two joining words. “Where” alone is enough."
+  },
+  "tip": "No “do”, “does” or “did” in a reported question.",
+  "words": [
+   [
+    "reported question",
+    "a question told in your own words"
+   ]
+  ]
+ },
+ "idioms-voice-speech-speech-4": {
+  "answer": "Sita said that she had finished.",
+  "ask": "Sita said, “I have finished.” We must report it.",
+  "steps": [
+   "“I” means Sita, so it becomes “she”.",
+   "“Said” is past, so “have finished” goes back to “had finished”.",
+   "Join with “that”.",
+   "Full sentence: “Sita said that she had finished.”"
+  ],
+  "wrong": {
+   "Sita said that I had finished.": "“I had finished” says that the reporter finished, not Sita.",
+   "Sita told that she had finished.": "“told that” needs a person after “told”.",
+   "Sita said that she have finished.": "“she have” is wrong in two ways: “have” does not agree with “she”, and it did not move back."
+  },
+  "tip": "After a past verb like “said”, “have” or “has” usually becomes “had” in reported speech.",
+  "words": [
+   [
+    "finished",
+    "completed"
+   ]
+  ]
+ },
+ "idioms-voice-speech-speech-5": {
+  "answer": "The guard asked us if we had shown our passes.",
+  "ask": "The guard asked us, “Have you shown your passes?” We must report the question.",
+  "steps": [
+   "It is a yes or no question, so we use “if”.",
+   "After “if”, put the subject first and then the verb.",
+   "“You” and “your” mean us, so they become “we” and “our”.",
+   "“Have shown” goes back to “had shown”.",
+   "Full sentence: “The guard asked us if we had shown our passes.”"
+  ],
+  "wrong": {
+   "The guard asked us if had we shown our passes.": "“if had we shown” keeps the question order.",
+   "The guard asked us that we had shown our passes.": "“asked us that” turns the question into a statement.",
+   "The guard asked us if you had shown your passes.": "“if you had shown your passes” does not change “you” and “your” to match the speaker."
+  },
+  "tip": "Yes or no question: if + subject + verb.",
+  "words": [
+   [
+    "passes",
+    "cards that allow entry"
+   ]
+  ]
+ },
+ "idioms-voice-speech-speech-6": {
+  "answer": "She told the batch that they would get their ID cards the next day.",
+  "ask": "On 5 May a training head said, “You will get your ID cards tomorrow.” Kunal reports it on 20 May. The other details are not needed.",
+  "steps": [
+   "“You” is the batch, so it becomes “they” and “your” becomes “their”.",
+   "“Will” moves back to “would”.",
+   "Her “tomorrow” was 6 May. On 20 May, “tomorrow” would mean 21 May.",
+   "So we change it to “the next day”.",
+   "Full sentence: “She told the batch that they would get their ID cards the next day.”"
+  ],
+  "wrong": {
+   "She told the batch that they will get their ID cards tomorrow.": "“will get” keeps the future form instead of “would”.",
+   "She told the batch that they would get their ID cards tomorrow.": "“tomorrow” points to the day after 20 May, which is not what she meant.",
+   "She told the batch that you would get your ID cards the next day.": "“you would get your” keeps the old “you”, but Kunal is telling about the batch."
+  },
+  "tip": "When the report is on a different day, tomorrow becomes “the next day”.",
+  "words": [
+   [
+    "batch",
+    "a group who join together"
+   ]
+  ]
+ },
+ "idioms-voice-speech-speech-7": {
+  "answer": "“I lost my purse yesterday.”",
+  "ask": "The report is “Nisha said that she had lost her purse the day before.” We must find her exact words.",
+  "steps": [
+   "We work backwards from reported speech.",
+   "“She” and “her” become “I” and “my”.",
+   "“The day before” becomes “yesterday”.",
+   "“Had lost” goes back to “lost”, because “yesterday” takes the simple past.",
+   "Her words were “I lost my purse yesterday.”"
+  ],
+  "wrong": {
+   "“I have lost my purse yesterday.”": "“I have lost ... yesterday” joins “have lost” with a finished time, which is not allowed.",
+   "“I lose my purse yesterday.”": "“I lose” is present tense and does not fit “yesterday”.",
+   "“I lost my purse the next day.”": "“the next day” is a reported speech phrase and points to a later day, not an earlier one."
+  },
+  "tip": "The day before means yesterday. The next day means tomorrow.",
+  "words": [
+   [
+    "purse",
+    "a small bag for money"
+   ]
+  ]
+ },
+ "idioms-voice-speech-speech-8": {
+  "answer": "The doctor told Imran not to eat oily food.",
+  "ask": "The doctor said to Imran, “Do not eat oily food.” We must report it.",
+  "steps": [
+   "This is a negative order.",
+   "The rule: told + person + not to + verb.",
+   "The person is Imran.",
+   "The verb stays in its plain form, “eat”.",
+   "Full sentence: “The doctor told Imran not to eat oily food.”"
+  ],
+  "wrong": {
+   "The doctor told Imran do not eat oily food.": "“told Imran do not eat” keeps the direct words without “to”.",
+   "The doctor said Imran not to eat oily food.": "“said Imran” is wrong, because “said” needs “to” before a person.",
+   "The doctor told Imran that not eat oily food.": "“that not eat” uses “that” before an order and has no “to”."
+  },
+  "tip": "“Do not” becomes “not to”.",
+  "words": [
+   [
+    "oily",
+    "full of oil"
+   ]
+  ]
+ },
+ "idioms-voice-speech-speech-9": {
+  "answer": "He asked her if she was travelling alone.",
+  "ask": "A clerk asked Fatima, “Are you travelling alone?” We must report the question. The bags and stamps are extra.",
+  "steps": [
+   "It is a yes or no question, so use “if”.",
+   "The subject comes before the verb after “if”.",
+   "“You” means Fatima, so it becomes “she”.",
+   "“Are travelling” moves back to “was travelling”.",
+   "Full sentence: “He asked her if she was travelling alone.”"
+  ],
+  "wrong": {
+   "He asked her that she was travelling alone.": "“asked her that” is used for statements, not for questions.",
+   "He asked her was she travelling alone.": "“was she travelling” keeps the question order.",
+   "He asked her if you were travelling alone.": "“if you were travelling” does not change “you” to “she”."
+  },
+  "tip": "Look for “if + subject + verb”.",
+  "words": [
+   [
+    "alone",
+    "without anyone else"
+   ]
+  ]
+ },
+ "idioms-voice-speech-speech-10": {
+  "answer": "Deepak told me that he had seen my brother there.",
+  "ask": "Deepak said to me, “I saw your brother there.” We must report it.",
+  "steps": [
+   "“I” means Deepak, so it becomes “he”.",
+   "“Your brother” is my brother, so it becomes “my brother”.",
+   "“Saw” goes one step back to “had seen”.",
+   "“Told” takes the person directly: “told me”.",
+   "Full sentence: “Deepak told me that he had seen my brother there.”"
+  ],
+  "wrong": {
+   "Deepak told me that he had seen your brother there.": "“your brother” still points to the listener of the report, not to me.",
+   "Deepak told me that I had seen my brother there.": "“that I had seen” says I did the seeing, but Deepak did.",
+   "Deepak told to me that he had seen my brother there.": "“told to me” adds “to” after “told”."
+  },
+  "tip": "Change each pronoun by asking who is speaking and who is spoken to.",
+  "words": [
+   [
+    "pronoun",
+    "a word like I, he or your"
+   ]
+  ]
+ },
+ "idioms-voice-speech-one-word-1": {
+  "answer": "bilingual",
+  "ask": "We need one word for a person who speaks two languages well.",
+  "steps": [
+   "“Bi” means two.",
+   "“Lingual” is about language or the tongue.",
+   "So “bilingual” means able to use two languages.",
+   "For example, “She is bilingual in Tamil and English.”",
+   "The answer is bilingual."
+  ],
+  "wrong": {
+   "bilateral": "bilateral means between two sides, as in a bilateral talk between two countries.",
+   "biannual": "biannual means happening two times in a year.",
+   "biological": "biological means connected with living things. It has no link with languages."
+  },
+  "tip": "Look for “lingu”, which means language.",
+  "words": [
+   [
+    "bilingual",
+    "speaking two languages"
+   ]
+  ]
+ },
+ "idioms-voice-speech-one-word-2": {
+  "answer": "anonymous",
+  "ask": "We need one word for a letter that does not show the writer’s name.",
+  "steps": [
+   "The letter hides who wrote it.",
+   "“Anonymous” means with no name given.",
+   "“An” means without.",
+   "For example, “an anonymous letter”.",
+   "The answer is anonymous."
+  ],
+  "wrong": {
+   "unanimous": "unanimous means agreed by everyone, as in a unanimous vote.",
+   "autonomous": "autonomous means able to rule itself. It begins with “auto”, meaning self.",
+   "famous": "famous means well known, which is the opposite of hiding the name."
+  },
+  "tip": "Anonymous and unanimous sound alike. Anonymous is “no name”. Unanimous is “all agree”.",
+  "words": [
+   [
+    "anonymous",
+    "without a name"
+   ]
+  ]
+ },
+ "idioms-voice-speech-one-word-3": {
+  "answer": "a herbivore",
+  "ask": "We need the word for an animal that eats only plants.",
+  "steps": [
+   "“Vore” means eater.",
+   "“Herbi” comes from “herb”, a plant.",
+   "So a herbivore eats plants only, like a cow or a goat.",
+   "The answer is a herbivore."
+  ],
+  "wrong": {
+   "a carnivore": "a carnivore eats meat, like a lion.",
+   "an omnivore": "an omnivore eats both plants and meat, because “omni” means all.",
+   "a predator": "a predator is an animal that hunts other animals."
+  },
+  "tip": "Herb means plant, carni means meat, omni means all.",
+  "words": [
+   [
+    "herbivore",
+    "a plant eater"
+   ]
+  ]
+ },
+ "idioms-voice-speech-one-word-4": {
+  "answer": "a paediatrician",
+  "ask": "We need the word for a doctor who treats children.",
+  "steps": [
+   "Each kind of doctor has a special name.",
+   "“Paed” is a word part that means child.",
+   "So a paediatrician is a children’s doctor.",
+   "The answer is a paediatrician."
+  ],
+  "wrong": {
+   "a cardiologist": "a cardiologist treats the heart, because “cardio” means heart.",
+   "a dermatologist": "a dermatologist treats the skin, because “derma” means skin.",
+   "an optician": "an optician makes and sells glasses for the eyes."
+  },
+  "tip": "Link “paed” with paediatric wards, where sick children stay.",
+  "words": [
+   [
+    "paediatrician",
+    "a doctor for children"
+   ]
+  ]
+ },
+ "idioms-voice-speech-one-word-5": {
+  "answer": "Optimist",
+  "ask": "Varun expects good results even after three losses. We need one word for him.",
+  "steps": [
+   "He “always expects good results”.",
+   "A person who hopes for good things is an optimist.",
+   "The losses do not change his hope, which proves it.",
+   "The answer is Optimist."
+  ],
+  "wrong": {
+   "Pessimist": "Pessimist is a person who expects bad results. This is the opposite.",
+   "Opponent": "Opponent is a person or team that plays against you.",
+   "Novice": "Novice is a person who is new to something. Nothing says Varun is new."
+  },
+  "tip": "Optimist and pessimist are an exam pair. “Opti” is the bright side.",
+  "words": [
+   [
+    "optimist",
+    "a hopeful person"
+   ]
+  ]
+ },
+ "idioms-voice-speech-one-word-6": {
+  "answer": "was irreparable",
+  "ask": "A flood damaged a bridge and it could not be repaired. We need one word for “could not be repaired”.",
+  "steps": [
+   "“Ir” at the start of a word often means not.",
+   "“Reparable” means able to be repaired.",
+   "So “irreparable” means not able to be repaired.",
+   "The need for a new bridge agrees with this.",
+   "The answer is was irreparable."
+  ],
+  "wrong": {
+   "was irrelevant": "was irrelevant means not connected with the subject.",
+   "was irregular": "was irregular means not even or not following rules.",
+   "was irresponsible": "was irresponsible means careless, and it describes people."
+  },
+  "tip": "Find the root word inside: irreparable has “repair”.",
+  "words": [
+   [
+    "irreparable",
+    "cannot be fixed"
+   ]
+  ]
+ },
+ "idioms-voice-speech-one-word-7": {
+  "answer": "inevitable",
+  "ask": "With heavy rain and no drains, a flood was sure to happen. We need one word for “certain and could not be avoided”.",
+  "steps": [
+   "“In” often means not.",
+   "“Evitable” means able to be avoided.",
+   "So “inevitable” means not able to be avoided.",
+   "Full sentence: “a flood was inevitable.”",
+   "The answer is inevitable."
+  ],
+  "wrong": {
+   "inaudible": "inaudible means too quiet to be heard.",
+   "invaluable": "invaluable means very useful or precious, even though it begins with “in”.",
+   "inedible": "inedible means not fit to be eaten."
+  },
+  "tip": "Invaluable does not mean “not valuable”. It means priceless.",
+  "words": [
+   [
+    "inevitable",
+    "sure to happen"
+   ]
+  ]
+ },
+ "idioms-voice-speech-one-word-8": {
+  "answer": "claustrophobia",
+  "ask": "Tara climbs to the sixth floor but fears small closed spaces such as a lift. We must name her fear.",
+  "steps": [
+   "“Phobia” means a strong fear.",
+   "She fears closed places.",
+   "The fear of closed places is claustrophobia.",
+   "She is not afraid of heights, so that fear is ruled out.",
+   "The answer is claustrophobia."
+  ],
+  "wrong": {
+   "acrophobia": "acrophobia is the fear of heights, but the question says she does not have it.",
+   "hydrophobia": "hydrophobia is the fear of water, and water is not mentioned.",
+   "xenophobia": "xenophobia is the fear or dislike of foreigners."
+  },
+  "tip": "Link “claustro” with “closed”.",
+  "words": [
+   [
+    "claustrophobia",
+    "fear of closed spaces"
+   ]
+  ]
+ },
+ "idioms-voice-speech-one-word-9": {
+  "answer": "An autobiography",
+  "ask": "Mr Thomas is writing the story of his own life. We must name the kind of book.",
+  "steps": [
+   "“Auto” means self.",
+   "“Bio” means life.",
+   "“Graphy” means writing.",
+   "So an autobiography is a person’s life written by that person.",
+   "The answer is An autobiography."
+  ],
+  "wrong": {
+   "A biography": "A biography is a life story written by another person.",
+   "An anthology": "An anthology is a collection of poems or stories.",
+   "A bibliography": "A bibliography is a list of books used for a piece of work."
+  },
+  "tip": "If the writer and the subject are the same person, add “auto”.",
+  "words": [
+   [
+    "publisher",
+    "a company that prints and sells books"
+   ]
+  ]
+ },
+ "idioms-voice-speech-one-word-10": {
+  "answer": "Impromptu",
+  "ask": "Latha had to speak with no preparation. We need one word for her speech.",
+  "steps": [
+   "The guest did not come, so she had no time to plan.",
+   "“Impromptu” means done on the spot without preparing.",
+   "For example, “an impromptu speech”.",
+   "The answer is Impromptu."
+  ],
+  "wrong": {
+   "Improper": "Improper means not right or not suitable.",
+   "Impartial": "Impartial means not taking any side.",
+   "Important": "Important means of great value. It says nothing about preparation."
+  },
+  "tip": "Impromptu is like “prompt”: done right away.",
+  "words": [
+   [
+    "impromptu",
+    "without preparation"
+   ]
+  ]
+ },
+ "idioms-voice-speech-1": {
+  "answer": "To stop working",
+  "ask": "We must find the meaning of “to call it a day”.",
+  "steps": [
+   "This idiom is used when people finish their work for now.",
+   "For example, “We are tired, let us call it a day.”",
+   "It means to stop working.",
+   "The answer is To stop working."
+  ],
+  "wrong": {
+   "To phone someone daily": "To phone someone daily takes “call” and “day” word by word.",
+   "To start early": "To start early is the opposite, because the idiom is about ending.",
+   "To name a date": "To name a date also takes “call” and “day” word by word."
+  },
+  "tip": "Picture the office at evening: “Let us call it a day” means go home.",
+  "words": [
+   [
+    "idiom",
+    "a phrase with a special meaning"
+   ]
+  ],
+  "rules": [
+   "idioms-voice-speech/idioms/not-word-by-word"
+  ]
+ },
+ "idioms-voice-speech-2": {
+  "answer": "The app is being tested by the team.",
+  "ask": "We must change “The team is testing the app” into the passive.",
+  "steps": [
+   "The receiver, “the app”, comes first.",
+   "“Is testing” shows an action going on now.",
+   "The rule: is being + third form.",
+   "The doer goes after “by”.",
+   "Full sentence: “The app is being tested by the team.”"
+  ],
+  "wrong": {
+   "The app was tested by the team.": "“was tested” moves the action to the past.",
+   "The app has been tested by the team.": "“has been tested” means the testing is finished.",
+   "The app is tested by the team.": "“is tested” matches “tests”, a regular action, not one going on now."
+  },
+  "tip": "“ing” in the active means “being” in the passive.",
+  "words": [
+   [
+    "app",
+    "a program on a phone or computer"
+   ]
+  ]
+ },
+ "idioms-voice-speech-3": {
+  "answer": "illegible",
+  "ask": "We need one word for handwriting that cannot be read.",
+  "steps": [
+   "“Il” at the start means not.",
+   "“Legible” means clear enough to read.",
+   "So “illegible” means not able to be read.",
+   "The answer is illegible."
+  ],
+  "wrong": {
+   "eligible": "eligible means fit to be chosen, for a job or an exam.",
+   "illiterate": "illiterate describes a person who cannot read or write, not the writing.",
+   "invisible": "invisible means not able to be seen. Poor handwriting can still be seen."
+  },
+  "tip": "Illegible is about the writing. Illiterate is about the person.",
+  "words": [
+   [
+    "illegible",
+    "cannot be read"
+   ]
+  ]
+ },
+ "idioms-voice-speech-4": {
+  "answer": "He said that he would finish it the next day.",
+  "ask": "He said, “I will finish it tomorrow.” We must report it.",
+  "steps": [
+   "“I” means the man, so it becomes “he”.",
+   "“Will” moves back to “would”.",
+   "“Tomorrow” becomes “the next day”.",
+   "Join with “that”.",
+   "Full sentence: “He said that he would finish it the next day.”"
+  ],
+  "wrong": {
+   "He said he will finish it tomorrow.": "“will finish it tomorrow” keeps the old tense and time word.",
+   "He said that he would finish it tomorrow.": "“would finish it tomorrow” changes “will” but forgets “tomorrow”.",
+   "He said that I would finish it the next day.": "“I would finish” says the reporter will do it, not him."
+  },
+  "tip": "Check three changes: person, tense and time word.",
+  "words": [
+   [
+    "reported",
+    "told again in your own words"
+   ]
+  ]
+ },
+ "idioms-voice-speech-5": {
+  "answer": "Very rarely",
+  "ask": "We must find the meaning of “once in a blue moon”.",
+  "steps": [
+   "A “blue moon” is something that is seen very seldom.",
+   "So “once in a blue moon” means only on a rare occasion.",
+   "For example, “He visits us once in a blue moon.”",
+   "The answer is Very rarely."
+  ],
+  "wrong": {
+   "Every month": "Every month is a regular time, but the idiom is not regular.",
+   "At night": "At night takes the word “moon” word by word.",
+   "Very often": "Very often is the opposite meaning."
+  },
+  "tip": "“Blue moon” means “hardly ever”.",
+  "words": [
+   [
+    "rarely",
+    "not often"
+   ]
+  ],
+  "rules": [
+   "idioms-voice-speech/idioms/not-word-by-word"
+  ]
+ },
+ "idioms-voice-speech-6": {
+  "answer": "unanimous",
+  "ask": "We need one word for a decision that everyone agrees with.",
+  "steps": [
+   "“Un” here comes from a word meaning one.",
+   "“Unanimous” means all are of one mind.",
+   "For example, “a unanimous vote”.",
+   "The answer is unanimous."
+  ],
+  "wrong": {
+   "anonymous": "anonymous means without a name.",
+   "ambiguous": "ambiguous means having two or more meanings.",
+   "autonomous": "autonomous means self-ruling, free to make its own decisions."
+  },
+  "tip": "“Uni” means one, as in unity. All minds become one.",
+  "words": [
+   [
+    "unanimous",
+    "agreed by all"
+   ]
+  ]
+ }
+}

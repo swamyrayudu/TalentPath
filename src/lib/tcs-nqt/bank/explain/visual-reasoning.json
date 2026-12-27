@@ -1,0 +1,1093 @@
+{
+ "visual-reasoning-mirror-water-1": {
+  "answer": "Left and right swapped",
+  "ask": "The card says PEN and a mirror stands on its right. We must say what the mirror shows. Look at how the order and the shape of the letters change.",
+  "steps": [
+   "A side mirror swaps left and right. Top and bottom stay the same.",
+   "The letter nearest the mirror, N, appears nearest in the image too. So reading left to right you see N, E, P.",
+   "Each letter is also turned left to right.",
+   "So the picture to choose is the one where left and right are swapped: the order is reversed and every letter is turned."
+  ],
+  "wrong": {
+   "Upside down": "An upside down picture is what water below the card would show, not a side mirror.",
+   "Letters in reverse order, not turned": "Reversed order with normal letters forgets that each letter is also turned.",
+   "Each letter turned, order kept": "Turned letters in the same order forgets that the whole word flips, so the order changes too."
+  },
+  "tip": "Think of the word AMBULANCE written backwards on the front of an ambulance.",
+  "words": [
+   [
+    "mirror",
+    "a glass that shows your image"
+   ]
+  ]
+ },
+ "visual-reasoning-mirror-water-2": {
+  "answer": "Upside down, order kept",
+  "ask": "LAKE is painted above still water. We must pick its reflection. Check which way the letters turn.",
+  "steps": [
+   "Water below works like a mirror lying flat.",
+   "It swaps top and bottom only.",
+   "Left and right do not change, so the order stays L, A, K, E.",
+   "Each letter is turned upside down.",
+   "So the reflection is upside down, with the order kept."
+  ],
+  "wrong": {
+   "Left and right swapped": "Swapping left and right is what a side mirror does.",
+   "Upside down and in reverse order": "Water does not reverse the order, so L stays on the left.",
+   "Letters in reverse order, not turned": "Normal letters in reverse order is not a reflection at all."
+  },
+  "tip": "Water: order stays, letters flip. Side mirror: order flips too.",
+  "words": [
+   [
+    "reflection",
+    "the image seen in water or a mirror"
+   ]
+  ]
+ },
+ "visual-reasoning-mirror-water-3": {
+  "answer": "3:00",
+  "ask": "A clock without numbers looks like 9:00 in a mirror. We must find the real time.",
+  "steps": [
+   "A mirror swaps left and right.",
+   "The hour hand that looks like it points left to 9 really points right to 3.",
+   "The minute hand at 12 stays at 12.",
+   "So the real time is 3:00.",
+   "By the rule: 12:00 − 9:00 = 3:00."
+  ],
+  "wrong": {
+   "9:00": "9:00 ignores the swap made by the mirror.",
+   "6:00": "6:00 would need the hour hand to point down.",
+   "12:00": "12:00 would need both hands to point up."
+  },
+  "tip": "Real time + mirror time = 12 hours.",
+  "words": [
+   [
+    "seems",
+    "looks like"
+   ]
+  ]
+ },
+ "visual-reasoning-mirror-water-4": {
+  "answer": "TOOT",
+  "ask": "We must find the word that looks the same in a mirror on its right.",
+  "steps": [
+   "A side mirror reverses the order of letters and turns each letter.",
+   "So the word must read the same from both ends.",
+   "Each letter must also look the same when turned, such as A, H, I, M, O, T, U, V, W, X, Y.",
+   "TOOT reads the same backwards and uses only T and O.",
+   "So the answer is TOOT."
+  ],
+  "wrong": {
+   "NOON": "NOON reads the same backwards, but N changes its slant in a mirror.",
+   "PEEP": "PEEP reads the same backwards, but P and E change when turned.",
+   "LEVEL": "LEVEL reads the same backwards, but L and E change when turned."
+  },
+  "tip": "Two tests: same from both ends, and only left right symmetric letters.",
+  "words": [
+   [
+    "symmetric",
+    "two halves match"
+   ]
+  ]
+ },
+ "visual-reasoning-mirror-water-5": {
+  "answer": "Left and right swapped",
+  "ask": "GRAPES is on a card with a mirror on its right. We must describe the image. Watch the order and the shape of the letters.",
+  "steps": [
+   "A side mirror swaps left and right.",
+   "The S is nearest the mirror, so it comes first when you read the image from left to right. The order becomes S, E, P, A, R, G.",
+   "Every letter is turned left to right as well.",
+   "So the right picture is the one with left and right swapped, order reversed and letters turned."
+  ],
+  "wrong": {
+   "Upside down": "An upside down picture is a water reflection.",
+   "Letters in reverse order, not turned": "Reversed order with normal letters forgets to turn each letter.",
+   "Each letter turned, order kept": "Turned letters in the old order forgets to reverse the whole word."
+  },
+  "tip": "Check the first and last letters first. G must go to the right end.",
+  "words": [
+   [
+    "card",
+    "a piece of thick paper"
+   ]
+  ]
+ },
+ "visual-reasoning-mirror-water-6": {
+  "answer": "4:40",
+  "ask": "A clock without numbers looks like 7:20 in a mirror. We must find the real time.",
+  "steps": [
+   "Real time = 12:00 − mirror time.",
+   "Write 12:00 as 11:60 to make subtracting easy.",
+   "11 − 7 = 4 hours.",
+   "60 − 20 = 40 minutes.",
+   "So the real time is 4:40."
+  ],
+  "wrong": {
+   "5:40": "5:40 takes the hour from 12 instead of 11.",
+   "4:20": "4:20 keeps the minutes unchanged.",
+   "5:20": "5:20 takes the hour from 12 and keeps the minutes."
+  },
+  "tip": "Check: 4:40 + 7:20 = 12:00.",
+  "words": [
+   [
+    "mirror time",
+    "the time the image seems to show"
+   ]
+  ]
+ },
+ "visual-reasoning-mirror-water-7": {
+  "answer": "Upside down, order kept",
+  "ask": "FR45Z is painted above still water. We must pick its reflection. Check the order and whether each mark is flipped.",
+  "steps": [
+   "Water swaps top and bottom only.",
+   "Left and right stay, so the order remains F, R, 4, 5, Z.",
+   "Each letter and number is turned upside down.",
+   "So the reflection is upside down with the order kept."
+  ],
+  "wrong": {
+   "Left and right swapped": "Left and right swapping belongs to a mirror on the side.",
+   "Upside down and in reverse order": "Water never reverses the order of the characters.",
+   "Letters in reverse order, not turned": "Normal letters in reverse order is not how any reflection looks."
+  },
+  "tip": "In water pictures, the first character stays first.",
+  "words": [
+   [
+    "still water",
+    "water that is not moving"
+   ]
+  ]
+ },
+ "visual-reasoning-mirror-water-8": {
+  "answer": "MAXAM",
+  "ask": "We must find the word that looks the same in a side mirror.",
+  "steps": [
+   "The word must read the same from left and right.",
+   "All its letters must look the same when turned: A, H, I, M, O, T, U, V, W, X, Y.",
+   "MAXAM reads the same both ways.",
+   "M, A and X all pass the letter test.",
+   "So the answer is MAXAM."
+  ],
+  "wrong": {
+   "REFER": "REFER reads the same backwards, but R, E and F change in a mirror.",
+   "MINIM": "MINIM reads the same backwards, but N changes its slant.",
+   "DEED": "DEED reads the same backwards, but D and E change when turned."
+  },
+  "tip": "Spot any letter like E, N or R and throw out that word.",
+  "words": [
+   [
+    "palindrome",
+    "a word that reads the same both ways"
+   ]
+  ]
+ },
+ "visual-reasoning-mirror-water-9": {
+  "answer": "10:25",
+  "ask": "A clock without numbers looks like 1:35 in a mirror. We must find the real time.",
+  "steps": [
+   "Real time = 11:60 − mirror time.",
+   "Hours: 11 − 1 = 10.",
+   "Minutes: 60 − 35 = 25.",
+   "So the real time is 10:25."
+  ],
+  "wrong": {
+   "11:25": "11:25 takes the hour from 12 instead of 11.",
+   "10:35": "10:35 keeps the minutes unchanged.",
+   "10:15": "10:15 makes a slip in 60 − 35, which is 25."
+  },
+  "tip": "Minutes of the two times always add to 60 (unless both are zero).",
+  "words": [
+   [
+    "real time",
+    "the true time"
+   ]
+  ]
+ },
+ "visual-reasoning-mirror-water-10": {
+  "answer": "4",
+  "ask": "We must count letters in the list that look the same in a side mirror and also in water.",
+  "steps": [
+   "A side mirror needs matching left and right halves: A, H, I, M, O, X.",
+   "Water needs matching top and bottom halves: B, H, I, K, O, X.",
+   "We need letters in both lists.",
+   "These are H, I, O and X.",
+   "So the count is 4."
+  ],
+  "wrong": {
+   "3": "3 misses one of the four, often X.",
+   "5": "5 includes a letter that passes only one test, such as A.",
+   "6": "6 is the number of letters that pass the side mirror test (the water test also gives 6). We need letters that pass both tests."
+  },
+  "tip": "H, I, O, X are the letters that pass both. Learn them.",
+  "words": [
+   [
+    "in water",
+    "as a reflection in water below"
+   ]
+  ]
+ },
+ "visual-reasoning-paper-folding-1": {
+  "answer": "2 holes: row 2 column 1, row 2 column 4",
+  "ask": "The right half of a square sheet is folded onto the left and one hole is punched. The last drawing shows the hole in the second row near the left edge. We must find the holes after opening.",
+  "steps": [
+   "Think of the sheet as 4 rows and 4 columns.",
+   "The fold line runs down the middle, between column 2 and column 3.",
+   "The hole is in row 2, column 1, far from the fold.",
+   "Opening copies it to the same distance on the other side: row 2, column 4.",
+   "So there are 2 holes: row 2 column 1 and row 2 column 4."
+  ],
+  "wrong": {
+   "2 holes: row 3 column 1, row 3 column 4": "These two holes are in row 3, but the punch was in row 2.",
+   "2 holes: row 1 column 2, row 4 column 2": "These two holes are top and bottom twins, which needs a flat fold line, but our fold line is upright.",
+   "2 holes: row 2 column 1, row 2 column 3": "A twin in column 3 sits near the fold, while the first hole is far from it."
+  },
+  "tip": "Upright fold line: the row stays, only the column changes.",
+  "words": [
+   [
+    "punched",
+    "a hole made with a tool"
+   ]
+  ]
+ },
+ "visual-reasoning-paper-folding-2": {
+  "answer": "2 holes: row 2 column 3, row 3 column 3",
+  "ask": "The bottom half is folded up onto the top and one hole is punched. The drawing shows it just above the middle, in column 3. We must open the sheet.",
+  "steps": [
+   "The fold line runs across the middle, between row 2 and row 3.",
+   "The hole is in row 2, column 3, close to the fold.",
+   "Opening makes a twin the same distance below the fold.",
+   "That is row 3, column 3.",
+   "So there are 2 holes: row 2 column 3 and row 3 column 3."
+  ],
+  "wrong": {
+   "2 holes: row 2 column 2, row 3 column 2": "These holes are in column 2, but the punch was in column 3.",
+   "2 holes: row 3 column 2, row 3 column 3": "Two holes side by side would need an upright fold line.",
+   "2 holes: row 2 column 1, row 2 column 3": "These are both in row 2, which does not mirror across a flat fold."
+  },
+  "tip": "Flat fold line: the column stays, only the row changes.",
+  "words": [
+   [
+    "fold line",
+    "the crease where the paper bends"
+   ]
+  ]
+ },
+ "visual-reasoning-paper-folding-3": {
+  "answer": "8",
+  "ask": "A sheet is folded in half 3 times and punched once away from the folds. We must count the holes.",
+  "steps": [
+   "Each fold doubles the layers.",
+   "After 3 folds there are 2 × 2 × 2 = 8 layers.",
+   "One punch goes through all 8 layers.",
+   "So there are 8 holes."
+  ],
+  "wrong": {
+   "6": "6 comes from 2 × 3, adding layers instead of doubling.",
+   "4": "4 is the count after only 2 folds.",
+   "3": "3 is just the number of folds."
+  },
+  "tip": "Holes = punches × 2 for every fold, when the punch is away from the folds.",
+  "words": [
+   [
+    "layers",
+    "sheets of paper lying on top of each other"
+   ]
+  ]
+ },
+ "visual-reasoning-paper-folding-4": {
+  "answer": "4 holes: row 1 column 2, row 1 column 3, row 4 column 1, row 4 column 4",
+  "ask": "The left half is folded onto the right and two holes are punched. The drawing shows one in row 1, column 3 and one in row 4, column 4. We must open the sheet.",
+  "steps": [
+   "The fold line runs down the middle, between column 2 and column 3.",
+   "The first hole, row 1 column 3, is near the fold. Its twin is row 1 column 2.",
+   "The second hole, row 4 column 4, is at the right edge. Its twin is at the left edge, row 4 column 1.",
+   "That gives 4 holes: row 1 column 2, row 1 column 3, row 4 column 1, row 4 column 4."
+  ],
+  "wrong": {
+   "4 holes: row 1 column 1, row 1 column 4, row 4 column 2, row 4 column 3": "These twins swap near and edge places, so the distances from the fold do not match.",
+   "4 holes: row 1 column 4, row 2 column 1, row 3 column 1, row 4 column 4": "These holes run down the side columns in rows 2 and 3, where nothing was punched.",
+   "4 holes: row 1 column 1, row 1 column 3, row 4 column 2, row 4 column 4": "A copy that only slides 2 columns is not a mirror image."
+  },
+  "tip": "Each new hole keeps its row and has the same distance from the fold.",
+  "words": [
+   [
+    "twin",
+    "the matching hole"
+   ]
+  ]
+ },
+ "visual-reasoning-paper-folding-5": {
+  "answer": "4 holes: row 2 column 1, row 2 column 4, row 3 column 1, row 3 column 4",
+  "ask": "The right half is folded left, then the top half is folded down. One hole is punched, shown in row 3, column 1 of the folded square. We must open it.",
+  "steps": [
+   "Open the last fold first. It was the flat middle line.",
+   "Row 3, column 1 gets a twin above the line at row 2, column 1.",
+   "Now open the first fold, the upright middle line.",
+   "Each hole gets a twin at column 4: row 2 column 4 and row 3 column 4.",
+   "So there are 4 holes: rows 2 and 3, at columns 1 and 4."
+  ],
+  "wrong": {
+   "4 holes: row 1 column 2, row 1 column 3, row 4 column 2, row 4 column 3": "These holes are at the top and bottom edges in the middle columns, which is the mirror of a different punch.",
+   "4 holes: row 2 column 1, row 2 column 2, row 3 column 1, row 3 column 2": "All holes on the left half means the upright fold was never opened.",
+   "4 holes: row 3 column 1, row 3 column 4, row 4 column 1, row 4 column 4": "These are in rows 3 and 4, so the flat fold was not mirrored correctly."
+  },
+  "tip": "Open in reverse order: last fold first. Holes double each time.",
+  "words": [
+   [
+    "opened",
+    "unfolded"
+   ]
+  ]
+ },
+ "visual-reasoning-paper-folding-6": {
+  "answer": "20",
+  "ask": "A napkin is folded twice and punched 3 times, then folded once more and punched once. We count the holes.",
+  "steps": [
+   "After 2 folds there are 4 layers.",
+   "The 3 punches make 3 × 4 = 12 holes.",
+   "After the third fold there are 8 layers.",
+   "The last punch makes 1 × 8 = 8 holes.",
+   "Total = 12 + 8 = 20."
+  ],
+  "wrong": {
+   "32": "32 is 4 × 8, which pretends all 4 punches went through 8 layers.",
+   "16": "16 is 4 × 4, which pretends all 4 punches went through only 4 layers.",
+   "14": "14 does not fit, since it would mean the last punch made only 2 holes."
+  },
+  "tip": "Count each punch with the number of layers present at that moment.",
+  "words": [
+   [
+    "napkin",
+    "a small cloth or paper used at meals"
+   ]
+  ]
+ },
+ "visual-reasoning-paper-folding-7": {
+  "answer": "8 holes: row 1 column 2, row 1 column 3, row 2 column 1, row 2 column 4, row 3 column 1, row 3 column 4, row 4 column 2, row 4 column 3",
+  "ask": "Left half folded right, then bottom half folded up. Two holes are punched, shown in row 1 column 3 and row 2 column 4. We must open it.",
+  "steps": [
+   "Open the last fold first, the flat middle line. Row 1 column 3 gets a twin at row 4 column 3, and row 2 column 4 at row 3 column 4.",
+   "Now open the upright fold. Column 3 copies to column 2 and column 4 copies to column 1.",
+   "From the first hole we get row 1 columns 2 and 3, and row 4 columns 2 and 3.",
+   "From the second hole we get row 2 columns 1 and 4, and row 3 columns 1 and 4.",
+   "That is 8 holes: a pair at the top and bottom middle and a pair at each side."
+  ],
+  "wrong": {
+   "8 holes: row 1 column 3, row 1 column 4, row 2 column 1, row 2 column 2, row 3 column 1, row 3 column 2, row 4 column 3, row 4 column 4": "Here the left half has holes in rows 2 and 3, but the right half has holes in rows 1 and 4. So the two halves are not mirror images.",
+   "8 holes: row 1 column 2, row 1 column 3, row 2 column 2, row 2 column 3, row 3 column 1, row 3 column 4, row 4 column 1, row 4 column 4": "Here rows 2 and 3 are not mirrored correctly, so the shape is not symmetric top to bottom.",
+   "2 holes: row 1 column 3, row 2 column 4": "Two holes show the folded sheet, with nothing opened."
+  },
+  "tip": "The final picture must be a mirror image both ways: top to bottom and left to right.",
+  "words": [
+   [
+    "unfold",
+    "open out"
+   ]
+  ]
+ },
+ "visual-reasoning-paper-folding-8": {
+  "answer": "4 holes: row 1 column 2, row 1 column 3, row 4 column 2, row 4 column 3",
+  "ask": "Top half folded down, then right half folded left. One hole is punched, shown in row 4, column 2. We must open it.",
+  "steps": [
+   "The visible part is the bottom left quarter.",
+   "Open the last fold first, the upright line. Row 4 column 2 gets a twin at row 4 column 3.",
+   "Now open the flat line. Row 4 copies to row 1.",
+   "So we get row 1 columns 2 and 3, and row 4 columns 2 and 3.",
+   "These are the 4 holes."
+  ],
+  "wrong": {
+   "4 holes: row 2 column 1, row 2 column 4, row 3 column 1, row 3 column 4": "These holes are at the side edges in the middle rows, which is the mirror of a punch at the side edge.",
+   "4 holes: row 1 column 3, row 1 column 4, row 4 column 3, row 4 column 4": "A twin in column 4 is not the mirror of column 2 across the middle line.",
+   "4 holes: row 1 column 2, row 1 column 3, row 2 column 2, row 2 column 3": "These holes are only in the top half, so row 4 was lost."
+  },
+  "tip": "The punch is at the bottom edge near the middle. So the answer has holes at both the top and bottom edges near the middle.",
+  "words": [
+   [
+    "quarter",
+    "one of four equal parts"
+   ]
+  ]
+ },
+ "visual-reasoning-paper-folding-9": {
+  "answer": "4",
+  "ask": "A sheet folded several times got 2 punches and has 32 holes. We must find the number of folds.",
+  "steps": [
+   "Each punch makes one hole in every layer.",
+   "Layers = 32 ÷ 2 = 16.",
+   "Each fold doubles the layers: 2, 4, 8, 16.",
+   "That is 4 doublings, so there were 4 folds."
+  ],
+  "wrong": {
+   "16": "16 is the number of layers, not folds.",
+   "5": "5 folds would give 32 layers and 64 holes.",
+   "8": "8 comes from 16 ÷ 2, but layers double and do not rise by 2."
+  },
+  "tip": "Layers = 2 multiplied by itself once for every fold.",
+  "words": [
+   [
+    "completely",
+    "fully, edge to edge"
+   ]
+  ]
+ },
+ "visual-reasoning-paper-folding-10": {
+  "answer": "8 holes: row 1 column 2, row 1 column 3, row 2 column 1, row 2 column 4, row 3 column 1, row 3 column 4, row 4 column 2, row 4 column 3",
+  "ask": "Bottom half folded up, then left half folded right. Two holes are punched, shown in row 1 column 3 and row 2 column 4. We must open it.",
+  "steps": [
+   "The visible part is the top right quarter.",
+   "Open the last fold first, the upright line. Column 3 copies to column 2, and column 4 copies to column 1.",
+   "Now we have row 1 columns 2 and 3, and row 2 columns 1 and 4.",
+   "Open the flat line. Row 1 copies to row 4, and row 2 copies to row 3.",
+   "So the 8 holes are row 1 columns 2 and 3, row 2 columns 1 and 4, row 3 columns 1 and 4, row 4 columns 2 and 3."
+  ],
+  "wrong": {
+   "8 holes: row 1 column 3, row 1 column 4, row 2 column 1, row 2 column 2, row 3 column 1, row 3 column 2, row 4 column 3, row 4 column 4": "The holes look slid across and not mirrored, so the two halves do not match.",
+   "8 holes: row 1 column 2, row 1 column 3, row 2 column 2, row 2 column 3, row 3 column 1, row 3 column 4, row 4 column 1, row 4 column 4": "Rows 2 and 3 are not mirrored correctly, so the sheet is not symmetric.",
+   "2 holes: row 1 column 3, row 2 column 4": "Two holes are just the punched drawing before opening."
+  },
+  "tip": "2 punches through 4 layers must give 8 holes, so the 2 hole choice can be thrown out at once.",
+  "words": [
+   [
+    "punched through",
+    "pierced through every layer"
+   ]
+  ]
+ },
+ "visual-reasoning-cubes-dice-1": {
+  "answer": "4",
+  "ask": "We see the same die two times. We must find the number that sits on the face opposite 1.",
+  "steps": [
+   "A die has 6 faces. Each face touches 4 other faces. Only 1 face does not touch it, and that is the opposite face.",
+   "In the first view, look at the faces next to 1. We see 2 on top and 3 on the right.",
+   "In the second view, 1 is still in front. Now we see 5 on top and 6 on the right.",
+   "So the four neighbours of 1 are 2, 3, 5 and 6. A neighbour can never be opposite.",
+   "The numbers on a die are 1 to 6. Leaving out 1 and its neighbours, only 4 remains. So 4 is opposite 1."
+  ],
+  "wrong": {
+   "2": "2 is seen touching face 1 in the first view, so it is a neighbour.",
+   "6": "6 is seen on the right of face 1 in the second view, so it is a neighbour. Do not assume the standard die rule here.",
+   "3": "3 is seen on the right of face 1 in the first view, so it cannot be opposite."
+  },
+  "tip": "When two views share one number, write down the four numbers seen beside it. The missing one is the answer.",
+  "words": [
+   [
+    "die",
+    "a small cube with numbers, used in games; one die, two dice"
+   ],
+   [
+    "opposite",
+    "on the other side, facing away"
+   ]
+  ]
+ },
+ "visual-reasoning-cubes-dice-2": {
+  "answer": "2",
+  "ask": "A standard die is lying on a table. The top shows 5. We must find the number on the bottom, which touches the table.",
+  "steps": [
+   "The face touching the table is exactly opposite the top face.",
+   "A standard die has one fixed rule. Two opposite faces always add up to 7.",
+   "So the three pairs are 1 and 6, 2 and 5, 3 and 4.",
+   "The top is 5. The bottom = 7 − 5 = 2.",
+   "So the number touching the table is 2."
+  ],
+  "wrong": {
+   "1": "1 is opposite 6, not 5, because 1 + 6 makes 7.",
+   "4": "4 is opposite 3. The pair 5 and 4 would make 9, not 7.",
+   "6": "6 comes from taking the next number after 5. Opposite faces are never found that way, and 6 is opposite 1."
+  },
+  "tip": "For a standard die, just do 7 minus the number you see.",
+  "words": [
+   [
+    "rests",
+    "lies still"
+   ]
+  ]
+ },
+ "visual-reasoning-cubes-dice-3": {
+  "answer": "E",
+  "ask": "A flat cross-shaped paper with six letters is folded into a cube. We must find which letter ends up opposite C.",
+  "steps": [
+   "Look at the picture. B, C, D and E lie in one straight row. A sits above C and F sits below C.",
+   "When a row of four squares is folded, it goes all around the cube like a belt.",
+   "In such a row, two squares with exactly one square between them become opposite faces.",
+   "So B is opposite D, and C is opposite E.",
+   "A and F are left over. They become the top and bottom, so they are opposite each other.",
+   "The face opposite C is E."
+  ],
+  "wrong": {
+   "F": "F is joined directly to C along an edge, so after folding they touch and cannot be opposite.",
+   "A": "A also shares an edge with C in the net, so it is a neighbour.",
+   "B": "B is right next to C in the row. Squares that touch in a net stay neighbours on the cube."
+  },
+  "tip": "In a straight line of the net, skip one square to find the opposite face.",
+  "words": [
+   [
+    "net",
+    "the flat shape that folds into a solid"
+   ]
+  ]
+ },
+ "visual-reasoning-cubes-dice-4": {
+  "answer": "12",
+  "ask": "A big red cube is cut into 27 small cubes. We must count the small cubes that have red paint on exactly 2 faces.",
+  "steps": [
+   "27 = 3 × 3 × 3, so there are 3 small cubes along each edge of the big cube.",
+   "A small cube gets 2 red faces only if it lies on an edge of the big cube but not at a corner. A corner cube has 3 red faces.",
+   "Each edge has 3 small cubes. Take away the 2 corner cubes. 3 − 2 = 1 cube is left in the middle of the edge.",
+   "A cube has 12 edges.",
+   "So the number of cubes with 2 red faces = 12 × 1 = 12."
+  ],
+  "wrong": {
+   "8": "8 is the number of corner cubes. Those have 3 red faces, not 2.",
+   "6": "6 is the number of cubes in the middle of each side. Those have only 1 red face.",
+   "18": "18 is the sum 12 + 6, which mixes the cubes with 2 red faces and the cubes with 1 red face."
+  },
+  "tip": "Remember the counts for n cubes on an edge: 2 red faces = 12 × (n − 2). Corners are always 8.",
+  "words": [
+   [
+    "exactly",
+    "no more and no less"
+   ],
+   [
+    "edge",
+    "the line where two faces meet"
+   ]
+  ]
+ },
+ "visual-reasoning-cubes-dice-5": {
+  "answer": "Cube with C in front, A on top, D on the right",
+  "ask": "The flat net is folded into a cube with letters outside. We must pick the one cube picture that can really be made.",
+  "steps": [
+   "Look at the net. B, C, D and E form a row. A is above C and F is below C.",
+   "In the row, faces that skip one square are opposite. So B is opposite D, and C is opposite E.",
+   "The two left over, A and F, are also opposite.",
+   "A cube picture shows front, top and right together. These three always touch, so an opposite pair can never appear.",
+   "Check the cube with C in front, A on top and D on the right. It has no opposite pair. In the net A is above C and D is to the right of C, so the places also match.",
+   "So the answer is the cube with C in front, A on top, D on the right."
+  ],
+  "wrong": {
+   "Cube with C in front, A on top, E on the right": "The cube showing C, A and E cannot be made, because C and E are opposite faces and cannot be seen together.",
+   "Cube with B in front, C on top, D on the right": "The cube showing B, C and D has both B and D. They are opposite faces.",
+   "Cube with A in front, D on top, F on the right": "The cube showing A, D and F has both A and F, which lie on opposite sides of the cube."
+  },
+  "tip": "First find the three opposite pairs. Then cross out every picture that shows both letters of any pair.",
+  "words": [
+   [
+    "ignore",
+    "do not care about"
+   ]
+  ]
+ },
+ "visual-reasoning-cubes-dice-6": {
+  "answer": "17",
+  "ask": "Three standard dice stand one on top of another on a table. The highest face shows 4. We must add all the faces that nobody can see.",
+  "steps": [
+   "The side faces can all be seen by walking around. So the hidden faces are only the tops and bottoms.",
+   "In a standard die, opposite faces add up to 7. So the top and bottom of any die add up to 7.",
+   "Top die: its top shows 4 and is visible. Its bottom is hidden and equals 7 − 4 = 3.",
+   "Middle die: both top and bottom are hidden. Their total is 7.",
+   "Bottom die: its top is under the middle die and its bottom is on the table. Both are hidden, total 7.",
+   "Hidden total = 3 + 7 + 7 = 17."
+  ],
+  "wrong": {
+   "21": "21 comes from taking three full pairs, 3 × 7 = 21. That wrongly counts the top face 4, which we can see.",
+   "14": "14 counts only the two lower dice and forgets the hidden bottom of the top die.",
+   "18": "18 comes from 14 + 4. It adds the visible top number instead of the face opposite it."
+  },
+  "tip": "For a tower, take 7 × number of dice and subtract the top face. 21 − 4 = 17.",
+  "words": [
+   [
+    "stacked",
+    "placed one on top of another"
+   ],
+   [
+    "tower",
+    "a tall pile"
+   ]
+  ]
+ },
+ "visual-reasoning-cubes-dice-7": {
+  "answer": "U",
+  "ask": "A net looks like steps: two squares, then two more, then two more. We must find the face opposite R.",
+  "steps": [
+   "This net has no row of four, so we fold it in our mind. Keep R as the bottom of the cube.",
+   "Q is joined to R above it. Fold Q up to make the back wall.",
+   "P is joined to the left of Q. It turns round the corner and becomes the left wall.",
+   "S is joined to the right of R. Fold it up to make the right wall.",
+   "T is joined below S. It turns round the corner and becomes the front wall.",
+   "U is joined to T. The only place left is the top. The top is opposite the bottom, so U is opposite R."
+  ],
+  "wrong": {
+   "T": "T becomes the front wall, so it touches the bottom face R along an edge.",
+   "P": "P becomes the left wall. It is opposite S and it touches R.",
+   "S": "S is joined straight to R in the net, so the two are neighbours."
+  },
+  "tip": "In a staircase net, put one face at the bottom and fold the others one by one. The other pairs here are P with S and Q with T.",
+  "words": [
+   [
+    "fold",
+    "bend the paper along a line"
+   ]
+  ]
+ },
+ "visual-reasoning-cubes-dice-8": {
+  "answer": "98",
+  "ask": "A cube with side 5 cm is painted outside and cut into 1 cm cubes. We must count the small cubes that have some paint.",
+  "steps": [
+   "Each side is 5 cm, so there are 5 small cubes along each edge. Total = 5 × 5 × 5 = 125.",
+   "It is easier to count the cubes with no paint and remove them.",
+   "The unpainted cubes are hidden inside. Peel one layer from both ends of every side. The inner side = 5 − 2 = 3.",
+   "Unpainted cubes = 3 × 3 × 3 = 27.",
+   "Painted on at least one face = 125 − 27 = 98."
+  ],
+  "wrong": {
+   "125": "125 is the total number of small cubes, including the hidden ones with no paint.",
+   "27": "27 is the number with no paint at all. The question asks for the opposite group.",
+   "54": "54 is only the cubes with exactly 1 painted face, 6 × 9 = 54. It leaves out the edge and corner cubes."
+  },
+  "tip": "At least one painted face = n³ − (n − 2)³. Count what you do not want and subtract.",
+  "words": [
+   [
+    "at least one",
+    "one or more"
+   ]
+  ]
+ },
+ "visual-reasoning-cubes-dice-9": {
+  "answer": "Cube with N in front, P on top, M on the right",
+  "ask": "A T-shaped net is folded into a cube. Three of the cube pictures are possible. We must find the one that is not.",
+  "steps": [
+   "Look at the net. K, L and M are in the top row. L, N, O and P go straight down in a column.",
+   "In a straight line of four, squares that skip one are opposite. So L is opposite O, and N is opposite P.",
+   "K and M are on the two sides of L, so they become opposite each other.",
+   "Opposite faces can never be seen at the same time. So any cube showing K with M, L with O, or N with P is impossible.",
+   "The cube with N in front, P on top and M on the right shows both N and P. So it can NOT be made."
+  ],
+  "wrong": {
+   "Cube with L in front, K on top, P on the right": "The cube with L, K and P has no opposite pair, so it can be made.",
+   "Cube with N in front, K on top, L on the right": "The cube with N, K and L shows three faces that all touch each other, so it is possible.",
+   "Cube with M in front, O on top, N on the right": "The cube with M, O and N has no pair of opposite letters, so it can be formed."
+  },
+  "tip": "Read the word NOT carefully. Then look for the picture that shows two opposite faces together.",
+  "words": [
+   [
+    "ignore",
+    "do not care about"
+   ]
+  ]
+ },
+ "visual-reasoning-cubes-dice-10": {
+  "answer": "12",
+  "ask": "A cube is painted blue on five sides. The bottom has no paint. It is cut into 64 small cubes, and we count those with no paint.",
+  "steps": [
+   "64 = 4 × 4 × 4, so there are 4 small cubes along each edge. Think of 4 layers.",
+   "The top layer is painted on top, so every cube in it has paint.",
+   "In each of the other 3 layers, the cubes on the outer ring touch a painted side.",
+   "The middle of a 4 × 4 layer is a 2 × 2 block, which is 4 cubes. These touch no side.",
+   "In the lowest layer, these 4 cubes show only the bottom, which is plain. So they are also unpainted.",
+   "Unpainted cubes = 3 × 4 = 12."
+  ],
+  "wrong": {
+   "8": "8 is the answer when all six sides are painted. It forgets that the bottom layer is also clean in the middle.",
+   "16": "16 counts 4 clean cubes in all four layers, but the top layer is painted.",
+   "24": "24 comes from 6 × 4 = 24, which counts the four middle squares on each of the six sides."
+  },
+  "tip": "When one side is unpainted, the clean block grows by one layer towards that side.",
+  "words": [
+   [
+    "plain",
+    "without paint"
+   ]
+  ]
+ },
+ "visual-reasoning-counting-figures-1": {
+  "answer": "6",
+  "ask": "A big triangle has 2 lines drawn from its top corner down to the base. We must count all the triangles.",
+  "steps": [
+   "Every triangle here must use the top corner. Its other two sides are two of the lines going down.",
+   "Count the lines from the top: the 2 outer sides and the 2 inner lines make 4 lines.",
+   "Choose any 2 of these 4 lines. Each choice gives one triangle.",
+   "Number of choices = 4 × 3 ÷ 2 = 6.",
+   "Check by size: 3 small ones, 2 made of two parts, and 1 big one. So there are 6 triangles."
+  ],
+  "wrong": {
+   "3": "3 counts only the small triangles and misses the joined ones.",
+   "4": "4 is the 3 small triangles plus the big one. It misses the 2 triangles made of two parts.",
+   "5": "5 misses one of the two joined triangles. Check both the left pair and the right pair."
+  },
+  "tip": "If there are 3 small parts in a row, the total is 3 + 2 + 1 = 6.",
+  "words": [
+   [
+    "base",
+    "the bottom line"
+   ]
+  ]
+ },
+ "visual-reasoning-counting-figures-2": {
+  "answer": "14",
+  "ask": "We have a grid with 3 squares across and 3 down. We must count squares of every size.",
+  "steps": [
+   "A square can be small, medium or large. We count each size separately.",
+   "Small squares of size 1 × 1: there are 3 rows of 3, so 9.",
+   "Squares of size 2 × 2: they can start at 2 places across and 2 places down, so 4.",
+   "Squares of size 3 × 3: only the whole grid, so 1.",
+   "Total = 9 + 4 + 1 = 14."
+  ],
+  "wrong": {
+   "9": "9 counts only the small squares.",
+   "10": "10 counts the small squares and the big one, but misses the four 2 × 2 squares that overlap.",
+   "13": "13 counts the 9 small and the 4 medium squares, but forgets the whole grid."
+  },
+  "tip": "For an n by n grid, add 1 + 4 + 9 and so on up to n². Here 1 + 4 + 9 = 14.",
+  "words": [
+   [
+    "grid",
+    "lines that cross to make boxes"
+   ]
+  ]
+ },
+ "visual-reasoning-counting-figures-3": {
+  "answer": "Arrow pointing up, 1 dot, white circle",
+  "ask": "The arrow points up, then right, then down, then left. We must find the fifth picture.",
+  "steps": [
+   "Check one part at a time: the arrow, the dots and the circle.",
+   "The dots stay at 1 in every picture. The circle stays white in every picture.",
+   "Only the arrow changes. From up to right is a quarter turn clockwise, which is 90°.",
+   "It does the same each time: right to down, then down to left.",
+   "One more quarter turn from left brings it to up. So the next picture is the arrow pointing up, 1 dot, white circle."
+  ],
+  "wrong": {
+   "Arrow pointing right, 1 dot, white circle": "The arrow pointing right would mean a half turn from left, which skips the up position.",
+   "Arrow pointing down, 1 dot, white circle": "The arrow pointing down means the arrow turned back the other way from left.",
+   "Arrow pointing left, 1 dot, white circle": "The arrow pointing left repeats the fourth picture, but the arrow turns every time."
+  },
+  "tip": "After four quarter turns the arrow is back where it started. So picture 5 looks like picture 1.",
+  "words": [
+   [
+    "clockwise",
+    "the way the hands of a clock move"
+   ]
+  ]
+ },
+ "visual-reasoning-counting-figures-4": {
+  "answer": "Arrow pointing down and left, 5 dots, white circle",
+  "ask": "In each picture the arrow turns a little and the dots grow in number. We must find the fifth picture.",
+  "steps": [
+   "Look at the arrow first. It points up and right, then right, then down and right, then down.",
+   "Each move is a small turn of 45° clockwise. After down comes down and left.",
+   "Now look at the dots: 1, 2, 3, 4. One dot is added each time, so the next has 5.",
+   "The circle stays white in every picture.",
+   "So the next picture is the arrow pointing down and left, 5 dots, white circle."
+  ],
+  "wrong": {
+   "Arrow pointing down and left, 4 dots, white circle": "The arrow is right here, but 4 dots just repeats the last count. One more dot is needed.",
+   "Arrow pointing left, 5 dots, white circle": "The arrow pointing left is a turn of 90° from down, which is double the usual turn.",
+   "Arrow pointing down and right, 5 dots, white circle": "The arrow pointing down and right goes backwards to the third position."
+  },
+  "tip": "Fix one part first, for example the dots. Remove the options that fail, then check the arrow.",
+  "words": [
+   [
+    "shading",
+    "the colour filled inside a shape"
+   ]
+  ]
+ },
+ "visual-reasoning-counting-figures-5": {
+  "answer": "30",
+  "ask": "A triangle has 3 lines from the top to the base and 2 flat lines across. We must count all the triangles.",
+  "steps": [
+   "Every triangle has the top corner as one point. Its two slant sides are two lines from the top.",
+   "Lines from the top = 2 outer sides + 3 inner lines = 5.",
+   "Ways to choose 2 lines out of 5 = 5 × 4 ÷ 2 = 10.",
+   "The bottom side of a triangle can be any flat line. There are 2 lines across plus the base, so 3.",
+   "Each pair of slant lines gives one triangle with each flat line. Total = 10 × 3 = 30."
+  ],
+  "wrong": {
+   "20": "20 comes from 10 × 2 = 20, which counts the two new lines but forgets the base.",
+   "24": "24 comes from 8 × 3 = 24, which uses only 8 pairs of slant lines. There are 10 pairs, so 6 triangles are missed.",
+   "18": "18 comes from 6 × 3 = 18, which uses only 4 lines from the top instead of 5."
+  },
+  "tip": "First count the triangles for one base, then multiply by the number of flat lines including the base.",
+  "words": [
+   [
+    "across",
+    "from one side to the other"
+   ]
+  ]
+ },
+ "visual-reasoning-counting-figures-6": {
+  "answer": "Arrow pointing down, 0 dots, white circle",
+  "ask": "Three things change in these pictures: the arrow, the dots and the circle colour. We must find the next picture.",
+  "steps": [
+   "Arrow: up, then down and right, then left, then up and right. Each time it turns 135° clockwise.",
+   "From up and right, one more turn of 135° makes it point straight down.",
+   "Dots: 4, 3, 2, 1. One dot goes away each time, so the next has 0.",
+   "Circle: white, grey, white, grey. It changes every time, so the next is white.",
+   "So the answer is the arrow pointing down, 0 dots, white circle."
+  ],
+  "wrong": {
+   "Arrow pointing down, 0 dots, grey circle": "The circle stays grey here, but the fourth picture was already grey, so it must change to white.",
+   "Arrow pointing down and right, 0 dots, white circle": "The arrow pointing down and right is only a 90° turn from up and right.",
+   "Arrow pointing down and left, 0 dots, white circle": "The arrow pointing down and left is a turn of 180°, which is too much."
+  },
+  "tip": "The dots and colour are easy, so check them first. Then count 135° as three small steps of 45°.",
+  "words": [
+   [
+    "alternate",
+    "change between two things in turn"
+   ]
+  ]
+ },
+ "visual-reasoning-counting-figures-7": {
+  "answer": "60",
+  "ask": "A grid has 4 columns and 3 rows. We must count every rectangle in it, and squares count too.",
+  "steps": [
+   "A rectangle is made by 2 upright lines and 2 flat lines.",
+   "4 columns need 5 upright lines. 3 rows need 4 flat lines.",
+   "Pairs of upright lines = 5 × 4 ÷ 2 = 10.",
+   "Pairs of flat lines = 4 × 3 ÷ 2 = 6.",
+   "Each upright pair joins with each flat pair. Total = 10 × 6 = 60."
+  ],
+  "wrong": {
+   "12": "12 counts only the small boxes, 4 × 3 = 12.",
+   "20": "20 counts the squares of all sizes, 12 + 6 + 2. The question asks for all rectangles.",
+   "40": "40 comes from 10 × 4 = 40, which uses the number of flat lines instead of the number of pairs."
+  },
+  "tip": "Count lines, not boxes. A grid always has one more line than it has columns or rows.",
+  "words": [
+   [
+    "column",
+    "a line of boxes going down"
+   ]
+  ]
+ },
+ "visual-reasoning-counting-figures-8": {
+  "answer": "13",
+  "ask": "A big triangle is cut into 9 small triangles in rows of 1, 3 and 5. We must count triangles of every size.",
+  "steps": [
+   "Count by size so that nothing is missed.",
+   "Smallest size: 1 + 3 + 5 = 9 triangles. Of these, 6 point up and 3 point down.",
+   "Side of 2 small units: there is one at the top, one at the lower left and one at the lower right. That is 3.",
+   "Side of 3 small units: only the whole big triangle, which is 1.",
+   "Total = 9 + 3 + 1 = 13."
+  ],
+  "wrong": {
+   "9": "9 counts only the smallest triangles.",
+   "12": "12 counts the 9 small and the 3 middle ones, but forgets the big triangle.",
+   "10": "10 counts the 9 small and the big one, but misses the 3 middle size triangles."
+  },
+  "tip": "For a triangle with 3 units on each side, remember the answer 13. Always count the big outline too.",
+  "words": [
+   [
+    "split",
+    "cut into parts"
+   ]
+  ]
+ },
+ "visual-reasoning-counting-figures-9": {
+  "answer": "Arrow pointing down and right, 2 dots, white circle",
+  "ask": "There are four arrow pictures. Three follow one rule, and we must find the one that is different.",
+  "steps": [
+   "Check the dots. All four pictures have 2 dots, so dots do not make any difference.",
+   "Check the circle. All four are white, so colour does not help either.",
+   "Only the arrow differs. It points up, down and right, right, and left.",
+   "Up, right and left are all straight directions.",
+   "Down and right is a slanted direction. So the arrow pointing down and right, 2 dots, white circle breaks the rule."
+  ],
+  "wrong": {
+   "Arrow pointing up, 2 dots, white circle": "The arrow pointing up is a straight direction, so it belongs to the group.",
+   "Arrow pointing right, 2 dots, white circle": "The arrow pointing right is straight, like up and left.",
+   "Arrow pointing left, 2 dots, white circle": "The arrow pointing left is also straight, so it follows the same rule."
+  },
+  "tip": "In odd one out questions, cross off the parts that are the same everywhere. What is left holds the rule.",
+  "words": [
+   [
+    "breaks the rule",
+    "does not follow the pattern"
+   ],
+   [
+    "slanted",
+    "tilted, not straight"
+   ]
+  ]
+ },
+ "visual-reasoning-counting-figures-10": {
+  "answer": "Arrow pointing right, 1 dot, white circle",
+  "ask": "The arrow, the dots and the colour each follow their own pattern. We must find the fifth picture.",
+  "steps": [
+   "Arrow: up to up and right is 45°. Then to down and right is 90°. Then to left is 135°.",
+   "The turn grows by 45° each time, so the next turn is 180°. A half turn from left points right.",
+   "Dots: 1, 2, 1, 2. So the next picture has 1 dot.",
+   "Circle: white, white, grey, grey. The colour changes after every two pictures, so the next is white.",
+   "So the answer is the arrow pointing right, 1 dot, white circle."
+  ],
+  "wrong": {
+   "Arrow pointing right, 1 dot, grey circle": "The circle stays grey here. Grey has already come two times, so white is due.",
+   "Arrow pointing up and right, 1 dot, white circle": "The arrow pointing up and right is a turn of 135° again, but the turn must grow to 180°.",
+   "Arrow pointing right, 2 dots, white circle": "The count of 2 dots repeats the fourth picture, while the dots swap between 1 and 2."
+  },
+  "tip": "If the turns are not equal, write their sizes in a row and see how they grow.",
+  "words": [
+   [
+    "pattern",
+    "a rule that repeats"
+   ]
+  ]
+ },
+ "visual-reasoning-1": {
+  "answer": "Left and right swapped",
+  "ask": "The word JAR stands next to a mirror on its right side. We must say what the mirror shows.",
+  "steps": [
+   "A mirror on the side swaps left and right. Top stays on top and bottom stays at the bottom.",
+   "The letter nearest the mirror is R. So in the image, R comes first, closest to the mirror.",
+   "So the order becomes R, A, J.",
+   "Each letter is also flipped sideways. R and J now face the other way. A looks the same because its two halves match.",
+   "So the mirror shows the whole word with left and right swapped."
+  ],
+  "wrong": {
+   "Upside down": "An upside down picture comes from a water image, where the mirror lies below the word.",
+   "Letters in reverse order, not turned": "Reversing only the order is not enough, because a mirror also turns each letter.",
+   "Each letter turned, order kept": "Turning each letter but keeping the order J, A, R forgets that the last letter is nearest to the mirror."
+  },
+  "tip": "Side mirror means left and right swap. Both the order and each letter change.",
+  "words": [
+   [
+    "mirror image",
+    "the picture seen in a mirror"
+   ]
+  ],
+  "rules": [
+   "visual-reasoning/mirror-water/side-mirror"
+  ]
+ },
+ "visual-reasoning-2": {
+  "answer": "6:45",
+  "ask": "A clock seen in a mirror seems to show 5:15. We must find the true time.",
+  "steps": [
+   "A mirror swaps left and right, so the clock hands look on the wrong side.",
+   "The mirror time and the real time always add up to 12 hours.",
+   "So real time = 12:00 − mirror time. To subtract easily, write 12:00 as 11:60.",
+   "Hours: 11 − 5 = 6. Minutes: 60 − 15 = 45.",
+   "The real time is 6:45."
+  ],
+  "wrong": {
+   "5:45": "5:45 has the correct minutes but keeps the hour 5. The hour must be taken from 11.",
+   "7:45": "7:45 comes from taking the hour from 12 and then moving the minutes too, so one hour is counted twice.",
+   "6:15": "6:15 has the correct hour but keeps the old minutes. The minutes must be taken from 60."
+  },
+  "tip": "Always subtract the mirror time from 11:60.",
+  "words": [
+   [
+    "seems",
+    "looks like, but may not be true"
+   ]
+  ],
+  "rules": [
+   "visual-reasoning/mirror-water/clock-in-a-mirror"
+  ]
+ },
+ "visual-reasoning-3": {
+  "answer": "8",
+  "ask": "A painted cube is cut into 125 small cubes. We must count those with paint on exactly 3 faces.",
+  "steps": [
+   "125 = 5 × 5 × 5, so there are 5 small cubes along each edge.",
+   "A small cube has 3 painted faces only when 3 outer faces of the big cube meet on it.",
+   "Three faces of a cube meet only at a corner.",
+   "A cube has 8 corners, however big it is or however many cuts we make.",
+   "So the answer is 8."
+  ],
+  "wrong": {
+   "12": "12 is the number of edges of a cube. Edge cubes in the middle have only 2 painted faces.",
+   "6": "6 is the number of faces of a cube. The middle cubes of a face have only 1 painted face.",
+   "24": "24 comes from 8 × 3 = 24, which counts the painted corner faces instead of the small cubes."
+  },
+  "tip": "Exactly 3 painted faces is always 8. No calculation is needed.",
+  "words": [
+   [
+    "corner",
+    "the point where edges meet"
+   ]
+  ],
+  "rules": [
+   "visual-reasoning/cubes-dice/painted-cube"
+  ]
+ },
+ "visual-reasoning-4": {
+  "answer": "V",
+  "ask": "A net with six letters is folded into a cube. We must find the letter opposite U.",
+  "steps": [
+   "Look at the net. W, X, Y and Z form a row. U sits above W, and V sits below Z.",
+   "The row of four wraps around the cube like a belt.",
+   "In the row, squares that skip one are opposite. So W is opposite Y, and X is opposite Z.",
+   "U is above the row and V is below the row. They close the two open ends of the belt.",
+   "So U is opposite V."
+  ],
+  "wrong": {
+   "Z": "Z is opposite X. It is in the row, so it cannot be the partner of U.",
+   "X": "X is part of the belt and is opposite Z. It will touch U on an edge.",
+   "Y": "Y is opposite W, so it is already used in another pair."
+  },
+  "tip": "With a row of four, the two squares sticking out on different sides of the row are always opposite, even if they are far apart.",
+  "words": [
+   [
+    "face",
+    "one flat side of the cube"
+   ]
+  ],
+  "rules": [
+   "visual-reasoning/cubes-dice/net-skip-one"
+  ]
+ },
+ "visual-reasoning-5": {
+  "answer": "Arrow pointing up, 6 dots, white circle",
+  "ask": "The arrow, dots and circle colour change in a fixed way. We must find the fifth picture.",
+  "steps": [
+   "Arrow: up, right, down, left. It turns 90° clockwise each time. After left comes up.",
+   "Dots: 2, 3, 4, 5. One dot is added each time, so the next has 6.",
+   "Circle: white, grey, white, grey. The colour changes every time.",
+   "After grey comes white.",
+   "So the answer is the arrow pointing up, 6 dots, white circle."
+  ],
+  "wrong": {
+   "Arrow pointing up, 6 dots, grey circle": "The arrow and dots are right, but the grey circle repeats the fourth picture. The colour must change.",
+   "Arrow pointing up, 5 dots, white circle": "The count of 5 dots does not add the new dot.",
+   "Arrow pointing right, 6 dots, white circle": "The arrow pointing right is a half turn from left, but the rule is only a quarter turn."
+  },
+  "tip": "Check the three parts one by one. Each part removes at least one option.",
+  "words": [
+   [
+    "quarter turn",
+    "a turn of 90°"
+   ]
+  ],
+  "rules": [
+   "visual-reasoning/counting-figures/follow-one-part-at-a-time"
+  ]
+ },
+ "visual-reasoning-6": {
+  "answer": "4 holes: row 2 column 1, row 2 column 4, row 3 column 1, row 3 column 4",
+  "ask": "A square paper is folded two times and one hole is made. We must find all the holes after opening it.",
+  "steps": [
+   "Think of the sheet as 4 rows and 4 columns. Left goes over right, then top goes over bottom. So the folded piece is at the bottom right.",
+   "The last drawing puts the hole in row 3 and column 4 of the sheet.",
+   "Open the folds in reverse order. First open the top half. The middle line works like a mirror, so a second hole appears in row 2, column 4.",
+   "Now open the left half. Each hole gets a twin across the middle upright line, in column 1.",
+   "So there are 4 holes: rows 2 and 3, in columns 1 and 4."
+  ],
+  "wrong": {
+   "2 holes: row 3 column 1, row 3 column 4": "Two holes in row 3 come from opening only the left fold and forgetting the top fold.",
+   "2 holes: row 2 column 4, row 3 column 4": "Two holes in column 4 come from opening only the top fold and leaving the sheet half folded.",
+   "4 holes: row 2 column 2, row 2 column 3, row 3 column 2, row 3 column 3": "Holes in the four centre boxes would need the punch near the middle of the sheet, but it was near the outer edge."
+  },
+  "tip": "Two folds make 4 layers, so one punch gives 4 holes. Holes near the edge stay near the edges.",
+  "words": [
+   [
+    "punched",
+    "a hole is pressed through"
+   ]
+  ],
+  "rules": [
+   "visual-reasoning/paper-folding/open-one-fold-at-a-time",
+   "visual-reasoning/paper-folding/count-the-layers"
+  ]
+ }
+}

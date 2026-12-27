@@ -2,7 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 
-import { PriorityBadge, ProgressLine, Reveal } from '@/components/tcs-nqt/bits';
+import { LevelBadge, ProgressLine, Reveal, StarRating } from '@/components/tcs-nqt/bits';
 import { NqtShell, PageHeading } from '@/components/tcs-nqt/shell';
 import { TopicList } from '@/components/tcs-nqt/topic-list';
 import {
@@ -77,7 +77,10 @@ export function TopicFrame({
             <PageHeading title={part?.title ?? topic.title}>
               {part ? `${topic.title}, part ${partIndex + 1} of ${parts.length}.` : topic.summary}
             </PageHeading>
-            <PriorityBadge priority={topic.priority} />
+            <span className="flex items-center gap-3">
+              <LevelBadge level={part?.level ?? topic.level} />
+              <StarRating stars={part?.stars ?? topic.stars} />
+            </span>
           </div>
 
           <div className="mt-6 lg:hidden">

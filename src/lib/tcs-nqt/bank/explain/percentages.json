@@ -1,0 +1,1394 @@
+{
+ "percentages-basics-1": {
+  "answer": "25%",
+  "ask": "We must find what part of 60 the number 15 is, written as a percent.",
+  "steps": [
+   "Rule: percent = part ÷ whole × 100.",
+   "The part is 15 and the whole is 60. The word “of” points to the whole.",
+   "15 ÷ 60 = 0.25.",
+   "0.25 × 100 = 25.",
+   "So 15 is 25% of 60."
+  ],
+  "wrong": {
+   "15%": "15% just copies the number 15. It does not compare it with 60.",
+   "20%": "20% would be 12 out of 60.",
+   "40%": "40% would be 24 out of 60."
+  },
+  "tip": "15 is one quarter of 60, and a quarter is 25%.",
+  "words": [
+   [
+    "percent",
+    "out of every 100"
+   ]
+  ]
+ },
+ "percentages-basics-2": {
+  "answer": "280",
+  "ask": "30% of an unknown number is 84. We must find the whole number.",
+  "steps": [
+   "30% means 30 out of every 100.",
+   "So 30% of the number is 84.",
+   "Then 1% of it is 84 ÷ 30 = 2.8.",
+   "The whole is 100%, so it is 2.8 × 100 = 280.",
+   "Check: 30% of 280 = 84. The number is 280."
+  ],
+  "wrong": {
+   "252": "252 is 3 × 84. But 30% of 252 is 75.6.",
+   "260": "260 gives 30% of 260 = 78, not 84.",
+   "320": "320 gives 30% of 320 = 96, not 84."
+  },
+  "tip": "10% of the number is 28, so the whole is 280."
+ },
+ "percentages-basics-3": {
+  "answer": "90",
+  "ask": "We take 25% of 900 first, and then 40% of that answer.",
+  "steps": [
+   "25% means one quarter.",
+   "A quarter of 900 is 900 ÷ 4 = 225.",
+   "Now find 40% of 225.",
+   "40 ÷ 100 × 225 = 90.",
+   "So the answer is 90."
+  ],
+  "wrong": {
+   "100": "100 does not match either step, since 40% of 225 is 90.",
+   "225": "225 stops after the first step.",
+   "360": "360 is 40% of 900. It skips the 25%."
+  },
+  "tip": "40% of 25% is 10%, and 10% of 900 is 90.",
+  "words": [
+   [
+    "of",
+    "multiply"
+   ]
+  ]
+ },
+ "percentages-basics-4": {
+  "answer": "20%",
+  "ask": "A earns 25% more than B. We must find how much less B earns than A, in percent.",
+  "steps": [
+   "Let B earn ₹100. This makes the sum easy.",
+   "A earns 25% more, so A earns ₹125.",
+   "B earns ₹25 less than A.",
+   "Now the base is A, because we compare B with A. So 25 ÷ 125 × 100 = 20.",
+   "B earns 20% less than A."
+  ],
+  "wrong": {
+   "25%": "25% uses B as the base again. The question now compares with A.",
+   "22%": "22% does not come from 25 ÷ 125, which is exactly 20%.",
+   "15%": "15% is too small, since 15% of 125 is only 18.75, not 25."
+  },
+  "tip": "“25% more” one way is always “20% less” the other way."
+ },
+ "percentages-basics-5": {
+  "answer": "3,000",
+  "ask": "40% of books are English. 25% of the rest are Hindi. The other 1,350 are Telugu. We want the total.",
+  "steps": [
+   "Let the total be 100%. English takes 40%, so 60% remain.",
+   "Of this 60%, Hindi takes 25%, so Telugu takes 75%.",
+   "75% of 60% = 45% of the library.",
+   "So 45% of the total is 1,350.",
+   "Total = 1,350 × 100 ÷ 45 = 3,000 books."
+  ],
+  "wrong": {
+   "2,250": "2,250 takes 1,350 as 60% of the library, which ignores the Hindi books.",
+   "2,700": "2,700 takes 1,350 as 50%, which is not the real share.",
+   "3,857": "3,857 takes 1,350 as 35%, which comes from 100 − 40 − 25. The 25% is of the rest, not of the total."
+  },
+  "tip": "“Of the remaining” means apply the percent to what is left.",
+  "words": [
+   [
+    "remaining",
+    "what is left"
+   ]
+  ]
+ },
+ "percentages-basics-6": {
+  "answer": "120",
+  "ask": "20% of a equals 35% of b. Also, a is 90 more than b. We must find b.",
+  "steps": [
+   "Write 20 × a = 35 × b, since both sides are out of 100.",
+   "So a = 35 × b ÷ 20 = 1.75 × b.",
+   "Then a − b = 0.75 × b.",
+   "We know this gap is 90, so 0.75 × b = 90.",
+   "b = 90 ÷ 0.75 = 120."
+  ],
+  "wrong": {
+   "90": "90 is the gap between a and b, not b.",
+   "150": "150 would give a = 262.5, so the gap is 112.5.",
+   "210": "210 is the value of a, not b."
+  },
+  "tip": "a : b = 35 : 20 = 7 : 4. The gap of 3 parts is 90, so b = 4 parts = 120."
+ },
+ "percentages-basics-7": {
+  "answer": "₹40,000",
+  "ask": "Anil spends part of his salary in three steps, each on what is left. He saves ₹8,400. We want his salary.",
+  "steps": [
+   "Rent takes 30%, so 70% is left.",
+   "Food takes 40% of what is left, so 60% of 70% remains, which is 42%.",
+   "Travel takes half of that, so 21% remains.",
+   "So 21% of the salary is ₹8,400.",
+   "Salary = 8,400 × 100 ÷ 21 = ₹40,000."
+  ],
+  "wrong": {
+   "₹28,000": "₹28,000 takes 8,400 as 30% of the salary.",
+   "₹42,000": "₹42,000 takes 8,400 as 20% of the salary.",
+   "₹36,000": "₹36,000 does not work, since 21% of 36,000 is 7,560."
+  },
+  "tip": "Multiply what is left each time: 0.7 × 0.6 × 0.5 = 0.21.",
+  "words": [
+   [
+    "salary",
+    "money paid for work"
+   ]
+  ]
+ },
+ "percentages-basics-8": {
+  "answer": "40 kg",
+  "ask": "Fresh grapes are 68% water and dry grapes are 20% water. We dry 100 kg. We want the dry weight.",
+  "steps": [
+   "Only water leaves. The solid part does not change.",
+   "In 100 kg of fresh grapes, solid is 100 − 68 = 32 kg.",
+   "In dry grapes, the solid is 100 − 20 = 80% of the weight.",
+   "So 80% of the dry weight is 32 kg.",
+   "Dry weight = 32 ÷ 0.8 = 40 kg."
+  ],
+  "wrong": {
+   "32 kg": "32 kg is only the solid part. It forgets the 20% water that stays.",
+   "48 kg": "48 kg is 68 − 20, which subtracts percentages of different weights.",
+   "52 kg": "52 kg is 100 − 48, which mixes up the two water percents."
+  },
+  "tip": "In drying sums, follow the solid, not the water.",
+  "words": [
+   [
+    "dry grapes",
+    "raisins"
+   ]
+  ]
+ },
+ "percentages-basics-9": {
+  "answer": "4 : 3",
+  "ask": "5% of A plus 4% of B equals two-thirds of (6% of A plus 8% of B). We want the ratio of A to B.",
+  "steps": [
+   "Multiply everything by 100: 5A + 4B = 2/3 × (6A + 8B).",
+   "The right side is 4A + 16B/3.",
+   "Multiply by 3: 15A + 12B = 12A + 16B.",
+   "So 3A = 4B.",
+   "Then A : B = 4 : 3."
+  ],
+  "wrong": {
+   "3 : 4": "3 : 4 swaps the two incomes. Since 3A = 4B, A is the bigger one.",
+   "5 : 4": "5 : 4 copies the percent numbers from the left side. It does not solve the equation.",
+   "3 : 2": "3 : 2 does not fit: 15 × 3 + 12 × 2 = 69, but 12 × 3 + 16 × 2 = 68."
+  },
+  "tip": "Clear the percent and the fraction first, then collect A on one side.",
+  "words": [
+   [
+    "ratio",
+    "comparison of two amounts"
+   ]
+  ]
+ },
+ "percentages-basics-10": {
+  "answer": "40%",
+  "ask": "55% of a village are men and 80% of men can read. In all, 62% can read. We want the percent of women who can read.",
+  "steps": [
+   "Let the village be 100 people. There are 55 men and 45 women.",
+   "Men who can read = 80% of 55 = 44.",
+   "All who can read = 62.",
+   "So women who can read = 62 − 44 = 18.",
+   "As a percent of women, 18 ÷ 45 × 100 = 40%."
+  ],
+  "wrong": {
+   "18%": "18% is the women readers as a share of the whole village, not of the women.",
+   "44%": "44% is the men readers as a share of the village.",
+   "36%": "36% is 80 − 44, which subtracts numbers with different bases."
+  },
+  "tip": "Always ask “percent of what?” before the last step.",
+  "words": [
+   [
+    "overall",
+    "for everyone together"
+   ]
+  ]
+ },
+ "percentages-change-1": {
+  "answer": "20%",
+  "ask": "Sales rise from 450 to 540. We must find the percentage increase.",
+  "steps": [
+   "The increase is 540 − 450 = 90.",
+   "Percentage change is measured on the old value, 450.",
+   "90 ÷ 450 = 0.2.",
+   "0.2 × 100 = 20.",
+   "The increase is 20%."
+  ],
+  "wrong": {
+   "15%": "15% of 450 is only 67.5, not 90.",
+   "18%": "18% does not come from 90 ÷ 450. It is 90 ÷ 500.",
+   "25%": "25% would need the old value to be 360."
+  },
+  "tip": "10% of 450 is 45, so 90 is 20%."
+ },
+ "percentages-change-2": {
+  "answer": "₹25,000",
+  "ask": "After a 12% rise the salary is ₹28,000. We must find the old salary.",
+  "steps": [
+   "The old salary is 100%.",
+   "After a 12% rise, the new salary is 112% of the old.",
+   "So 112% of the old = 28,000.",
+   "Old = 28,000 × 100 ÷ 112 = 25,000.",
+   "The salary before was ₹25,000."
+  ],
+  "wrong": {
+   "₹24,640": "₹24,640 takes 12% off the new salary. The 12% is of the old salary.",
+   "₹25,500": "₹25,500 gives 25,500 × 1.12 = 28,560, too high.",
+   "₹26,000": "₹26,000 gives 26,000 × 1.12 = 29,120, too high."
+  },
+  "tip": "Divide by 1.12, never subtract 12% from the new value.",
+  "words": [
+   [
+    "rise",
+    "increase"
+   ]
+  ]
+ },
+ "percentages-change-3": {
+  "answer": "96%",
+  "ask": "A student should multiply by 5 but divides by 5. We want the error as a percent.",
+  "steps": [
+   "Take an easy number, 5.",
+   "Right answer: 5 × 5 = 25.",
+   "Wrong answer: 5 ÷ 5 = 1.",
+   "The error is 25 − 1 = 24.",
+   "Compare it with the right answer: 24 ÷ 25 × 100 = 96%."
+  ],
+  "wrong": {
+   "80%": "80% takes 4 out of 5, which compares the wrong values.",
+   "90%": "90% does not match 24 ÷ 25, which gives 96%.",
+   "24%": "24% just copies the error of 24. It must still be divided by the right answer, 25."
+  },
+  "tip": "Percentage error is always on the correct value.",
+  "words": [
+   [
+    "error",
+    "mistake, the gap from the right answer"
+   ]
+  ]
+ },
+ "percentages-change-4": {
+  "answer": "66.67%",
+  "ask": "A earns 40% less than B. We want how much more B earns than A, in percent.",
+  "steps": [
+   "Let B earn ₹100.",
+   "A earns 40% less, so A earns ₹60.",
+   "B earns ₹40 more than A.",
+   "Now compare with A: 40 ÷ 60 × 100 = 66.67.",
+   "So B earns 66.67% more than A."
+  ],
+  "wrong": {
+   "40%": "40% keeps B as the base, but the base is now A.",
+   "60%": "60% is A’s pay as a share of B’s, not the extra.",
+   "33.33%": "33.33% is half of the true figure. 20 ÷ 60 gives this, but the gap is 40."
+  },
+  "tip": "Gap ÷ smaller salary = 40 ÷ 60 = two thirds."
+ },
+ "percentages-change-5": {
+  "answer": "20%",
+  "ask": "A ticket price goes up 25%. We want the percent cut that brings it back.",
+  "steps": [
+   "Let the old price be ₹100.",
+   "After a 25% rise it is ₹125.",
+   "To go back we must cut ₹25.",
+   "The cut is measured on the new price: 25 ÷ 125 × 100 = 20.",
+   "So the price must be cut by 20%."
+  ],
+  "wrong": {
+   "25%": "25% of 125 is 31.25, which gives 93.75, below the old price.",
+   "15%": "15% of 125 gives 106.25, still above 100.",
+   "30%": "30% of 125 gives 87.5, far below 100."
+  },
+  "tip": "A rise of 1/4 is undone by a cut of 1/5.",
+  "words": [
+   [
+    "theatre",
+    "a hall for films or plays"
+   ]
+  ]
+ },
+ "percentages-change-6": {
+  "answer": "1/2",
+  "ask": "The top of a fraction goes up 20% and the bottom goes down 20%. The result is 3/4. We want the first fraction.",
+  "steps": [
+   "Top up 20% means multiply by 1.2.",
+   "Bottom down 20% means multiply by 0.8.",
+   "The fraction is multiplied by 1.2 ÷ 0.8 = 1.5.",
+   "So first fraction × 1.5 = 3/4.",
+   "First fraction = 3/4 ÷ 3/2 = 1/2."
+  ],
+  "wrong": {
+   "3/5": "3/5 × 1.5 = 9/10, not 3/4.",
+   "9/8": "9/8 is 3/4 × 1.5. It applies the change the wrong way.",
+   "2/3": "2/3 × 1.5 = 1, not 3/4."
+  },
+  "tip": "Multiply each option by 1.5 and see which gives 3/4.",
+  "words": [
+   [
+    "numerator",
+    "top number"
+   ],
+   [
+    "denominator",
+    "bottom number"
+   ]
+  ]
+ },
+ "percentages-change-7": {
+  "answer": "600",
+  "ask": "A college grew from 1,200 to 1,380. Boys rose 10% and girls 20%. We want last year’s boys.",
+  "steps": [
+   "Total rise = 1,380 − 1,200 = 180.",
+   "If everyone rose by 10%, the rise would be 120.",
+   "The extra 60 comes from the girls, who rose 10% more.",
+   "So 10% of girls = 60, which means 600 girls.",
+   "Boys = 1,200 − 600 = 600."
+  ],
+  "wrong": {
+   "500": "500 boys gives girls 700. The rise is 50 + 140 = 190, not 180.",
+   "660": "660 is the number of boys this year, not last year.",
+   "720": "720 gives girls 480. The rise is 72 + 96 = 168, not 180."
+  },
+  "tip": "Assume all grew at the lower rate and see what is extra."
+ },
+ "percentages-change-8": {
+  "answer": "16.67%",
+  "ask": "A clerk writes 45 for 54. We want the percentage error.",
+  "steps": [
+   "The error is 54 − 45 = 9.",
+   "Percentage error is measured on the correct value, which is 54.",
+   "9 ÷ 54 = 1/6.",
+   "1/6 × 100 = 16.67.",
+   "So the error is 16.67%."
+  ],
+  "wrong": {
+   "20%": "20% is 9 ÷ 45. It uses the wrong value as the base.",
+   "9%": "9% only copies the gap of 9 marks.",
+   "17.5%": "17.5% is a rough guess. The exact value of 1/6 is 16.67%."
+  },
+  "tip": "Remember 1/6 = 16.67%.",
+  "words": [
+   [
+    "clerk",
+    "office worker"
+   ]
+  ]
+ },
+ "percentages-change-9": {
+  "answer": "Up by 12.5%",
+  "ask": "A lamp price falls 10% and weekly sales rise from 400 to 500. We want the change in income.",
+  "steps": [
+   "Income = price × number sold.",
+   "The price factor is 0.9.",
+   "The sales rose 100 on 400, which is 25%, so the factor is 1.25.",
+   "Total factor = 0.9 × 1.25 = 1.125.",
+   "So income goes up by 12.5%."
+  ],
+  "wrong": {
+   "Up by 15%": "15% is 25 − 10. It adds the changes and forgets they multiply.",
+   "Up by 25%": "25% is the rise in sales only.",
+   "Up by 2.5%": "2.5% does not come from 0.9 × 1.25, which gives 1.125."
+  },
+  "tip": "Try a price of ₹10: income goes from 4,000 to 4,500, up 12.5%.",
+  "words": [
+   [
+    "income",
+    "money earned"
+   ]
+  ]
+ },
+ "percentages-change-10": {
+  "answer": "25%",
+  "ask": "An interest rate rises from 8% to 10%. We want by what percent the interest grows.",
+  "steps": [
+   "Take ₹100 in the bank.",
+   "Old interest is ₹8 and new interest is ₹10.",
+   "The increase is ₹2.",
+   "Compare with the old interest: 2 ÷ 8 × 100 = 25.",
+   "So interest increases by 25%."
+  ],
+  "wrong": {
+   "2%": "2% is the gap between the rates, called percentage points, not the percent increase.",
+   "20%": "20% is 2 ÷ 10. It uses the new value as the base.",
+   "10%": "10% is the new rate itself."
+  },
+  "tip": "A rise from 8 to 10 is a quarter more.",
+  "words": [
+   [
+    "deposit",
+    "money kept in a bank"
+   ],
+   [
+    "interest",
+    "extra money the bank pays"
+   ]
+  ]
+ },
+ "percentages-successive-1": {
+  "answer": "17%",
+  "ask": "A price goes up 30% and then down 10%. We want the total change.",
+  "steps": [
+   "Start with ₹100.",
+   "After a 30% rise it is ₹130.",
+   "The 10% fall is on ₹130, which is ₹13.",
+   "So the price is 130 − 13 = ₹117.",
+   "The net increase is 17%."
+  ],
+  "wrong": {
+   "20%": "20% is 30 − 10. It forgets that the 10% is taken on the new price.",
+   "23%": "23% adds 3 to 20 instead of taking 3 away.",
+   "27%": "27% takes only 3 off 30, but the fall is 13."
+  },
+  "tip": "Use a + b + ab/100: 30 − 10 − 3 = 17.",
+  "words": [
+   [
+    "net",
+    "final, after all changes"
+   ]
+  ]
+ },
+ "percentages-successive-2": {
+  "answer": "19%",
+  "ask": "A price is cut by 10% two times. We want the total cut.",
+  "steps": [
+   "Start with ₹100.",
+   "The first cut takes ₹10, leaving ₹90.",
+   "The second cut is 10% of ₹90, which is ₹9.",
+   "The price is now ₹81.",
+   "The total reduction is 100 − 81 = 19%."
+  ],
+  "wrong": {
+   "20%": "20% adds the two cuts, but the second one is on a smaller price.",
+   "18%": "18% is 2 × 9, which takes ₹9 both times.",
+   "21%": "21% is the total rise for two increases of 10%, not two cuts."
+  },
+  "tip": "0.9 × 0.9 = 0.81, so the cut is 19%.",
+  "words": [
+   [
+    "reduction",
+    "decrease"
+   ]
+  ]
+ },
+ "percentages-successive-3": {
+  "answer": "44%",
+  "ask": "Each side of a square grows by 20%. We want the percent growth of the area.",
+  "steps": [
+   "Area of a square = side × side.",
+   "Let the side be 10, so the area is 100.",
+   "The new side is 12.",
+   "The new area is 12 × 12 = 144.",
+   "The area grows by 44%."
+  ],
+  "wrong": {
+   "20%": "20% is the change in one side only.",
+   "40%": "40% adds 20 and 20, and forgets the small corner part of 4.",
+   "48%": "48% counts that corner part twice."
+  },
+  "tip": "1.2 × 1.2 = 1.44, so 44%.",
+  "words": [
+   [
+    "area",
+    "the space inside a shape"
+   ]
+  ]
+ },
+ "percentages-successive-4": {
+  "answer": "33.1%",
+  "ask": "A salary rises 10% each year for three years. We want the total rise.",
+  "steps": [
+   "Start with 100.",
+   "Year one: 110.",
+   "Year two: 10% of 110 is 11, giving 121.",
+   "Year three: 10% of 121 is 12.1, giving 133.1.",
+   "The total rise is 33.1%."
+  ],
+  "wrong": {
+   "30%": "30% adds three rises and ignores the growing base.",
+   "33%": "33% drops the last 0.1.",
+   "30.25%": "30.25% does not come from 133.1 − 100."
+  },
+  "tip": "1.1³ = 1.331, a number worth learning."
+ },
+ "percentages-successive-5": {
+  "answer": "₹1,200",
+  "ask": "A 10% service charge is added to the food price, then 5% tax on the new total. The bill is ₹1,386. We want the food price.",
+  "steps": [
+   "The service charge multiplies the price by 1.1.",
+   "The tax multiplies the new amount by 1.05.",
+   "Total factor = 1.1 × 1.05 = 1.155.",
+   "So food price × 1.155 = 1,386.",
+   "Food price = 1,386 ÷ 1.155 = ₹1,200."
+  ],
+  "wrong": {
+   "₹1,178": "₹1,178 takes 15% off the bill. You cannot subtract percentages from the final total.",
+   "₹1,205": "₹1,205 gives 1,205 × 1.155 = 1,391.78, not 1,386.",
+   "₹1,260": "₹1,260 is 1,386 ÷ 1.1. It removes the service charge but not the tax."
+  },
+  "tip": "Check an option by adding 10% and then 5%.",
+  "words": [
+   [
+    "tax",
+    "money paid to the government"
+   ]
+  ]
+ },
+ "percentages-successive-6": {
+  "answer": "2% less",
+  "ask": "A shop raises prices 40% and then gives 30% off. We compare with the first price.",
+  "steps": [
+   "Start with ₹100.",
+   "After a 40% rise the price is ₹140.",
+   "30% off ₹140 is ₹42.",
+   "The customer pays 140 − 42 = ₹98.",
+   "That is 2% less than before."
+  ],
+  "wrong": {
+   "10% less": "10% less would mean ₹90, but 30% of 140 is 42, not 50.",
+   "12% less": "12% less would mean ₹88, which needs a discount of 52.",
+   "5% less": "5% less does not match 1.4 × 0.7 = 0.98."
+  },
+  "tip": "1.4 × 0.7 = 0.98. A big “off” sign can hide a tiny real saving.",
+  "words": [
+   [
+    "quietly",
+    "without telling anyone"
+   ]
+  ]
+ },
+ "percentages-successive-7": {
+  "answer": "A fall of 1%",
+  "ask": "A share rises 20%, falls 25% and rises 10%. We want the total change.",
+  "steps": [
+   "Start with 100.",
+   "January: 120.",
+   "February: 25% of 120 is 30, leaving 90.",
+   "March: 10% of 90 is 9, giving 99.",
+   "So there is a fall of 1%."
+  ],
+  "wrong": {
+   "A fall of 5%": "5% is 20 − 25 with the sign only. It ignores the March rise and the bases.",
+   "A fall of 3%": "3% does not match the final value of 99.",
+   "A fall of 2%": "2% would mean 98. The March rise of 9 gives 99."
+  },
+  "tip": "Adding 20 − 25 + 10 = +5 is wrong. Multiply 1.2 × 0.75 × 1.1 = 0.99.",
+  "words": [
+   [
+    "share",
+    "a small part of a company"
+   ]
+  ]
+ },
+ "percentages-successive-8": {
+  "answer": "30%",
+  "ask": "Sales grew 56% in two years, 20% of it in year one. We want the growth in year two.",
+  "steps": [
+   "Start with 100. After two years it is 156.",
+   "After the first year it is 120.",
+   "In year two it goes from 120 to 156, a rise of 36.",
+   "The percent is on 120: 36 ÷ 120 × 100 = 30.",
+   "So year two growth is 30%."
+  ],
+  "wrong": {
+   "36%": "36% is 56 − 20. It uses 100 as the base instead of 120.",
+   "28%": "28% is half of 56, but the years are not equal.",
+   "24%": "24% gives 120 × 1.24 = 148.8, not 156."
+  },
+  "tip": "1.56 ÷ 1.2 = 1.3.",
+  "words": [
+   [
+    "grew",
+    "increased"
+   ]
+  ]
+ },
+ "percentages-successive-9": {
+  "answer": "20%",
+  "ask": "Hours fall 10% but weekly pay must rise 8%. We want the rise in hourly rate.",
+  "steps": [
+   "Pay = hours × rate.",
+   "Pay factor is 1.08 and hours factor is 0.9.",
+   "So rate factor = 1.08 ÷ 0.9.",
+   "That is 1.2.",
+   "So the hourly rate must go up by 20%."
+  ],
+  "wrong": {
+   "18%": "18% is 10 + 8. It adds the changes instead of dividing.",
+   "19%": "19% does not come from 1.08 ÷ 0.9, which is 1.2.",
+   "2%": "2% subtracts 8 from 10, which is the wrong direction."
+  },
+  "tip": "Try 10 hours at ₹10: new pay is ₹108 for 9 hours, so ₹12 per hour.",
+  "words": [
+   [
+    "hourly rate",
+    "pay for one hour"
+   ]
+  ]
+ },
+ "percentages-successive-10": {
+  "answer": "2.8%",
+  "ask": "A box length grows 20% and both breadth and height shrink 10%. We want the percent fall in volume.",
+  "steps": [
+   "Volume = length × breadth × height.",
+   "The factors are 1.2, 0.9 and 0.9.",
+   "0.9 × 0.9 = 0.81.",
+   "1.2 × 0.81 = 0.972.",
+   "The volume falls by 1 − 0.972 = 0.028, which is 2.8%."
+  ],
+  "wrong": {
+   "0%": "0% adds +20 − 10 − 10 and thinks they cancel.",
+   "2%": "2% does not match 0.972, which shows a 2.8% fall.",
+   "3.8%": "3.8% comes from a wrong multiplication. 1.2 × 0.81 is 0.972."
+  },
+  "tip": "Never add percentage changes on different sides. Multiply the factors.",
+  "words": [
+   [
+    "breadth",
+    "width"
+   ]
+  ]
+ },
+ "percentages-price-consumption-1": {
+  "answer": "25%",
+  "ask": "Oil gets 20% cheaper. With the same money, how much more can a family buy?",
+  "steps": [
+   "Let the old price be ₹100 per unit and the money ₹400. Then they buy 4 units.",
+   "The new price is ₹80.",
+   "Now they buy 400 ÷ 80 = 5 units.",
+   "That is 1 extra unit on 4, which is 25%.",
+   "So they can buy 25% more."
+  ],
+  "wrong": {
+   "20%": "20% copies the price fall. The amount rises by more.",
+   "16%": "16% does not come from 5 ÷ 4, which is 25% more.",
+   "30%": "30% would need 5.2 units, but the money buys only 5."
+  },
+  "tip": "Price down 1/5 means quantity up 1/4.",
+  "words": [
+   [
+    "consumption",
+    "how much is used"
+   ]
+  ]
+ },
+ "percentages-price-consumption-2": {
+  "answer": "33.33%",
+  "ask": "Milk gets 50% costlier. How much must use fall to keep the same spending?",
+  "steps": [
+   "Let the price be ₹100 and the use 3 litres. Spending is ₹300.",
+   "The new price is ₹150.",
+   "With ₹300 you get only 2 litres.",
+   "Use falls by 1 litre out of 3.",
+   "That is 33.33%."
+  ],
+  "wrong": {
+   "50%": "50% copies the price rise, but that would cut spending too much.",
+   "25%": "25% gives 150 × 2.25 = 337.5, which spends too much.",
+   "40%": "40% gives 150 × 1.8 = 270, which spends too little."
+  },
+  "tip": "Price up 1/2 means quantity down 1/3."
+ },
+ "percentages-price-consumption-3": {
+  "answer": "₹20",
+  "ask": "Rice gets 10% cheaper, so ₹900 buys 5 kg more. We want the old price per kg.",
+  "steps": [
+   "10% of ₹900 is ₹90. This is the money saved.",
+   "That saved money buys the extra 5 kg at the new price.",
+   "New price = 90 ÷ 5 = ₹18 per kg.",
+   "The new price is 90% of the old price.",
+   "Old price = 18 ÷ 0.9 = ₹20."
+  ],
+  "wrong": {
+   "₹18": "₹18 is the new price, not the old one.",
+   "₹25": "₹25 gives 36 kg before and 40 kg after, so only 4 kg more.",
+   "₹22": "₹22 does not give a gap of 5 kg for ₹900."
+  },
+  "tip": "Saved money ÷ extra kg = new price. Then go back to the old price."
+ },
+ "percentages-price-consumption-4": {
+  "answer": "Up by 12.5%",
+  "ask": "A price rises 25% and a shopper buys 10% less. We want the change in spending.",
+  "steps": [
+   "Spending = price × quantity.",
+   "The price factor is 1.25.",
+   "The quantity factor is 0.9.",
+   "1.25 × 0.9 = 1.125.",
+   "So spending goes up by 12.5%."
+  ],
+  "wrong": {
+   "Up by 15%": "15% is 25 − 10. It forgets the small cross part.",
+   "Up by 17.5%": "17.5% adds 2.5 to 15 instead of taking 2.5 away.",
+   "Up by 10%": "10% is a guess. The exact factor 1.125 shows 12.5%."
+  },
+  "tip": "a + b + ab/100 = 25 − 10 − 2.5 = 12.5.",
+  "words": [
+   [
+    "spending",
+    "money paid out"
+   ]
+  ]
+ },
+ "percentages-price-consumption-5": {
+  "answer": "₹7.5",
+  "ask": "Oranges get 20% cheaper, so ₹360 buys 12 more. We want the old price of one.",
+  "steps": [
+   "20% of ₹360 is ₹72. This is the money saved.",
+   "The ₹72 buys the 12 extra oranges at the new price.",
+   "New price = 72 ÷ 12 = ₹6.",
+   "New price is 80% of the old price.",
+   "Old price = 6 ÷ 0.8 = ₹7.5."
+  ],
+  "wrong": {
+   "₹6": "₹6 is the new price after the cut.",
+   "₹8": "₹8 gives 45 oranges before and 56.25 after, a gap of 11.25.",
+   "₹9": "₹9 gives 40 before and 50 after, a gap of 10."
+  },
+  "tip": "Find the new price first, then divide by 0.8."
+ },
+ "percentages-price-consumption-6": {
+  "answer": "12%",
+  "ask": "Petrol gets 25% costlier and Arun spends only 10% more. We want the percent cut in petrol used.",
+  "steps": [
+   "Money = price × quantity.",
+   "Money factor is 1.1 and price factor is 1.25.",
+   "Quantity factor = 1.1 ÷ 1.25.",
+   "That is 0.88.",
+   "So he must use 12% less."
+  ],
+  "wrong": {
+   "15%": "15% is 25 − 10. It subtracts instead of dividing.",
+   "20%": "20% keeps spending unchanged, but he spends 10% more.",
+   "10%": "10% copies the spending rise."
+  },
+  "tip": "Divide the money factor by the price factor.",
+  "words": [
+   [
+    "costlier",
+    "more expensive"
+   ]
+  ]
+ },
+ "percentages-price-consumption-7": {
+  "answer": "₹15",
+  "ask": "Wheat gets 10% costlier, so ₹990 buys 6 kg less. We want the old price per kg.",
+  "steps": [
+   "At the new price, ₹990 buys some quantity q.",
+   "At the old price, that same q would cost 990 ÷ 1.1 = ₹900.",
+   "So ₹90 was left over at the old price.",
+   "That ₹90 bought the missing 6 kg.",
+   "Old price = 90 ÷ 6 = ₹15."
+  ],
+  "wrong": {
+   "₹16.5": "₹16.5 is the new price, 10% above ₹15.",
+   "₹14": "₹14 does not give a gap of 6 kg for ₹990.",
+   "₹18": "₹18 gives 55 kg before and 50 kg after, a gap of 5 kg."
+  },
+  "tip": "Test ₹15: 66 kg before, and 990 ÷ 16.5 = 60 kg after.",
+  "words": [
+   [
+    "hostel",
+    "a place where students live"
+   ]
+  ]
+ },
+ "percentages-price-consumption-8": {
+  "answer": "17 kg",
+  "ask": "A family buys 20 kg of sugar at ₹40. The price rises 25% and the budget rises ₹50. We want the new kg.",
+  "steps": [
+   "Old spending = 20 × 40 = ₹800.",
+   "New budget = 800 + 50 = ₹850.",
+   "New price = 40 × 1.25 = ₹50 per kg.",
+   "New quantity = 850 ÷ 50 = 17 kg.",
+   "So they can buy 17 kg."
+  ],
+  "wrong": {
+   "16 kg": "16 kg is 800 ÷ 50. It forgets the extra ₹50.",
+   "18 kg": "18 kg would cost 18 × 50 = ₹900, more than ₹850.",
+   "15 kg": "15 kg would cost only ₹750, leaving money unused."
+  },
+  "tip": "Find the new price and the new budget, then divide.",
+  "words": [
+   [
+    "budget",
+    "money set aside to spend"
+   ]
+  ]
+ },
+ "percentages-price-consumption-9": {
+  "answer": "4%",
+  "ask": "A mess spends 60% on rice and 40% on oil. Rice rises 10% and oil falls 5%. We want the spending change.",
+  "steps": [
+   "Let the old budget be ₹100, with rice ₹60 and oil ₹40.",
+   "Rice rises by 10% of 60, which is ₹6.",
+   "Oil falls by 5% of 40, which is ₹2.",
+   "New spending = 100 + 6 − 2 = ₹104.",
+   "So spending rises by 4%."
+  ],
+  "wrong": {
+   "5%": "5% is 10 − 5. It ignores how big each part of the budget is.",
+   "8%": "8% adds 6 and 2, but the oil saving must be taken away.",
+   "6%": "6% counts only the rice."
+  },
+  "tip": "Weight each change by its share of the money.",
+  "words": [
+   [
+    "mess",
+    "a dining hall"
+   ]
+  ]
+ },
+ "percentages-price-consumption-10": {
+  "answer": "It rises by 5%",
+  "ask": "A museum cuts its fee by 25% and visitors rise 40%. We want the change in money collected.",
+  "steps": [
+   "Collection = fee × visitors.",
+   "Fee factor = 0.75.",
+   "Visitor factor = 1.4.",
+   "0.75 × 1.4 = 1.05.",
+   "So the collection rises by 5%."
+  ],
+  "wrong": {
+   "It rises by 15%": "15% is 40 − 25. It forgets the two changes multiply.",
+   "It rises by 10%": "10% does not match 1.05, which is a 5% rise.",
+   "It rises by 8%": "8% does not come from 0.75 × 1.4."
+  },
+  "tip": "Try fee ₹100 and 100 visitors: 75 × 140 = 10,500, which is 5% more.",
+  "words": [
+   [
+    "collection",
+    "total money taken in"
+   ]
+  ]
+ },
+ "percentages-growth-1": {
+  "answer": "22,050",
+  "ask": "A town of 20,000 grows 5% each year. We want the number of people after 2 years.",
+  "steps": [
+   "Growth of 5% means multiply by 1.05.",
+   "After year one: 20,000 × 1.05 = 21,000.",
+   "After year two the 5% is on 21,000, which is 1,050.",
+   "21,000 + 1,050 = 22,050.",
+   "So the population is 22,050."
+  ],
+  "wrong": {
+   "22,000": "22,000 adds 10% at once and forgets the second year grows on a bigger base.",
+   "21,000": "21,000 stops after one year.",
+   "22,500": "22,500 does not match 5% growth. It would need more than 6% a year."
+  },
+  "tip": "1.05² = 1.1025, so the rise is 10.25%.",
+  "words": [
+   [
+    "population",
+    "the number of people"
+   ]
+  ]
+ },
+ "percentages-growth-2": {
+  "answer": "₹40,000",
+  "ask": "A bike is worth ₹32,400 after losing 10% each year for 2 years. We want its value 2 years ago.",
+  "steps": [
+   "Each year the value is multiplied by 0.9.",
+   "After two years it is multiplied by 0.9 × 0.9 = 0.81.",
+   "So old value × 0.81 = 32,400.",
+   "Old value = 32,400 ÷ 0.81 = 40,000.",
+   "It was worth ₹40,000."
+  ],
+  "wrong": {
+   "₹38,880": "₹38,880 adds 20% to the present value. Going back means dividing.",
+   "₹39,204": "₹39,204 adds 10% twice to 32,400.",
+   "₹42,000": "₹42,000 gives 42,000 × 0.81 = 34,020, not 32,400."
+  },
+  "tip": "To go back in time, divide by the factor.",
+  "words": [
+   [
+    "loses value",
+    "becomes cheaper"
+   ]
+  ]
+ },
+ "percentages-growth-3": {
+  "answer": "10,000",
+  "ask": "A village has 13,310 people after growing 10% a year. We want the number 3 years ago.",
+  "steps": [
+   "Each year the population is multiplied by 1.1.",
+   "Over 3 years the factor is 1.1 × 1.1 × 1.1 = 1.331.",
+   "So old number × 1.331 = 13,310.",
+   "Old number = 13,310 ÷ 1.331 = 10,000.",
+   "So 10,000 people lived there."
+  ],
+  "wrong": {
+   "9,317": "9,317 takes 30% off 13,310. Going back means dividing, not subtracting.",
+   "11,000": "11,000 goes back only two years.",
+   "10,500": "10,500 gives 10,500 × 1.331 = 13,975.5, too high."
+  },
+  "tip": "1.1³ = 1.331. The number 13,310 is made to fit it."
+ },
+ "percentages-growth-4": {
+  "answer": "36,000",
+  "ask": "A company has 40,000 customers. They rise 20% and then fall 25%. We want how many are left.",
+  "steps": [
+   "A 20% rise means multiply by 1.2.",
+   "40,000 × 1.2 = 48,000.",
+   "A 25% fall means lose one quarter.",
+   "A quarter of 48,000 is 12,000.",
+   "So 48,000 − 12,000 = 36,000 are left."
+  ],
+  "wrong": {
+   "38,000": "38,000 is 40,000 − 2,000, which takes 5% off the start.",
+   "42,000": "42,000 does not match the two steps, since the fall is 12,000.",
+   "35,000": "35,000 is not the result of 48,000 × 0.75."
+  },
+  "tip": "1.2 × 0.75 = 0.9, so simply take 10% off 40,000."
+ },
+ "percentages-growth-5": {
+  "answer": "62,700",
+  "ask": "A town grows 10%, shrinks 5% and grows 20% in three years. We want the final population.",
+  "steps": [
+   "Start with 50,000.",
+   "Year one: 50,000 × 1.1 = 55,000.",
+   "Year two: 5% of 55,000 is 2,750, leaving 52,250.",
+   "Year three: 20% of 52,250 is 10,450.",
+   "52,250 + 10,450 = 62,700."
+  ],
+  "wrong": {
+   "62,500": "62,500 is 25% more than 50,000, which adds the three percents.",
+   "63,250": "63,250 is 55,000 × 1.15. It mixes the last two changes wrongly.",
+   "66,000": "66,000 is 55,000 × 1.2. It skips the 5% shrink."
+  },
+  "tip": "Multiply 1.1 × 0.95 × 1.2 = 1.254, then take 50,000 times.",
+  "words": [
+   [
+    "shrinks",
+    "gets smaller"
+   ]
+  ]
+ },
+ "percentages-growth-6": {
+  "answer": "Day 28",
+  "ask": "Weeds double each day and cover the whole lake on day 30. When was a quarter covered?",
+  "steps": [
+   "Doubling each day means going back one day halves the area.",
+   "On day 30 the lake is fully covered.",
+   "On day 29 it is half covered.",
+   "On day 28 it is a quarter covered.",
+   "So the answer is Day 28."
+  ],
+  "wrong": {
+   "Day 15": "Day 15 treats growth as steady, but doubling is not steady.",
+   "Day 29": "Day 29 is when half the lake was covered.",
+   "Day 8": "Day 8 is far too early. The weeds cover only a tiny part of the lake then."
+  },
+  "tip": "Work backwards from the end: whole, half, quarter.",
+  "words": [
+   [
+    "double",
+    "become two times as big"
+   ],
+   [
+    "weeds",
+    "wild unwanted plants"
+   ]
+  ]
+ },
+ "percentages-growth-7": {
+  "answer": "4,000",
+  "ask": "A town has 10,000 people. Men rise 5% and women 10%, and the total is 10,800. We want the men at first.",
+  "steps": [
+   "The total rise is 800.",
+   "If all rose by 10%, the rise would be 1,000.",
+   "The shortfall is 200.",
+   "Each man rises 5% less than 10%, so 5% of men = 200.",
+   "Men = 200 ÷ 0.05 = 4,000."
+  ],
+  "wrong": {
+   "6,000": "6,000 is the number of women, not men.",
+   "4,200": "4,200 is the number of men after the rise.",
+   "5,000": "5,000 gives 250 + 500 = 750, not 800."
+  },
+  "tip": "Assume all grew at one rate and use the difference."
+ },
+ "percentages-growth-8": {
+  "answer": "₹1,000",
+  "ask": "Two firms buy machines for ₹1,00,000. One loses ₹10,000 a year, the other 10% of current value. We want the gap after 2 years.",
+  "steps": [
+   "Firm A: 1,00,000 − 10,000 − 10,000 = 80,000.",
+   "Firm B year one: 10% of 1,00,000 = 10,000, leaving 90,000.",
+   "Firm B year two: 10% of 90,000 = 9,000, leaving 81,000.",
+   "The difference is 81,000 − 80,000 = 1,000."
+  ],
+  "wrong": {
+   "₹0": "₹0 thinks both lose the same, but the second year loss is smaller for B.",
+   "₹900": "₹900 takes 10% of 9,000, which is not the gap.",
+   "₹2,000": "₹2,000 doubles the true gap."
+  },
+  "tip": "The gap is 10% of the first year’s loss, ₹10,000.",
+  "words": [
+   [
+    "current value",
+    "value at that time"
+   ]
+  ]
+ },
+ "percentages-growth-9": {
+  "answer": "₹30,000",
+  "ask": "A phone loses 20% in year one and 10% more in year two. It is now ₹21,600. We want the new price.",
+  "steps": [
+   "After year one, 80% is left, a factor of 0.8.",
+   "After year two, 90% of that is left, a factor of 0.9.",
+   "Total factor = 0.8 × 0.9 = 0.72.",
+   "So new price × 0.72 = 21,600.",
+   "New price = 21,600 ÷ 0.72 = 30,000."
+  ],
+  "wrong": {
+   "₹28,080": "₹28,080 adds 30% to 21,600. You must divide by the factor.",
+   "₹30,857": "₹30,857 treats the two losses as 30%, dividing by 0.7.",
+   "₹27,000": "₹27,000 is 21,600 ÷ 0.8. It forgets the second year."
+  },
+  "tip": "The losses are not 30% in total. They are 28%."
+ },
+ "percentages-growth-10": {
+  "answer": "8,640",
+  "ask": "A start-up of 5,000 users grew 44% in two years at the same rate. We want the users after three years.",
+  "steps": [
+   "Growth of 44% means a factor of 1.44 for two years.",
+   "1.44 = 1.2 × 1.2, so each year the growth is 20%.",
+   "After two years: 5,000 × 1.44 = 7,200.",
+   "Third year: 7,200 × 1.2 = 8,640.",
+   "So there will be 8,640 users."
+  ],
+  "wrong": {
+   "8,300": "8,300 is 7,200 + 1,100, which uses 22% of 5,000 again.",
+   "8,600": "8,600 is close but does not come from 7,200 × 1.2.",
+   "7,200": "7,200 is the value after two years only."
+  },
+  "tip": "The yearly factor is the square root of 1.44, which is 1.2.",
+  "words": [
+   [
+    "start-up",
+    "a new company"
+   ]
+  ]
+ },
+ "percentages-exams-elections-1": {
+  "answer": "12,000",
+  "ask": "Two candidates fight an election. The winner gets 55% and wins by 1,200 votes. We want the total votes.",
+  "steps": [
+   "The loser gets 100 − 55 = 45%.",
+   "The winning margin is 55 − 45 = 10%.",
+   "So 10% of all votes = 1,200.",
+   "Total = 1,200 × 10 = 12,000."
+  ],
+  "wrong": {
+   "10,000": "10,000 gives a margin of only 1,000.",
+   "14,000": "14,000 gives a margin of 1,400.",
+   "24,000": "24,000 uses 5% as the margin, which is only the gap from 50%."
+  },
+  "tip": "Margin % = winner % − loser %. Do not use 55 − 50.",
+  "words": [
+   [
+    "margin",
+    "the gap between winner and loser"
+   ]
+  ]
+ },
+ "percentages-exams-elections-2": {
+  "answer": "500",
+  "ask": "A pass needs 35%. A student scores 120 and fails by 55. We want the maximum mark.",
+  "steps": [
+   "Fails by 55 means the pass mark is 55 more than 120.",
+   "Pass mark = 120 + 55 = 175.",
+   "This is 35% of the maximum.",
+   "Maximum = 175 × 100 ÷ 35 = 500."
+  ],
+  "wrong": {
+   "400": "400 gives a pass mark of 140, not 175.",
+   "450": "450 gives 157.5, not 175.",
+   "600": "600 gives 210, not 175."
+  },
+  "tip": "175 ÷ 35 = 5, and 5 × 100 = 500.",
+  "words": [
+   [
+    "maximum",
+    "the highest possible mark"
+   ]
+  ]
+ },
+ "percentages-exams-elections-3": {
+  "answer": "62%",
+  "ask": "70% pass English, 65% pass maths, 27% fail both. We want the percent who pass both.",
+  "steps": [
+   "Failing both is 27%.",
+   "So passing at least one is 100 − 27 = 73%.",
+   "Add the two passes: 70 + 65 = 135%.",
+   "This counts people who passed both two times.",
+   "Passed both = 135 − 73 = 62%."
+  ],
+  "wrong": {
+   "35%": "35% is 135 − 100, which forgets the 27% who failed both.",
+   "55%": "55% does not come from 135 − 73, which is 62.",
+   "73%": "73% is the share who passed at least one."
+  },
+  "tip": "Both = A + B − at least one.",
+  "words": [
+   [
+    "at least one",
+    "one or both"
+   ]
+  ]
+ },
+ "percentages-exams-elections-4": {
+  "answer": "34%",
+  "ask": "A class is 60% boys. 30% of boys and 40% of girls play chess. We want the percent of the class.",
+  "steps": [
+   "Take 100 students: 60 boys and 40 girls.",
+   "Boys who play: 30% of 60 = 18.",
+   "Girls who play: 40% of 40 = 16.",
+   "Total players: 18 + 16 = 34.",
+   "So 34% of the class plays."
+  ],
+  "wrong": {
+   "35%": "35% is the plain average of 30 and 40. It ignores that there are more boys.",
+   "36%": "36% is the average weighted the wrong way, with 40 boys and 60 girls.",
+   "70%": "70% adds 30 and 40 directly."
+  },
+  "tip": "The answer is between 30 and 40, nearer the bigger group, boys."
+ },
+ "percentages-exams-elections-5": {
+  "answer": "57%",
+  "ask": "Three candidates get 1,136, 7,636 and 11,628 votes. We want the winner’s percent.",
+  "steps": [
+   "Add all votes: 1,136 + 7,636 + 11,628 = 20,400.",
+   "The winner has the most votes, 11,628.",
+   "Percent = 11,628 ÷ 20,400 × 100.",
+   "That is exactly 57.",
+   "So the winner gets 57%."
+  ],
+  "wrong": {
+   "54%": "54% of 20,400 is 11,016, not 11,628.",
+   "60%": "60% of 20,400 is 12,240, more than the winner got.",
+   "65%": "65% of 20,400 is 13,260, far too high."
+  },
+  "tip": "57% of 20,000 is 11,400, and 57% of 400 is 228. Together 11,628.",
+  "words": [
+   [
+    "candidate",
+    "a person standing for election"
+   ]
+  ]
+ },
+ "percentages-exams-elections-6": {
+  "answer": "20,000",
+  "ask": "8% of voters did not vote, 5% of cast votes were invalid, and the winner had 60% of valid votes. He won by 3,496. We want all voters.",
+  "steps": [
+   "The loser got 40% of valid votes, so the margin is 20% of valid votes.",
+   "Votes cast are 92% of voters.",
+   "Valid votes are 95% of votes cast.",
+   "So margin = 0.92 × 0.95 × 0.2 = 0.1748 of all voters.",
+   "Voters = 3,496 ÷ 0.1748 = 20,000."
+  ],
+  "wrong": {
+   "17,480": "17,480 is 3,496 × 5, which treats the margin as 20% of all voters.",
+   "18,400": "18,400 is 92% of 20,000, the votes cast.",
+   "21,850": "21,850 divides 3,496 by 0.16, using the wrong margin."
+  },
+  "tip": "Multiply the three factors first, then divide.",
+  "words": [
+   [
+    "invalid",
+    "not counted"
+   ]
+  ]
+ },
+ "percentages-exams-elections-7": {
+  "answer": "23%",
+  "ask": "52% failed Hindi, 42% failed English, 17% failed both. We want the percent who passed both.",
+  "steps": [
+   "Failed at least one = 52 + 42 − 17.",
+   "That is 77%.",
+   "We subtract 17 because those students were counted twice.",
+   "Passed both = 100 − 77 = 23%."
+  ],
+  "wrong": {
+   "6%": "6% is 100 − 52 − 42, which takes the doubles away twice.",
+   "31%": "31% does not come from 100 − 77, which is 23.",
+   "77%": "77% is the share who failed at least one."
+  },
+  "tip": "Passed both = 100 − failed at least one."
+ },
+ "percentages-exams-elections-8": {
+  "answer": "68",
+  "ask": "A test has 100 questions, +4 for right and −1 for wrong. Divya answers all and gets 60% of the marks. How many are right?",
+  "steps": [
+   "Full marks = 100 × 4 = 400.",
+   "Her score = 60% of 400 = 240.",
+   "Let right answers be c. Wrong answers are 100 − c.",
+   "So 4c − (100 − c) = 240.",
+   "This gives 5c = 340, and c = 68."
+  ],
+  "wrong": {
+   "60": "60 copies the 60%. 60 right gives 240 − 40 = 200 marks.",
+   "64": "64 right gives 256 − 36 = 220 marks.",
+   "72": "72 right gives 288 − 28 = 260 marks."
+  },
+  "tip": "Each wrong answer costs 5 marks compared with right. (400 − 240) ÷ 5 = 32 wrong.",
+  "words": [
+   [
+    "negative marking",
+    "marks taken away for wrong answers"
+   ]
+  ]
+ },
+ "percentages-exams-elections-9": {
+  "answer": "76%",
+  "ask": "A class of 500 has 60% boys. 70% of boys and 85% of girls pass. We want the class pass percent.",
+  "steps": [
+   "Boys = 60% of 500 = 300. Girls = 200.",
+   "Boys passing = 70% of 300 = 210.",
+   "Girls passing = 85% of 200 = 170.",
+   "Total passing = 380.",
+   "380 ÷ 500 × 100 = 76%."
+  ],
+  "wrong": {
+   "77.5%": "77.5% is the plain average of 70 and 85, which ignores the group sizes.",
+   "75%": "75% does not come from 380 ÷ 500.",
+   "79%": "79% weighs the girls as 60%, which is the wrong way round."
+  },
+  "tip": "Boys are the bigger group, so the answer is nearer 70 than 85."
+ },
+ "percentages-exams-elections-10": {
+  "answer": "7,500",
+  "ask": "The winner got 62%. If 900 of his voters had gone to the other side, it would be a tie. We want total votes.",
+  "steps": [
+   "A tie means each has 50%.",
+   "The winner has 62 − 50 = 12% more than half.",
+   "So 900 votes must be that 12%.",
+   "Total = 900 ÷ 0.12 = 7,500."
+  ],
+  "wrong": {
+   "3,750": "3,750 treats 900 votes as 24% of the total. But 900 is only the 12% the winner has above half.",
+   "7,200": "7,200 gives 12% as 864, not 900.",
+   "9,000": "9,000 gives 12% as 1,080, not 900."
+  },
+  "tip": "One voter who changes sides changes the gap by 2. Here the gap is 24% of 7,500, which is 1,800 votes.",
+  "words": [
+   [
+    "tie",
+    "both get the same"
+   ]
+  ]
+ },
+ "percentages-1": {
+  "answer": "70",
+  "ask": "Adding 42 to 40% of a number gives the number itself. We want the number.",
+  "steps": [
+   "The whole number is 100%.",
+   "40% of it plus 42 equals 100% of it.",
+   "So 42 is the missing 60%.",
+   "1% is 42 ÷ 60 = 0.7.",
+   "The number is 0.7 × 100 = 70."
+  ],
+  "wrong": {
+   "60": "60 gives 24 + 42 = 66, not 60.",
+   "84": "84 gives 33.6 + 42 = 75.6, not 84.",
+   "105": "105 takes 42 as 40% of the number, but 42 is the other 60%."
+  },
+  "tip": "42 = 6 × 7, so 60% is 42 and 10% is 7."
+ },
+ "percentages-2": {
+  "answer": "4% decrease",
+  "ask": "A salary rises 20% and then falls 20%. We want the total change.",
+  "steps": [
+   "Start with 100.",
+   "After a 20% rise it is 120.",
+   "20% of 120 is 24.",
+   "120 − 24 = 96.",
+   "So there is a 4% decrease."
+  ],
+  "wrong": {
+   "No change": "No change forgets that the second 20% is of a bigger number.",
+   "2% decrease": "2% decrease does not match 96, which shows a 4% fall.",
+   "4% increase": "4% increase has the right size but the wrong direction."
+  },
+  "tip": "Same percent up and down always gives a fall of x²/100.",
+  "words": [
+   [
+    "net change",
+    "total change"
+   ]
+  ]
+ },
+ "percentages-3": {
+  "answer": "500",
+  "ask": "A 30% score fails by 45. A 42% score passes with 15 extra. We want the maximum mark.",
+  "steps": [
+   "Pass mark = 30% of max + 45.",
+   "Pass mark also = 42% of max − 15.",
+   "The gap between 42% and 30% is 12%.",
+   "In marks the gap is 45 + 15 = 60.",
+   "So 12% = 60, and the maximum is 500."
+  ],
+  "wrong": {
+   "400": "400 gives 12% as 48, not 60.",
+   "450": "450 gives 12% as 54, not 60.",
+   "600": "600 gives 12% as 72, not 60."
+  },
+  "tip": "Add the two extra marks because they are on opposite sides of the pass mark."
+ },
+ "percentages-4": {
+  "answer": "20%",
+  "ask": "Sugar costs 25% more. How much must use fall so spending stays the same?",
+  "steps": [
+   "Let the price be ₹100 and use 5 kg. Spending is ₹500.",
+   "The new price is ₹125.",
+   "With ₹500 you get 4 kg.",
+   "Use falls by 1 kg out of 5.",
+   "That is 20%."
+  ],
+  "wrong": {
+   "25%": "25% copies the price rise. It would cut spending too much.",
+   "15%": "15% gives 125 × 4.25 = 531.25, more than ₹500.",
+   "30%": "30% gives 125 × 3.5 = 437.5, less than ₹500."
+  },
+  "tip": "Price up 1/4 means use down 1/5."
+ },
+ "percentages-5": {
+  "answer": "8,360",
+  "ask": "A town of 8,000 grows 10% and then shrinks 5%. We want the number now.",
+  "steps": [
+   "After 10% growth: 8,000 × 1.1 = 8,800.",
+   "5% of 8,800 is 440.",
+   "Take it away: 8,800 − 440.",
+   "That gives 8,360."
+  ],
+  "wrong": {
+   "8,320": "8,320 is a 4% net rise on 8,000, but the true net rise is 4.5%.",
+   "8,400": "8,400 takes a net 5% rise, adding 10 and −5.",
+   "8,440": "8,440 takes 5% of 7,200, which is the wrong base."
+  },
+  "tip": "Net change = 10 − 5 − 0.5 = 4.5%, and 4.5% of 8,000 is 360."
+ },
+ "percentages-6": {
+  "answer": "10,000",
+  "ask": "10% of votes were invalid. The winner got 60% of valid votes and won by 1,800. We want votes cast.",
+  "steps": [
+   "The loser got 40% of valid votes.",
+   "The margin is 20% of valid votes.",
+   "Valid votes are 90% of the total.",
+   "So the margin is 20% of 90% = 18% of the total.",
+   "Total = 1,800 ÷ 0.18 = 10,000."
+  ],
+  "wrong": {
+   "9,000": "9,000 is the number of valid votes, not all votes cast.",
+   "12,000": "12,000 gives a margin of 2,160, not 1,800.",
+   "15,000": "15,000 gives a margin of 2,700, not 1,800."
+  },
+  "tip": "Convert the margin to a share of all votes before dividing."
+ }
+}

@@ -1,0 +1,2100 @@
+{
+ "paper-3-verbal-1": {
+  "answer": "so",
+  "ask": "A shop was shut and we came back next day. We must join the two facts.",
+  "steps": [
+   "The first fact is the reason: the shop was closed.",
+   "The second fact is the result: we came back the next morning.",
+   "“So” joins a reason to its result.",
+   "Full sentence: “The shop was closed, so we came back the next morning.”",
+   "The answer is so."
+  ],
+  "wrong": {
+   "unless": "unless means “if not”, but this is a fact, not a condition.",
+   "because": "because would say the shop closed because we came back.",
+   "or": "or gives a choice or warning, which does not fit a finished event."
+  },
+  "tip": "“Because” comes before the reason. “So” comes before the result.",
+  "words": [
+   [
+    "result",
+    "what happens after a cause"
+   ]
+  ],
+  "rules": [
+   "sentence-completion/logic-words/name-the-link-first"
+  ]
+ },
+ "paper-3-verbal-2": {
+  "answer": "audible",
+  "ask": "A speaker’s voice cannot be heard well at the back. We must fill the blank.",
+  "steps": [
+   "The words “speak a little louder” show that the problem is hearing.",
+   "“Audible” means able to be heard.",
+   "“Barely” means only just.",
+   "Full sentence: “Your voice is barely audible at the back of the hall.”",
+   "The answer is audible."
+  ],
+  "wrong": {
+   "visible": "visible means able to be seen. A voice cannot be seen.",
+   "portable": "portable means easy to carry, like a small radio.",
+   "legible": "legible means clear enough to read, and it is for writing."
+  },
+  "tip": "“Aud” is about hearing, as in audio. “Vis” is about seeing.",
+  "words": [
+   [
+    "audible",
+    "able to be heard"
+   ],
+   [
+    "barely",
+    "only just"
+   ]
+  ],
+  "rules": [
+   "sentence-completion/vocabulary/words-that-go-together"
+  ]
+ },
+ "paper-3-verbal-3": {
+  "answer": "in",
+  "ask": "We must fill “She has been interested ______ painting since she was a child.”",
+  "steps": [
+   "Some describing words take one fixed partner.",
+   "“Interested” goes with “in”.",
+   "After the preposition we use the “ing” word “painting”.",
+   "Full sentence: “She has been interested in painting since she was a child.”",
+   "The answer is in."
+  ],
+  "wrong": {
+   "on": "on goes with “keen on”, not with “interested”.",
+   "for": "for goes with words like “famous for” or “ready for”.",
+   "at": "at goes with “good at”, which talks about skill."
+  },
+  "tip": "Interested in, keen on, good at. Learn them together.",
+  "words": [
+   [
+    "interested",
+    "wanting to know or do"
+   ]
+  ],
+  "rules": [
+   "sentence-completion/fixed-phrases/fixed-pairs"
+  ]
+ },
+ "paper-3-verbal-4": {
+  "answer": "however",
+  "ask": "A medicine will not cure at once, but it will lower the fever. We must pick the linking word.",
+  "steps": [
+   "The first half says what the medicine will not do.",
+   "The second half says something helpful that it will do.",
+   "These ideas are in contrast.",
+   "“However” shows contrast.",
+   "Full sentence: “The medicine will not cure the fever at once; however, it should bring the temperature down.” The answer is however."
+  ],
+  "wrong": {
+   "similarly": "similarly means in the same way, but the two ideas are different.",
+   "for example": "for example gives a sample of the earlier idea, but the second half is not a sample.",
+   "therefore": "therefore would say the temperature falls because the medicine does not cure at once."
+  },
+  "tip": "“Will not ... ; ______, it will ...” usually needs “however”.",
+  "words": [
+   [
+    "cure",
+    "make a sickness go away"
+   ]
+  ],
+  "rules": [
+   "sentence-completion/logic-words/contrast-words"
+  ]
+ },
+ "paper-3-verbal-5": {
+  "answer": "dried up, fetch",
+  "ask": "A village well changed in summer. We must fill two blanks.",
+  "steps": [
+   "In summer there is little water, so a well may dry up.",
+   "When there is no water, people must bring it from elsewhere.",
+   "“Fetch” means to go, get something and bring it back.",
+   "Full sentence: “The village well dried up in summer, and people had to fetch water from the next village.”",
+   "The answer is dried up, fetch."
+  ],
+  "wrong": {
+   "overflowed, bring": "overflowed, bring means the well had too much water, so no one would need water from another village.",
+   "filled up, carry": "filled up, carry has the same problem with a full well.",
+   "dried up, pour": "dried up, pour has a good first word, but you pour water out, not get it from another village."
+  },
+  "tip": "Fill the first blank from the season, then check the second.",
+  "words": [
+   [
+    "fetch",
+    "go and bring"
+   ],
+   [
+    "dried up",
+    "lost all water"
+   ]
+  ],
+  "rules": [
+   "sentence-completion/two-blanks/both-words-must-fit"
+  ]
+ },
+ "paper-3-verbal-6": {
+  "answer": "collapsing",
+  "ask": "A road was closed near an old wall. We must say what danger the wall was in.",
+  "steps": [
+   "The word “so” shows the reason for closing the road.",
+   "An old wall may fall down and hurt people.",
+   "“Collapsing” means falling down.",
+   "Full sentence: “The old wall was in danger of collapsing.”",
+   "The answer is collapsing."
+  ],
+  "wrong": {
+   "improving": "improving means getting better, which is not a danger.",
+   "recovering": "recovering means getting well after trouble. It is also good news.",
+   "departing": "departing means leaving a place. A wall cannot leave."
+  },
+  "tip": "“In danger of” is followed by something bad.",
+  "words": [
+   [
+    "collapsing",
+    "falling down suddenly"
+   ]
+  ],
+  "rules": [
+   "sentence-completion/vocabulary/tone"
+  ]
+ },
+ "paper-3-verbal-7": {
+  "answer": "on",
+  "ask": "We must fill “You may borrow my laptop ______ condition that you return it before dinner.”",
+  "steps": [
+   "This is a fixed phrase.",
+   "The phrase is “on condition that”.",
+   "It means “only if”.",
+   "Full sentence: “You may borrow my laptop on condition that you return it before dinner.”",
+   "The answer is on."
+  ],
+  "wrong": {
+   "in": "in condition is used for health or state, as in “in good condition”.",
+   "at": "at condition is not a phrase in English.",
+   "by": "by condition is also not used with “that”."
+  },
+  "tip": "“On condition that” is the same as “provided that”.",
+  "words": [
+   [
+    "condition",
+    "something that must be done first"
+   ]
+  ],
+  "rules": [
+   "sentence-completion/fixed-phrases/whole-phrases"
+  ]
+ },
+ "paper-3-verbal-8": {
+  "answer": "may stop the service",
+  "ask": "A bill says what happens if payment is late. We must fill the company’s action.",
+  "steps": [
+   "“To start it again” shows that the service had been stopped.",
+   "So the action is “stop”.",
+   "Rule: after “may”, use the plain verb.",
+   "Full sentence: “The company may stop the service and charge a fee of ₹500 to start it again.”",
+   "The answer is “may stop the service”."
+  ],
+  "wrong": {
+   "may restore the service": "“may restore the service” means start it again, so charging to start it later makes no sense.",
+   "may stopping the service": "“may stopping” uses the “ing” form after “may”.",
+   "may be stopped the service": "“may be stopped the service” wrongly uses the passive with an object after it."
+  },
+  "tip": "Read the whole sentence to the end. The last words give the meaning.",
+  "words": [
+   [
+    "restore",
+    "bring back"
+   ]
+  ]
+ },
+ "paper-3-verbal-9": {
+  "answer": "slippery, more slowly",
+  "ask": "A driver changed speed because of the road. We must fill two blanks.",
+  "steps": [
+   "“Since” here means “because”.",
+   "A slippery road is risky.",
+   "On a risky road a driver slows down.",
+   "Full sentence: “Since the road was slippery, the driver had to go more slowly than usual.”",
+   "The answer is slippery, more slowly."
+  ],
+  "wrong": {
+   "empty, more slowly": "empty, more slowly fails because an empty road gives no reason to slow down.",
+   "smooth, less quickly": "smooth, less quickly also gives no reason to slow down.",
+   "slippery, much faster": "slippery, much faster has a good first word but the opposite action."
+  },
+  "tip": "Test whether the first blank is a good reason for the second.",
+  "words": [
+   [
+    "slippery",
+    "easy to slide on"
+   ]
+  ],
+  "rules": [
+   "sentence-completion/two-blanks/link-the-two-blanks"
+  ]
+ },
+ "paper-3-verbal-10": {
+  "answer": "sparing",
+  "ask": "A teacher gave very little praise. We must pick the right word.",
+  "steps": [
+   "The second part says a nod was the most a pupil could expect.",
+   "So praise was given in very small amounts.",
+   "“Sparing” means giving or using little.",
+   "Full sentence: “The teacher was sparing with her praise.”",
+   "The answer is sparing."
+  ],
+  "wrong": {
+   "pleased": "pleased means happy, and “pleased with her praise” does not show how much she gave.",
+   "generous": "generous means giving a lot, the opposite of just a nod.",
+   "careless": "careless means not paying attention. It does not tell the amount of praise."
+  },
+  "tip": "The part after the semicolon explains the blank.",
+  "words": [
+   [
+    "sparing",
+    "giving only a little"
+   ],
+   [
+    "nod",
+    "a small movement of the head to say yes"
+   ]
+  ],
+  "rules": [
+   "sentence-completion/vocabulary/find-the-clue"
+  ]
+ },
+ "paper-3-verbal-11": {
+  "answer": "they still needed more practice",
+  "ask": "New joiners passed the written test but were not ready for calls. We must finish the sentence.",
+  "steps": [
+   "“Although” shows a contrast between doing well and something still lacking.",
+   "The word “before” shows that something had to happen first.",
+   "So they needed more practice.",
+   "Since “Although” already shows contrast, we do not add “but”.",
+   "The answer is “they still needed more practice”."
+  ],
+  "wrong": {
+   "they no longer needed any practice": "“no longer needed any practice” goes against “although” and “before they could be allowed”.",
+   "still needing some more practice": "“still needing” has no subject and no full verb.",
+   "but they still needed more practice": "“but they still needed” uses “but” together with “although”."
+  },
+  "tip": "Never use “although” and “but” in one sentence for the same contrast.",
+  "words": [
+   [
+    "joiners",
+    "new workers"
+   ]
+  ],
+  "rules": [
+   "sentence-completion/long-sentences/skip-the-insert"
+  ]
+ },
+ "paper-3-verbal-12": {
+  "answer": "on",
+  "ask": "A road plan was dropped because shopkeepers protested. We must fill “______ account of”.",
+  "steps": [
+   "This is a fixed phrase.",
+   "The phrase is “on account of”.",
+   "It means “because of”.",
+   "Full sentence: “The plan to widen the road was dropped on account of protests from shopkeepers.”",
+   "The answer is on."
+  ],
+  "wrong": {
+   "in": "in account of is not a phrase here.",
+   "by": "by account of is not used to mean “because of”.",
+   "for": "for account of does not give this meaning."
+  },
+  "tip": "On account of equals because of.",
+  "words": [
+   [
+    "widen",
+    "make wider"
+   ],
+   [
+    "protests",
+    "actions showing disagreement"
+   ]
+  ],
+  "rules": [
+   "sentence-completion/fixed-phrases/whole-phrases"
+  ]
+ },
+ "paper-3-verbal-13": {
+  "answer": "dull, charmed",
+  "ask": "Critics and audiences had different views of a film. We must fill two blanks.",
+  "steps": [
+   "“Yet” shows that the two sides disagree.",
+   "Shows were sold out for a month, so the audiences loved the film.",
+   "The critics thought the opposite, so their word is bad.",
+   "“Dull” means boring, and “charmed” means delighted.",
+   "Full sentence: “Critics called the film dull, yet audiences were so charmed by it that shows were sold out.” The answer is dull, charmed."
+  ],
+  "wrong": {
+   "brilliant, moved": "brilliant, moved shows both sides liking it, so “yet” has no contrast.",
+   "original, disappointed": "original, disappointed means audiences were unhappy, but shows were sold out.",
+   "dull, bored": "dull, bored means both sides agree and no one would buy tickets."
+  },
+  "tip": "“Sold out” tells the audiences’ view. “Yet” gives the critics the opposite.",
+  "words": [
+   [
+    "critics",
+    "people who judge films"
+   ],
+   [
+    "charmed",
+    "very pleased"
+   ]
+  ],
+  "rules": [
+   "sentence-completion/two-blanks/link-the-two-blanks"
+  ]
+ },
+ "paper-3-verbal-14": {
+  "answer": "Why cities stay hot and what can cool them",
+  "ask": "The passage is about hot cities. We must find the main idea.",
+  "steps": [
+   "The first part explains why cities are warmer: roads, roofs and walls hold heat, trees are lost, and coolers push out hot air.",
+   "The second part gives ways to help: trees and white roofs.",
+   "So the passage has causes and cures.",
+   "The answer is “Why cities stay hot and what can cool them”."
+  ],
+  "wrong": {
+   "How air conditioners have become cheaper": "The price of air conditioners is never discussed.",
+   "Why people should move to the countryside": "The countryside is only used for comparison. Nobody is told to move.",
+   "Why concrete is stronger than other materials": "Concrete is mentioned for holding heat, not for its strength."
+  },
+  "tip": "A good title covers both the problem and the solution.",
+  "words": [
+   [
+    "relief",
+    "a feeling of comfort"
+   ],
+   [
+    "bearable",
+    "easy enough to stand"
+   ]
+  ],
+  "rules": [
+   "reading-comprehension/main-idea/main-idea"
+  ]
+ },
+ "paper-3-verbal-15": {
+  "answer": "Hard surfaces give back stored heat",
+  "ask": "We must explain why city nights stay hot. Look at the sentence about roads and roofs.",
+  "steps": [
+   "The passage says roads, roofs and walls soak up heat all day.",
+   "They give it back slowly after sunset.",
+   "So the nights stay warm.",
+   "The answer is “Hard surfaces give back stored heat”."
+  ],
+  "wrong": {
+   "Trees release hot water at night": "Trees release water to cool the air, not hot water.",
+   "There is no wind after sunset": "Wind is not mentioned anywhere.",
+   "White roofs throw back sunlight": "White roofs throw back sunlight and help to cool, so they do not cause heat."
+  },
+  "tip": "Look for the sentence with “so the nights bring little relief”. The cause stands just before it.",
+  "words": [
+   [
+    "soak up",
+    "take in"
+   ],
+   [
+    "stored",
+    "kept inside"
+   ]
+  ],
+  "rules": [
+   "reading-comprehension/details/detail"
+  ]
+ },
+ "paper-3-verbal-16": {
+  "answer": "They cool some people but add heat for others",
+  "ask": "We must say what the author suggests about air conditioners.",
+  "steps": [
+   "The passage says they help those inside.",
+   "It also says they push hot air into the street.",
+   "So one group is cooled and others get more heat.",
+   "The answer is “They cool some people but add heat for others”."
+  ],
+  "wrong": {
+   "They are cheaper than painting a roof white": "The cost of air conditioners is not compared with painting roofs.",
+   "They work better when there are no trees": "Nothing says they work better without trees.",
+   "They should be used only on the top floor": "The top floor is mentioned for white roofs, not for coolers."
+  },
+  "tip": "Watch for “but”. It often holds the author’s real point.",
+  "words": [
+   [
+    "suggest",
+    "show or hint"
+   ]
+  ],
+  "rules": [
+   "reading-comprehension/inference/inference"
+  ]
+ },
+ "paper-3-verbal-17": {
+  "answer": "cut down to create space",
+  "ask": "We must explain “trees have made room for parking lots”.",
+  "steps": [
+   "“To make room for” means to move away so something else can take the space.",
+   "Trees cannot move themselves, so they were cut down.",
+   "Then a parking lot was built in that place.",
+   "The difference in heat grows there, which fits the loss of trees.",
+   "The answer is “cut down to create space”."
+  ],
+  "wrong": {
+   "used to give shade to cars": "“Give shade to cars” would keep the trees, and the city would not get hotter.",
+   "planted around the parking lots": "“Planted around” means new trees, which would cool the area.",
+   "moved into large rooms": "“Large rooms” takes “room” as a part of a house, but here it means space."
+  },
+  "tip": "Check the effect in the sentence. Hotter places mean fewer trees.",
+  "words": [
+   [
+    "parking lots",
+    "places to keep cars"
+   ]
+  ],
+  "rules": [
+   "reading-comprehension/words-context/word-meaning"
+  ]
+ },
+ "paper-3-verbal-18": {
+  "answer": "were fined",
+  "ask": "We must find the wrong part: “Not only the players but also the coach / were fined / for arguing with the umpire.”",
+  "steps": [
+   "Rule in plain words: with “not only ... but also”, the verb agrees with the noun nearer to it.",
+   "The nearer noun is “the coach”, which is one person.",
+   "So the verb must be singular: “was fined”.",
+   "Corrected: “Not only the players but also the coach was fined for arguing with the umpire.”",
+   "The error is in “were fined”."
+  ],
+  "wrong": {
+   "Not only the players but also the coach": "“Not only the players but also the coach” is a correct pair of words.",
+   "for arguing with the umpire": "“for arguing with the umpire” is correct, as we argue with a person.",
+   "No error": "No error is false because the verb does not match “the coach”."
+  },
+  "tip": "With “or”, “nor” and “but also”, look at the last noun.",
+  "words": [
+   [
+    "fined",
+    "made to pay money as punishment"
+   ],
+   [
+    "umpire",
+    "the judge in a game"
+   ]
+  ],
+  "rules": [
+   "error-spotting/subject-verb/find-the-real-subject"
+  ]
+ },
+ "paper-3-verbal-19": {
+  "answer": "Between you and I",
+  "ask": "We must find the error in “Between you and I, / the new office / is much too noisy.”",
+  "steps": [
+   "“Between” is a preposition.",
+   "Rule in plain words: after a preposition, use the object form such as me, him or her.",
+   "“I” is the doing form, so it is wrong here.",
+   "Corrected: “Between you and me, the new office is much too noisy.”",
+   "The error is in “Between you and I”."
+  ],
+  "wrong": {
+   "the new office": "“the new office” is a correct subject.",
+   "is much too noisy": "“is much too noisy” is correct, as “much too” can make “noisy” stronger.",
+   "No error": "No error is false because “I” cannot follow “between”."
+  },
+  "tip": "Always say “between you and me”.",
+  "words": [
+   [
+    "noisy",
+    "full of loud sound"
+   ]
+  ],
+  "rules": [
+   "error-spotting/pronouns-modifiers/pronoun-check"
+  ]
+ },
+ "paper-3-verbal-20": {
+  "answer": "While I was walking on the beach, a shell cut my foot.",
+  "ask": "We must find the sentence that clearly says who was walking.",
+  "steps": [
+   "The opening words about walking must belong to the person named right after them.",
+   "Rule in plain words: keep describing words next to the one they describe.",
+   "“While I was walking on the beach” names the walker clearly.",
+   "Then “a shell cut my foot” tells what happened.",
+   "The answer is “While I was walking on the beach, a shell cut my foot.”"
+  ],
+  "wrong": {
+   "Walking on the beach, my foot was cut by a shell.": "“Walking on the beach, my foot” says that the foot was walking by itself.",
+   "A shell cut my foot while walking on the beach.": "“A shell cut my foot while walking” says the shell was walking.",
+   "Walking on the beach, a shell cut my foot.": "“Walking on the beach, a shell” also says the shell was walking."
+  },
+  "tip": "After an opening with “ing”, the next word must be the one who did it.",
+  "words": [
+   [
+    "shell",
+    "the hard cover of a sea animal"
+   ]
+  ]
+ },
+ "paper-3-verbal-21": {
+  "answer": "RSQP",
+  "ask": "Four sentences tell how Deepak stopped being late. We must order them.",
+  "steps": [
+   "R names Deepak and the problem, so it is first.",
+   "S explains why: “He would switch off the alarm in his sleep.”",
+   "Q says “To stop doing this”, meaning switching off the alarm in his sleep.",
+   "P says “Now he has to get out of bed”, which is the result of moving the clock.",
+   "The order is RSQP."
+  ],
+  "wrong": {
+   "RSPQ": "RSPQ says “Now he has to get out of bed” before the clock was moved.",
+   "SRQP": "SRQP starts with “He” before we know who he is.",
+   "RQSP": "RQSP says “To stop doing this” before we know what “this” is."
+  },
+  "tip": "Order is problem, cause, solution, result.",
+  "words": [
+   [
+    "alarm",
+    "a sound that wakes you"
+   ]
+  ],
+  "rules": [
+   "para-jumbles/four-sentences/noun-before-pronoun"
+  ]
+ },
+ "paper-3-verbal-22": {
+  "answer": "QPSR",
+  "ask": "Sentences 1 and 6 are fixed. We must order the story of Fleming finding a mould between them.",
+  "steps": [
+   "After he returns, he finds something on a dish. Q says a mould had started to grow. So Q follows 1.",
+   "P says “The bacteria around this mould had died.” “This mould” is in Q.",
+   "S says the mould gave out something that killed “them”. “Them” means the bacteria in P.",
+   "R says he wrote about his finding, which comes after he understood it.",
+   "The order is QPSR."
+  ],
+  "wrong": {
+   "QSPR": "QSPR says “killed them” before the bacteria are mentioned.",
+   "PQSR": "PQSR starts with “this mould” before any mould appears.",
+   "QPRS": "QPRS has him writing about the finding before he has understood what the mould was doing."
+  },
+  "tip": "Match pointing words like “this” and “them” to the noun just before.",
+  "words": [
+   [
+    "mould",
+    "a soft growth on old food"
+   ],
+   [
+    "substance",
+    "a kind of material"
+   ]
+  ],
+  "rules": [
+   "para-jumbles/fixed-ends/sure-pairs-first"
+  ]
+ },
+ "paper-3-verbal-23": {
+  "answer": "Precise",
+  "ask": "We must find the opposite of VAGUE.",
+  "steps": [
+   "VAGUE means not clear or not exact.",
+   "The opposite is clear and exact.",
+   "“Precise” means exact.",
+   "So the answer is Precise."
+  ],
+  "wrong": {
+   "Vacant": "Vacant means empty, such as a vacant room. It only looks similar.",
+   "Unclear": "Unclear means the same as vague, so it is a synonym.",
+   "Modern": "Modern means new. It has nothing to do with clarity."
+  },
+  "tip": "First remove the synonym “unclear”. Then choose the exact word.",
+  "words": [
+   [
+    "vague",
+    "not clear"
+   ],
+   [
+    "precise",
+    "exact"
+   ]
+  ],
+  "rules": [
+   "vocabulary/antonyms/meaning-first-then-flip"
+  ]
+ },
+ "paper-3-verbal-24": {
+  "answer": "willingness",
+  "ask": "We must choose the right form in “His ______ to listen made him popular with customers.”",
+  "steps": [
+   "The blank comes after “His”.",
+   "After “his” we need a noun.",
+   "The ending “ness” makes a noun from “willing”.",
+   "Full sentence: “His willingness to listen made him popular with customers.”",
+   "The answer is willingness."
+  ],
+  "wrong": {
+   "willing": "willing is a describing word, as in “a willing worker”, and cannot follow “His” alone here.",
+   "willingly": "willingly tells how something is done. It is not a thing.",
+   "willed": "willed is a past verb form and gives no meaning here."
+  },
+  "tip": "“His ______ to” needs a noun ending such as “ness”.",
+  "words": [
+   [
+    "willingness",
+    "readiness to do something"
+   ]
+  ],
+  "rules": [
+   "vocabulary/word-forms/look-at-the-place-of-the-blank",
+   "vocabulary/word-forms/endings-show-the-job"
+  ]
+ },
+ "paper-3-verbal-25": {
+  "answer": "She asked me where I had kept the file.",
+  "ask": "She asked me, “Where did you keep the file?” We must report it.",
+  "steps": [
+   "Keep the question word “where”.",
+   "“You” is me, so it becomes “I”.",
+   "“Did keep” moves back to “had kept”.",
+   "Put the subject before the verb.",
+   "Full sentence: “She asked me where I had kept the file.”"
+  ],
+  "wrong": {
+   "She asked me that where I had kept the file.": "“asked me that where” adds “that” before “where”.",
+   "She asked me where did I keep the file.": "“did I keep” keeps “did” and the question order.",
+   "She asked me where had I kept the file.": "“where had I kept” keeps the question order."
+  },
+  "tip": "A reported question looks like a statement: subject, then verb.",
+  "words": [
+   [
+    "file",
+    "a set of papers or a computer document"
+   ]
+  ],
+  "rules": [
+   "idioms-voice-speech/speech/questions-in-reported-speech"
+  ]
+ },
+ "paper-3-reasoning-1": {
+  "answer": "Only I follows",
+  "ask": "No pilot is a chef, and some chefs are painters. We check two conclusions.",
+  "steps": [
+   "Draw pilot and chef circles fully apart.",
+   "Draw the painter circle so that it overlaps the chef circle.",
+   "The painters inside the overlap are chefs. A chef can never be a pilot.",
+   "So some painters are surely not pilots. Conclusion I is true.",
+   "For II, put the whole pilot circle inside the painters, away from chefs. Then every pilot is a painter. So II is not sure.",
+   "Only I follows."
+  ],
+  "wrong": {
+   "Only II follows": "II can be false, because all pilots may be painters.",
+   "Both follow": "Both cannot be accepted, since II is only one of many possible drawings.",
+   "Neither follows": "I is certain from the painters who cook, so “neither” misses it."
+  },
+  "tip": "In a Some plus No pair, the sure answer is “Some of the Some group are not in the No group”.",
+  "words": [
+   [
+    "chef",
+    "a trained cook"
+   ]
+  ],
+  "rules": [
+   "syllogism/two-statements/some-a-are-b",
+   "syllogism/two-statements/no-a-is-b"
+  ]
+ },
+ "paper-3-reasoning-2": {
+  "answer": "210",
+  "ask": "The series is 0, 6, 24, 60, 120. We must find the next number.",
+  "steps": [
+   "Compare with cubes: 1, 8, 27, 64, 125.",
+   "1 − 1 = 0, 8 − 2 = 6, 27 − 3 = 24, 64 − 4 = 60, 125 − 5 = 120.",
+   "So each term is n³ − n, where n is 1, 2, 3 and so on.",
+   "The next is n = 6.",
+   "6³ − 6 = 216 − 6 = 210."
+  ],
+  "wrong": {
+   "180": "180 comes from adding the last gap again, 120 + 60 = 180. The gaps keep growing.",
+   "200": "200 comes from 120 + 80 = 200, but the next gap is 90.",
+   "216": "216 is 6³ itself and forgets to subtract 6."
+  },
+  "tip": "The gaps 6, 18, 36, 60 rise by 12, 18, 24, so the next gap is 90. 120 + 90 = 210.",
+  "words": [
+   [
+    "cube",
+    "a number multiplied by itself two more times"
+   ]
+  ],
+  "rules": [
+   "series/patterns/multiplying-squares-and-primes",
+   "series/patterns/look-at-the-gaps"
+  ]
+ },
+ "paper-3-reasoning-3": {
+  "answer": "TTNLFQ",
+  "ask": "A code changes FRIEND into GQJDOC. We must code SUMMER in the same way.",
+  "steps": [
+   "Compare letter by letter. F to G is +1. R to Q is −1.",
+   "I to J is +1. E to D is −1. N to O is +1. D to C is −1.",
+   "So the rule is +1, −1, +1, −1 and so on.",
+   "Apply to SUMMER: S to T, U to T, M to N, M to L, E to F, R to Q.",
+   "The code is TTNLFQ."
+  ],
+  "wrong": {
+   "TVNNFS": "TVNNFS moves every letter forward by 1 and never goes back.",
+   "RVLNDS": "RVLNDS starts with −1 instead of +1, so the pattern is turned around.",
+   "TTNNFQ": "TTNNFQ does not move the fourth letter back. M should become L."
+  },
+  "tip": "Check the second and fourth letters first. They must move back.",
+  "words": [
+   [
+    "certain code",
+    "a secret way of writing"
+   ]
+  ],
+  "rules": [
+   "coding-decoding/letter-shift/shift-code"
+  ]
+ },
+ "paper-3-reasoning-4": {
+  "answer": "Uncle",
+  "ask": "Kavita talks about a man in an old album. We must find how he is related to her.",
+  "steps": [
+   "Start from the words “my mother’s father”. That is Kavita’s grandfather on her mother’s side.",
+   "The sentence says this grandfather is also the man’s father.",
+   "So the man and Kavita’s mother have the same father.",
+   "So the man is the brother of Kavita’s mother.",
+   "The brother of one’s mother is an uncle."
+  ],
+  "wrong": {
+   "Brother": "A brother of Kavita would have her own parents, not her grandfather as his father.",
+   "Grandfather": "A grandfather would be the father of her mother, but the man is that person’s son.",
+   "Cousin": "A cousin would be the child of an uncle or aunt, one level below this man."
+  },
+  "tip": "Replace “my mother’s father” with “my grandfather”. A son of my grandfather is my father or uncle.",
+  "words": [
+   [
+    "album",
+    "a book of photos"
+   ]
+  ],
+  "rules": [
+   "blood-relations/pointing/start-from-the-end"
+  ]
+ },
+ "paper-3-reasoning-5": {
+  "answer": "18",
+  "ask": "A class has 45 students, with 20 girls. Ritu is 12th overall and 5th among girls. We must count boys ranked below her. The pass mark is not needed.",
+  "steps": [
+   "Boys in the class = 45 − 20 = 25.",
+   "Ritu is 12th from the top, so 11 students are above her.",
+   "She is 5th among girls, so 4 of those 11 are girls.",
+   "Boys above her = 11 − 4 = 7.",
+   "Boys below her = 25 − 7 = 18."
+  ],
+  "wrong": {
+   "15": "15 is the number of girls below Ritu, 20 − 5 = 15.",
+   "17": "17 comes from taking 8 boys above her, which counts one place too many.",
+   "33": "33 is the number of all students below her, 45 − 12 = 33."
+  },
+  "tip": "Split the people above Ritu into girls and boys first.",
+  "words": [
+   [
+    "ties",
+    "two people with the same rank"
+   ]
+  ],
+  "rules": [
+   "ranking-order/ranks/other-end"
+  ]
+ },
+ "paper-3-reasoning-6": {
+  "answer": "1:50",
+  "ask": "A clock in a mirror seems to show 10:10. We must find the real time.",
+  "steps": [
+   "A mirror swaps left and right, so the hands look flipped.",
+   "The mirror time and the real time add up to 12 hours.",
+   "Write 12:00 as 11:60 to subtract easily.",
+   "Hours: 11 − 10 = 1. Minutes: 60 − 10 = 50.",
+   "The real time is 1:50."
+  ],
+  "wrong": {
+   "2:50": "2:50 takes the hour from 12 instead of 11, so the hour is one too big.",
+   "1:10": "1:10 finds the hour but keeps the old minutes.",
+   "2:10": "2:10 takes the hour from 12 and also keeps the minutes unchanged."
+  },
+  "tip": "Real time = 11:60 − mirror time.",
+  "words": [
+   [
+    "seems",
+    "looks like, but may not be true"
+   ]
+  ],
+  "rules": [
+   "visual-reasoning/mirror-water/clock-in-a-mirror"
+  ]
+ },
+ "paper-3-reasoning-7": {
+  "answer": "Gauri",
+  "ask": "Seven people live on floors 1 to 7. We must find who lives on floor 5.",
+  "steps": [
+   "Amit is on floor 4.",
+   "Exactly one floor is between Amit and Charu, so Charu is on floor 2 or floor 6.",
+   "Deepak is below Amit. Bhavna is just below Deepak, and Faisal is below Bhavna. So three people are below floor 4.",
+   "So Deepak is on 3, Bhavna on 2 and Faisal on 1.",
+   "Charu cannot be on floor 2, so Charu is on 6. Esha is above Charu, so Esha is on 7.",
+   "The only floor left is 5, and the only person left is Gauri."
+  ],
+  "wrong": {
+   "Charu": "Charu lives on floor 6, one floor above the empty place.",
+   "Faisal": "Faisal is below Bhavna, so he is on floor 1.",
+   "Esha": "Esha is above Charu, so she is on the top floor 7."
+  },
+  "tip": "Look for a chain like Deepak, Bhavna, Faisal. It fills three floors at once.",
+  "words": [
+   [
+    "immediately below",
+    "the very next floor down"
+   ]
+  ],
+  "rules": [
+   "seating-arrangement/floors/fixed-floors-first"
+  ]
+ },
+ "paper-3-reasoning-8": {
+  "answer": "3",
+  "ask": "In the same building, we must count the floors between Esha and Deepak.",
+  "steps": [
+   "Amit is on floor 4. Below him the order from top is Deepak, Bhavna, Faisal, on floors 3, 2 and 1.",
+   "Charu is one floor apart from Amit, and floor 2 is taken. So Charu is on floor 6.",
+   "Esha is above Charu, so Esha is on floor 7. Gauri takes floor 5.",
+   "Deepak is on floor 3 and Esha is on floor 7.",
+   "The floors between are 4, 5 and 6. That is 3 floors."
+  ],
+  "wrong": {
+   "2": "2 misses one of the floors 4, 5 and 6.",
+   "4": "4 is just the difference 7 − 3 = 4. We must take away 1 more.",
+   "5": "5 counts floors 3 and 7 also, which are the floors of Deepak and Esha."
+  },
+  "tip": "Floors between = higher floor − lower floor − 1.",
+  "words": [
+   [
+    "between",
+    "not counting the two ends"
+   ]
+  ],
+  "rules": [
+   "seating-arrangement/floors/floors-between"
+  ]
+ },
+ "paper-3-reasoning-9": {
+  "answer": "Bhavna",
+  "ask": "We must find who lives four floors below Charu.",
+  "steps": [
+   "Amit is on floor 4. Deepak, Bhavna and Faisal are on floors 3, 2 and 1.",
+   "Charu is one floor apart from Amit, so floor 2 or 6. Floor 2 is taken, so Charu is on 6.",
+   "Esha is on floor 7 and Gauri is on floor 5.",
+   "Four floors below Charu means 6 − 4 = 2.",
+   "Floor 2 belongs to Bhavna."
+  ],
+  "wrong": {
+   "Deepak": "Deepak is on floor 3, only three floors below Charu.",
+   "Faisal": "Faisal is on floor 1, five floors below Charu.",
+   "Amit": "Amit is on floor 4, only two floors below Charu."
+  },
+  "tip": "“Four floors below” means subtract 4 from the floor number.",
+  "words": [
+   [
+    "exactly",
+    "no more and no less"
+   ]
+  ],
+  "rules": [
+   "seating-arrangement/floors/fixed-floors-first"
+  ]
+ },
+ "paper-3-reasoning-10": {
+  "answer": "VRM",
+  "ask": "DGK is changed into WTP by some rule. We must change EIN in the same way.",
+  "steps": [
+   "Look at D and W. D is the 4th letter and W is the 23rd. 4 + 23 = 27.",
+   "G and T: 7 + 20 = 27. K and P: 11 + 16 = 27.",
+   "So each letter is swapped with its opposite letter.",
+   "E is 5, so its opposite is 27 − 5 = 22, which is V.",
+   "I is 9, giving 18, which is R. N is 14, giving 13, which is M.",
+   "The answer is VRM."
+  ],
+  "wrong": {
+   "VRN": "VRN keeps N as the last letter instead of changing it to its opposite.",
+   "URM": "URM gets the first letter one short. The opposite of E is V, not U.",
+   "VQM": "VQM gets the middle letter wrong. The opposite of I is R, not Q."
+  },
+  "tip": "Learn pairs like D and W, E and V, I and R, M and N.",
+  "words": [
+   [
+    "analogy",
+    "two pairs that have the same link"
+   ]
+  ],
+  "rules": [
+   "analogy-odd-one-out/numbers-letters/letter-pairs"
+  ]
+ },
+ "paper-3-reasoning-11": {
+  "answer": "Both together, not either alone",
+  "ask": "We must find one value of x × y. We test the two equations.",
+  "steps": [
+   "Test I alone: x + y = 9. The pair 1 and 8 gives 8. The pair 4 and 5 gives 20. So I is not enough.",
+   "Test II alone: x² + y² = 41. The pair 4 and 5 gives 20. The pair −4 and 5 gives −20. So II is not enough.",
+   "Use both. We know (x + y)² = x² + y² + 2xy.",
+   "So 9² = 41 + 2xy, which is 81 = 41 + 2xy.",
+   "2xy = 40, so xy = 20. So the answer is both together, not either alone."
+  ],
+  "wrong": {
+   "Statement I alone": "The sum alone allows many different products.",
+   "Either statement alone": "Neither statement alone gives one single value.",
+   "Not sufficient even together": "Together they give exactly xy = 20, so they are sufficient."
+  },
+  "tip": "Sum and sum of squares together always give the product.",
+  "words": [
+   [
+    "sufficient",
+    "enough"
+   ]
+  ],
+  "rules": [
+   "data-sufficiency/numbers/step-1",
+   "data-sufficiency/numbers/step-2"
+  ]
+ },
+ "paper-3-reasoning-12": {
+  "answer": "II is the cause, I is the effect",
+  "ask": "One sentence is about schools closing and the other about a cyclone warning. We must find the link.",
+  "steps": [
+   "Check the time. The warning was given on Wednesday. The schools closed on Thursday.",
+   "A cause must come before its effect.",
+   "The warning said a strong cyclone would reach the coast on Thursday.",
+   "Schools in coastal areas are closed to keep children safe in such weather.",
+   "So II is the cause and I is the effect."
+  ],
+  "wrong": {
+   "I is the cause, II is the effect": "Closing schools on Thursday cannot cause a warning given on Wednesday.",
+   "Both are effects of a common cause": "The closing came directly because of the warning. No third event is needed to explain both.",
+   "Both are separate and not related": "The same day, the same coast and the safety reason show they are connected."
+  },
+  "tip": "Look at the days first. The earlier event is usually the cause.",
+  "words": [
+   [
+    "cyclone",
+    "a very strong storm with heavy wind"
+   ],
+   [
+    "coastal",
+    "near the sea"
+   ]
+  ],
+  "rules": [
+   "critical-reasoning/cause-decision/cause-and-effect"
+  ]
+ },
+ "paper-3-reasoning-13": {
+  "answer": "54 6/11 minutes past 4",
+  "ask": "Between 4 and 5 o’clock, the two hands point in opposite directions. We must find the time.",
+  "steps": [
+   "Opposite hands make an angle of 180°.",
+   "At 4:00 the hour hand is at 4, which is 120° ahead of the minute hand.",
+   "The minute hand must first cover 120° and then go 180° ahead. Total gain = 300°.",
+   "The minute hand moves 6° a minute and the hour hand 0.5°. So the gain is 5.5° a minute.",
+   "Time = 300 ÷ 5.5 = 600/11 = 54 6/11 minutes.",
+   "So the answer is 54 6/11 minutes past 4."
+  ],
+  "wrong": {
+   "50 minutes past 4": "50 minutes past 4 uses 300 ÷ 6 = 50 and forgets that the hour hand also moves.",
+   "21 9/11 minutes past 4": "21 9/11 minutes past 4 is the time when the hands meet, a gain of only 120°.",
+   "38 2/11 minutes past 4": "38 2/11 minutes past 4 is the time of a right angle, a gain of 210°."
+  },
+  "tip": "Minutes = gain × 2/11. Here 300 × 2/11 = 600/11.",
+  "words": [
+   [
+    "exactly opposite",
+    "in a straight line, pointing away from each other"
+   ]
+  ],
+  "rules": [
+   "clocks-calendars/angles/time-for-a-given-angle"
+  ]
+ },
+ "paper-3-reasoning-14": {
+  "answer": "8-13-12-4",
+  "ask": "RAIN is written as 9-26-18-13. We must write SNOW in the same way.",
+  "steps": [
+   "Look at A. It is coded as 26. So the numbers run backwards.",
+   "A = 26, B = 25 and so on up to Z = 1.",
+   "So code = 27 − normal place.",
+   "S is 19, giving 8. N is 14, giving 13.",
+   "O is 15, giving 12. W is 23, giving 4.",
+   "The code is 8-13-12-4."
+  ],
+  "wrong": {
+   "19-14-15-23": "19-14-15-23 uses the normal places, not the backward ones.",
+   "8-13-11-4": "8-13-11-4 makes a slip on O. It should be 12.",
+   "7-12-11-3": "7-12-11-3 takes every letter from 26 instead of 27, so each number is 1 too small."
+  },
+  "tip": "Find the first letter, 8, then check the third number to choose.",
+  "words": [
+   [
+    "certain code",
+    "a secret way of writing"
+   ]
+  ],
+  "rules": [
+   "coding-decoding/number-codes/add-the-positions"
+  ]
+ },
+ "paper-3-reasoning-15": {
+  "answer": "P",
+  "ask": "A T-shaped net is folded into a cube. We must find the face opposite N.",
+  "steps": [
+   "Look at the net. K, L, M are in the top row. L, N, O, P are in one column going down.",
+   "A column of four squares wraps around the cube.",
+   "In a straight line, faces two steps apart are opposite.",
+   "From N, one step is O and the second step is P.",
+   "So P is opposite N."
+  ],
+  "wrong": {
+   "O": "O is just below N and shares an edge with it.",
+   "L": "L is just above N and also shares an edge with it.",
+   "M": "M is opposite K. It will touch N on the cube."
+  },
+  "tip": "In a long straight strip, skip one square to reach the opposite face.",
+  "words": [
+   [
+    "straight line",
+    "squares in one column or one row"
+   ]
+  ],
+  "rules": [
+   "visual-reasoning/cubes-dice/net-skip-one"
+  ]
+ },
+ "paper-3-reasoning-16": {
+  "answer": "10 m, north-east",
+  "ask": "Four points are placed by directions. We must find the distance and direction of P from S.",
+  "steps": [
+   "Put P at the start. Q is 8 m east of P.",
+   "R is 6 m south of Q.",
+   "S is 16 m west of R. From R, go 8 m to come under P, then 8 m more. So S is 8 m west and 6 m south of P.",
+   "Seen from S, P is 8 m east and 6 m north.",
+   "Distance² = 8² + 6² = 64 + 36 = 100, so the distance is 10 m.",
+   "The answer is 10 m, north-east."
+  ],
+  "wrong": {
+   "10 m, south-west": "South-west is the direction of S as seen from P, which is the question turned around.",
+   "14 m, north-east": "14 m adds 8 and 6 instead of taking the straight line.",
+   "10 m, north-west": "North-west would need P to be left of S, but P is on the east side of S."
+  },
+  "tip": "In “from S”, stand at S and look at P.",
+  "words": [
+   [
+    "how far",
+    "what distance"
+   ]
+  ],
+  "rules": [
+   "direction-sense/map-points/put-the-points-on-a-grid",
+   "direction-sense/map-points/stand-at-the-place-after-from"
+  ]
+ },
+ "paper-3-reasoning-17": {
+  "answer": "Neither follows",
+  "ask": "We have facts about books, novels, comics and magazines. We check two conclusions.",
+  "steps": [
+   "“Only a few books are novels” means some books are novels and some are not.",
+   "“Only a few novels are comics” means some novels are comics and some are not.",
+   "For I, the novels that are comics may be different from the novels that are books. So books and comics need not meet. I is not sure.",
+   "For II, some novels are comics. No comic is a magazine.",
+   "So those novels can never be magazines. All novels being magazines is impossible. II is false.",
+   "Neither follows."
+  ],
+  "wrong": {
+   "Only I follows": "Books and comics may never touch in a correct drawing, so I is not certain.",
+   "Only II follows": "II fails because the comic novels are blocked from being magazines.",
+   "Both follow": "I is not certain and II is impossible, so both cannot be accepted."
+  },
+  "tip": "A chain of two “some” links gives no sure result. For a possibility, look for a part that is blocked.",
+  "words": [
+   [
+    "possibility",
+    "something that can happen"
+   ]
+  ],
+  "rules": [
+   "syllogism/three-statements/only-a-few",
+   "syllogism/three-statements/link-by-link"
+  ]
+ },
+ "paper-3-reasoning-18": {
+  "answer": "3",
+  "ask": "In MACHINE, we look for two letters that have the same gap in the word as in the alphabet.",
+  "steps": [
+   "Write the places in the alphabet: M 13, A 1, C 3, H 8, I 9, N 14, E 5.",
+   "A pair works when the difference of positions in the word equals the difference in the alphabet.",
+   "H and I are next to each other in the word and in the alphabet. That is one pair.",
+   "M is 1st and I is 5th, a difference of 4. In the alphabet 13 − 9 = 4. That is the second pair.",
+   "H is 4th and E is 7th, a difference of 3. In the alphabet 8 − 5 = 3. That is the third pair.",
+   "No other pair matches, so there are 3 pairs."
+  ],
+  "wrong": {
+   "1": "1 finds only the easy pair H and I, which sit side by side.",
+   "2": "2 misses one of the backward pairs, such as H and E.",
+   "4": "4 counts a pair whose gaps are not equal. Only three pairs pass the check."
+  },
+  "tip": "Start from each letter and count forward and backward in the alphabet while moving right in the word.",
+  "words": [
+   [
+    "backward",
+    "in the reverse order"
+   ]
+  ],
+  "rules": [
+   "quick-puzzles/word-patterns/pairs-with-the-alphabet-gap"
+  ]
+ },
+ "paper-3-reasoning-19": {
+  "answer": "122",
+  "ask": "The series is 5, 10, 13, 26, 29, 58, 61. We must find the next number.",
+  "steps": [
+   "5 to 10 is × 2.",
+   "10 to 13 is + 3.",
+   "Then 13 × 2 = 26, 26 + 3 = 29, 29 × 2 = 58 and 58 + 3 = 61.",
+   "So the two steps take turns. The last step was + 3, so the next is × 2.",
+   "61 × 2 = 122."
+  ],
+  "wrong": {
+   "64": "64 adds 3 again, but the same step does not come twice.",
+   "119": "119 comes from doubling 61 and then taking away 3.",
+   "125": "125 comes from doubling 61 and then adding 3, which does two steps at once."
+  },
+  "tip": "When numbers jump and then creep, think of two steps taking turns.",
+  "words": [
+   [
+    "series",
+    "numbers in a row that follow a rule"
+   ]
+  ],
+  "rules": [
+   "series/mixed/rules-that-take-turns"
+  ]
+ },
+ "paper-3-reasoning-20": {
+  "answer": "Both are implicit",
+  "ask": "A clinic will give fixed times over the phone to cut waiting. We check which assumptions it makes.",
+  "steps": [
+   "An assumption is something taken as true without being said.",
+   "For I, the times are given over the phone. If patients could not call, the plan would fail. So I is implicit.",
+   "For II, the clinic starts this to cut waiting time.",
+   "If fixed times could not cut waiting, there would be no reason to do it. So II is implicit.",
+   "Both are implicit."
+  ],
+  "wrong": {
+   "Only I is implicit": "Taking only I forgets that the clinic must believe the plan will cut waiting.",
+   "Only II is implicit": "Taking only II forgets that the plan needs patients who can use a phone.",
+   "Neither is implicit": "The notice clearly depends on both ideas, so neither cannot be right."
+  },
+  "tip": "Deny each assumption. If the plan breaks, the assumption is implicit.",
+  "words": [
+   [
+    "implicit",
+    "understood without being said"
+   ],
+   [
+    "appointment",
+    "a fixed time to meet someone"
+   ]
+  ],
+  "rules": [
+   "critical-reasoning/assumptions/notice-advice-advertisement",
+   "critical-reasoning/assumptions/assumption"
+  ]
+ },
+ "paper-3-advanced-1": {
+  "answer": "15",
+  "ask": "We count three-digit numbers whose three digits multiply to 12.",
+  "steps": [
+   "No digit can be 0, because then the product would be 0. Digits are 1 to 9.",
+   "Find all sets of three digits with product 12: {1, 2, 6}, {1, 3, 4} and {2, 2, 3}.",
+   "{1, 2, 6}: all different, so 3 × 2 × 1 = 6 numbers.",
+   "{1, 3, 4}: again 6 numbers.",
+   "{2, 2, 3}: 2 repeats, so only 3 numbers: 223, 232, 322.",
+   "Total = 6 + 6 + 3 = 15."
+  ],
+  "wrong": {
+   "12": "12 is just the two sets with all different digits, 6 + 6. It misses {2, 2, 3}.",
+   "18": "18 counts {2, 2, 3} as 6 orders, but the two 2s look the same.",
+   "9": "9 is 6 + 3. It misses one of the sets with different digits."
+  },
+  "tip": "List digit sets from the smallest digit, then count the orders.",
+  "words": [
+   [
+    "product of digits",
+    "the digits multiplied together"
+   ]
+  ],
+  "rules": [
+   "number-theory/digits-equations/count-place-by-place"
+  ]
+ },
+ "paper-3-advanced-2": {
+  "answer": "144",
+  "ask": "Six friends stand in a row. Asha and Vikram must have exactly two people between them. Count the ways.",
+  "steps": [
+   "Number the places 1 to 6.",
+   "Two people between means the place numbers differ by 3.",
+   "The place pairs are (1, 4), (2, 5) and (3, 6): 3 pairs.",
+   "Asha and Vikram can swap inside a pair, so 3 × 2 = 6 ways.",
+   "The other four friends fill the other places in 4 × 3 × 2 × 1 = 24 ways.",
+   "Total = 6 × 24 = 144."
+  ],
+  "wrong": {
+   "72": "72 is 3 × 24. It forgets that Asha and Vikram can swap.",
+   "240": "240 is the number of ways they stand side by side: 2 × 120.",
+   "48": "48 is 2 × 24. It uses only one pair of places."
+  },
+  "tip": "A gap of two people means “place numbers differ by 3”. Then there are 6 − 3 = 3 pairs.",
+  "words": [
+   [
+    "in a row",
+    "in one line"
+   ]
+  ]
+ },
+ "paper-3-advanced-3": {
+  "answer": "Gain of ₹4",
+  "ask": "A game costs ₹20. Two balls are drawn from 3 red and 2 green. Same colour pays ₹60. Find the average gain or loss.",
+  "steps": [
+   "Number of ways to draw 2 of 5 balls = 5 × 4 ÷ 2 = 10.",
+   "Two red: 3 ways. Two green: 1 way. Same colour = 4 ways.",
+   "Chance of winning = 4/10 = 0.4.",
+   "Average money received = 0.4 × 60 = ₹24.",
+   "Take away the ₹20 fee: 24 − 20 = 4.",
+   "So on average there is a Gain of ₹4."
+  ],
+  "wrong": {
+   "Loss of ₹2": "Loss of ₹2 counts only red pairs: 0.3 × 60 = 18, then 18 − 20.",
+   "Gain of ₹24": "Gain of ₹24 forgets to take away the fee.",
+   "Loss of ₹4": "Loss of ₹4 has the right size but the wrong sign. The pay 24 is more than the fee 20."
+  },
+  "tip": "Expected value = chance × prize, then subtract the price of playing.",
+  "words": [
+   [
+    "fee",
+    "the money you pay to play; on average = over many games"
+   ]
+  ],
+  "rules": [
+   "counting-probability/probability/expected-value"
+  ]
+ },
+ "paper-3-advanced-4": {
+  "answer": "60 minutes",
+  "ask": "Sameer usually reaches at 9:30. One day he left 10 minutes late, drove at 4/5 speed and reached at 9:55. Find the usual drive time.",
+  "steps": [
+   "Total delay = 9:55 − 9:30 = 25 minutes.",
+   "10 minutes of this came from leaving late.",
+   "So slow driving added 25 − 10 = 15 minutes.",
+   "Same road: at 4/5 of the speed, the time becomes 5/4 of the usual time.",
+   "The extra is 1/4 of the usual time.",
+   "So 1/4 of the usual time = 15, and the usual time is 60 minutes."
+  ],
+  "wrong": {
+   "100 minutes": "100 minutes is 25 × 4. It does not remove the late start.",
+   "75 minutes": "75 minutes is 15 × 5. It takes the extra as 1/5, but it is 1/4. 75 is the slow time.",
+   "45 minutes": "45 minutes is 15 × 3. It would be right for speed 3/4, not 4/5."
+  },
+  "tip": "Speed a/b of usual means time b/a. Here the extra time is one quarter.",
+  "words": [
+   [
+    "usual",
+    "normal, every day"
+   ]
+  ],
+  "rules": [
+   "advanced-arithmetic/motion/compare-with-the-usual-time"
+  ]
+ },
+ "paper-3-advanced-5": {
+  "answer": "₹3,600",
+  "ask": "At 8%, compound interest for 2 years is ₹96 more than simple interest. Find simple interest for 3 years.",
+  "steps": [
+   "In year 1, both kinds of interest are the same. Call it I.",
+   "In year 2, compound interest also earns 8% on the first year’s interest.",
+   "So the extra ₹96 = 8% of I.",
+   "I = 96 × 100 ÷ 8 = ₹1,200.",
+   "Simple interest is the same every year.",
+   "For 3 years it is 3 × 1,200 = ₹3,600."
+  ],
+  "wrong": {
+   "₹2,400": "₹2,400 is the simple interest for only 2 years.",
+   "₹2,496": "₹2,496 is the compound interest for 2 years, 2,400 + 96.",
+   "₹1,200": "₹1,200 is the interest for just 1 year."
+  },
+  "tip": "You do not need the sum of money at all. Work with one year’s interest.",
+  "words": [
+   [
+    "sum",
+    "the money lent or saved; compound interest = interest on interest too"
+   ]
+  ],
+  "rules": [
+   "advanced-arithmetic/money/ci-consecutive-years"
+  ]
+ },
+ "paper-3-advanced-6": {
+  "answer": "5",
+  "ask": "x must satisfy two conditions. We count the integers that pass both.",
+  "steps": [
+   "|2x − 5| ≤ 9 means −9 ≤ 2x − 5 ≤ 9.",
+   "Add 5: −4 ≤ 2x ≤ 14. So −2 ≤ x ≤ 7.",
+   "x² > 4 means x > 2 or x < −2.",
+   "From −2 to 7, no integer is below −2.",
+   "Above 2 we have 3, 4, 5, 6 and 7.",
+   "That makes 5 integers."
+  ],
+  "wrong": {
+   "6": "6 also counts −2, but (−2)² = 4, which is not more than 4.",
+   "10": "10 counts all integers from −2 to 7 and ignores the second condition.",
+   "7": "7 is the biggest value of x in the range, not the count of integers."
+  },
+  "tip": "Strict sign > leaves out the end points. Always test the ends.",
+  "words": [
+   [
+    "integer",
+    "whole number, including negatives"
+   ]
+  ],
+  "rules": [
+   "algebra-geometry/equations/between-or-outside-the-roots"
+  ]
+ },
+ "paper-3-advanced-7": {
+  "answer": "18",
+  "ask": "A ball of radius 6 cm is made into small cones. A quarter of the metal is lost. How many cones?",
+  "steps": [
+   "Ball volume = 4/3 × π × 6³ = 288π cm³.",
+   "25% is lost, so 75% is left: 3/4 × 288π = 216π.",
+   "Cone volume = 1/3 × π × 3² × 4 = 12π.",
+   "Number of cones = 216π ÷ 12π.",
+   "216 ÷ 12 = 18."
+  ],
+  "wrong": {
+   "24": "24 is 288 ÷ 12. It forgets the lost metal.",
+   "9": "9 is half of the true count. Nine cones use only 108π of metal, so half of the 216π would be left over.",
+   "32": "32 is 24 × 4/3. It adds metal when the loss should be taken away."
+  },
+  "tip": "Cancel π early. Only compare 216 and 12.",
+  "words": [
+   [
+    "lost",
+    "wasted and not usable"
+   ]
+  ],
+  "rules": [
+   "algebra-geometry/geometry/same-volume-new-shape"
+  ]
+ },
+ "paper-3-advanced-8": {
+  "answer": "160",
+  "ask": "A centre has 600 trainees in three batches. We need the number of men in the evening batch.",
+  "steps": [
+   "Morning = 40% of 600 = 240.",
+   "Afternoon = half of morning = 120.",
+   "Evening = 600 − 240 − 120 = 240.",
+   "All women = 45% of 600 = 270.",
+   "Morning has as many women as men, so women = 120.",
+   "Evening women = 270 − 120 − 70 = 80.",
+   "Evening men = 240 − 80 = 160."
+  ],
+  "wrong": {
+   "80": "80 is the number of women in the evening batch.",
+   "120": "120 is the number of men or women in the morning batch.",
+   "50": "50 is the number of men in the afternoon batch, 120 − 70."
+  },
+  "tip": "Draw a table: three batches against men, women and total.",
+  "words": [
+   [
+    "batch",
+    "a group trained together"
+   ]
+  ],
+  "rules": [
+   "advanced-di/caselets/table-before-questions"
+  ]
+ },
+ "paper-3-advanced-9": {
+  "answer": "₹21,60,000",
+  "ask": "The fee is ₹4,000 each, but the evening batch pays 25% less. Find the total fee.",
+  "steps": [
+   "From the passage: morning 240, afternoon 120, evening 240.",
+   "Morning and afternoon = 360 trainees, at ₹4,000 each.",
+   "360 × 4,000 = ₹14,40,000.",
+   "Evening fee = 4,000 − 25% of 4,000 = ₹3,000.",
+   "240 × 3,000 = ₹7,20,000.",
+   "Total = 14,40,000 + 7,20,000 = ₹21,60,000."
+  ],
+  "wrong": {
+   "₹24,00,000": "₹24,00,000 is 600 × 4,000. It forgets the discount.",
+   "₹18,00,000": "₹18,00,000 is 600 × 3,000. It gives the discount to everyone.",
+   "₹20,40,000": "₹20,40,000 gives the discount to 360 trainees instead of 240."
+  },
+  "tip": "Or take 24,00,000 and subtract the discount: 240 × 1,000 = 2,40,000.",
+  "words": [
+   [
+    "25% off",
+    "the price is reduced by a quarter"
+   ]
+  ],
+  "rules": [
+   "advanced-di/caselets/table-before-questions"
+  ]
+ },
+ "paper-3-advanced-10": {
+  "answer": "75%",
+  "ask": "All evening women move to the afternoon batch. What percentage of the afternoon batch are women then?",
+  "steps": [
+   "Before the move: afternoon has 120 trainees, 70 of them women.",
+   "Evening women = 270 − 120 − 70 = 80.",
+   "New afternoon women = 70 + 80 = 150.",
+   "New afternoon total = 120 + 80 = 200.",
+   "Percentage = 150 ÷ 200 × 100 = 75%."
+  ],
+  "wrong": {
+   "66.7%": "66.7% is 80 out of 120. It uses only the new women over the old total.",
+   "58.3%": "58.3% is 70 out of 120, the share before anyone moved.",
+   "55.6%": "55.6% is 150 out of 270, the share of all women who are now in this batch."
+  },
+  "tip": "Moving people changes both the top and the bottom of the fraction.",
+  "words": [
+   [
+    "move to",
+    "leave one group and join another"
+   ]
+  ],
+  "rules": [
+   "advanced-di/caselets/table-before-questions"
+  ]
+ },
+ "paper-3-advanced-11": {
+  "answer": "Lalit",
+  "ask": "Seven people live on floors 1 to 7. We must find who lives just above Priti.",
+  "steps": [
+   "Priti is on the middle floor, 4.",
+   "Two people live between Priti and Naveen, so Naveen is on floor 1 or 7.",
+   "Ojas is just above Naveen, so Naveen cannot be on 7. Naveen is 1 and Ojas is 2.",
+   "Megha, Rehan, Lalit are three floors in a row, from top to bottom.",
+   "Floors 1, 2 and 4 are taken, so three floors in a row are free only at 5, 6 and 7. So Megha is 7, Rehan 6 and Lalit 5.",
+   "Sunita gets floor 3.",
+   "Floor 5 is just above Priti, so the answer is Lalit."
+  ],
+  "wrong": {
+   "Rehan": "Rehan is on floor 6, two floors above Priti.",
+   "Sunita": "Sunita is on floor 3, just below Priti.",
+   "Megha": "Megha is on floor 7, the top."
+  },
+  "tip": "Start with the fixed floor, then move the block of three into the free space.",
+  "words": [
+   [
+    "immediately above",
+    "on the very next floor up"
+   ]
+  ],
+  "rules": [
+   "complex-arrangements/floors-teams/between-means-one-more",
+   "complex-arrangements/floors-teams/order-of-clues"
+  ]
+ },
+ "paper-3-advanced-12": {
+  "answer": "Ojas and Lalit",
+  "ask": "Using the same building, find the two people who work in Sales.",
+  "steps": [
+   "Floors from 1 to 7: Naveen, Ojas, Sunita, Priti, Lalit, Rehan, Megha.",
+   "Known jobs: Naveen IT, Priti IT, Rehan HR, Ojas Sales.",
+   "No two neighbours have the same department.",
+   "Lalit (floor 5) is between Priti (IT) and Rehan (HR).",
+   "So Lalit must be in Sales.",
+   "There are only two Sales people, so they are Ojas and Lalit."
+  ],
+  "wrong": {
+   "Ojas and Sunita": "Sunita is between Ojas (Sales) and Priti (IT), so Sunita must be in HR.",
+   "Ojas and Megha": "Megha is the remaining person and takes the third IT place.",
+   "Lalit and Sunita": "Sunita works in HR, and Ojas is already in Sales, so this pair cannot be right."
+  },
+  "tip": "Use the neighbour rule on the person who sits between two known departments.",
+  "words": [
+   [
+    "department",
+    "a team that does one kind of work"
+   ]
+  ],
+  "rules": [
+   "complex-arrangements/floors-teams/if-then-rules"
+  ]
+ },
+ "paper-3-advanced-13": {
+  "answer": "2",
+  "ask": "Using the same building, count the people living between the two HR workers.",
+  "steps": [
+   "Floors from 1 to 7: Naveen, Ojas, Sunita, Priti, Lalit, Rehan, Megha.",
+   "One HR person is Rehan on floor 6.",
+   "Sunita on floor 3 is between Ojas (Sales) and Priti (IT), so Sunita is in HR.",
+   "So the HR people are on floors 3 and 6.",
+   "Between them are floors 4 and 5: Priti and Lalit. That is 2."
+  ],
+  "wrong": {
+   "1": "1 would need the HR floors to differ by 2.",
+   "3": "3 is 6 − 3, the difference of floor numbers. The people between are one less.",
+   "0": "0 would put two HR people next to each other, which is not allowed."
+  },
+  "tip": "People between = difference of floors − 1.",
+  "words": [
+   [
+    "between",
+    "in the middle of two"
+   ]
+  ],
+  "rules": [
+   "complex-arrangements/floors-teams/between-means-one-more"
+  ]
+ },
+ "paper-3-advanced-14": {
+  "answer": "Only Omar",
+  "ask": "Each islander always tells the truth or always lies. Three of them speak. Who is a liar?",
+  "steps": [
+   "Priya says “Nila and I are of the same type.”",
+   "If Priya is truthful, Nila is like her: truthful.",
+   "If Priya is a liar, the sentence is false, so Nila is the other type: truthful.",
+   "So in both cases Nila is truthful.",
+   "Nila says exactly one of the three is a liar.",
+   "Omar calls truthful Nila a liar, so Omar lies. He is the one liar, so Priya is truthful. The answer is Only Omar."
+  ],
+  "wrong": {
+   "Only Nila": "Only Nila cannot be, because Priya’s words show that Nila is truthful in every case.",
+   "Omar and Priya": "Omar and Priya would be two liars, but truthful Nila says there is exactly one.",
+   "Nila and Priya": "Nila and Priya includes Nila, who must be truthful."
+  },
+  "tip": "“X and I are the same type” always proves that X is truthful.",
+  "words": [
+   [
+    "type",
+    "truth-teller or liar"
+   ]
+  ],
+  "rules": [
+   "cryptarithm-logic/truth-games/assume-and-test"
+  ]
+ },
+ "paper-3-advanced-15": {
+  "answer": "8",
+  "ask": "We work out 2¹⁰ − 2⁴ + 3 in binary and count the 1s.",
+  "steps": [
+   "2¹⁰ = 1024 and 2⁴ = 16.",
+   "1024 − 16 + 3 = 1011.",
+   "In binary, 2¹⁰ − 2⁴ is six 1s followed by four 0s: 1111110000.",
+   "Adding 3, which is 11 in binary, fills the last two places: 1111110011.",
+   "Count the 1s: 6 + 2 = 8."
+  ],
+  "wrong": {
+   "6": "6 counts only the 1s before adding 3.",
+   "9": "9 is one too many. 1111110011 has ten places and two of them are 0, so only 8 are 1s.",
+   "3": "3 counts the three terms or powers, not the 1s of the final binary form."
+  },
+  "tip": "2ᵃ − 2ᵇ is always (a − b) ones followed by b zeros.",
+  "words": [
+   [
+    "binary",
+    "number system using only 0 and 1"
+   ]
+  ],
+  "rules": [
+   "cryptarithm-logic/letter-sums/binary"
+  ]
+ },
+ "paper-3-numerical-1": {
+  "answer": "25%",
+  "ask": "Shoes marked ₹2,000 have 20% off and then ₹100 more off for UPI. We must find the total discount as a percent of ₹2,000.",
+  "steps": [
+   "The first discount is 20% of 2,000 = 400.",
+   "The UPI discount is a flat ₹100.",
+   "Total discount = 400 + 100 = 500.",
+   "Percent = discount ÷ marked price × 100.",
+   "500 ÷ 2,000 × 100 = 25. So the total discount is 25%."
+  ],
+  "wrong": {
+   "26.25%": "26.25% comes from 100 ÷ 1,600 = 6.25% added to 20%. The two percents have different bases.",
+   "20%": "20% counts only the sale and forgets the ₹100.",
+   "30%": "30% comes from reading ₹100 as 10%. But 100 is only 5% of 2,000."
+  },
+  "tip": "Change the flat amount into a percent of the marked price: 100 is 5%, so 20 + 5 = 25.",
+  "words": [
+   [
+    "UPI",
+    "a phone payment system"
+   ]
+  ]
+ },
+ "paper-3-numerical-2": {
+  "answer": "60 km/h",
+  "ask": "A family drives 300 km. The first two thirds take 4 hours and the rest is at 100 km/h. We must find the average speed.",
+  "steps": [
+   "Average speed = total distance ÷ total time.",
+   "Two thirds of 300 km = 200 km, and this takes 4 hours.",
+   "The rest is 300 − 200 = 100 km.",
+   "At 100 km/h, 100 km takes 1 hour.",
+   "Total time = 4 + 1 = 5 hours, so the speed = 300 ÷ 5 = 60. The answer is 60 km/h."
+  ],
+  "wrong": {
+   "75 km/h": "75 km/h is the plain average of 50 and 100. But the family spends more time at 50.",
+   "50 km/h": "50 km/h is only the speed of the first part.",
+   "65 km/h": "65 km/h does not fit, because in 5 hours it would give 325 km, not 300 km."
+  },
+  "tip": "Never average speeds directly. Find the total time first.",
+  "words": [
+   [
+    "traffic",
+    "many vehicles slowing the road"
+   ]
+  ]
+ },
+ "paper-3-numerical-3": {
+  "answer": "8",
+  "ask": "Two numbers leave remainders 7 and 9 on division by 11. We must find the remainder of their product.",
+  "steps": [
+   "For remainders in a product, we can use the remainders in place of the numbers.",
+   "So multiply 7 × 9 = 63.",
+   "63 is more than 11, so divide again.",
+   "11 × 5 = 55, and 63 − 55 = 8.",
+   "So the remainder is 8. Check with real numbers: 18 × 20 = 360, and 360 − 352 = 8."
+  ],
+  "wrong": {
+   "5": "5 is how many times 11 goes into 63. It is the quotient, not the remainder.",
+   "2": "2 is the gap between 9 and 7, but a product needs multiplication.",
+   "7": "7 is one of the old remainders. The product has its own remainder."
+  },
+  "tip": "Test with the smallest numbers: here just 7 and 9 themselves.",
+  "words": [
+   [
+    "remainder",
+    "what is left after dividing"
+   ]
+  ]
+ },
+ "paper-3-numerical-4": {
+  "answer": "36 m",
+  "ask": "Stopping distance depends on the square of the speed. At 40 km/h it is 16 m, and we must find it at 60 km/h.",
+  "steps": [
+   "Proportional to the square means: if the speed becomes k times, the distance becomes k² times.",
+   "Speed goes from 40 to 60, so k = 60 ÷ 40 = 3/2.",
+   "Then k² = 3/2 × 3/2 = 9/4.",
+   "New distance = 16 × 9/4 = 36. So the car needs 36 m."
+  ],
+  "wrong": {
+   "24 m": "24 m comes from 16 × 3/2, which forgets to square.",
+   "64 m": "64 m is 16 × 4. It would be right only for double the speed, 80 km/h.",
+   "32 m": "32 m doubles the distance, but the factor is 9/4, not 2."
+  },
+  "tip": "Square the speed ratio: 2 : 3 becomes 4 : 9. 4 parts are 16 m, so 9 parts are 36 m.",
+  "words": [
+   [
+    "proportional",
+    "grows in a fixed way with"
+   ]
+  ]
+ },
+ "paper-3-numerical-5": {
+  "answer": "13",
+  "ask": "We must find the value of √(156 + √(144 + √625)). There are three square roots, one inside another.",
+  "steps": [
+   "Always start with the innermost root.",
+   "√625 = 25, because 25 × 25 = 625.",
+   "Next: √(144 + 25) = √169 = 13.",
+   "Last: √(156 + 13) = √169 = 13.",
+   "So the answer is 13."
+  ],
+  "wrong": {
+   "12": "12 is √144. It ignores the other parts inside the roots.",
+   "14": "14 does not fit, because 14 × 14 = 196, but the number under the last root is 169.",
+   "25": "25 is only the innermost root, √625. Two more steps are left."
+  },
+  "tip": "Work from inside to outside. Learn the squares up to 25.",
+  "words": [
+   [
+    "square root",
+    "a number that times itself gives the value"
+   ]
+  ]
+ },
+ "paper-3-numerical-6": {
+  "answer": "10%",
+  "ask": "A gym fee rose by 20% and was then cut. It is now only 8% more than at first. We must find the percent of the cut.",
+  "steps": [
+   "Let the March fee be 100.",
+   "After a 20% rise in April it is 120.",
+   "Now it is 8% more than March, so it is 108.",
+   "The cut in July = 120 − 108 = 12.",
+   "The cut is on the April fee of 120: 12 ÷ 120 × 100 = 10. So the fee was cut by 10%."
+  ],
+  "wrong": {
+   "12%": "12% comes from 20 − 8. It measures the cut on 100, but the cut was made on 120.",
+   "8%": "8% is the final rise over March, not the July cut.",
+   "11.11%": "11.11% comes from 12 ÷ 108 × 100, which divides by the new fee instead of the old one."
+  },
+  "tip": "A percent change is always on the value just before the change.",
+  "words": [
+   [
+    "complained",
+    "said they were unhappy"
+   ]
+  ]
+ },
+ "paper-3-numerical-7": {
+  "answer": "48 days",
+  "ask": "Ajay does 25% of a project in 6 days. Ajay and Bela then finish the rest in 12 days. We must find Bela’s time for the whole project.",
+  "steps": [
+   "Ajay does 25%, or 1/4, in 6 days. So the whole project takes him 6 × 4 = 24 days.",
+   "The rest is 3/4 of the project.",
+   "In the next 12 days Ajay does 12/24 = 1/2.",
+   "So Bela does 3/4 − 1/2 = 1/4 in those 12 days.",
+   "For the whole project Bela needs 12 × 4 = 48. So the answer is 48 days."
+  ],
+  "wrong": {
+   "16 days": "16 days is the time for both of them together to do the whole project: 12 ÷ 3/4.",
+   "24 days": "24 days is Ajay’s own time, not Bela’s.",
+   "36 days": "36 days does not fit. Bela would do 12/36 = 1/3, and with Ajay’s 1/2 that is more than the 3/4 left."
+  },
+  "tip": "Count in percent: in 12 days Ajay does 50%, so Bela does 25%. Four such blocks need 48 days.",
+  "words": [
+   [
+    "alone",
+    "without help"
+   ]
+  ]
+ },
+ "paper-3-numerical-8": {
+  "answer": "2023",
+  "ask": "The bar chart shows cars sold by two showrooms over four years. We must find the year with the biggest difference.",
+  "steps": [
+   "For each year, subtract the smaller bar from the bigger one.",
+   "2021: 240 − 160 = 80.",
+   "2022: 300 − 220 = 80.",
+   "2023: 360 − 270 = 90.",
+   "2024: 330 − 320 = 10.",
+   "The biggest gap is 90, so the answer is 2023."
+  ],
+  "wrong": {
+   "2021": "The year 2021 has a gap of 80, which is less than 90.",
+   "2022": "The year 2022 also has a gap of only 80.",
+   "2024": "The year 2024 has the smallest gap, just 10 cars."
+  },
+  "tip": "Look at which pair of bars is farthest apart, and check the close ones with subtraction.",
+  "words": [
+   [
+    "gap",
+    "difference"
+   ]
+  ]
+ },
+ "paper-3-numerical-9": {
+  "answer": "30%",
+  "ask": "We must find the percent rise in the combined sales of both showrooms from 2021 to 2022.",
+  "steps": [
+   "From the chart, add both showrooms for each year.",
+   "2021 total = 240 + 160 = 400.",
+   "2022 total = 300 + 220 = 520.",
+   "Rise = 520 − 400 = 120.",
+   "Percent rise = 120 ÷ 400 × 100 = 30. So the answer is 30%."
+  ],
+  "wrong": {
+   "25%": "25% is Arjun’s own rise, 60 on 240. Both showrooms must be counted.",
+   "37.5%": "37.5% is Bharat’s own rise, 60 on 160.",
+   "23.08%": "23.08% comes from 120 ÷ 520 × 100. The rise must be divided by the old total, 400."
+  },
+  "tip": "Add first, then find one percent. Do not average the two separate percents.",
+  "words": [
+   [
+    "rise",
+    "go up"
+   ]
+  ]
+ },
+ "paper-3-numerical-10": {
+  "answer": "370",
+  "ask": "In 2025 the total should be 10% more than in 2024. Arjun expects 345, and we must find what Bharat must sell.",
+  "steps": [
+   "From the chart, the 2024 sales are 330 and 320.",
+   "The 2024 total is 330 + 320 = 650.",
+   "10% of 650 = 65.",
+   "The 2025 target is 650 + 65 = 715.",
+   "Bharat must sell 715 − 345 = 370. So the answer is 370."
+  ],
+  "wrong": {
+   "352": "352 is 10% more than Bharat’s own 320. The 10% is on the total of both.",
+   "305": "305 is 650 − 345. It forgets to add the 10%.",
+   "385": "385 is 715 − 330. It takes away Arjun’s 2024 sales and not his 345."
+  },
+  "tip": "Find the target total first and then subtract the known share.",
+  "words": [
+   [
+    "expects",
+    "thinks it will"
+   ]
+  ]
+ },
+ "paper-3-numerical-11": {
+  "answer": "19",
+  "ask": "A florist has 96 roses, 72 marigolds and 60 lilies. All are used in the most possible equal bouquets. We must find the number of flowers in one bouquet.",
+  "steps": [
+   "Every bouquet is the same, so the number of bouquets must divide 96, 72 and 60.",
+   "We want the most bouquets, so we take the HCF of the three numbers.",
+   "96 = 12 × 8, 72 = 12 × 6 and 60 = 12 × 5. The numbers 8, 6 and 5 share no factor, so the HCF is 12.",
+   "So there are 12 bouquets, each with 8 roses, 6 marigolds and 5 lilies.",
+   "Flowers in one bouquet = 8 + 6 + 5 = 19. So the answer is 19."
+  ],
+  "wrong": {
+   "12": "12 is the number of bouquets, not the flowers inside one.",
+   "38": "38 is 2 × 19. It comes from using only 6 bouquets, which is not the largest number.",
+   "57": "57 is 3 × 19. It comes from using only 4 bouquets."
+  },
+  "tip": "Total flowers 228 ÷ 12 bouquets also gives 19.",
+  "words": [
+   [
+    "florist",
+    "a person who sells flowers"
+   ],
+   [
+    "identical",
+    "exactly the same"
+   ]
+  ]
+ },
+ "paper-3-numerical-12": {
+  "answer": "₹12,000",
+  "ask": "₹20,000 is split between a 6% scheme and a 9% scheme, and both give the same interest in one year. We must find the 6% part.",
+  "steps": [
+   "Interest = money × rate. For equal interest, 6 × first part = 9 × second part.",
+   "A lower rate needs more money. So the parts are in the ratio 9 : 6 = 3 : 2.",
+   "Total parts = 5, so one part = 20,000 ÷ 5 = 4,000.",
+   "The 6% scheme gets 3 parts = 12,000.",
+   "Check: 6% of 12,000 = 720 and 9% of 8,000 = 720. So the answer is ₹12,000."
+  ],
+  "wrong": {
+   "₹8,000": "₹8,000 is the money in the 9% scheme, not the 6% scheme.",
+   "₹10,000": "₹10,000 is an equal split. Then the interests are 600 and 900, which are not equal.",
+   "₹15,000": "₹15,000 gives 900 interest, but the other 5,000 at 9% gives only 450."
+  },
+  "tip": "Turn the rates around: the money is in the ratio 9 : 6 for rates 6 and 9.",
+  "words": [
+   [
+    "scheme",
+    "a savings plan"
+   ]
+  ]
+ },
+ "paper-3-numerical-13": {
+  "answer": "105",
+  "ask": "Cans are stacked with 15 in the bottom row, one less in each row above, and 6 on top. We must find the total.",
+  "steps": [
+   "The rows are 15, 14, 13 and so on down to 6. This is an arithmetic progression.",
+   "Number of rows = 15 − 6 + 1 = 10.",
+   "The sum = number of terms ÷ 2 × (first + last).",
+   "Sum = 10 ÷ 2 × (15 + 6) = 5 × 21 = 105. So there are 105 cans."
+  ],
+  "wrong": {
+   "99": "99 comes from leaving out the top row of 6: 105 − 6 = 99.",
+   "120": "120 is the sum from 1 to 15. But the stack stops at 6, not 1.",
+   "90": "90 is 105 − 15. It leaves out the whole bottom row of 15 cans."
+  },
+  "tip": "Pair the ends: 15 + 6 = 21, and 10 rows make 5 pairs.",
+  "words": [
+   [
+    "stacks",
+    "puts one on top of another"
+   ]
+  ]
+ },
+ "paper-3-numerical-14": {
+  "answer": "20%",
+  "ask": "A milkman buys milk at ₹50 a litre, mixes 1 litre water with every 4 litres, and sells at ₹48. We must find the profit percent.",
+  "steps": [
+   "Take 4 litres of milk. It costs 4 × 50 = 200.",
+   "He adds 1 litre of free water, so he has 5 litres to sell.",
+   "He sells 5 × 48 = 240.",
+   "Profit = 240 − 200 = 40.",
+   "Profit percent = 40 ÷ 200 × 100 = 20. So the answer is 20%."
+  ],
+  "wrong": {
+   "25%": "25% is only the gain from adding water, 1 on 4. It forgets that he sells below ₹50.",
+   "16.67%": "16.67% comes from dividing 40 by the sales 240 and not by the cost.",
+   "4%": "4% comes from comparing 50 and 48, a gap of 2 on 50, and forgetting the water."
+  },
+  "tip": "Always build the smallest batch: 4 milk plus 1 water.",
+  "words": [
+   [
+    "mixture",
+    "things mixed together"
+   ]
+  ]
+ },
+ "paper-3-numerical-15": {
+  "answer": "4,000 cm²",
+  "ask": "A box with no lid is 40 × 30 × 20 cm. We must find how much cardboard is used.",
+  "steps": [
+   "Without a lid there are 5 faces: one base and four walls.",
+   "Base = length × width = 40 × 30 = 1,200 cm².",
+   "The two long walls = 2 × 40 × 20 = 1,600 cm².",
+   "The two short walls = 2 × 30 × 20 = 1,200 cm².",
+   "Total = 1,200 + 1,600 + 1,200 = 4,000. So the area is 4,000 cm²."
+  ],
+  "wrong": {
+   "5,200 cm²": "5,200 cm² counts both the base and the lid. This box has no lid.",
+   "2,800 cm²": "2,800 cm² is only the four walls. The base is missing.",
+   "6,400 cm²": "6,400 cm² does not fit. Even a closed box of this size needs only 5,200 cm²."
+  },
+  "tip": "Closed box area minus one lid: 5,200 − 1,200 = 4,000.",
+  "words": [
+   [
+    "lid",
+    "the top cover"
+   ],
+   [
+    "overlaps",
+    "extra edges that lie on each other"
+   ]
+  ]
+ },
+ "paper-3-numerical-16": {
+  "answer": "115",
+  "ask": "A team of 4 comes from 6 engineers and 5 managers, with at most one manager. We must count the ways.",
+  "steps": [
+   "At most one means zero managers or one manager.",
+   "Zero managers: choose 4 from 6 engineers. 6C4 = 15.",
+   "One manager: choose 1 from 5 managers, which is 5 ways.",
+   "Then choose 3 from 6 engineers: 6C3 = 20. So 5 × 20 = 100.",
+   "Add the two separate cases: 15 + 100 = 115. So the answer is 115."
+  ],
+  "wrong": {
+   "100": "100 counts only the teams with exactly one manager.",
+   "15": "15 counts only the teams with no manager.",
+   "330": "330 is 11C4, choosing any 4 from all 11 people with no limit."
+  },
+  "tip": "Multiply inside a case and add between cases.",
+  "words": [
+   [
+    "at most",
+    "no more than"
+   ],
+   [
+    "audit",
+    "a check of accounts"
+   ]
+  ]
+ },
+ "paper-3-numerical-17": {
+  "answer": "8",
+  "ask": "We must find the variance of 4, 6, 8, 10 and 12, dividing by the number of values.",
+  "steps": [
+   "First find the mean: 40 ÷ 5 = 8.",
+   "Find each gap from the mean: −4, −2, 0, 2, 4.",
+   "Square the gaps: 16, 4, 0, 4, 16.",
+   "Add them: 16 + 4 + 0 + 4 + 16 = 40.",
+   "Variance = 40 ÷ 5 = 8. So the answer is 8."
+  ],
+  "wrong": {
+   "2.83": "2.83 is √8, the standard deviation. The question asks for variance.",
+   "40": "40 is the sum of the squares. It must still be divided by 5.",
+   "2.4": "2.4 is the mean of the gaps without their signs: 12 ÷ 5 = 2.4. Variance needs squares."
+  },
+  "tip": "Five evenly spaced numbers with step d have variance 2d². Here d = 2, so it is 8.",
+  "words": [
+   [
+    "variance",
+    "average of the squared gaps from the mean"
+   ]
+  ],
+  "rules": [
+   "statistics/spread/population-variance"
+  ]
+ },
+ "paper-3-numerical-18": {
+  "answer": "16",
+  "ask": "Friends have an average age of 24. Two more aged 30 and 34 join and the average becomes 25. We must find the new group size.",
+  "steps": [
+   "The two new friends should be compared with the new average, 25.",
+   "They are above it by 30 − 25 = 5 and 34 − 25 = 9, which is 14 extra years.",
+   "These 14 extra years lift every old friend from 24 to 25, that is 1 year each.",
+   "So there were 14 ÷ 1 = 14 old friends.",
+   "Now the group has 14 + 2 = 16. So the answer is 16."
+  ],
+  "wrong": {
+   "14": "14 is the number of friends before the two joined.",
+   "12": "12 does not fit. A group of 12 means 10 old friends: 10 × 24 + 64 = 304, and 304 ÷ 12 is about 25.33, not 25.",
+   "18": "18 does not fit, since 16 old friends would give 448 ÷ 18, about 24.89."
+  },
+  "tip": "Check: 14 × 24 + 64 = 400, and 400 ÷ 16 = 25.",
+  "words": [
+   [
+    "join",
+    "come into the group"
+   ]
+  ]
+ },
+ "paper-3-numerical-19": {
+  "answer": "6.25 m/s",
+  "ask": "In a 1,000 m race Wasim starts 100 m ahead and Varun still wins by 20 seconds. Wasim runs 5 m/s. We must find Varun’s speed.",
+  "steps": [
+   "A start of 100 m means Wasim runs only 1,000 − 100 = 900 m.",
+   "Wasim’s time = 900 ÷ 5 = 180 seconds.",
+   "Varun finishes 20 seconds earlier: 180 − 20 = 160 seconds.",
+   "Varun runs the full 1,000 m.",
+   "His speed = 1,000 ÷ 160 = 6.25. So the answer is 6.25 m/s."
+  ],
+  "wrong": {
+   "5.56 m/s": "5.56 m/s is 1,000 ÷ 180. It forgets that Varun finishes 20 seconds earlier.",
+   "5.63 m/s": "5.63 m/s is 900 ÷ 160. Varun must run the full 1,000 m.",
+   "6 m/s": "6 m/s does not fit. At 6 m/s Varun takes about 167 seconds, winning by only 13 seconds."
+  },
+  "tip": "A start means the slower runner runs a shorter distance.",
+  "words": [
+   [
+    "start",
+    "a head start given to the other runner"
+   ]
+  ]
+ },
+ "paper-3-numerical-20": {
+  "answer": "23",
+  "ask": "A number leaves remainder 3 on division by 5. The quotient then leaves 4 on division by 7. We must find the remainder on division by 35.",
+  "steps": [
+   "Number = divisor × quotient + remainder.",
+   "So number = 5 × q + 3.",
+   "The quotient q leaves 4 when divided by 7, so q = 7 × k + 4.",
+   "Number = 5 × (7k + 4) + 3 = 35k + 20 + 3 = 35k + 23.",
+   "So on division by 35 the remainder is 23."
+  ],
+  "wrong": {
+   "12": "12 is 3 × 4, the two remainders multiplied. Remainders do not combine that way.",
+   "7": "7 is 3 + 4, the two remainders added.",
+   "19": "19 comes from 5 × 3 + 4, which swaps the order of the two remainders."
+  },
+  "tip": "Take the smallest case: quotient 4 gives the number 5 × 4 + 3 = 23.",
+  "words": [
+   [
+    "quotient",
+    "the result of a division"
+   ]
+  ]
+ }
+}

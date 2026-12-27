@@ -1,0 +1,800 @@
+{
+ "seating-arrangement-rows-1": {
+  "answer": "Pooja",
+  "ask": "Five friends sit in a row facing north. We must find who is in the middle, the 3rd place.",
+  "steps": [
+   "Number the places 1 to 5 from the left. Facing north, their right is your right.",
+   "Omkar is at the left end: place 1.",
+   "Nitin is second to the right of Meena, and Rahul is just right of Nitin.",
+   "So Meena, Nitin and Rahul use places x, x + 2 and x + 3.",
+   "Place 1 is taken, so x = 2: Meena 2, Nitin 4, Rahul 5.",
+   "Pooja gets place 3. The order is Omkar, Meena, Pooja, Nitin, Rahul. Pooja is in the middle."
+  ],
+  "wrong": {
+   "Meena": "Meena is in place 2, one left of the middle.",
+   "Nitin": "Nitin is in place 4, one right of the middle.",
+   "Rahul": "Rahul is at the right end."
+  },
+  "tip": "Put the fixed clue (the end seat) first."
+ },
+ "seating-arrangement-rows-2": {
+  "answer": "3",
+  "ask": "In the same row, we must count the friends to the right of Meena.",
+  "steps": [
+   "The order is Omkar, Meena, Pooja, Nitin, Rahul.",
+   "Meena is in place 2.",
+   "Places 3, 4 and 5 are on her right.",
+   "They are Pooja, Nitin and Rahul.",
+   "So 3 friends sit to her right."
+  ],
+  "wrong": {
+   "2": "2 leaves out one of the three, often Pooja next to her.",
+   "1": "1 is the number on her left, which is only Omkar.",
+   "4": "4 counts Omkar too, but he is on her left."
+  },
+  "tip": "Right of place n in a row of 5 = 5 − n people."
+ },
+ "seating-arrangement-rows-3": {
+  "answer": "Third to the left",
+  "ask": "In the same row, we must find Omkar’s position as seen from Nitin.",
+  "steps": [
+   "The order is Omkar, Meena, Pooja, Nitin, Rahul.",
+   "Nitin is in place 4 and Omkar in place 1.",
+   "4 − 1 = 3 places apart.",
+   "Omkar is on the left side of Nitin.",
+   "So he is third to the left."
+  ],
+  "wrong": {
+   "Second to the left": "Second to the left of Nitin is Meena.",
+   "Third to the right": "Third to the right would be off the bench, as only Rahul is on his right.",
+   "Fourth to the left": "Fourth to the left does not exist, since Nitin is only in place 4."
+  },
+  "tip": "Subtract the two place numbers."
+ },
+ "seating-arrangement-rows-4": {
+  "answer": "Nitin",
+  "ask": "Meena and Nitin swap places. We must find who sits just left of Pooja.",
+  "steps": [
+   "The old order is Omkar, Meena, Pooja, Nitin, Rahul.",
+   "Swap Meena and Nitin.",
+   "The new order is Omkar, Nitin, Pooja, Meena, Rahul.",
+   "The person just before Pooja is Nitin."
+  ],
+  "wrong": {
+   "Meena": "Meena is now just right of Pooja.",
+   "Omkar": "Omkar is two places left of Pooja.",
+   "Rahul": "Rahul stays at the right end."
+  },
+  "tip": "Change only the two names and keep the rest fixed."
+ },
+ "seating-arrangement-rows-5": {
+  "answer": "Anil",
+  "ask": "Eight trainees sit in two facing rows. We must find who faces Mohan.",
+  "steps": [
+   "Draw places 1 to 4 from your left. The north-facing row (Kiran, Lata, Mohan, Neha) is below.",
+   "Nobody is right of Neha, so Neha is in place 4. Kiran is second left of Lata, so Kiran is 1 and Lata is 3. Mohan is 2.",
+   "Bina faces Lata, so Bina is in place 3 of the top row.",
+   "The top row faces south, so their right is your left. The person facing Kiran (place 1) is just right of Anil, so Anil is in place 2.",
+   "Chetan does not face Kiran, so Chetan is 4 and Divya is 1.",
+   "Top row: Divya, Anil, Bina, Chetan. Anil faces Mohan."
+  ],
+  "wrong": {
+   "Bina": "Bina faces Lata.",
+   "Chetan": "Chetan faces Neha.",
+   "Divya": "Divya faces Kiran."
+  },
+  "tip": "For the south-facing row, flip left and right."
+ },
+ "seating-arrangement-rows-6": {
+  "answer": "Chetan",
+  "ask": "In the same two rows, we must find who sits just left of Bina.",
+  "steps": [
+   "The top row on paper is Divya, Anil, Bina, Chetan.",
+   "Bina faces south, toward you.",
+   "So her left hand is on your right side.",
+   "The person to your right of Bina is Chetan."
+  ],
+  "wrong": {
+   "Anil": "Anil is on your left of Bina, which is her right.",
+   "Divya": "Divya is two places to Bina’s right.",
+   "Lata": "Lata is in the other row, facing Bina."
+  },
+  "tip": "Face the same way as the person in your mind, or just swap left and right."
+ },
+ "seating-arrangement-rows-7": {
+  "answer": "Divya is third to the right of Chetan",
+  "ask": "We must find which statement about the seats is true.",
+  "steps": [
+   "The top row on paper is Divya, Anil, Bina, Chetan, facing south.",
+   "So “to the right” means towards your left.",
+   "Start at Chetan and go three places towards your left: Bina, Anil, Divya.",
+   "So Divya is third to the right of Chetan is true."
+  ],
+  "wrong": {
+   "Chetan is third to the right of Divya": "Chetan is third to the right of Divya fails, because nobody is on Divya’s right.",
+   "Bina is immediately to the right of Anil": "Bina is immediately to the right of Anil fails, because Anil’s right neighbour is Divya.",
+   "Anil is second to the left of Chetan": "Anil is second to the left of Chetan fails, because nobody is on Chetan’s left."
+  },
+  "tip": "End seats help: Divya has no right neighbour and Chetan has no left neighbour."
+ },
+ "seating-arrangement-rows-8": {
+  "answer": "Jatin",
+  "ask": "Seven people stand in a row facing north. We must find who is second to the left of Gopal.",
+  "steps": [
+   "Places 1 to 7 from the left. Indu is in place 4.",
+   "Jatin is third left of Leela, and Hari is just right of Leela.",
+   "If Leela is 5, then Jatin is 2 and Hari 6, but Gopal and Kavya cannot be 3 places apart.",
+   "So Leela is 6, Jatin 3 and Hari 7.",
+   "Places left are 1, 2, 5. Gopal and Kavya must be 2 and 5, and Kavya is next to Farah. So Kavya is 2, Farah 1, Gopal 5.",
+   "Row: Farah, Kavya, Jatin, Indu, Gopal, Leela, Hari. Jatin is second left of Gopal."
+  ],
+  "wrong": {
+   "Indu": "Indu is just one place left of Gopal.",
+   "Kavya": "Kavya is third to the left of Gopal.",
+   "Hari": "Hari is on the right side of Gopal."
+  },
+  "tip": "Try each possible place for the big clue and drop the ones that break."
+ },
+ "seating-arrangement-rows-9": {
+  "answer": "4",
+  "ask": "In the same photo row, we must count the people between Farah and Leela.",
+  "steps": [
+   "The row is Farah, Kavya, Jatin, Indu, Gopal, Leela, Hari.",
+   "Farah is in place 1 and Leela in place 6.",
+   "People between = 6 − 1 − 1 = 4.",
+   "They are Kavya, Jatin, Indu and Gopal, so the answer is 4."
+  ],
+  "wrong": {
+   "5": "5 is 6 − 1 and forgets to take away one more.",
+   "3": "3 misses one person in the middle.",
+   "2": "2 is the number between Kavya and Gopal."
+  },
+  "tip": "Between = difference of places minus 1."
+ },
+ "seating-arrangement-rows-10": {
+  "answer": "Jatin",
+  "ask": "Hari leaves and a new trainee joins at the left end. We must find who is now in the middle.",
+  "steps": [
+   "The old row is Farah, Kavya, Jatin, Indu, Gopal, Leela, Hari.",
+   "Remove Hari from the right end.",
+   "Add the trainee at the left: trainee, Farah, Kavya, Jatin, Indu, Gopal, Leela.",
+   "There are still 7 people, so the middle is place 4.",
+   "Place 4 is Jatin."
+  ],
+  "wrong": {
+   "Indu": "Indu was in the middle before. Everyone moved one place right.",
+   "Kavya": "Kavya is now in place 3.",
+   "Gopal": "Gopal is now in place 6."
+  },
+  "tip": "One joins on the left and one leaves on the right, so the middle moves one name to the left."
+ },
+ "seating-arrangement-circles-1": {
+  "answer": "Yash",
+  "ask": "Six friends sit around a table facing the centre. We must find who is opposite Sonal.",
+  "steps": [
+   "Facing the centre, right means anticlockwise and left means clockwise. Put Tarun in seat 1 and count seats clockwise.",
+   "Sonal is just left of Tarun: seat 2. Uma is just right of Tarun: seat 6.",
+   "Varun is opposite Tarun: seat 4.",
+   "Yash sits between Uma and Varun: seat 5. Waseem gets seat 3.",
+   "Clockwise: Tarun, Sonal, Waseem, Varun, Yash, Uma.",
+   "Opposite seat 2 is seat 5, so Yash sits opposite Sonal."
+  ],
+  "wrong": {
+   "Waseem": "Waseem sits right next to Sonal.",
+   "Uma": "Uma is two seats from Sonal, not three.",
+   "Varun": "Varun is also two seats away from Sonal."
+  },
+  "tip": "In a circle of 6, opposite means 3 seats away."
+ },
+ "seating-arrangement-circles-2": {
+  "answer": "Sonal",
+  "ask": "In the same circle, we must find who is just right of Waseem.",
+  "steps": [
+   "Clockwise order: Tarun, Sonal, Waseem, Varun, Yash, Uma.",
+   "All face the centre, so right is anticlockwise.",
+   "Anticlockwise means one step back in this list.",
+   "The name before Waseem is Sonal."
+  ],
+  "wrong": {
+   "Varun": "Varun is to Waseem’s left, the clockwise side.",
+   "Tarun": "Tarun is two seats to Waseem’s right.",
+   "Yash": "Yash is two seats to Waseem’s left."
+  },
+  "tip": "Write the order clockwise, then right means go back in the list."
+ },
+ "seating-arrangement-circles-3": {
+  "answer": "Waseem",
+  "ask": "Starting at Uma and going clockwise, we must find the third person met.",
+  "steps": [
+   "Clockwise order: Tarun, Sonal, Waseem, Varun, Yash, Uma.",
+   "After Uma the list starts again with Tarun.",
+   "First is Tarun and second is Sonal.",
+   "Third is Waseem."
+  ],
+  "wrong": {
+   "Sonal": "Sonal is the second person, not the third.",
+   "Tarun": "Tarun is the first person after Uma.",
+   "Varun": "Varun is the fourth person."
+  },
+  "tip": "Do not count Uma herself."
+ },
+ "seating-arrangement-circles-4": {
+  "answer": "Uma",
+  "ask": "In the same circle, we must find who sits second to the left of Varun.",
+  "steps": [
+   "Facing the centre, left means clockwise.",
+   "Clockwise order: Tarun, Sonal, Waseem, Varun, Yash, Uma.",
+   "One step after Varun is Yash.",
+   "Two steps after Varun is Uma."
+  ],
+  "wrong": {
+   "Sonal": "Sonal is second to the right of Varun.",
+   "Yash": "Yash is only the first on the left.",
+   "Tarun": "Tarun is opposite Varun, three seats away."
+  },
+  "tip": "Left goes forward in a clockwise list."
+ },
+ "seating-arrangement-circles-5": {
+  "answer": "Bhavna",
+  "ask": "Eight people sit at a square table. Corner people face in and side people face out. We must find who is just right of Harsh.",
+  "steps": [
+   "Number seats 1 to 8 clockwise. Arjun is at corner 1, so odd seats are corners.",
+   "Arjun faces in, so right is anticlockwise. Bhavna, second right, is seat 7.",
+   "Chirag is opposite: seat 3. He faces in, so Disha on his left is seat 4. Eshan, opposite Disha, is seat 8.",
+   "Gauri is at a corner: only seat 5 is free. Harsh is not next to Arjun, so Harsh is 6 and Fatima 2.",
+   "Clockwise: Arjun, Fatima, Chirag, Disha, Gauri, Harsh, Bhavna, Eshan.",
+   "Harsh is on a side and faces out, so right is clockwise: Bhavna."
+  ],
+  "wrong": {
+   "Gauri": "Gauri is on Harsh’s left.",
+   "Eshan": "Eshan is two seats to Harsh’s right.",
+   "Disha": "Disha is two seats to Harsh’s left."
+  },
+  "tip": "Check each person’s facing before you say left or right."
+ },
+ "seating-arrangement-circles-6": {
+  "answer": "Harsh",
+  "ask": "In the same square table, we must find who is opposite Fatima.",
+  "steps": [
+   "Clockwise: Arjun, Fatima, Chirag, Disha, Gauri, Harsh, Bhavna, Eshan.",
+   "There are 8 seats, so opposite is 4 seats away.",
+   "Fatima is in seat 2.",
+   "2 + 4 = 6, and seat 6 is Harsh."
+  ],
+  "wrong": {
+   "Gauri": "Gauri is three seats from Fatima, not four.",
+   "Bhavna": "Bhavna is opposite Chirag.",
+   "Eshan": "Eshan is opposite Disha."
+  },
+  "tip": "Facing in or out does not change who is opposite."
+ },
+ "seating-arrangement-circles-7": {
+  "answer": "Eshan",
+  "ask": "We must find who sits third to the left of Gauri.",
+  "steps": [
+   "Clockwise: Arjun, Fatima, Chirag, Disha, Gauri, Harsh, Bhavna, Eshan.",
+   "Gauri is at a corner and faces the centre.",
+   "So her left is clockwise.",
+   "The next three names are Harsh, Bhavna and Eshan.",
+   "The third one is Eshan."
+  ],
+  "wrong": {
+   "Fatima": "Fatima is third to Gauri’s right.",
+   "Bhavna": "Bhavna is only second to the left.",
+   "Arjun": "Arjun is four seats away, opposite Gauri."
+  },
+  "tip": "Count the seats one by one and do not count Gauri."
+ },
+ "seating-arrangement-circles-8": {
+  "answer": "Lalita",
+  "ask": "Seven guards stand in a circle facing outside. We must find who is second left of Om.",
+  "steps": [
+   "Facing outside, right is clockwise and left is anticlockwise. Put Imran in seat 1 and count clockwise.",
+   "Jaya is second right of Imran: seat 3. Lalita is next to both: seat 2.",
+   "Kunal is third left of Jaya: seat 7. Nisha is just left of Kunal: seat 6.",
+   "Manoj is not next to Jaya, so Manoj is seat 5 and Om seat 4.",
+   "Clockwise: Imran, Lalita, Jaya, Om, Manoj, Nisha, Kunal.",
+   "From Om, two steps anticlockwise are Jaya, then Lalita."
+  ],
+  "wrong": {
+   "Nisha": "Nisha is second to Om’s right.",
+   "Jaya": "Jaya is only the first on the left.",
+   "Manoj": "Manoj is just on Om’s right."
+  },
+  "tip": "Facing out, your right and left are the reverse of facing in."
+ },
+ "seating-arrangement-circles-9": {
+  "answer": "Jaya",
+  "ask": "In the same circle, we must find who is third to the right of Kunal.",
+  "steps": [
+   "Clockwise: Imran, Lalita, Jaya, Om, Manoj, Nisha, Kunal.",
+   "Facing outside, right is clockwise.",
+   "After Kunal comes Imran, then Lalita, then Jaya.",
+   "The third one is Jaya."
+  ],
+  "wrong": {
+   "Om": "Om is third to the left of Kunal.",
+   "Lalita": "Lalita is only second to the right.",
+   "Manoj": "Manoj is second to the left of Kunal."
+  },
+  "tip": "After the last name in the list, go back to the first."
+ },
+ "seating-arrangement-circles-10": {
+  "answer": "Om",
+  "ask": "All guards now turn to face the statue. We must find who is just right of Manoj.",
+  "steps": [
+   "Turning round does not move anyone’s place.",
+   "Clockwise: Imran, Lalita, Jaya, Om, Manoj, Nisha, Kunal.",
+   "Now they face the centre, so right is anticlockwise.",
+   "The name just before Manoj is Om."
+  ],
+  "wrong": {
+   "Nisha": "Nisha is the answer for facing outside, the old way.",
+   "Jaya": "Jaya is two seats to Manoj’s right now.",
+   "Kunal": "Kunal is two seats to Manoj’s left now."
+  },
+  "tip": "When people turn round, only left and right swap."
+ },
+ "seating-arrangement-floors-1": {
+  "answer": "Vikram",
+  "ask": "Five people live on five floors, floor 1 lowest. We must find who is on floor 1.",
+  "steps": [
+   "Write floors 5 to 1 in a column.",
+   "Put the fixed clues first: Tanvi is on floor 5 and Pallavi on floor 2.",
+   "Sneha is just above Rohan, so they need two floors together.",
+   "The free floors are 1, 3 and 4. Only 3 and 4 are together: Rohan 3, Sneha 4.",
+   "Floor 1 is left for Vikram."
+  ],
+  "wrong": {
+   "Rohan": "Rohan cannot be on floor 1, because Sneha would then need floor 2, which is Pallavi’s.",
+   "Pallavi": "Pallavi is fixed on floor 2.",
+   "Sneha": "Sneha lives above Rohan, so she can never be on the lowest floor."
+  },
+  "tip": "Fill exact floors first, then the pairs."
+ },
+ "seating-arrangement-floors-2": {
+  "answer": "2",
+  "ask": "In the same building, we must count the floors between Vikram and Sneha.",
+  "steps": [
+   "From floor 1 up: Vikram, Pallavi, Rohan, Sneha, Tanvi.",
+   "Vikram is on floor 1 and Sneha on floor 4.",
+   "Floors between = 4 − 1 − 1 = 2.",
+   "These are floors 2 and 3, so the answer is 2."
+  ],
+  "wrong": {
+   "3": "3 is just 4 − 1. That counts one of the end floors too.",
+   "1": "1 leaves out one of the two floors in between.",
+   "4": "4 is Sneha’s floor number, not the count between."
+  },
+  "tip": "Between = higher floor − lower floor − 1."
+ },
+ "seating-arrangement-floors-3": {
+  "answer": "Pallavi",
+  "ask": "We must find who lives just below Rohan.",
+  "steps": [
+   "From floor 1 up: Vikram, Pallavi, Rohan, Sneha, Tanvi.",
+   "Rohan is on floor 3.",
+   "Immediately below means floor 2.",
+   "Floor 2 is Pallavi."
+  ],
+  "wrong": {
+   "Vikram": "Vikram is two floors below Rohan.",
+   "Sneha": "Sneha lives just above Rohan, not below.",
+   "Tanvi": "Tanvi is at the top."
+  },
+  "tip": "“Immediately below” means exactly one floor lower.",
+  "words": [
+   [
+    "immediately",
+    "right next, with nothing in between"
+   ]
+  ]
+ },
+ "seating-arrangement-floors-4": {
+  "answer": "3",
+  "ask": "We must count the people living above Pallavi.",
+  "steps": [
+   "Pallavi lives on floor 2.",
+   "The floors above are 3, 4 and 5.",
+   "Each floor has one person.",
+   "So 3 people live above her: Rohan, Sneha and Tanvi."
+  ],
+  "wrong": {
+   "2": "2 leaves out one person, often Tanvi on the top floor.",
+   "4": "4 counts everyone except Pallavi, including Vikram who is below.",
+   "1": "1 is the number of people below her."
+  },
+  "tip": "In a building of 5 with one per floor, above floor n there are 5 − n people."
+ },
+ "seating-arrangement-floors-5": {
+  "answer": "Yellow",
+  "ask": "Seven coloured boxes are in one stack. We must find the box at the bottom.",
+  "steps": [
+   "Number places from the bottom, 1 to 7. Blue is third from the top, which is place 5.",
+   "Two boxes lie between blue and white, so white is place 2.",
+   "Red is just above white: place 3.",
+   "Pink is between red and blue: place 4.",
+   "Black is just below green, so they need two places together: 6 and 7.",
+   "Only place 1 is left, and the seventh box is yellow. So yellow is at the bottom."
+  ],
+  "wrong": {
+   "White": "White is in place 2, just above the bottom.",
+   "Black": "Black is in place 6, near the top.",
+   "Green": "Green is in place 7, which is the top."
+  },
+  "tip": "Change “from the top” into “from the bottom” at the start: 8 − 3 = 5.",
+  "words": [
+   [
+    "stack",
+    "things piled one over another"
+   ]
+  ]
+ },
+ "seating-arrangement-floors-6": {
+  "answer": "3",
+  "ask": "In the same stack, we must count the boxes above the pink box.",
+  "steps": [
+   "From the bottom: yellow, white, red, pink, blue, black, green.",
+   "Pink is in place 4.",
+   "Places 5, 6 and 7 are above it.",
+   "They are blue, black and green, so 3 boxes."
+  ],
+  "wrong": {
+   "4": "4 counts the pink box itself too.",
+   "2": "2 leaves out one box, often blue.",
+   "1": "1 counts only the top box."
+  },
+  "tip": "Boxes above place n = 7 − n."
+ },
+ "seating-arrangement-floors-7": {
+  "answer": "Blue",
+  "ask": "The red box is moved to the top. We must find the new 4th box from the bottom.",
+  "steps": [
+   "Old order from the bottom: yellow, white, red, pink, blue, black, green.",
+   "Take out red. The boxes above it each drop one place.",
+   "Put red on top: yellow, white, pink, blue, black, green, red.",
+   "The 4th box from the bottom is blue."
+  ],
+  "wrong": {
+   "Pink": "Pink moves down to third place.",
+   "Black": "Black is now fifth.",
+   "White": "White stays second."
+  },
+  "tip": "Only boxes above the removed one move down."
+ },
+ "seating-arrangement-floors-8": {
+  "answer": "Floor 3",
+  "ask": "Six teams and one empty floor share floors 1 to 7. We must find the empty floor.",
+  "steps": [
+   "Legal is on floor 4. Finance is below Legal, so on 1, 2 or 3.",
+   "Floors above Support = floors below Finance. If Finance is on f, Support is on 8 − f.",
+   "f = 1 puts Support on 7, and then Sales cannot be above it.",
+   "f = 3 puts the empty floor on 4, which is Legal’s.",
+   "So Finance is on 2, Support on 6, HR on 5 and Sales on 7. Design gets floor 1.",
+   "The empty floor is just above Finance: floor 3."
+  ],
+  "wrong": {
+   "Floor 2": "Floor 2 is used by Finance.",
+   "Floor 5": "Floor 5 is used by HR.",
+   "Floor 6": "Floor 6 is used by Support."
+  },
+  "tip": "Try the few possible floors for one linked clue and drop the impossible ones."
+ },
+ "seating-arrangement-floors-9": {
+  "answer": "HR",
+  "ask": "In the same office, we must find the team three floors above Finance.",
+  "steps": [
+   "From floor 1 up: Design, Finance, empty, Legal, HR, Support, Sales.",
+   "Finance is on floor 2.",
+   "2 + 3 = 5.",
+   "Floor 5 has HR."
+  ],
+  "wrong": {
+   "Support": "Support is on floor 6, four floors above Finance.",
+   "Legal": "Legal is on floor 4, only two floors above.",
+   "Sales": "Sales is on floor 7, five floors above."
+  },
+  "tip": "“Three floors above” means add 3, even if one floor in between is empty."
+ },
+ "seating-arrangement-floors-10": {
+  "answer": "3",
+  "ask": "We must count the floors between Design and HR.",
+  "steps": [
+   "Design is on floor 1 and HR is on floor 5.",
+   "Floors between = 5 − 1 − 1 = 3.",
+   "They are floors 2, 3 and 4.",
+   "Floor 3 is empty, but it is still a floor, so the answer is 3."
+  ],
+  "wrong": {
+   "2": "2 skips the empty floor. The question asks for floors, not teams.",
+   "4": "4 is just 5 − 1.",
+   "5": "5 is HR’s floor number."
+  },
+  "tip": "Read whether the question asks for floors or people."
+ },
+ "seating-arrangement-schedules-1": {
+  "answer": "Python",
+  "ask": "Five workshops run Monday to Friday. We must find the Thursday one.",
+  "steps": [
+   "Write the days in a line: Mon, Tue, Wed, Thu, Fri.",
+   "SQL is on Wednesday and Testing on Friday.",
+   "Java is the day just before Excel, so they need two days together.",
+   "Only Monday and Tuesday are together: Java Monday, Excel Tuesday.",
+   "Thursday is left for Python."
+  ],
+  "wrong": {
+   "Excel": "Excel cannot be on Thursday, since Java would need Wednesday, which has SQL.",
+   "Java": "Java cannot be on Thursday, since Excel would need Friday, which has Testing.",
+   "Testing": "Testing is fixed on Friday."
+  },
+  "tip": "Put fixed days first, then the pair."
+ },
+ "seating-arrangement-schedules-2": {
+  "answer": "4",
+  "ask": "We must find how many days after Java the Testing workshop comes.",
+  "steps": [
+   "The order is Java, Excel, SQL, Python, Testing.",
+   "Java is on Monday.",
+   "Testing is on Friday.",
+   "From Monday to Friday is 4 days."
+  ],
+  "wrong": {
+   "3": "3 is the number of days between them, not how many days after.",
+   "2": "2 is the gap from SQL to Friday.",
+   "1": "1 would mean Testing is on Tuesday."
+  },
+  "tip": "“Days after” is the difference of the places: 5 − 1 = 4."
+ },
+ "seating-arrangement-schedules-3": {
+  "answer": "Excel",
+  "ask": "We must find the workshop two days before Python.",
+  "steps": [
+   "The order is Java, Excel, SQL, Python, Testing from Monday.",
+   "Python is on Thursday.",
+   "Two days before Thursday is Tuesday.",
+   "Tuesday has Excel."
+  ],
+  "wrong": {
+   "SQL": "SQL is only one day before Python.",
+   "Java": "Java is three days before Python.",
+   "Testing": "Testing is one day after Python."
+  },
+  "tip": "Count back day by day: Wednesday is one, Tuesday is two."
+ },
+ "seating-arrangement-schedules-4": {
+  "answer": "Java",
+  "ask": "SQL and Excel swap days. We must find the workshop just before SQL.",
+  "steps": [
+   "Old order: Java, Excel, SQL, Python, Testing.",
+   "Swap Excel and SQL.",
+   "New order: Java, SQL, Excel, Python, Testing.",
+   "The one just before SQL is Java."
+  ],
+  "wrong": {
+   "Excel": "Excel is now just after SQL.",
+   "Python": "Python is two days after SQL.",
+   "Testing": "Testing is still on Friday, far after SQL."
+  },
+  "tip": "Write the new line before you answer.",
+  "words": [
+   [
+    "exchange",
+    "swap with each other"
+   ]
+  ]
+ },
+ "seating-arrangement-schedules-5": {
+  "answer": "Faiz",
+  "ask": "Six friends were born in six months of one year. We must find the oldest, the one born first.",
+  "steps": [
+   "Months in order: January, March, April, June, August, November.",
+   "Exactly two are younger than Chandan, so he is fourth: June.",
+   "Deepa is before him in a 30-day month: April.",
+   "Aditi is older and next to Deepa: March.",
+   "Faiz is older than Aditi: January.",
+   "Bhuvan is not November, so he is August and Ekta is November. The oldest is Faiz."
+  ],
+  "wrong": {
+   "Aditi": "Aditi was born in March, after Faiz.",
+   "Ekta": "Ekta was born in November, so she is the youngest.",
+   "Bhuvan": "Bhuvan was born in August, near the end."
+  },
+  "tip": "Older means born earlier in the year.",
+  "words": [
+   [
+    "younger",
+    "born later"
+   ]
+  ]
+ },
+ "seating-arrangement-schedules-6": {
+  "answer": "Bhuvan",
+  "ask": "We must find who was born in August.",
+  "steps": [
+   "Two friends are younger than Chandan, so Chandan was born in June.",
+   "So August and November belong to the two younger ones.",
+   "Faiz, Aditi and Deepa fill January, March and April.",
+   "That leaves Bhuvan and Ekta for August and November.",
+   "Bhuvan was not born in November, so August is Bhuvan."
+  ],
+  "wrong": {
+   "Ekta": "Ekta was born in November.",
+   "Chandan": "Chandan was born in June.",
+   "Aditi": "Aditi was born in March."
+  },
+  "tip": "A “not” clue decides between the last two places."
+ },
+ "seating-arrangement-schedules-7": {
+  "answer": "4",
+  "ask": "We must count the friends older than Bhuvan.",
+  "steps": [
+   "The order is Faiz, Aditi, Deepa, Chandan, Bhuvan, Ekta.",
+   "Bhuvan is fifth, born in August.",
+   "Older friends were born before him.",
+   "They are Faiz, Aditi, Deepa and Chandan, so 4."
+  ],
+  "wrong": {
+   "1": "1 is the number younger than him, which is only Ekta.",
+   "3": "3 leaves out one of the four, often Chandan.",
+   "5": "5 counts Ekta too, but she is younger."
+  },
+  "tip": "Older count = place − 1."
+ },
+ "seating-arrangement-schedules-8": {
+  "answer": "Girish",
+  "ask": "Four engineers have different cities and languages. We must find who works in Kochi.",
+  "steps": [
+   "Make a grid with names, cities and languages.",
+   "Ishaan is in Jaipur. Heena uses Python.",
+   "The Java user is in Pune. Heena uses Python, Ishaan is in Jaipur and Girish does not use Java. So Java is Juhi, in Pune.",
+   "Cities left for Heena and Girish: Indore and Kochi.",
+   "Heena is not in Kochi, so Girish is in Kochi."
+  ],
+  "wrong": {
+   "Juhi": "Juhi works in Pune.",
+   "Heena": "Heena does not work in Kochi, as the clue says.",
+   "Ishaan": "Ishaan works in Jaipur."
+  },
+  "tip": "Find the person who must have a linked pair (Java and Pune) first."
+ },
+ "seating-arrangement-schedules-9": {
+  "answer": "Go",
+  "ask": "We must find Ishaan’s language.",
+  "steps": [
+   "Ishaan works in Jaipur.",
+   "The Java user is in Pune, so he does not use Java.",
+   "Python belongs to Heena.",
+   "The clue says he does not use Ruby.",
+   "Only Go is left."
+  ],
+  "wrong": {
+   "Java": "Java belongs to the person in Pune.",
+   "Ruby": "Ruby is ruled out by the clue about Ishaan.",
+   "Python": "Python is used by Heena."
+  },
+  "tip": "Cross out three languages and the fourth is the answer."
+ },
+ "seating-arrangement-schedules-10": {
+  "answer": "Heena, Indore, Python",
+  "ask": "We must pick the correct set of person, city and language.",
+  "steps": [
+   "Juhi: Pune and Java.",
+   "Heena: Python, and her city is Indore.",
+   "Girish: Kochi.",
+   "Ishaan: Jaipur and Go, so Girish gets Ruby.",
+   "The correct set is Heena, Indore, Python."
+  ],
+  "wrong": {
+   "Heena, Kochi, Python": "Heena, Kochi, Python breaks the clue that Heena is not in Kochi.",
+   "Girish, Indore, Ruby": "Girish, Indore, Ruby has the wrong city, since Girish is in Kochi.",
+   "Juhi, Pune, Ruby": "Juhi, Pune, Ruby has the wrong language, since Pune goes with Java."
+  },
+  "tip": "Check each option for one wrong item and throw it out."
+ },
+ "seating-arrangement-1": {
+  "answer": "D",
+  "ask": "Five friends sit in a row facing north. We must find who is at the right end.",
+  "steps": [
+   "Number places 1 to 5 from the left.",
+   "C is in the middle: place 3. A is at the left end: place 1.",
+   "B is just right of C: place 4.",
+   "E is not at an end, so E is place 2.",
+   "Place 5 is left for D. The order is A, E, C, B, D."
+  ],
+  "wrong": {
+   "B": "B is in place 4, next to the end.",
+   "E": "E cannot be at an end.",
+   "C": "C is in the middle."
+  },
+  "tip": "Facing north, their right is your right."
+ },
+ "seating-arrangement-2": {
+  "answer": "E",
+  "ask": "In the same row, we must find who sits between A and C.",
+  "steps": [
+   "The order is A, E, C, B, D.",
+   "A is in place 1 and C in place 3.",
+   "Only place 2 lies between them.",
+   "E sits there."
+  ],
+  "wrong": {
+   "B": "B is on the other side of C.",
+   "D": "D is at the right end.",
+   "No one": "No one would mean A and C are neighbours, but E sits between them."
+  },
+  "tip": "Use the order from the first question again."
+ },
+ "seating-arrangement-3": {
+  "answer": "U",
+  "ask": "Six people sit round a table facing the centre. We must find who is opposite R.",
+  "steps": [
+   "Facing the centre, right is anticlockwise. Start at P and keep going right.",
+   "Q is just right of P. S is opposite P, so S is three steps from P.",
+   "R sits between Q and S: Q, R, S.",
+   "T is opposite Q, so T comes just after S. U takes the last seat.",
+   "Order: P, Q, R, S, T, U.",
+   "Three seats from R is U."
+  ],
+  "wrong": {
+   "T": "T is opposite Q.",
+   "P": "P is opposite S.",
+   "S": "S sits next to R, not opposite."
+  },
+  "tip": "In a circle of 6, opposite is 3 seats away."
+ },
+ "seating-arrangement-4": {
+  "answer": "T",
+  "ask": "In the same circle, we must find who is just right of S.",
+  "steps": [
+   "Going to the right from P: P, Q, R, S, T, U.",
+   "S is fourth in this list.",
+   "The next person in the right direction is T.",
+   "So T sits immediately to the right of S."
+  ],
+  "wrong": {
+   "R": "R is just to the left of S.",
+   "Q": "Q is two seats to the left of S.",
+   "U": "U is two seats to the right of S."
+  },
+  "tip": "Write the list in the right-hand direction, then the next name is the answer."
+ },
+ "seating-arrangement-5": {
+  "answer": "E",
+  "ask": "Six people live on floors 1 to 6. We must find who is on the top floor.",
+  "steps": [
+   "A is on floor 4.",
+   "Two floors lie between A and C, so C is on floor 1.",
+   "B is just above A: floor 5.",
+   "E lives above B, so E is on floor 6.",
+   "F is below D, so F is 2 and D is 3. E is on the top floor."
+  ],
+  "wrong": {
+   "B": "B is on floor 5, one below the top.",
+   "D": "D is on floor 3.",
+   "F": "F is on floor 2."
+  },
+  "tip": "“Above B” with B on floor 5 leaves only floor 6.",
+  "rules": [
+   "seating-arrangement/floors/fixed-floors-first"
+  ]
+ },
+ "seating-arrangement-6": {
+  "answer": "F",
+  "ask": "In the same building, we must find who lives on floor 2.",
+  "steps": [
+   "A is on 4, C on 1, B on 5 and E on 6.",
+   "Floors 2 and 3 are left for D and F.",
+   "F lives below D.",
+   "So F is on floor 2 and D on floor 3."
+  ],
+  "wrong": {
+   "C": "C lives on floor 1.",
+   "D": "D lives above F, on floor 3.",
+   "E": "E lives on the top floor."
+  },
+  "tip": "When two names share two floors, one “below” clue settles it.",
+  "rules": [
+   "seating-arrangement/floors/fixed-floors-first"
+  ]
+ }
+}

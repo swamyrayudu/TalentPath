@@ -1,0 +1,1456 @@
+{
+ "algebra-progressions-linear-1": {
+  "answer": "9",
+  "ask": "We have two equations with x and y. We only need x + y, not each value.",
+  "steps": [
+   "Equations: 2x + 3y = 23 and 3x + 2y = 22.",
+   "Add them. We do this because both letters then get the same number.",
+   "5x + 5y = 45.",
+   "Divide everything by 5: x + y = 9."
+  ],
+  "wrong": {
+   "8": "8 gives 5x + 5y = 40, but the sum of the right sides is 45.",
+   "10": "10 gives 50, which is more than 45.",
+   "11": "11 gives 55, which is also more than 45."
+  },
+  "tip": "When the numbers are swapped, add the equations. Add the right sides and divide by the sum of the two numbers.",
+  "words": [
+   [
+    "equation",
+    "a sum with an equal sign"
+   ]
+  ]
+ },
+ "algebra-progressions-linear-2": {
+  "answer": "₹20",
+  "ask": "We know the cost of two mixes of pens and books. We must find the price of one book.",
+  "steps": [
+   "Let a pen cost p and a book cost b.",
+   "5p + 3b = 110 and 3p + 5b = 130.",
+   "Add: 8p + 8b = 240, so p + b = 30.",
+   "Subtract the first from the second: 2b − 2p = 20, so b − p = 10.",
+   "Add these two: 2b = 40, so b = ₹20."
+  ],
+  "wrong": {
+   "₹10": "₹10 is the difference b − p. It is also the price of a pen.",
+   "₹15": "₹15 is half of 30. It takes pen and book as equal, but they are not.",
+   "₹25": "₹25 gives a pen of 5. Then 5 × 5 + 3 × 25 = 100, not 110."
+  },
+  "tip": "Swapped numbers: add and subtract the equations.",
+  "words": [
+   [
+    "cost",
+    "price"
+   ]
+  ]
+ },
+ "algebra-progressions-linear-3": {
+  "answer": "12",
+  "ask": "There are 30 animals in total (30 heads) and 84 legs. Hens have 2 legs and cows have 4. We must find the cows.",
+  "steps": [
+   "Suppose all 30 are hens. Legs = 30 × 2 = 60.",
+   "Real legs = 84, so there are 84 − 60 = 24 extra legs.",
+   "Each cow has 2 more legs than a hen.",
+   "Cows = 24 ÷ 2 = 12."
+  ],
+  "wrong": {
+   "10": "10 cows and 20 hens give 80 legs, not 84.",
+   "15": "15 cows and 15 hens give 90 legs.",
+   "18": "18 is the number of hens here, not cows."
+  },
+  "tip": "Assume all are the smaller kind, then fix the extra legs.",
+  "words": [
+   [
+    "heads",
+    "one head means one animal"
+   ]
+  ]
+ },
+ "algebra-progressions-linear-4": {
+  "answer": "25",
+  "ask": "Three numbers in a row add up to 72. We must find the biggest.",
+  "steps": [
+   "Consecutive numbers go one after another, like 5, 6, 7.",
+   "The middle number is the average: 72 ÷ 3 = 24.",
+   "So the numbers are 23, 24, 25.",
+   "Check: 23 + 24 + 25 = 72. The largest is 25."
+  ],
+  "wrong": {
+   "23": "23 is the smallest of the three.",
+   "24": "24 is the middle number.",
+   "26": "26 would give 24, 25, 26 with a sum of 75."
+  },
+  "tip": "For three numbers in a row, divide the sum by 3 and add 1.",
+  "words": [
+   [
+    "consecutive",
+    "one after another"
+   ]
+  ]
+ },
+ "algebra-progressions-linear-5": {
+  "answer": "7/9",
+  "ask": "We do not know a fraction. Adding 1 to top and bottom makes it 4/5, and taking 5 from both makes it 1/2. Find it.",
+  "steps": [
+   "Let the fraction be n/d.",
+   "(n + 1)/(d + 1) = 4/5, so 5n + 5 = 4d + 4.",
+   "(n − 5)/(d − 5) = 1/2, so 2n − 10 = d − 5, which means d = 2n − 5.",
+   "Put it in the first: 5n + 5 = 4(2n − 5) + 4 = 8n − 16.",
+   "3n = 21, so n = 7 and d = 9. The fraction is 7/9."
+  ],
+  "wrong": {
+   "3/4": "3/4 gives (3 + 1)/(4 + 1) = 4/5, but taking 5 away gives negative numbers.",
+   "11/14": "11/14 gives 12/15 = 4/5, but 6/9 is 2/3, not 1/2.",
+   "9/11": "9/11 gives 10/12 = 5/6, not 4/5."
+  },
+  "tip": "In the exam, test each option with both rules.",
+  "words": [
+   [
+    "numerator",
+    "top number; denominator = bottom number"
+   ]
+  ]
+ },
+ "algebra-progressions-linear-6": {
+  "answer": "30",
+  "ask": "There are 50 notes of ₹100 and ₹500 that total ₹17,000. We must find the number of ₹500 notes.",
+  "steps": [
+   "Suppose all 50 are ₹100. Total = ₹5,000.",
+   "The real total is higher by 17,000 − 5,000 = ₹12,000.",
+   "Changing one ₹100 note to ₹500 adds ₹400.",
+   "So the number of ₹500 notes = 12,000 ÷ 400 = 30."
+  ],
+  "wrong": {
+   "20": "20 is the number of ₹100 notes, not ₹500 notes.",
+   "34": "34 is 17,000 ÷ 500. It ignores the ₹100 notes.",
+   "28": "28 gives 14,000 + 2,200 = 16,200, which is not 17,000."
+  },
+  "tip": "Assume all are small notes. Divide the extra money by the difference.",
+  "words": [
+   [
+    "notes",
+    "paper money"
+   ]
+  ]
+ },
+ "algebra-progressions-linear-7": {
+  "answer": "₹62",
+  "ask": "Two people move money between them, and we know the result each time. We must find how much A has.",
+  "steps": [
+   "Let A have a and B have b.",
+   "A gives ₹30: b + 30 = 2(a − 30), so b = 2a − 90.",
+   "B gives ₹10: a + 10 = 3(b − 10), so a = 3b − 40.",
+   "Put b in: a = 3(2a − 90) − 40 = 6a − 310.",
+   "5a = 310, so a = ₹62. Then b = 34."
+  ],
+  "wrong": {
+   "₹34": "₹34 is B’s money, not A’s.",
+   "₹52": "₹52 gives b = 14 from the first rule, but then 3 × (14 − 10) = 12, not 62.",
+   "₹72": "₹72 gives b = 54, and 3 × 44 = 132, not 82."
+  },
+  "tip": "Test options: find B from the first rule, then check the second rule.",
+  "words": [
+   [
+    "instead",
+    "in place of the first action"
+   ]
+  ]
+ },
+ "algebra-progressions-linear-8": {
+  "answer": "₹21",
+  "ask": "We know two bills with pens, pencils and erasers. We must find the cost of just one of each.",
+  "steps": [
+   "First bill: 3P + 7C + E = 55. Second: 4P + 10C + E = 72.",
+   "We cannot find each price, but we can make one of each.",
+   "Take 3 times the first: 9P + 21C + 3E = 165.",
+   "Take 2 times the second: 8P + 20C + 2E = 144.",
+   "Subtract: P + C + E = 165 − 144 = 21."
+  ],
+  "wrong": {
+   "₹17": "₹17 is 72 − 55, the difference of the two bills. It equals one pen and three pencils.",
+   "₹23": "₹23 is a slip in subtracting. The two tripled and doubled bills differ by 165 − 144, which is 21.",
+   "₹38": "₹38 is 55 − 17. It equals 2 pens, 4 pencils and 1 eraser."
+  },
+  "tip": "Multiply so that each letter’s difference is 1: use 3 and 2 here.",
+  "words": [
+   [
+    "eraser",
+    "rubber"
+   ]
+  ]
+ },
+ "algebra-progressions-linear-9": {
+  "answer": "48",
+  "ask": "A bus changes passengers at two stops and ends with 24. We must find how many it had at the start.",
+  "steps": [
+   "Work backwards from 24.",
+   "At stop two, 4 got on. Before that there were 24 − 4 = 20.",
+   "Those 20 are what remained after one third left, so 2/3 of the number = 20. The number was 30.",
+   "At stop one, 6 got on. Before that there were 30 − 6 = 24.",
+   "Those 24 are half of the start, so the start = 48."
+  ],
+  "wrong": {
+   "36": "36 gives 18 + 6 = 24, then 16 + 4 = 20 at the end, not 24.",
+   "42": "42 gives 27, then 18 + 4 = 22, not 24.",
+   "60": "60 gives 36, then 24 + 4 = 28, not 24."
+  },
+  "tip": "Undo each step in the reverse order. Add becomes subtract.",
+  "words": [
+   [
+    "on board",
+    "inside the bus"
+   ]
+  ]
+ },
+ "algebra-progressions-linear-10": {
+  "answer": "144",
+  "ask": "Two candles of the same height burn in 4 hours and 3 hours. We must find when the first is twice as tall as the second.",
+  "steps": [
+   "Take the height as 1.",
+   "After t hours the first is 1 − t/4 tall and the second is 1 − t/3 tall.",
+   "We need 1 − t/4 = 2 × (1 − t/3) = 2 − 2t/3.",
+   "So 2t/3 − t/4 = 1, which gives 5t/12 = 1.",
+   "t = 12/5 = 2.4 hours = 2.4 × 60 = 144 minutes."
+  ],
+  "wrong": {
+   "120": "120 minutes leaves 1/2 and 1/3. That is 1.5 times, not 2.",
+   "150": "150 minutes leaves 3/8 and 1/6. That is 2.25 times, too much.",
+   "160": "160 minutes leaves 1/3 and 1/9. That is 3 times."
+  },
+  "tip": "Check options with fractions: find what is left of each candle.",
+  "words": [
+   [
+    "burns out",
+    "burns fully away"
+   ]
+  ]
+ },
+ "algebra-progressions-quadratic-1": {
+  "answer": "5",
+  "ask": "We must solve x² − 9x + 20 = 0 and take the bigger answer.",
+  "steps": [
+   "Find two numbers that add to 9 and multiply to 20.",
+   "They are 4 and 5.",
+   "So (x − 4)(x − 5) = 0.",
+   "x = 4 or x = 5. The larger root is 5."
+  ],
+  "wrong": {
+   "4": "4 is the smaller root.",
+   "9": "9 is the sum of the roots, not a root. 81 − 81 + 20 = 20, not 0.",
+   "10": "10 gives 100 − 90 + 20 = 30, not 0."
+  },
+  "tip": "Put each option into the equation. The one that gives 0 is a root.",
+  "words": [
+   [
+    "root",
+    "a value of x that makes the equation zero"
+   ]
+  ]
+ },
+ "algebra-progressions-quadratic-2": {
+  "answer": "5",
+  "ask": "We must add the two roots of 2x² − 10x + 7 = 0 without solving it.",
+  "steps": [
+   "For ax² + bx + c = 0, the sum of roots = −b ÷ a.",
+   "Here a = 2 and b = −10.",
+   "−b = 10.",
+   "Sum = 10 ÷ 2 = 5."
+  ],
+  "wrong": {
+   "10": "10 is −b only. It forgets to divide by a = 2.",
+   "−5": "−5 has the sign wrong. −b turns −10 into +10.",
+   "7": "7 is the constant c. The product of roots is 7/2."
+  },
+  "tip": "Sum = −b/a and product = c/a. No need to find the roots.",
+  "words": [
+   [
+    "sum of the roots",
+    "the two answers added"
+   ]
+  ]
+ },
+ "algebra-progressions-quadratic-3": {
+  "answer": "12",
+  "ask": "x² + kx + 36 = 0 has two equal roots. We must find the positive k.",
+  "steps": [
+   "Roots are equal when b² − 4ac = 0.",
+   "Here a = 1, b = k and c = 36.",
+   "So k² − 144 = 0, which gives k² = 144.",
+   "k = 12 (positive)."
+  ],
+  "wrong": {
+   "6": "6 gives 36 − 144 below 0, so there are no real roots.",
+   "9": "9 gives 81 − 144 below 0, again no real roots.",
+   "18": "18 gives 324 − 144 above 0, so the two roots are different."
+  },
+  "tip": "Equal roots means a perfect square: (x + 6)² = x² + 12x + 36.",
+  "words": [
+   [
+    "equal roots",
+    "both answers are the same"
+   ]
+  ]
+ },
+ "algebra-progressions-quadratic-4": {
+  "answer": "12",
+  "ask": "Two numbers in a row multiply to 156. We must find the smaller one.",
+  "steps": [
+   "Let the numbers be n and n + 1.",
+   "n × (n + 1) = 156.",
+   "√156 is about 12.5, so try 12 and 13.",
+   "12 × 13 = 156. So the smaller is 12."
+  ],
+  "wrong": {
+   "11": "11 × 12 = 132, which is too small.",
+   "13": "13 is the larger number. 13 × 14 = 182.",
+   "14": "14 × 15 = 210, which is too big."
+  },
+  "tip": "Take the square root of the product and use the whole numbers on both sides.",
+  "words": [
+   [
+    "consecutive",
+    "one after another"
+   ]
+  ]
+ },
+ "algebra-progressions-quadratic-5": {
+  "answer": "12 m",
+  "ask": "A garden’s length is 3 m more than its width. The area is 180 m². We must find the width.",
+  "steps": [
+   "Let the width be w. The length is w + 3.",
+   "w × (w + 3) = 180.",
+   "We need two numbers, 3 apart, that multiply to 180.",
+   "12 × 15 = 180. So the width is 12 m."
+  ],
+  "wrong": {
+   "15 m": "15 m is the length. The question asks for the width.",
+   "10 m": "10 m gives 10 × 13 = 130, too small.",
+   "9 m": "9 m gives 9 × 12 = 108, too small."
+  },
+  "tip": "Test each option: width × (width + 3) must be 180.",
+  "words": [
+   [
+    "wide",
+    "width"
+   ]
+  ]
+ },
+ "algebra-progressions-quadratic-6": {
+  "answer": "1 and 9",
+  "ask": "Two students make different copy mistakes in x² + bx + c = 0. We must find the true roots.",
+  "steps": [
+   "The sum of roots depends on b. The product depends on c.",
+   "The first student copied c wrongly, so b is right: sum = 8 + 2 = 10.",
+   "The second copied b wrongly, so c is right: product = (−9) × (−1) = 9.",
+   "We need two numbers with sum 10 and product 9.",
+   "They are 1 and 9."
+  ],
+  "wrong": {
+   "8 and 1": "8 and 1 has sum 9 and product 8, which fits neither fact.",
+   "2 and 9": "2 and 9 has sum 11 and product 18.",
+   "−9 and −1": "−9 and −1 are the second student’s roots, from a wrong b."
+  },
+  "tip": "Keep from each student only the part they copied correctly.",
+  "words": [
+   [
+    "wrongly",
+    "with a mistake"
+   ]
+  ]
+ },
+ "algebra-progressions-quadratic-7": {
+  "answer": "9",
+  "ask": "The roots of x² − kx + 20 = 0 are 1 apart. We must find positive k.",
+  "steps": [
+   "Product of roots = 20.",
+   "Sum of roots = k.",
+   "Two numbers that are 1 apart and multiply to 20 are 4 and 5.",
+   "So k = 4 + 5 = 9."
+  ],
+  "wrong": {
+   "8": "8 does not work. The pair with sum 8 and product 20 does not exist.",
+   "10": "10 gives no pair that is 1 apart. It does not fit product 20 and difference 1.",
+   "12": "12 gives the pair 2 and 10, which are 8 apart, not 1."
+  },
+  "tip": "Use the product first to find the pair, then add.",
+  "words": [
+   [
+    "differ by 1",
+    "one is 1 more than the other"
+   ]
+  ]
+ },
+ "algebra-progressions-quadratic-8": {
+  "answer": "20",
+  "ask": "₹1,200 is shared. If 5 people are missing, each other person gets ₹20 more. We must find the first number of people.",
+  "steps": [
+   "Let there be n people. Each gets 1,200 ÷ n.",
+   "With n − 5 people, each gets 1,200 ÷ (n − 5).",
+   "The difference is ₹20.",
+   "Try n = 20: 1,200 ÷ 20 = 60.",
+   "Then 15 people get 1,200 ÷ 15 = 80, and 80 − 60 = 20. So there were 20."
+  ],
+  "wrong": {
+   "15": "15 gives 80 each and 10 people get 120. The difference is 40.",
+   "25": "25 gives 48 and 60. The difference is 12.",
+   "30": "30 gives 40 and 48. The difference is 8."
+  },
+  "tip": "Test the options directly. It is faster than forming the equation.",
+  "words": [
+   [
+    "shared equally",
+    "everyone gets the same amount"
+   ]
+  ]
+ },
+ "algebra-progressions-quadratic-9": {
+  "answer": "3",
+  "ask": "A square root with 6 inside it goes on forever. We must find its value.",
+  "steps": [
+   "Call the whole value x.",
+   "The part inside, after “6 +”, is the same endless root again.",
+   "So x = √(6 + x).",
+   "Square both sides: x² = 6 + x, so x² − x − 6 = 0.",
+   "(x − 3)(x + 2) = 0. A square root is not negative, so x = 3."
+  ],
+  "wrong": {
+   "6": "6 gives 36 on the left and 12 on the right, so it does not fit.",
+   "2": "2 gives 4 and 8. It is only the size of the negative root −2.",
+   "7": "7 gives 49 and 13, which are not equal."
+  },
+  "tip": "For √(6 + √(6 + …)), find two numbers in a row with product 6: 2 × 3. The answer is the bigger one.",
+  "words": [
+   [
+    "forever",
+    "without end"
+   ]
+  ]
+ },
+ "algebra-progressions-quadratic-10": {
+  "answer": "100 m²",
+  "ask": "A rectangle is made with 40 m of fence. We must find the largest area possible.",
+  "steps": [
+   "Perimeter = 40 m, so length + breadth = 20.",
+   "With a fixed sum, the product is biggest when both are equal.",
+   "So length = breadth = 10 m.",
+   "Area = 10 × 10 = 100 m²."
+  ],
+  "wrong": {
+   "96 m²": "96 m² is 12 × 8. A more equal pair gives more area.",
+   "400 m²": "400 m² would need sides of 20 m, which needs 80 m of fence.",
+   "75 m²": "75 m² is 15 × 5, a long thin shape with less area."
+  },
+  "tip": "The largest rectangle for a given fence is a square.",
+  "words": [
+   [
+    "enclose",
+    "put a fence around"
+   ]
+  ]
+ },
+ "algebra-progressions-identities-1": {
+  "answer": "1,200",
+  "ask": "We must find 103² − 97² quickly.",
+  "steps": [
+   "Use the rule a² − b² = (a + b)(a − b).",
+   "Here a = 103 and b = 97.",
+   "a + b = 200 and a − b = 6.",
+   "200 × 6 = 1,200."
+  ],
+  "wrong": {
+   "600": "600 is 100 × 6. It uses the middle value instead of the sum.",
+   "1,000": "1,000 is 200 × 5. It takes the difference as 5, but it is 6.",
+   "1,206": "1,206 adds an extra 6 at the end. The rule gives only the product."
+  },
+  "tip": "Never square big numbers when you see a² − b².",
+  "words": [
+   [
+    "squared",
+    "a number times itself"
+   ]
+  ]
+ },
+ "algebra-progressions-identities-2": {
+  "answer": "14",
+  "ask": "We know x + 1/x = 4. We must find x² + 1/x².",
+  "steps": [
+   "Square both sides: (x + 1/x)² = 16.",
+   "Opening gives x² + 2 + 1/x². The middle term is 2 × x × 1/x = 2.",
+   "So x² + 1/x² + 2 = 16.",
+   "x² + 1/x² = 16 − 2 = 14."
+  ],
+  "wrong": {
+   "16": "16 is the full square. It forgets to take away 2.",
+   "18": "18 adds 2 instead of subtracting it.",
+   "12": "12 takes away 4, but the middle term is only 2."
+  },
+  "tip": "For plus sign: square and subtract 2.",
+  "words": [
+   [
+    "1/x",
+    "the reciprocal, one divided by x"
+   ]
+  ]
+ },
+ "algebra-progressions-identities-3": {
+  "answer": "11",
+  "ask": "We know x − 1/x = 3. We must find x² + 1/x².",
+  "steps": [
+   "Square both sides: (x − 1/x)² = 9.",
+   "Opening gives x² − 2 + 1/x².",
+   "So x² + 1/x² − 2 = 9.",
+   "Move the 2: x² + 1/x² = 9 + 2 = 11."
+  ],
+  "wrong": {
+   "7": "7 subtracts 2. That is the rule for a plus sign, not a minus sign.",
+   "9": "9 is the square itself and forgets the middle term.",
+   "13": "13 adds 4 instead of 2."
+  },
+  "tip": "Minus sign: square and add 2. Plus sign: square and subtract 2.",
+  "words": [
+   [
+    "reciprocal",
+    "one divided by the number"
+   ]
+  ]
+ },
+ "algebra-progressions-identities-4": {
+  "answer": "35",
+  "ask": "We know a + b = 5 and ab = 6. We must find a³ + b³.",
+  "steps": [
+   "Use a³ + b³ = (a + b)³ − 3ab(a + b).",
+   "(a + b)³ = 125.",
+   "3ab(a + b) = 3 × 6 × 5 = 90.",
+   "125 − 90 = 35.",
+   "Check: a = 2 and b = 3 give 8 + 27 = 35."
+  ],
+  "wrong": {
+   "125": "125 is only (a + b)³. The middle parts must be removed.",
+   "65": "65 does not come from the rule. It would need 3ab(a + b) = 60.",
+   "95": "95 is 125 − 30, which uses ab(a + b) without the 3."
+  },
+  "tip": "Guess a and b from sum and product: 2 and 3.",
+  "words": [
+   [
+    "cube",
+    "a number times itself three times"
+   ]
+  ]
+ },
+ "algebra-progressions-identities-5": {
+  "answer": "18",
+  "ask": "x + 1/x = 3 is known. We must find x³ + 1/x³.",
+  "steps": [
+   "Cube both sides: (x + 1/x)³ = 27.",
+   "Opening gives x³ + 1/x³ + 3(x + 1/x).",
+   "3 × 3 = 9.",
+   "So x³ + 1/x³ = 27 − 9 = 18."
+  ],
+  "wrong": {
+   "27": "27 is only 3³. It forgets to subtract 3 × 3.",
+   "24": "24 subtracts only 3, not 3 times 3.",
+   "9": "9 is the part we subtract, not the answer."
+  },
+  "tip": "Cube rule: n³ − 3n, where n is x + 1/x.",
+  "words": [
+   [
+    "cubed",
+    "multiplied three times"
+   ]
+  ]
+ },
+ "algebra-progressions-identities-6": {
+  "answer": "12",
+  "ask": "We know the sum of squares (50) and the sum of pair products (47). We must find a + b + c.",
+  "steps": [
+   "Use (a + b + c)² = a² + b² + c² + 2(ab + bc + ca).",
+   "Put in the values: 50 + 2 × 47.",
+   "50 + 94 = 144.",
+   "a + b + c = √144 = 12, since all are positive."
+  ],
+  "wrong": {
+   "97": "97 is 50 + 47. It forgets to double and to take the root.",
+   "14": "14 squared is 196, which is not 144.",
+   "10": "10 squared is 100, only about 50 + 50. It does not fit 144."
+  },
+  "tip": "Double the product sum, add, then take the square root.",
+  "words": [
+   [
+    "positive",
+    "more than zero"
+   ]
+  ]
+ },
+ "algebra-progressions-identities-7": {
+  "answer": "1",
+  "ask": "We must find the value of 0.87³ + 0.13³ + 3 × 0.87 × 0.13.",
+  "steps": [
+   "Let a = 0.87 and b = 0.13.",
+   "Notice a + b = 1.",
+   "The rule is (a + b)³ = a³ + b³ + 3ab(a + b).",
+   "Since a + b = 1, 3ab(a + b) is just 3ab.",
+   "So the value = (a + b)³ = 1³ = 1."
+  ],
+  "wrong": {
+   "0.74": "0.74 is 0.87 − 0.13. The sum is not a difference.",
+   "0.9": "0.9 is a guess near 0.87. The three terms together reach exactly 1.",
+   "1.1": "1.1 is above 1, but the whole expression equals (0.87 + 0.13)³ = 1."
+  },
+  "tip": "When the two decimals add to 1, such long sums often equal 1.",
+  "words": [
+   [
+    "expression",
+    "a group of numbers and signs"
+   ]
+  ]
+ },
+ "algebra-progressions-identities-8": {
+  "answer": "604",
+  "ask": "a − b = 4 and ab = 45 are given. We must find a³ − b³.",
+  "steps": [
+   "Use a³ − b³ = (a − b)³ + 3ab(a − b).",
+   "(a − b)³ = 64.",
+   "3ab(a − b) = 3 × 45 × 4 = 540.",
+   "64 + 540 = 604.",
+   "Check: a = 9 and b = 5 give 729 − 125 = 604."
+  ],
+  "wrong": {
+   "64": "64 is only (a − b)³. It forgets the second part.",
+   "540": "540 is only 3ab(a − b). It forgets to add 64.",
+   "476": "476 is 540 − 64. The sign must be plus."
+  },
+  "tip": "Guess the numbers from difference 4 and product 45: 9 and 5.",
+  "words": [
+   [
+    "difference",
+    "the result of subtracting"
+   ]
+  ]
+ },
+ "algebra-progressions-identities-9": {
+  "answer": "10,00,000",
+  "ask": "We must find 999 × 1,001 + 1 without a calculator.",
+  "steps": [
+   "999 = 1,000 − 1 and 1,001 = 1,000 + 1.",
+   "Use (a − b)(a + b) = a² − b².",
+   "So 999 × 1,001 = 10,00,000 − 1.",
+   "Add 1: 10,00,000."
+  ],
+  "wrong": {
+   "9,99,999": "9,99,999 is the product alone. It forgets to add 1.",
+   "10,01,000": "10,01,000 is 1,000 × 1,001. It rounds 999 up to 1,000.",
+   "10,00,001": "10,00,001 adds 1 to 10,00,000 and forgets the −1 from the rule."
+  },
+  "tip": "Numbers on both sides of 1,000: use the square of the middle.",
+  "words": [
+   [
+    "calculator",
+    "a machine that does sums"
+   ]
+  ]
+ },
+ "algebra-progressions-identities-10": {
+  "answer": "10",
+  "ask": "x = √3 + √2. We must find x² + 1/x².",
+  "steps": [
+   "1/x = 1 ÷ (√3 + √2).",
+   "Multiply top and bottom by √3 − √2. The bottom becomes 3 − 2 = 1.",
+   "So 1/x = √3 − √2.",
+   "x + 1/x = 2√3, because √2 cancels.",
+   "(2√3)² = 12, and x² + 1/x² = 12 − 2 = 10."
+  ],
+  "wrong": {
+   "12": "12 is (x + 1/x)². The 2 still has to be taken away.",
+   "8": "8 is (x − 1/x)² = (2√2)². The 2 has to be added to it.",
+   "14": "14 adds 2 to 12 instead of subtracting it."
+  },
+  "tip": "If x = √3 + √2 then 1/x is √3 − √2. Learn this pattern.",
+  "words": [
+   [
+    "√",
+    "square root"
+   ]
+  ]
+ },
+ "algebra-progressions-ap-1": {
+  "answer": "124",
+  "ask": "A list goes 4, 9, 14 and so on. We must find the 25th number.",
+  "steps": [
+   "The list is an AP: it rises by the same step d = 9 − 4 = 5.",
+   "The nth term = a + (n − 1) × d.",
+   "Here a = 4 and n = 25.",
+   "4 + 24 × 5 = 4 + 120 = 124."
+  ],
+  "wrong": {
+   "119": "119 is 4 + 23 × 5, the 24th term.",
+   "129": "129 is 4 + 25 × 5, the 26th term. It uses n instead of n − 1.",
+   "125": "125 is 25 × 5. It does not use the first term correctly."
+  },
+  "tip": "Steps are one less than the position. The 25th term has 24 steps.",
+  "words": [
+   [
+    "term",
+    "one number in the list"
+   ]
+  ]
+ },
+ "algebra-progressions-ap-2": {
+  "answer": "5,050",
+  "ask": "We must add all numbers from 1 to 100.",
+  "steps": [
+   "Pair the ends: 1 + 100 = 101, 2 + 99 = 101, and so on.",
+   "There are 100 ÷ 2 = 50 pairs.",
+   "Sum = 50 × 101.",
+   "50 × 101 = 5,050."
+  ],
+  "wrong": {
+   "5,000": "5,000 is 50 × 100. Each pair adds to 101, not 100.",
+   "5,100": "5,100 is 51 × 100, which counts one pair too many.",
+   "4,950": "4,950 is the sum of 1 to 99. It leaves out 100."
+  },
+  "tip": "Sum of 1 to n = n × (n + 1) ÷ 2.",
+  "words": [
+   [
+    "sum",
+    "total"
+   ]
+  ]
+ },
+ "algebra-progressions-ap-3": {
+  "answer": "34",
+  "ask": "A list goes from 7 to 205 in steps of 6. We must count the numbers.",
+  "steps": [
+   "Step d = 13 − 7 = 6.",
+   "Total rise = 205 − 7 = 198.",
+   "Number of steps = 198 ÷ 6 = 33.",
+   "Numbers = steps + 1 = 34."
+  ],
+  "wrong": {
+   "33": "33 is the number of steps. It forgets the first number.",
+   "35": "35 adds 2 instead of 1.",
+   "36": "36 would end at 7 + 35 × 6 = 217, past 205."
+  },
+  "tip": "Always add 1 after dividing.",
+  "words": [
+   [
+    "terms",
+    "numbers in the list"
+   ]
+  ]
+ },
+ "algebra-progressions-ap-4": {
+  "answer": "4",
+  "ask": "In a rising list the 3rd number is 12 and the 7th is 28. We must find the first.",
+  "steps": [
+   "From the 3rd to the 7th there are 4 steps.",
+   "The rise is 28 − 12 = 16, so one step d = 4.",
+   "The first term is 2 steps before the 3rd.",
+   "12 − 2 × 4 = 4."
+  ],
+  "wrong": {
+   "3": "3 gives 3, 7, 11 as the start, so the 3rd term is 11, not 12.",
+   "5": "5 gives a 3rd term of 13.",
+   "8": "8 is the 2nd term, one step too late."
+  },
+  "tip": "Find the step first, then walk back.",
+  "words": [
+   [
+    "AP",
+    "a list with equal steps"
+   ]
+  ]
+ },
+ "algebra-progressions-ap-5": {
+  "answer": "20",
+  "ask": "Rahul pays ₹20 first, then ₹15 more each month. We must find how many months clear ₹3,250.",
+  "steps": [
+   "The payments are 20, 35, 50 and so on. This is an AP.",
+   "Sum = number ÷ 2 × (first + last).",
+   "Try 20 months: last payment = 20 + 19 × 15 = 305.",
+   "First + last = 325.",
+   "20 ÷ 2 × 325 = 3,250. So he needs 20 months."
+  ],
+  "wrong": {
+   "18": "18 months give a total of 2,655, which is less than 3,250.",
+   "25": "25 months give 5,000, which is more than needed.",
+   "22": "22 months give 3,905, which is too much."
+  },
+  "tip": "Test the options with the sum rule instead of solving a quadratic.",
+  "words": [
+   [
+    "loan",
+    "borrowed money; interest = extra money paid on a loan"
+   ]
+  ]
+ },
+ "algebra-progressions-ap-6": {
+  "answer": "5,586",
+  "ask": "We must add all numbers between 100 and 300 that 7 divides.",
+  "steps": [
+   "The first one is 105 (7 × 15). The last is 294 (7 × 42).",
+   "The count = (294 − 105) ÷ 7 + 1 = 28.",
+   "Sum = count ÷ 2 × (first + last).",
+   "105 + 294 = 399.",
+   "28 ÷ 2 × 399 = 14 × 399 = 5,586."
+  ],
+  "wrong": {
+   "5,488": "5,488 is 5,586 − 98. It does not match any full list of these numbers.",
+   "5,880": "5,880 is 5,586 + 294. It adds the last number twice.",
+   "5,187": "5,187 is 13 × 399, which counts only 26 numbers."
+  },
+  "tip": "Find the first and last multiple, then use the average times the count.",
+  "words": [
+   [
+    "divisible by 7",
+    "7 goes into it exactly"
+   ]
+  ]
+ },
+ "algebra-progressions-ap-7": {
+  "answer": "1,100",
+  "ask": "A hall has 25 rows. The first has 20 seats and each next row has 2 more. We must count all seats.",
+  "steps": [
+   "The seats are 20, 22, 24 and so on.",
+   "Last row = 20 + 24 × 2 = 68.",
+   "Total = rows ÷ 2 × (first + last).",
+   "25 ÷ 2 × 88 = 25 × 44 = 1,100."
+  ],
+  "wrong": {
+   "1,150": "1,150 is 25 × 46. It takes the last row as 72, with 26 steps.",
+   "1,050": "1,050 is 25 × 42. It takes the last row as 64, which has only 22 steps.",
+   "550": "550 is half of 1,100. It halves twice."
+  },
+  "tip": "Average row = (20 + 68) ÷ 2 = 44. Then multiply by 25.",
+  "words": [
+   [
+    "row",
+    "a line of seats"
+   ]
+  ]
+ },
+ "algebra-progressions-ap-8": {
+  "answer": "14",
+  "ask": "Three numbers with equal steps add to 27 and multiply to 504. We must find the largest.",
+  "steps": [
+   "Call them a − d, a and a + d.",
+   "Their sum is 3a = 27, so a = 9.",
+   "Product: (9 − d) × 9 × (9 + d) = 504.",
+   "(81 − d²) = 504 ÷ 9 = 56.",
+   "d² = 25, so d = 5. The numbers are 4, 9, 14 and the largest is 14."
+  ],
+  "wrong": {
+   "12": "12 gives 6, 9, 12 with a product of 648.",
+   "13": "13 gives 5, 9, 13 with a product of 585.",
+   "18": "18 gives 0, 9, 18, whose product is 0."
+  },
+  "tip": "The middle number is always the sum ÷ 3.",
+  "words": [
+   [
+    "product",
+    "the result of multiplying"
+   ]
+  ]
+ },
+ "algebra-progressions-ap-9": {
+  "answer": "156",
+  "ask": "A clock strikes as many times as the hour. We must count the strikes in one full day.",
+  "steps": [
+   "From 1 to 12 it strikes 1 + 2 + … + 12.",
+   "This sum = 12 × 13 ÷ 2 = 78.",
+   "A full day of 24 hours has two rounds of 12.",
+   "78 × 2 = 156."
+  ],
+  "wrong": {
+   "78": "78 counts only 12 hours, half a day.",
+   "144": "144 is 12 × 12. The strikes change each hour, so they are not always 12.",
+   "300": "300 is the sum 1 to 24. A clock does not strike 13 or more times."
+  },
+  "tip": "A day means 24 hours, so double the 12 hour total.",
+  "words": [
+   [
+    "strikes",
+    "rings a bell sound"
+   ]
+  ]
+ },
+ "algebra-progressions-ap-10": {
+  "answer": "62",
+  "ask": "The sum of the first n terms is 3n² + 5n. We must find the 10th term alone.",
+  "steps": [
+   "10th term = sum of 10 terms − sum of 9 terms.",
+   "Sum of 10 = 3 × 100 + 5 × 10 = 350.",
+   "Sum of 9 = 3 × 81 + 5 × 9 = 288.",
+   "350 − 288 = 62."
+  ],
+  "wrong": {
+   "350": "350 is the sum of the first 10 terms, not the 10th term.",
+   "35": "35 is 350 ÷ 10, the average term.",
+   "56": "56 is the 9th term, one term too early."
+  },
+  "tip": "For a sum pn² + qn, the step is 2p = 6 and the first term is p + q = 8. So 8 + 9 × 6 = 62.",
+  "words": [
+   [
+    "series",
+    "terms added together"
+   ]
+  ]
+ },
+ "algebra-progressions-gp-1": {
+  "answer": "162",
+  "ask": "The list 2, 6, 18 grows by multiplying. We must find the 5th number.",
+  "steps": [
+   "Each number is 3 times the one before: 6 ÷ 2 = 3.",
+   "The nth term = a × rⁿ⁻¹, with a = 2 and r = 3.",
+   "5th term = 2 × 3⁴.",
+   "3⁴ = 81, and 2 × 81 = 162."
+  ],
+  "wrong": {
+   "54": "54 is the 4th term.",
+   "486": "486 is the 6th term, 2 × 3⁵.",
+   "160": "160 does not fit a list that is made by times 3. It is close to 162 but not exact."
+  },
+  "tip": "Just keep multiplying: 2, 6, 18, 54, 162.",
+  "words": [
+   [
+    "GP",
+    "a list where each number is multiplied by the same amount"
+   ]
+  ]
+ },
+ "algebra-progressions-gp-2": {
+  "answer": "1,023",
+  "ask": "We must add 1, 2, 4 and so on up to 512. Each number is double the one before.",
+  "steps": [
+   "512 = 2⁹, so there are 10 numbers, from 2⁰ to 2⁹.",
+   "Sum of a GP = a(rⁿ − 1) ÷ (r − 1).",
+   "Here a = 1, r = 2 and n = 10.",
+   "Sum = 2¹⁰ − 1 = 1,024 − 1 = 1,023."
+  ],
+  "wrong": {
+   "1,024": "1,024 is 2¹⁰. It forgets to take away 1.",
+   "1,022": "1,022 takes away 2. It leaves out the first number 1.",
+   "511": "511 is the sum up to 256. It stops one term early."
+  },
+  "tip": "For doubles from 1, the sum is twice the last number minus 1: 1,024 − 1.",
+  "words": [
+   [
+    "sum",
+    "total"
+   ]
+  ]
+ },
+ "algebra-progressions-gp-3": {
+  "answer": "16",
+  "ask": "The numbers 8, 4, 2, 1 go on forever, halving each time. We must find the total.",
+  "steps": [
+   "Each term is half of the one before, so r = 1/2.",
+   "When r is small (between −1 and 1), the endless sum = a ÷ (1 − r).",
+   "Here a = 8.",
+   "8 ÷ (1 − 1/2) = 8 ÷ 1/2 = 16."
+  ],
+  "wrong": {
+   "15": "15 is 8 + 4 + 2 + 1. It stops too soon.",
+   "18": "18 is too big. The sum gets close to 16 but never passes it.",
+   "32": "32 is 8 × 4. It divides by 1/4 instead of 1/2."
+  },
+  "tip": "When each term is half, the endless sum is twice the first term.",
+  "words": [
+   [
+    "endless",
+    "with no last number"
+   ]
+  ]
+ },
+ "algebra-progressions-gp-4": {
+  "answer": "16 m",
+  "ask": "A ball is dropped from 81 m and each bounce is 2/3 of the earlier height. We must find the 4th bounce.",
+  "steps": [
+   "Each bounce = 2/3 × the height before it.",
+   "1st bounce = 81 × 2/3 = 54 m.",
+   "2nd = 36 m, 3rd = 24 m.",
+   "4th = 24 × 2/3 = 16 m."
+  ],
+  "wrong": {
+   "24 m": "24 m is the 3rd bounce.",
+   "36 m": "36 m is the 2nd bounce.",
+   "54 m": "54 m is the 1st bounce."
+  },
+  "tip": "81 = 3⁴, so after 4 bounces the answer is 2⁴ = 16.",
+  "words": [
+   [
+    "bounces",
+    "jumps up after hitting the ground"
+   ]
+  ]
+ },
+ "algebra-progressions-gp-5": {
+  "answer": "255",
+  "ask": "Rice doubles on each square. We must find the total on the first 8 squares.",
+  "steps": [
+   "The squares hold 1, 2, 4, 8, 16, 32, 64 and 128 grains.",
+   "This is a GP with a = 1 and r = 2.",
+   "Sum = 2⁸ − 1.",
+   "256 − 1 = 255 grains."
+  ],
+  "wrong": {
+   "128": "128 is only the 8th square, not the total.",
+   "256": "256 is 2⁸. The total is one less.",
+   "127": "127 is the total of the first 7 squares."
+  },
+  "tip": "Doubling total = next number minus 1.",
+  "words": [
+   [
+    "chessboard",
+    "a board with 64 squares"
+   ]
+  ]
+ },
+ "algebra-progressions-gp-6": {
+  "answer": "300 m",
+  "ask": "A ball falls 100 m and each bounce reaches half the last height. We must find the full distance.",
+  "steps": [
+   "First it falls 100 m.",
+   "Then it rises 50 and falls 50, rises 25 and falls 25, and so on.",
+   "The rises add to 50 + 25 + 12.5 + … = 50 ÷ (1 − 1/2) = 100 m.",
+   "The falls after the first one also add to 100 m.",
+   "Total = 100 + 100 + 100 = 300 m."
+  ],
+  "wrong": {
+   "200 m": "200 m counts the first fall and the rises only, not the falls again.",
+   "250 m": "250 m stops the adding too early.",
+   "150 m": "150 m is 100 + 50. It counts just one rise."
+  },
+  "tip": "For a half bounce, total = 3 times the drop height.",
+  "words": [
+   [
+    "rises",
+    "goes up"
+   ]
+  ]
+ },
+ "algebra-progressions-gp-7": {
+  "answer": "9",
+  "ask": "Three numbers in a multiplying list have product 216 and sum 19. We must find the largest.",
+  "steps": [
+   "Call them a/r, a and a × r.",
+   "Their product is a³ = 216, so a = 6.",
+   "The other two add to 19 − 6 = 13.",
+   "Their product is 6² = 36.",
+   "4 and 9 give sum 13 and product 36. The list is 4, 6, 9, so the largest is 9."
+  ],
+  "wrong": {
+   "8": "If 8 is in the list with middle number 6, the third number is 36 ÷ 8 = 4.5. Then 4.5 + 6 + 8 = 18.5, not 19.",
+   "12": "12 gives 3, 6, 12, whose sum is 21, not 19.",
+   "6": "6 is the middle number, not the largest."
+  },
+  "tip": "The middle one is the cube root of the product.",
+  "words": [
+   [
+    "product",
+    "the result of multiplying"
+   ]
+  ]
+ },
+ "algebra-progressions-gp-8": {
+  "answer": "364",
+  "ask": "A message spreads in 5 rounds, each person sending it to 3 new people. We must count all who know it.",
+  "steps": [
+   "At the start there is 1 person.",
+   "Round 1 adds 3, round 2 adds 9, round 3 adds 27.",
+   "Round 4 adds 81 and round 5 adds 243.",
+   "Total = 1 + 3 + 9 + 27 + 81 + 243 = 364."
+  ],
+  "wrong": {
+   "243": "243 counts only the new people in round 5.",
+   "363": "363 forgets the first person.",
+   "121": "121 is the total after only 4 rounds."
+  },
+  "tip": "Read the words “including the first person”. Then add the 1.",
+  "words": [
+   [
+    "rounds",
+    "steps of sending"
+   ]
+  ]
+ },
+ "algebra-progressions-gp-9": {
+  "answer": "23/99",
+  "ask": "We must write 0.232323… as a fraction.",
+  "steps": [
+   "Let x = 0.232323…",
+   "Two digits repeat, so multiply by 100: 100x = 23.232323…",
+   "Take x away: 99x = 23.",
+   "So x = 23/99."
+  ],
+  "wrong": {
+   "23/100": "23/100 is just 0.23, which stops and does not repeat.",
+   "23/90": "23/90 is 0.2555…, so only the 5 repeats.",
+   "7/33": "7/33 is 0.212121…, not 0.232323…."
+  },
+  "tip": "Two repeating digits go over 99. One repeating digit goes over 9.",
+  "words": [
+   [
+    "repeats",
+    "comes again and again"
+   ]
+  ]
+ },
+ "algebra-progressions-gp-10": {
+  "answer": "3",
+  "ask": "In a multiplying list the 3rd term is 12 and the 6th is 96. We must find the first.",
+  "steps": [
+   "From the 3rd to the 6th term we multiply 3 times by r.",
+   "So r³ = 96 ÷ 12 = 8.",
+   "r = 2.",
+   "The 3rd term = a × 2² = 4a.",
+   "4a = 12, so a = 3."
+  ],
+  "wrong": {
+   "2": "2 is the ratio, not the first term. It would give a 3rd term of 8.",
+   "4": "4 gives a 3rd term of 16.",
+   "6": "6 is the 2nd term."
+  },
+  "tip": "Divide the later term by the earlier to find the ratio.",
+  "words": [
+   [
+    "ratio",
+    "the number you multiply by each time"
+   ]
+  ]
+ },
+ "algebra-progressions-indices-logs-1": {
+  "answer": "9",
+  "ask": "We must find 27 raised to the power 2/3.",
+  "steps": [
+   "The bottom of the power, 3, means cube root.",
+   "The cube root of 27 is 3.",
+   "The top of the power, 2, means square.",
+   "3² = 9."
+  ],
+  "wrong": {
+   "6": "6 is 3 × 2. Power 2 means multiply 3 by itself, not by 2.",
+   "18": "18 is 27 × 2/3. A power is not the same as multiplying.",
+   "3": "3 is only the cube root. It still needs to be squared."
+  },
+  "tip": "Root first, then power. It keeps the numbers small.",
+  "words": [
+   [
+    "power",
+    "how many times a number is multiplied by itself"
+   ]
+  ]
+ },
+ "algebra-progressions-indices-logs-2": {
+  "answer": "4",
+  "ask": "3 raised to (x + 1) equals 243. We must find x.",
+  "steps": [
+   "Write 243 as a power of 3.",
+   "3, 9, 27, 81, 243, so 243 = 3⁵.",
+   "The bases are equal, so the powers are equal.",
+   "x + 1 = 5, so x = 4."
+  ],
+  "wrong": {
+   "3": "3 gives 3⁴ = 81, not 243.",
+   "5": "5 is the value of x + 1, not of x.",
+   "6": "6 gives 3⁷, which is much bigger than 243."
+  },
+  "tip": "Always turn both sides into the same base.",
+  "words": [
+   [
+    "base",
+    "the number that is raised to a power"
+   ]
+  ]
+ },
+ "algebra-progressions-indices-logs-3": {
+  "answer": "8",
+  "ask": "We must add log₂ 32 and log₃ 27.",
+  "steps": [
+   "log₂ 32 asks: 2 to what power gives 32?",
+   "2⁵ = 32, so it is 5.",
+   "log₃ 27 asks: 3 to what power gives 27?",
+   "3³ = 27, so it is 3. Then 5 + 3 = 8."
+  ],
+  "wrong": {
+   "15": "15 is 5 × 3. The question asks to add.",
+   "59": "59 is 32 + 27. The logs were not worked out.",
+   "6": "6 comes from reading each log as 3. But 2³ is only 8, not 32."
+  },
+  "tip": "A log is just a power question.",
+  "words": [
+   [
+    "log",
+    "the power needed to reach a number"
+   ]
+  ]
+ },
+ "algebra-progressions-indices-logs-4": {
+  "answer": "10",
+  "ask": "We must count the digits of 3²⁰, using log₁₀ 3 = 0.477.",
+  "steps": [
+   "log₁₀ (3²⁰) = 20 × log₁₀ 3.",
+   "20 × 0.477 = 9.54.",
+   "The number of digits = whole part of the log + 1.",
+   "Whole part is 9, so digits = 10."
+  ],
+  "wrong": {
+   "9": "9 is the whole part. It forgets to add 1.",
+   "11": "11 adds 2.",
+   "20": "20 is the power itself, not the number of digits."
+  },
+  "tip": "Digits = whole part of the log, then plus 1. For example, 100 has log 2 and 3 digits.",
+  "words": [
+   [
+    "digits",
+    "the single figures in a number"
+   ]
+  ]
+ },
+ "algebra-progressions-indices-logs-5": {
+  "answer": "27",
+  "ask": "Two power equations connect x and y. We must find x + y.",
+  "steps": [
+   "8 = 2³, so 2ˣ = 2³ʸ⁺³, which gives x = 3y + 3.",
+   "9 = 3², so 3²ʸ = 3ˣ⁻⁹, which gives 2y = x − 9.",
+   "Put x into the second: 2y = 3y + 3 − 9 = 3y − 6.",
+   "So y = 6 and x = 3 × 6 + 3 = 21.",
+   "x + y = 27."
+  ],
+  "wrong": {
+   "21": "21 is x only. We still need to add y.",
+   "24": "24 is 21 + 3. It takes y as 3, but 2 × 3 is not 21 − 9.",
+   "30": "30 is 21 + 9. It adds 9 from the equation instead of y."
+  },
+  "tip": "Make both sides the same base, then compare powers.",
+  "words": [
+   [
+    "equation",
+    "a sum with an equal sign"
+   ]
+  ]
+ },
+ "algebra-progressions-indices-logs-6": {
+  "answer": "3⁴⁸",
+  "ask": "We must find the biggest among 2⁶⁰, 4³⁶, 3⁴⁸ and 5²⁴.",
+  "steps": [
+   "All powers 60, 36, 48 and 24 can be divided by 12.",
+   "2⁶⁰ = (2⁵)¹² = 32¹².",
+   "4³⁶ = (4³)¹² = 64¹².",
+   "3⁴⁸ = (3⁴)¹² = 81¹². 5²⁴ = (5²)¹² = 25¹².",
+   "With the same power, the bigger base wins: 81. So 3⁴⁸ is largest."
+  ],
+  "wrong": {
+   "2⁶⁰": "2⁶⁰ has the biggest power but a small base. It is 32¹².",
+   "4³⁶": "4³⁶ is 64¹², less than 81¹².",
+   "5²⁴": "5²⁴ has the biggest base but is only 25¹², the smallest."
+  },
+  "tip": "Make the powers equal, then compare bases.",
+  "words": [
+   [
+    "largest",
+    "biggest"
+   ]
+  ]
+ },
+ "algebra-progressions-indices-logs-7": {
+  "answer": "2",
+  "ask": "3 to the (x + 2) minus 3 to the x equals 72. We must find x.",
+  "steps": [
+   "3ˣ⁺² = 3ˣ × 3² = 9 × 3ˣ.",
+   "So the left side is 9 × 3ˣ − 1 × 3ˣ = 8 × 3ˣ.",
+   "8 × 3ˣ = 72.",
+   "3ˣ = 9, so x = 2."
+  ],
+  "wrong": {
+   "3": "3 gives 243 − 27 = 216, not 72.",
+   "4": "4 gives 729 − 81 = 648, far too big.",
+   "8": "8 is the number that multiplies 3ˣ, not the value of x."
+  },
+  "tip": "Take out the common power first.",
+  "words": [
+   [
+    "common",
+    "shared by both parts"
+   ]
+  ]
+ },
+ "algebra-progressions-indices-logs-8": {
+  "answer": "20",
+  "ask": "We must count the digits of 2⁶⁴ using log 2 = 0.3010.",
+  "steps": [
+   "log (2⁶⁴) = 64 × 0.3010.",
+   "64 × 0.3010 = 19.264.",
+   "Digits = whole part + 1.",
+   "19 + 1 = 20 digits."
+  ],
+  "wrong": {
+   "19": "19 is the whole part only. Add 1.",
+   "21": "21 adds 2 to the whole part.",
+   "64": "64 is the power, not the number of digits."
+  },
+  "tip": "Multiply, drop the decimals, add 1.",
+  "words": [
+   [
+    "digits",
+    "the figures in a number"
+   ]
+  ]
+ },
+ "algebra-progressions-indices-logs-9": {
+  "answer": "5",
+  "ask": "log x plus log (x − 3) equals 1. We must find x.",
+  "steps": [
+   "Adding logs means multiplying the numbers: log (x(x − 3)) = 1.",
+   "log to base 10 equals 1 means the number is 10.",
+   "x(x − 3) = 10, so x² − 3x − 10 = 0.",
+   "(x − 5)(x + 2) = 0, so x = 5 or x = −2.",
+   "A log of a negative number does not exist, so x = 5."
+  ],
+  "wrong": {
+   "2": "2 gives x − 3 = −1, and a log of a negative number is not allowed.",
+   "10": "10 gives 10 × 7 = 70, and log 70 is more than 1.",
+   "13": "13 gives 13 × 10 = 130, and log 130 is more than 2."
+  },
+  "tip": "Check each answer: both x and x − 3 must be above 0.",
+  "words": [
+   [
+    "negative",
+    "less than zero"
+   ]
+  ]
+ },
+ "algebra-progressions-indices-logs-10": {
+  "answer": "3",
+  "ask": "We must multiply six logs, where each one starts at the end of the last.",
+  "steps": [
+   "Rule: logₐ b × log_b c = logₐ c. The middle letter cancels.",
+   "log₂ 3 × log₃ 4 = log₂ 4.",
+   "Continue in the same way through 5, 6 and 7.",
+   "The whole product becomes log₂ 8.",
+   "2³ = 8, so the value is 3."
+  ],
+  "wrong": {
+   "1": "1 is what you get if the last and first are the same. Here they are 2 and 8.",
+   "8": "8 is the last number. We need the log of it.",
+   "6": "6 is just the count of the terms."
+  },
+  "tip": "In a chain, keep only the first base and last number.",
+  "words": [
+   [
+    "chain",
+    "linked one after another"
+   ]
+  ]
+ },
+ "algebra-progressions-1": {
+  "answer": "820",
+  "ask": "A list goes 3, 7, 11 and so on. We must add the first 20 numbers.",
+  "steps": [
+   "First term a = 3 and step d = 4.",
+   "20th term = 3 + 19 × 4 = 79.",
+   "Sum = n ÷ 2 × (first + last).",
+   "20 ÷ 2 × (3 + 79) = 10 × 82 = 820."
+  ],
+  "wrong": {
+   "800": "800 is 10 × 80. It takes the last term as 77, but 77 is not in the list.",
+   "840": "840 is 10 × 84, a last term of 81, which is not in the list.",
+   "860": "860 is 10 × 86. It takes the last term as 83, the 21st term."
+  },
+  "tip": "Find the last term first, then multiply the average by the count.",
+  "words": [
+   [
+    "term",
+    "one number in the list"
+   ]
+  ]
+ },
+ "algebra-progressions-2": {
+  "answer": "23",
+  "ask": "x + 1/x = 5 is given. We must find x² + 1/x².",
+  "steps": [
+   "Square both sides: (x + 1/x)² = 25.",
+   "Opening gives x² + 2 + 1/x².",
+   "So x² + 1/x² = 25 − 2.",
+   "The answer is 23."
+  ],
+  "wrong": {
+   "21": "21 takes away 4 instead of 2.",
+   "25": "25 forgets to take away the middle term 2.",
+   "27": "27 adds 2 instead of subtracting it."
+  },
+  "tip": "For a plus sign, square it and take away 2.",
+  "words": [
+   [
+    "squared",
+    "a number times itself"
+   ]
+  ]
+ },
+ "algebra-progressions-3": {
+  "answer": "₹700",
+  "ask": "Two bills show the cost of chairs and tables. We need only one chair plus one table.",
+  "steps": [
+   "2c + 3t = 1,800 and 3c + 2t = 1,700.",
+   "Add them: 5c + 5t = 3,500.",
+   "Divide by 5.",
+   "c + t = 3,500 ÷ 5 = ₹700."
+  ],
+  "wrong": {
+   "₹600": "₹600 is 1,800 ÷ 3. It does not use both bills.",
+   "₹650": "₹650 gives 3,250 for 5 of each, but the true total is 3,500.",
+   "₹750": "₹750 gives 3,750 for 5 of each, which is too much."
+  },
+  "tip": "When numbers are swapped, add the two lines.",
+  "words": [
+   [
+    "together",
+    "added"
+   ]
+  ]
+ },
+ "algebra-progressions-4": {
+  "answer": "728",
+  "ask": "A list goes 2, 6, 18 and each number is 3 times the last. We must add the first 6.",
+  "steps": [
+   "a = 2 and r = 3.",
+   "Sum = a × (rⁿ − 1) ÷ (r − 1).",
+   "3⁶ = 729.",
+   "2 × 728 ÷ 2 = 728.",
+   "Check: 2 + 6 + 18 + 54 + 162 + 486 = 728."
+  ],
+  "wrong": {
+   "486": "486 is only the 6th term, not the sum.",
+   "726": "726 is 728 − 2. It leaves out the first term.",
+   "730": "730 adds 2 to the right total."
+  },
+  "tip": "When a = 2 and r = 3, the sum is 3ⁿ − 1.",
+  "words": [
+   [
+    "sum",
+    "total"
+   ]
+  ]
+ },
+ "algebra-progressions-5": {
+  "answer": "16",
+  "ask": "We must count the digits of 2⁵⁰ using log 2 = 0.301.",
+  "steps": [
+   "log (2⁵⁰) = 50 × 0.301.",
+   "50 × 0.301 = 15.05.",
+   "Digits = whole part + 1.",
+   "15 + 1 = 16 digits."
+  ],
+  "wrong": {
+   "15": "15 is just the whole part. Add 1.",
+   "17": "17 adds 2.",
+   "18": "18 adds 3, which does not follow the rule."
+  },
+  "tip": "Whole part plus 1.",
+  "words": [
+   [
+    "digits",
+    "the figures in a number"
+   ]
+  ]
+ }
+}

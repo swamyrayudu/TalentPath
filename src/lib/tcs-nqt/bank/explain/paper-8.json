@@ -1,0 +1,2022 @@
+{
+ "paper-8-verbal-1": {
+  "answer": "friendly",
+  "ask": "A puppy followed every child who smiled at it. We must say what kind of puppy it was.",
+  "steps": [
+   "The words after “that” show the result: it followed smiling children.",
+   "A puppy does this when it likes people.",
+   "The word for this is “friendly”.",
+   "The full sentence is: The puppy was so friendly that it followed every child who smiled at it. The answer is “friendly”."
+  ],
+  "wrong": {
+   "shy": "A shy puppy is afraid of people and would hide from them.",
+   "sleepy": "A sleepy puppy would lie down and not follow anyone.",
+   "fierce": "A fierce puppy would bark or bite, not follow happily."
+  },
+  "tip": "In “so ... that” sentences, the action after “that” tells you the quality.",
+  "words": [
+   [
+    "fierce",
+    "angry and ready to attack"
+   ]
+  ],
+  "rules": [
+   "sentence-completion/vocabulary/find-the-clue"
+  ]
+ },
+ "paper-8-verbal-2": {
+  "answer": "with",
+  "ask": "A warning says that students who copy will get strict action. We must complete “dealt ______”.",
+  "steps": [
+   "“Deal with” means to take action about someone or something.",
+   "The sentence is passive: “will be dealt ______”.",
+   "In the passive, the small word stays after the verb.",
+   "The full sentence is: Anyone who copies in the exam will be dealt with strictly. The answer is “with”."
+  ],
+  "wrong": {
+   "to": "“dealt to” is used for giving cards to players. It does not mean punish.",
+   "by": "“dealt by” would need the doer after it, but “strictly” is not a doer.",
+   "at": "“dealt at” is not an English phrase."
+  },
+  "tip": "Turn it active: “We will deal with him.” The same “with” stays in the passive.",
+  "words": [
+   [
+    "strictly",
+    "in a firm way, without excuses"
+   ]
+  ],
+  "rules": [
+   "sentence-completion/fixed-phrases/fixed-pairs"
+  ]
+ },
+ "paper-8-verbal-3": {
+  "answer": "even if",
+  "ask": "The museum is good to visit for some people who do not like old coins too. We must pick the joining words.",
+  "steps": [
+   "The first part praises the museum.",
+   "The second part is a possible reason against going: you do not care for old coins.",
+   "We want to say this reason does not matter. “Even if” does that.",
+   "The full sentence is: The museum is worth a visit, even if you do not care for old coins. The answer is “even if”."
+  ],
+  "wrong": {
+   "in case": "“in case” means preparing for something that may happen. It does not fit a museum visit here.",
+   "so that": "“so that” shows a purpose. Disliking coins is not the purpose of a visit.",
+   "because": "“because” would mean you should visit since you dislike coins."
+  },
+  "tip": "If you can add “still” to the sentence, “even if” is likely right.",
+  "words": [
+   [
+    "worth a visit",
+    "good enough to go and see"
+   ]
+  ],
+  "rules": [
+   "sentence-completion/logic-words/contrast-words",
+   "sentence-completion/logic-words/name-the-link-first"
+  ]
+ },
+ "paper-8-verbal-4": {
+  "answer": "refused, damaged",
+  "ask": "A shopkeeper said something about a refund, and gave a reason about the toy and the customer. We must fill both blanks.",
+  "steps": [
+   "“Saying that” introduces the reason for the shopkeeper’s action.",
+   "A shopkeeper may say no to a refund if the customer spoiled the toy.",
+   "So the first word is “refused” and the second is “damaged”.",
+   "The full sentence is: The shopkeeper refused to give a refund, saying that the toy had been damaged by the customer. The answer is “refused, damaged”."
+  ],
+  "wrong": {
+   "agreed, broken": "A broken toy caused by the customer would not make him agree to pay back.",
+   "offered, misused": "If the customer misused the toy, he would not offer money back.",
+   "refused, praised": "Praise for a toy is no reason to refuse a refund."
+  },
+  "tip": "Check that the reason supports the action. A fault by the buyer supports a “no”.",
+  "words": [
+   [
+    "refund",
+    "money given back"
+   ]
+  ],
+  "rules": [
+   "sentence-completion/two-blanks/both-words-must-fit"
+  ]
+ },
+ "paper-8-verbal-5": {
+  "answer": "but by his failure",
+  "ask": "A committee said the delay had a different cause from the one the contractor gave. We must complete the sentence.",
+  "steps": [
+   "The pattern is “not by X ... but by Y”.",
+   "The first part is “caused not by a shortage of workers”.",
+   "So the second part must also start with “by”: “but by his failure”.",
+   "Skip “as the contractor had claimed” to see this easily.",
+   "The answer is “but by his failure”."
+  ],
+  "wrong": {
+   "but his failure": "“but his failure” drops “by”, so the two parts do not match.",
+   "but he had failure": "“but he had failure” starts a new sentence shape and does not match “by”.",
+   "and by his failure": "“and by his failure” uses “and” after “not”. “Not ... and” does not show the change of cause."
+  },
+  "tip": "After “not by”, look for “but by”.",
+  "words": [
+   [
+    "contractor",
+    "a person paid to do a building job"
+   ],
+   [
+    "shortage",
+    "not enough of something"
+   ]
+  ],
+  "rules": [
+   "sentence-completion/long-sentences/same-shape-in-a-list",
+   "sentence-completion/long-sentences/skip-the-insert"
+  ]
+ },
+ "paper-8-verbal-6": {
+  "answer": "To show why mangroves should be protected",
+  "ask": "The passage is about mangrove trees in salty coastal mud. We must say why the author wrote it.",
+  "steps": [
+   "First it describes these trees and their roots.",
+   "Then it shows their help: they slow storm waves, hold soil and shelter fish.",
+   "Next it shows the harm that came when they were cut.",
+   "The last line says guarding an old forest is cheaper than growing a new one.",
+   "All this argues one point. The answer is “To show why mangroves should be protected”."
+  ],
+  "wrong": {
+   "To teach farmers how to raise shrimps": "Shrimp farms are mentioned only as a cause of clearing the forests.",
+   "To explain why the tide rises and falls": "The tide is only part of the mud’s description, and no reason for it is given.",
+   "To compare different kinds of sea fish": "Young fish are mentioned as sheltered, but no types of fish are compared."
+  },
+  "tip": "The last sentence often shows the author’s aim. Here it asks us to guard.",
+  "words": [
+   [
+    "mangroves",
+    "trees that grow in salty water near the coast"
+   ]
+  ],
+  "rules": [
+   "reading-comprehension/main-idea/main-idea"
+  ]
+ },
+ "paper-8-verbal-7": {
+  "answer": "They take in air",
+  "ask": "Some mangroves have thin roots sticking out of the mud like pencils. We must say what these do for the tree.",
+  "steps": [
+   "Find the word “pencils”.",
+   "The sentence says these roots “stick out of the mud like pencils and take in air”.",
+   "Mud under water has little air, so the roots get it from above.",
+   "The answer is “They take in air”."
+  ],
+  "wrong": {
+   "They remove the salt": "The passage says the mud is salty, but it does not say these roots remove salt.",
+   "They stop the tide": "The tide still covers the mud regularly. The roots only slow storm waves.",
+   "They feed on crabs": "Crabs are sheltered by the roots, not eaten by them."
+  },
+  "tip": "For a small detail, find the unusual word and read its whole sentence.",
+  "words": [
+   [
+    "shelter",
+    "give a safe place to live"
+   ]
+  ],
+  "rules": [
+   "reading-comprehension/details/detail"
+  ]
+ },
+ "paper-8-verbal-8": {
+  "answer": "The trees that slowed the waves were gone",
+  "ask": "Storms started to reach villages that were safe before. We must say why.",
+  "steps": [
+   "Mangroves slow waves during a storm.",
+   "Large areas of mangroves were cleared for farms, ports and houses.",
+   "So the protection for the villages was removed.",
+   "The answer is “The trees that slowed the waves were gone”."
+  ],
+  "wrong": {
+   "The new trees had blocked the tide": "A blocked tide is given as a reason why replanting fails, not why storms reach villages.",
+   "The storms had become much stronger": "The passage never says that the storms became stronger.",
+   "The villages had moved nearer to the sea": "The villages did not move. The trees in front of them disappeared."
+  },
+  "tip": "“Had once been protected” tells you something that protected them is gone.",
+  "words": [
+   [
+    "cleared",
+    "cut down and removed"
+   ]
+  ],
+  "rules": [
+   "reading-comprehension/inference/inference"
+  ]
+ },
+ "paper-8-verbal-9": {
+  "answer": "is useful but often goes unnoticed",
+  "ask": "The passage says the roots do “quiet work” for people. We must explain “quiet work”.",
+  "steps": [
+   "The work listed is slowing waves, holding soil and sheltering young fish.",
+   "It happens without anyone noticing.",
+   "Later the passage says the forests were seen as useless swamp.",
+   "So the work was useful but people did not see it. The answer is “is useful but often goes unnoticed”."
+  ],
+  "wrong": {
+   "is done only during the night": "Night is not mentioned. “Quiet” here does not mean silence in the dark.",
+   "makes no difference to anyone": "The passage shows big effects, so it makes a great difference.",
+   "is easy and needs little strength": "Nothing says the work is easy. Slowing storm waves is hard work."
+  },
+  "tip": "Think of a “quiet helper”: someone who helps a lot without being noticed.",
+  "words": [
+   [
+    "unnoticed",
+    "not seen by people"
+   ]
+  ],
+  "rules": [
+   "reading-comprehension/words-context/word-meaning"
+  ]
+ },
+ "paper-8-verbal-10": {
+  "answer": "Many meetings can go, but some contact is still needed",
+  "ask": "A team in Kochi tried replacing some meetings with written notes. We must say what this trial showed.",
+  "steps": [
+   "Meetings that only gave news became written notes.",
+   "Meeting hours fell by 40%, so many meetings were not needed.",
+   "But two new members felt cut off.",
+   "So the leader added a relaxed half-hour on Fridays and kept the rest.",
+   "The result is “Many meetings can go, but some contact is still needed”."
+  ],
+  "wrong": {
+   "Written notes are never read by people who are busy": "The passage never says busy people do not read notes.",
+   "All meetings are a waste of time and should be stopped": "Meetings for decisions and problems were kept, so not all are a waste.",
+   "New members should be asked to run all the meetings": "New members only said they missed hearing others talk. Nobody asked them to run meetings."
+  },
+  "tip": "Beware of “all” and “never”. A balanced statement is usually safer.",
+  "words": [
+   [
+    "agenda",
+    "list of things to discuss"
+   ]
+  ],
+  "rules": [
+   "reading-comprehension/main-idea/main-idea"
+  ]
+ },
+ "paper-8-verbal-11": {
+  "answer": "Choosing between two designs for an app",
+  "ask": "In the new plan, some things need a meeting and some do not. We must pick the one that needs a meeting.",
+  "steps": [
+   "Meetings are kept for only two purposes: making a decision and solving a problem.",
+   "News is shared by a written note.",
+   "Choosing between two app designs is a decision.",
+   "The answer is “Choosing between two designs for an app”."
+  ],
+  "wrong": {
+   "Telling everyone about a public holiday": "A public holiday is only news, so a note is enough.",
+   "Sharing the sales figures of last week": "Sharing last week’s sales figures just passes on information.",
+   "Announcing the name of a new member": "A new member’s name is an announcement, which is news."
+  },
+  "tip": "Ask of each choice: is something being decided or solved? Only one passes.",
+  "words": [
+   [
+    "figures",
+    "numbers"
+   ]
+  ],
+  "rules": [
+   "reading-comprehension/inference/inference"
+  ]
+ },
+ "paper-8-verbal-12": {
+  "answer": "Writing the purpose of a meeting in one sentence",
+  "ask": "The new plan had several parts. We must find which one helped the most.",
+  "steps": [
+   "Search for the words “most useful part”.",
+   "The sentence before it says: anyone who called a meeting had to write its purpose in a single sentence.",
+   "Some people could not write it and dropped the meeting.",
+   "So the answer is “Writing the purpose of a meeting in one sentence”."
+  ],
+  "wrong": {
+   "Reading all the notes at a fixed hour each day": "Notes could be read “whenever it suited the reader”, not at a fixed hour.",
+   "Holding a relaxed half-hour every Friday": "The Friday half-hour was added later to fix one problem. It is not called the most useful.",
+   "Leaving the new members out of the meetings": "New members were never left out of meetings on purpose."
+  },
+  "tip": "“This rule” points back to the rule just before it. Read one sentence up.",
+  "words": [
+   [
+    "purpose",
+    "the reason for doing something"
+   ]
+  ],
+  "rules": [
+   "reading-comprehension/details/detail"
+  ]
+ },
+ "paper-8-verbal-13": {
+  "answer": "left out",
+  "ask": "Two new members “felt cut off”. We must say what “cut off” means here.",
+  "steps": [
+   "Find the sentence: they felt cut off, since they had learnt a lot by listening to others talk.",
+   "With fewer meetings, they heard less talk.",
+   "So they felt separated from the team.",
+   "The answer is “left out”."
+  ],
+  "wrong": {
+   "paid less": "No pay is mentioned in the passage.",
+   "sent home": "Nobody was sent home. The members were still working in the team.",
+   "overworked": "Fewer meetings would not make them overworked, and the reason given is about listening."
+  },
+  "tip": "The word “since” gives the reason. It helps you see the meaning.",
+  "words": [
+   [
+    "cut off",
+    "separated from others"
+   ]
+  ],
+  "rules": [
+   "reading-comprehension/words-context/clues-nearby"
+  ]
+ },
+ "paper-8-verbal-14": {
+  "answer": "Halving it fifteen times gives exactly one",
+  "ask": "A watch uses quartz that shakes 32,768 times a second. We must find why this odd number was chosen.",
+  "steps": [
+   "Find the sentence “The number looks odd, but it was chosen with care”.",
+   "Read what follows: if it is halved fifteen times, the result is exactly one.",
+   "Check: when you multiply fifteen 2s together, you get 32,768.",
+   "So a simple circuit can make one beat per second. The answer is “Halving it fifteen times gives exactly one”."
+  ],
+  "wrong": {
+   "It is easy for buyers to remember": "An odd looking number is hard to remember, and buyers are not mentioned.",
+   "It makes the battery last much longer": "The battery life is never discussed.",
+   "It is the highest speed quartz can reach": "The passage does not say it is the highest speed quartz can reach. It says the piece is cut for this speed."
+  },
+  "tip": "The answer usually follows the words “chosen with care”. Read the next sentence.",
+  "words": [
+   [
+    "circuit",
+    "a path for electricity that does a job"
+   ]
+  ],
+  "rules": [
+   "reading-comprehension/details/detail"
+  ]
+ },
+ "paper-8-verbal-15": {
+  "answer": "A cheap watch with a piece of quartz",
+  "ask": "We must work out which watch keeps the best time, using facts from the passage.",
+  "steps": [
+   "A spring-driven watch may gain or lose several seconds a day.",
+   "A cheap quartz watch usually drifts by less than a second.",
+   "A smaller error means better time.",
+   "So the answer is “A cheap watch with a piece of quartz”."
+  ],
+  "wrong": {
+   "A costly watch that is driven by a spring": "A spring-driven watch is less exact, even if it costs a lot.",
+   "Any watch that was made before 1970": "Age does not decide it. Many watches before 1970 were spring-driven.",
+   "An old watch that was made by hand": "Hand making shows skill, but the passage says people do not buy it for better time."
+  },
+  "tip": "Ignore price and beauty. Compare only the number of seconds lost.",
+  "words": [
+   [
+    "according to",
+    "as said by"
+   ]
+  ],
+  "rules": [
+   "reading-comprehension/inference/inference"
+  ]
+ },
+ "paper-8-verbal-16": {
+  "answer": "They value the skill behind them",
+  "ask": "Spring-driven watches are less exact, yet some people still buy them. We must find why.",
+  "steps": [
+   "Read the last sentence.",
+   "It says people buy one “not because it keeps better time, but because they admire the skill that goes into making it”.",
+   "To admire skill is to value it.",
+   "The answer is “They value the skill behind them”."
+  ],
+  "wrong": {
+   "They do not trust batteries": "No fear of batteries is mentioned.",
+   "They find them more accurate": "The passage says clearly that it is not because of better time.",
+   "They find them much cheaper": "People “pay large sums” for them, so they are not cheap."
+  },
+  "tip": "In “not because ... but because”, the real reason comes after “but”.",
+  "words": [
+   [
+    "admire",
+    "respect and like"
+   ]
+  ],
+  "rules": [
+   "reading-comprehension/details/detail",
+   "reading-comprehension/details/small-words-decide"
+  ]
+ },
+ "paper-8-verbal-17": {
+  "answer": "moves away from the correct time",
+  "ask": "The passage says a cheap quartz watch “drifts by less than a second”. We must say what “drifts” means.",
+  "steps": [
+   "The sentence compares it with a spring watch that may “gain or lose several seconds”.",
+   "So “drifts” also means gaining or losing time.",
+   "That means moving a little away from the right time.",
+   "The answer is “moves away from the correct time”."
+  ],
+  "wrong": {
+   "stops working without warning": "A stopped watch would be wrong by much more, and the word is about a small error.",
+   "shakes at a steady rate": "Shaking at a steady rate is what quartz does. It is the reason the drift is small.",
+   "is carried along by water": "This is the everyday meaning on water, but a watch is not floating."
+  },
+  "tip": "Use the other side of the comparison to find the meaning.",
+  "words": [
+   [
+    "drift",
+    "slowly move away"
+   ]
+  ],
+  "rules": [
+   "reading-comprehension/words-context/clues-nearby"
+  ]
+ },
+ "paper-8-verbal-18": {
+  "answer": "No error",
+  "ask": "We must check “The police have arrested two men who were seen near the bank.”",
+  "steps": [
+   "“Police” looks singular but is always treated as plural. So “have arrested” is right.",
+   "“Two men” is plural, so “who were seen” is right.",
+   "“Near the bank” is a correct place phrase.",
+   "The full sentence is correct. The answer is “No error”."
+  ],
+  "wrong": {
+   "The police have arrested": "“The police have arrested” correctly uses a plural verb with “police”.",
+   "two men who were seen": "“two men who were seen” uses “who” for people and a plural verb.",
+   "near the bank": "“near the bank” is a normal phrase with no mistake."
+  },
+  "tip": "Police, people and cattle always take plural verbs.",
+  "words": [
+   [
+    "arrested",
+    "taken away by the police"
+   ]
+  ],
+  "rules": [
+   "error-spotting/subject-verb/find-the-real-subject"
+  ]
+ },
+ "paper-8-verbal-19": {
+  "answer": "than any student",
+  "ask": "The sentence compares Vikram’s running with other students in his class. One part has a logic mistake.",
+  "steps": [
+   "Vikram is himself a student in his class.",
+   "“Faster than any student” then includes Vikram.",
+   "He cannot run faster than himself.",
+   "So we must say “than any other student”. The correct sentence is: Vikram runs faster than any other student in his class.",
+   "So the part with the error is “than any student”."
+  ],
+  "wrong": {
+   "Vikram runs faster": "“Vikram runs faster” is correct. “Faster” rightly compares.",
+   "in his class": "“in his class” is a correct phrase.",
+   "No error": "There is an error, because the word “other” is missing."
+  },
+  "tip": "When someone is compared with his own group, add “other”.",
+  "words": [
+   [
+    "comparison",
+    "showing how things are same or different"
+   ]
+  ],
+  "rules": [
+   "error-spotting/pronouns-modifiers/compare-once-like-with-like"
+  ]
+ },
+ "paper-8-verbal-20": {
+  "answer": "prefer tea to",
+  "ask": "We must correct the words “prefer tea than”.",
+  "steps": [
+   "“Prefer” means to like one thing more than another.",
+   "After “prefer”, the second thing is joined with “to”, not “than”.",
+   "So we say: prefer tea to coffee.",
+   "The full sentence is: I prefer tea to coffee in the evening. The answer is “prefer tea to”."
+  ],
+  "wrong": {
+   "prefer tea from": "“from” is not used with “prefer” in this way.",
+   "more prefer tea than": "“more prefer” repeats the idea, because “prefer” already means like more, and “than” stays.",
+   "No change needed": "Keeping “than” keeps the mistake."
+  },
+  "tip": "Prefer, senior, junior, superior and inferior all take “to”.",
+  "rules": [
+   "error-spotting/improvement/say-it-once"
+  ]
+ },
+ "paper-8-verbal-21": {
+  "answer": "RSPQ",
+  "ask": "Four sentences explain why water in an earthen pot stays cool. We must order them.",
+  "steps": [
+   "R states the fact that needs explaining, so it opens.",
+   "S starts “The reason is that”, so it follows R. Water passes through tiny holes to the outer surface.",
+   "P says “When it dries there”. “There” is the outer surface. So P follows S.",
+   "Q says “when this drying is slow”, pointing to the drying in P. So Q is last.",
+   "The order is R, S, P, Q. The answer is “RSPQ”."
+  ],
+  "wrong": {
+   "RSQP": "RSQP speaks of “this drying” before any drying is mentioned.",
+   "SRPQ": "SRPQ begins with “The reason is” before we know what is being explained.",
+   "RPSQ": "RPSQ says “dries there” before any place has been named."
+  },
+  "tip": "Words like “there” and “this” must follow the thing they point to.",
+  "words": [
+   [
+    "earthen",
+    "made of clay"
+   ],
+   [
+    "damp",
+    "a little wet"
+   ]
+  ],
+  "rules": [
+   "para-jumbles/four-sentences/noun-before-pronoun"
+  ]
+ },
+ "paper-8-verbal-22": {
+  "answer": "Stubborn",
+  "ask": "We must find a word with the same meaning as “obstinate”.",
+  "steps": [
+   "“Obstinate” describes a person who refuses to change opinion or behaviour.",
+   "Example: The obstinate child would not eat the food.",
+   "“Stubborn” has the same meaning.",
+   "So the answer is “Stubborn”."
+  ],
+  "wrong": {
+   "Obvious": "“Obvious” means easy to see. It only starts with the same letters.",
+   "Cheerful": "“Cheerful” means happy. It is not about refusing to change.",
+   "Obedient": "“Obedient” means doing what you are told. It is nearly the opposite."
+  },
+  "tip": "Do not be misled by the same first letters. Judge by meaning.",
+  "words": [
+   [
+    "obstinate",
+    "not willing to change"
+   ]
+  ],
+  "rules": [
+   "vocabulary/synonyms/use-the-sentence-as-a-clue"
+  ]
+ },
+ "paper-8-verbal-23": {
+  "answer": "Flexible",
+  "ask": "We must find the opposite of “rigid”.",
+  "steps": [
+   "“Rigid” means stiff, not able to bend or change.",
+   "Example: a rigid iron rod, or rigid rules.",
+   "The opposite is something that can bend or change easily.",
+   "That word is “flexible”. The answer is “Flexible”."
+  ],
+  "wrong": {
+   "Heavy": "“Heavy” is about weight. A rigid thing can be light.",
+   "Narrow": "“Narrow” is about width. It does not tell if something bends.",
+   "Strict": "“Strict” is close in meaning to rigid when we talk about rules."
+  },
+  "tip": "Think of a plastic ruler that bends. It is flexible, a steel one is rigid.",
+  "words": [
+   [
+    "flexible",
+    "easy to bend or change"
+   ]
+  ],
+  "rules": [
+   "vocabulary/antonyms/meaning-first-then-flip"
+  ]
+ },
+ "paper-8-verbal-24": {
+  "answer": "Discourage",
+  "ask": "We must find a word with the same meaning as “deter”.",
+  "steps": [
+   "“Deter” means to stop someone by making them feel it is not a good idea.",
+   "Example: High fines deter drivers from speeding.",
+   "“Discourage” means to make someone less willing to do something.",
+   "So the answer is “Discourage”."
+  ],
+  "wrong": {
+   "Encourage": "“Encourage” means to push someone to do it. It is the opposite.",
+   "Deserve": "“Deserve” means to be worthy of something.",
+   "Determine": "“Determine” means to decide or find out. It only looks similar."
+  },
+  "tip": "Deter and discourage both take “from”: deter him from going.",
+  "words": [
+   [
+    "deter",
+    "stop by fear or doubt"
+   ]
+  ],
+  "rules": [
+   "vocabulary/synonyms/use-the-sentence-as-a-clue"
+  ]
+ },
+ "paper-8-verbal-25": {
+  "answer": "studied late into the night",
+  "ask": "Swati “burnt the midnight oil” before her exams. We must explain the idiom.",
+  "steps": [
+   "An idiom has a meaning different from its words.",
+   "Long ago, people used oil lamps to work at night.",
+   "So burning oil at midnight means staying up late to work.",
+   "Before exams, the work is study. The answer is “studied late into the night”."
+  ],
+  "wrong": {
+   "wasted a lot of money": "The idiom is about time and effort, not wasting money.",
+   "cooked her meals at night": "This reads “oil” as cooking oil, but the idiom is about a lamp.",
+   "lost all hope of passing": "It shows hard work, not losing hope."
+  },
+  "tip": "Picture a lamp burning at night next to a book.",
+  "words": [
+   [
+    "midnight",
+    "12 o’clock at night"
+   ]
+  ],
+  "rules": [
+   "idioms-voice-speech/idioms/not-word-by-word"
+  ]
+ },
+ "paper-8-reasoning-1": {
+  "answer": "CANAL",
+  "ask": "BRIDGE is written as EULGJH. We must find the word that is written as FDQDO.",
+  "steps": [
+   "Compare the letters: B to E is + 3 and R to U is + 3.",
+   "I to L, D to G, G to J and E to H are also + 3.",
+   "So coding moves each letter 3 places forward.",
+   "To decode, do the opposite and move 3 places back.",
+   "F gives C, D gives A, Q gives N, D gives A, O gives L. The word is CANAL."
+  ],
+  "wrong": {
+   "CABAL": "CABAL would be coded as FDEDO, so its third letter does not match.",
+   "CAMEL": "CAMEL would be coded as FDPHO, which is different.",
+   "PANEL": "PANEL would be coded as SDQHO, so the first letter is already wrong."
+  },
+  "tip": "Decoding means going backwards. Check the first and third letters of each option.",
+  "words": [
+   [
+    "decode",
+    "turn the code back into the word"
+   ]
+  ],
+  "rules": [
+   "coding-decoding/letter-shift/shift-code"
+  ]
+ },
+ "paper-8-reasoning-2": {
+  "answer": "36",
+  "ask": "The series is 128, 64, 96, 48, 72. We must find the next number.",
+  "steps": [
+   "128 to 64 is ÷ 2.",
+   "64 to 96 is × 1.5, because 64 × 1.5 = 96.",
+   "96 to 48 is ÷ 2 again, and 48 × 1.5 = 72.",
+   "So the two steps take turns. The last step was × 1.5.",
+   "The next step is ÷ 2, so 72 ÷ 2 = 36."
+  ],
+  "wrong": {
+   "108": "108 is 72 × 1.5, which uses the same step twice in a row.",
+   "24": "24 is 72 ÷ 3, but the series never divides by 3.",
+   "54": "54 comes from taking away a quarter of 72, which is not a step here."
+  },
+  "tip": "When numbers go down and up, look for two steps taking turns.",
+  "words": [
+   [
+    "series",
+    "numbers in a row that follow a rule"
+   ]
+  ],
+  "rules": [
+   "series/mixed/rules-that-take-turns"
+  ]
+ },
+ "paper-8-reasoning-3": {
+  "answer": "Only I follows",
+  "ask": "Facts are given about phones, warranty and bills. We check two conclusions.",
+  "steps": [
+   "Every City Mobiles phone has a one-year warranty.",
+   "“No phone with a one-year warranty is sold without a bill” means all such phones are sold with a bill.",
+   "So City Mobiles phone, then warranty, then bill. Conclusion I is true.",
+   "II turns it around: every phone with a bill has a warranty.",
+   "A phone with a bill may have a six-month warranty or none. So II is not sure. Only I follows."
+  ],
+  "wrong": {
+   "Only II follows": "II reverses the rule. A bill does not prove a warranty.",
+   "Both follow": "Both cannot be taken, because II is not supported.",
+   "Neither follows": "Saying neither misses the clear chain from City Mobiles to the bill."
+  },
+  "tip": "Change “no A is without B” to “every A has B”. Then follow the chain.",
+  "words": [
+   [
+    "warranty",
+    "a promise to repair for some time"
+   ]
+  ],
+  "rules": [
+   "critical-reasoning/conclusions/if-then"
+  ]
+ },
+ "paper-8-reasoning-4": {
+  "answer": "7",
+  "ask": "A family has a couple, their three children with partners, and grandchildren. We count the females.",
+  "steps": [
+   "Oldest level: Suresh and Tulsi. Female: Tulsi, that is 1.",
+   "Their children: two sons and one daughter. Female: the daughter, 1.",
+   "Each son has a wife. Females: 2 wives. The daughter’s husband is male.",
+   "Each of the 3 young couples has one girl. Females: 3 granddaughters.",
+   "Total females = 1 + 1 + 2 + 3 = 7."
+  ],
+  "wrong": {
+   "6": "6 leaves out one female, often Tulsi or the daughter.",
+   "8": "8 counts an extra woman, such as giving the daughter a wife instead of a husband.",
+   "5": "5 counts only the daughters-in-law and granddaughters, 2 + 3 = 5."
+  },
+  "tip": "Count level by level: grandparents, children and partners, grandchildren.",
+  "words": [
+   [
+    "couple",
+    "two married people"
+   ]
+  ],
+  "rules": [
+   "blood-relations/family-tree/draw-the-tree"
+  ]
+ },
+ "paper-8-reasoning-5": {
+  "answer": "Both together, not either alone",
+  "ask": "Nikhil joined in June. We must find the exact date using two memories.",
+  "steps": [
+   "Test statement I alone. After 11 and before 14 June means 12 or 13. Two dates, so not enough.",
+   "Test statement II alone. After 12 and before 16 June means 13, 14 or 15. Three dates, so not enough.",
+   "Use both. Look for dates in both lists.",
+   "Only 13 June is in both.",
+   "So both statements together are needed, not either alone."
+  ],
+  "wrong": {
+   "Statement I alone": "Statement I alone leaves two dates, 12 and 13.",
+   "Statement II alone": "Statement II alone leaves three dates.",
+   "Not sufficient even together": "Together they give exactly one date, so they are sufficient."
+  },
+  "tip": "Write both date lists and find the common one.",
+  "words": [
+   [
+    "after and before",
+    "the two end dates are not included"
+   ]
+  ],
+  "rules": [
+   "data-sufficiency/reasoning/try-to-break-it"
+  ]
+ },
+ "paper-8-reasoning-6": {
+  "answer": "Cube with R in front, Q on top, S on the right",
+  "ask": "A step shaped net is folded into a cube. We must pick the cube that can be made.",
+  "steps": [
+   "Fold the net with R at the bottom in your mind. P, Q, S become side walls, T another side and U the top.",
+   "The opposite pairs are P with S, Q with T and R with U.",
+   "A picture shows front, top and right. These three touch, so no pair can appear.",
+   "The cube with R in front, Q on top and S on the right has no pair.",
+   "In the net, Q is above R and S is to the right of R, so the places also match."
+  ],
+  "wrong": {
+   "Cube with R in front, U on top, S on the right": "The cube with R, U and S shows both R and U, which are opposite.",
+   "Cube with P in front, S on top, T on the right": "The cube with P, S and T has both P and S.",
+   "Cube with Q in front, R on top, T on the right": "The cube with Q, R and T has both Q and T."
+  },
+  "tip": "Cross out any picture with an opposite pair. Only one is left here.",
+  "words": [
+   [
+    "ignore",
+    "do not care about"
+   ]
+  ],
+  "rules": [
+   "visual-reasoning/cubes-dice/net-skip-one"
+  ]
+ },
+ "paper-8-reasoning-7": {
+  "answer": "S",
+  "ask": "Eight people sit around a square table, some at corners and some at sides. We find who is opposite Q.",
+  "steps": [
+   "Corners and side places come one after another. Count clockwise with P at 0. Corners face in, so their left is clockwise. Side people face out, so their right is clockwise.",
+   "U is third to the left of P, so U is place 3. R is opposite P, place 4.",
+   "V is left of R, place 5. S is right of V, who faces out, so place 6.",
+   "W is right of P, which is anticlockwise, place 7.",
+   "T is not at a corner, so T is place 1 and Q is place 2.",
+   "Order: P, T, Q, U, R, V, S, W. Opposite Q is 4 places on, which is S."
+  ],
+  "wrong": {
+   "R": "R is opposite P, not Q.",
+   "W": "W sits opposite U.",
+   "V": "V sits opposite T."
+  },
+  "tip": "Mark even places as corners. Decide left and right for each person from the facing.",
+  "words": [
+   [
+    "outward",
+    "away from the centre"
+   ]
+  ],
+  "rules": [
+   "seating-arrangement/circles/facing-the-centre",
+   "seating-arrangement/circles/facing-outside"
+  ]
+ },
+ "paper-8-reasoning-8": {
+  "answer": "U",
+  "ask": "With the same square table, we must find who is second to the right of T.",
+  "steps": [
+   "The clockwise order is P, T, Q, U, R, V, S, W.",
+   "P, Q, R and S are at corners. T, U, V and W are at the middle of sides.",
+   "T is at a side, so T faces outward.",
+   "For a person facing outward, right goes clockwise.",
+   "One place clockwise from T is Q and two places is U."
+  ],
+  "wrong": {
+   "W": "W is two places the other way, which is the left of T.",
+   "Q": "Q is only the first place to the right of T.",
+   "R": "R is three places to the right of T."
+  },
+  "tip": "Always check which way the person faces before moving left or right.",
+  "words": [
+   [
+    "second to the right",
+    "two places away on the right"
+   ]
+  ],
+  "rules": [
+   "seating-arrangement/circles/facing-outside"
+  ]
+ },
+ "paper-8-reasoning-9": {
+  "answer": "W",
+  "ask": "In the same seating, we must find who is just left of S.",
+  "steps": [
+   "The clockwise order is P, T, Q, U, R, V, S, W.",
+   "S is in an even place counting P as 0, so S sits at a corner.",
+   "Corner people face the centre.",
+   "Facing the centre, the left side is clockwise.",
+   "The next person clockwise after S is W."
+  ],
+  "wrong": {
+   "V": "V sits just before S, which is on the right of S.",
+   "R": "R is two places from S on the other side.",
+   "P": "P is two places from S, after W."
+  },
+  "tip": "Facing in: left is clockwise. Facing out: left is anticlockwise.",
+  "words": [
+   [
+    "immediately",
+    "right next to"
+   ]
+  ],
+  "rules": [
+   "seating-arrangement/circles/facing-the-centre"
+  ]
+ },
+ "paper-8-reasoning-10": {
+  "answer": "13 km",
+  "ask": "Two people walk from the same stop in different directions. We find the straight distance between them.",
+  "steps": [
+   "Rafi goes 7 km north and 4 km east.",
+   "Sonu goes 5 km south and 1 km west.",
+   "North to south gap = 7 + 5 = 12 km, since they went opposite ways.",
+   "East to west gap = 4 + 1 = 5 km.",
+   "Distance = √(12² + 5²) = √(144 + 25) = √169 = 13 km."
+  ],
+  "wrong": {
+   "12 km": "12 km is only the north to south gap.",
+   "15 km": "15 km does not fit 12 and 5. It would need a side gap of 9, since 15² − 12² = 81.",
+   "17 km": "17 km adds 12 and 5 instead of using the straight line."
+  },
+  "tip": "Remember the set 5, 12, 13.",
+  "words": [
+   [
+    "straight line",
+    "the shortest way between two places"
+   ]
+  ],
+  "rules": [
+   "direction-sense/distance/shortest-distance",
+   "direction-sense/distance/common-triples"
+  ]
+ },
+ "paper-8-reasoning-11": {
+  "answer": "Only II follows",
+  "ask": "We have facts about pins, nails, tools and toys. We check two conclusions.",
+  "steps": [
+   "Some pins are nails.",
+   "All nails are tools, so those pins are tools. Conclusion II is true.",
+   "No tool is a toy, so the pin nails are not toys.",
+   "But other pins, which are not nails, may be toys.",
+   "So “No pin is a toy” is not sure. Only II follows."
+  ],
+  "wrong": {
+   "Only I follows": "I says too much. It covers all pins, but we know only about the nail pins.",
+   "Both follow": "Both cannot be taken since I can be false.",
+   "Neither follows": "II is certain from the chain pin, nail, tool."
+  },
+  "tip": "A “Some” start can never give a “No” conclusion.",
+  "words": [
+   [
+    "tool",
+    "a thing used to do work"
+   ]
+  ],
+  "rules": [
+   "syllogism/three-statements/link-by-link"
+  ]
+ },
+ "paper-8-reasoning-12": {
+  "answer": "1 year",
+  "ask": "Ages of four people are compared. We must find how much older Qasim is than Nita.",
+  "steps": [
+   "Let Omar’s age be n. Everyone else is linked to him or to Pavan.",
+   "Nita is 4 years older than Omar, so Nita = n + 4.",
+   "Omar is 3 years younger than Pavan, so Pavan = n + 3.",
+   "Qasim is 2 years older than Pavan, so Qasim = n + 5.",
+   "Difference = (n + 5) − (n + 4) = 1 year."
+  ],
+  "wrong": {
+   "2 years": "2 years is the gap between Qasim and Pavan.",
+   "5 years": "5 years is the gap between Qasim and Omar.",
+   "3 years": "3 years is the gap between Pavan and Omar."
+  },
+  "tip": "Put a simple number, like Omar = 10. Then Nita is 14 and Qasim is 15.",
+  "words": [
+   [
+    "younger",
+    "smaller in age"
+   ]
+  ],
+  "rules": [
+   "ranking-order/comparison/one-line-with-signs"
+  ]
+ },
+ "paper-8-reasoning-13": {
+  "answer": "Only II is implicit",
+  "ask": "A canteen will take only UPI payments. We check which assumption it makes.",
+  "steps": [
+   "An assumption is something believed without being said.",
+   "For I, it says food will become cheaper. The notice is only about how to pay.",
+   "So I is not needed.",
+   "For II, a canteen needs its customers to be able to pay. If most could not use UPI, the rule would fail.",
+   "So only II is implicit."
+  ],
+  "wrong": {
+   "Only I is implicit": "Prices are not mentioned anywhere, so I cannot be assumed.",
+   "Both are implicit": "Taking both adds the price idea, which the notice never uses.",
+   "Neither is implicit": "II is needed for the rule to work, so neither is wrong."
+  },
+  "tip": "Ignore assumptions that bring a new topic, like price here.",
+  "words": [
+   [
+    "canteen",
+    "a place in an office or college that sells food"
+   ]
+  ],
+  "rules": [
+   "critical-reasoning/assumptions/assumption",
+   "critical-reasoning/assumptions/notice-advice-advertisement"
+  ]
+ },
+ "paper-8-reasoning-14": {
+  "answer": "27 3/11 minutes past 2",
+  "ask": "Between 2 and 3 o’clock the hands make 90°. We must find the time.",
+  "steps": [
+   "At 2:00 the hour hand is at 2, so the minute hand is 60° behind it.",
+   "To make a right angle, the minute hand can go 90° ahead of the hour hand.",
+   "So it must gain 60° + 90° = 150°.",
+   "It gains 6° − 0.5° = 5.5° each minute.",
+   "Time = 150 ÷ 5.5 = 27 3/11 minutes. So the answer is 27 3/11 minutes past 2."
+  ],
+  "wrong": {
+   "10 10/11 minutes past 2": "10 10/11 minutes past 2 is when the two hands meet, a gain of only 60°.",
+   "43 7/11 minutes past 2": "43 7/11 minutes past 2 is when the hands are opposite, a gain of 240°.",
+   "25 minutes past 2": "25 minutes past 2 comes from 150 ÷ 6 = 25 and forgets that the hour hand also moves."
+  },
+  "tip": "Minutes = gain × 2/11. Here 150 × 2/11 = 300/11.",
+  "words": [
+   [
+    "right angle",
+    "an angle of 90°"
+   ]
+  ],
+  "rules": [
+   "clocks-calendars/angles/time-for-a-given-angle"
+  ]
+ },
+ "paper-8-reasoning-15": {
+  "answer": "8",
+  "ask": "A sheet is folded twice and 2 holes are punched. A corner is then cut off. We count the holes.",
+  "steps": [
+   "One fold makes 2 layers. A second fold makes 4 layers.",
+   "Each punch goes through all 4 layers and makes 4 holes.",
+   "There are 2 punches, so 2 × 4 = 8 holes.",
+   "The corner is cut without touching any hole.",
+   "So no hole is removed or added. The answer is 8."
+  ],
+  "wrong": {
+   "4": "4 counts only one punch through 4 layers.",
+   "6": "6 takes away 2 holes for the cut corner, but the cut touched none.",
+   "12": "12 would need 6 layers, and two folds give only 4."
+  },
+  "tip": "Holes = punches × 2 for each fold. Ignore details that change nothing.",
+  "words": [
+   [
+    "punched",
+    "a hole is pressed through"
+   ]
+  ],
+  "rules": [
+   "visual-reasoning/paper-folding/count-the-layers"
+  ]
+ },
+ "paper-8-reasoning-16": {
+  "answer": "Uncle",
+  "ask": "Signs show relations. We must find how X is related to W.",
+  "steps": [
+   "$ means “father of”, & means “sister of”, @ means “husband of”.",
+   "Z $ W: Z is the father of W.",
+   "Y & Z: Y is the sister of Z. So Y is the aunt of W.",
+   "X @ Y: X is the husband of Y.",
+   "The husband of one’s aunt is called uncle. So X is W’s uncle."
+  ],
+  "wrong": {
+   "Father": "The father of W is Z, not X.",
+   "Brother": "A brother would be a child of Z, but X is married to Z’s sister.",
+   "Grandfather": "A grandfather is two generations above, but X is in the same generation as Z."
+  },
+  "tip": "Read from the right side: first find W’s father, then move left.",
+  "words": [
+   [
+    "uncle",
+    "father’s or mother’s brother, or an aunt’s husband"
+   ]
+  ],
+  "rules": [
+   "blood-relations/coded/read-one-sign-at-a-time"
+  ]
+ },
+ "paper-8-reasoning-17": {
+  "answer": "ra fa ja",
+  "ask": "Three sentences are coded. We must build the code for “they like chess”.",
+  "steps": [
+   "“play” is in sentences 1 and 2. The common code of “ta na ja” and “ra sa na” is na.",
+   "“we” is in sentences 1 and 3. The common code of “ta na ja” and “fa ta sa” is ta.",
+   "“cards” is in sentences 2 and 3. The common code of “ra sa na” and “fa ta sa” is sa.",
+   "In sentence 1, the word left is chess and its code is ja.",
+   "In sentence 2, “they” is ra. In sentence 3, “like” is fa.",
+   "So “they like chess” is ra fa ja."
+  ],
+  "wrong": {
+   "ra fa ta": "ra fa ta uses ta, which means “we”, not “chess”.",
+   "ra sa ja": "ra sa ja uses sa, which means “cards”, not “like”.",
+   "na fa ja": "na fa ja uses na, which means “play”, not “they”."
+  },
+  "tip": "First find the three shared words. The rest come by crossing out.",
+  "words": [
+   [
+    "in any order",
+    "the code position does not match the word position"
+   ]
+  ],
+  "rules": [
+   "coding-decoding/sentence-codes/sentence-code",
+   "coding-decoding/sentence-codes/cross-out-what-you-know"
+  ]
+ },
+ "paper-8-reasoning-18": {
+  "answer": "Only I follows",
+  "ask": "Some lamps are bulbs and some bulbs are not wires. We check two possibilities.",
+  "steps": [
+   "A possibility is true if one drawing allows it without breaking a statement.",
+   "For I, put the whole bulb circle inside the lamp circle.",
+   "Then some lamps are still bulbs. Nothing is broken. So I is possible.",
+   "For II, we are told some bulbs are not wires.",
+   "So all bulbs can never be wires. II is not possible.",
+   "Only I follows."
+  ],
+  "wrong": {
+   "Only II follows": "II clashes with the second statement directly.",
+   "Both follow": "Both cannot be taken since II is impossible.",
+   "Neither follows": "I can happen without breaking any rule, so neither is wrong."
+  },
+  "tip": "A “some are not” statement kills the matching “all are” possibility.",
+  "words": [
+   [
+    "possibility",
+    "something that can happen"
+   ]
+  ],
+  "rules": [
+   "syllogism/possibility/possibility"
+  ]
+ },
+ "paper-8-reasoning-19": {
+  "answer": "23",
+  "ask": "90 homes are surveyed about Hindi and English newspapers. We find homes with neither.",
+  "steps": [
+   "52 homes get Hindi. Some of them also get English.",
+   "15 homes get only English, so they are not in the 52.",
+   "Homes with at least one paper = 52 + 15 = 67.",
+   "Homes with neither = 90 − 67.",
+   "That is 23."
+  ],
+  "wrong": {
+   "13": "13 comes from 90 − 52 − 40 + 15 = 13, which treats 15 as the number with both.",
+   "38": "38 is 90 − 52 = 38, homes without Hindi. Some of them get English.",
+   "48": "48 does not come from any correct group. 67 homes get a paper, so only 23 are left."
+  },
+  "tip": "“Only English” plus all Hindi gives everyone with a paper. The total 40 is not needed.",
+  "words": [
+   [
+    "neither",
+    "not one and not the other"
+   ]
+  ],
+  "rules": [
+   "quick-puzzles/venn/two-sets"
+  ]
+ },
+ "paper-8-reasoning-20": {
+  "answer": "153",
+  "ask": "The series is 3, 7, 16, 35, 74. We must find the next number.",
+  "steps": [
+   "Each number is about double the one before. So try × 2 first.",
+   "3 × 2 + 1 = 7 and 7 × 2 + 2 = 16.",
+   "16 × 2 + 3 = 35 and 35 × 2 + 4 = 74.",
+   "So the added number grows by 1 each time.",
+   "Next: 74 × 2 + 5 = 153."
+  ],
+  "wrong": {
+   "148": "148 is only 74 × 2 and adds nothing.",
+   "152": "152 adds 4 again instead of 5.",
+   "149": "149 adds only 1 after doubling."
+  },
+  "tip": "Gaps are 4, 9, 19, 39. Each new gap is double plus 1, so the next is 79. 74 + 79 = 153.",
+  "words": [
+   [
+    "double",
+    "two times"
+   ]
+  ],
+  "rules": [
+   "series/patterns/multiplying-squares-and-primes"
+  ]
+ },
+ "paper-8-advanced-1": {
+  "answer": "2",
+  "ask": "Two numbers have HCF 12 and sum 120. Count the pairs.",
+  "steps": [
+   "HCF 12 means both are multiples of 12: 12a and 12b.",
+   "12a + 12b = 120, so a + b = 10.",
+   "a and b must share no factor, or the HCF would be bigger than 12.",
+   "Pairs with sum 10: (1,9), (2,8), (3,7), (4,6), (5,5).",
+   "Only (1,9) and (3,7) share no factor.",
+   "So there are 2 pairs: 12 and 108, 36 and 84."
+  ],
+  "wrong": {
+   "5": "5 counts all pairs with sum 10, even those with a common factor.",
+   "4": "4 removes only (5,5), but (2,8) and (4,6) also share 2.",
+   "3": "3 keeps (5,5), whose common factor is 5."
+  },
+  "tip": "Divide the sum by the HCF, then count coprime pairs.",
+  "words": [
+   [
+    "HCF",
+    "the biggest number dividing both"
+   ]
+  ],
+  "rules": [
+   "number-theory/factors-factorials/factors-with-a-condition"
+  ]
+ },
+ "paper-8-advanced-2": {
+  "answer": "10",
+  "ask": "xy + x + y = 34 with positive whole numbers. Find x + y.",
+  "steps": [
+   "Add 1 to both sides: xy + x + y + 1 = 35.",
+   "The left side factorises: (x + 1)(y + 1) = 35.",
+   "x and y are at least 1, so each bracket is at least 2.",
+   "35 = 5 × 7, so the brackets are 5 and 7.",
+   "x = 4 and y = 6, or the reverse.",
+   "x + y = 10."
+  ],
+  "wrong": {
+   "12": "12 is 5 + 7, the sum of the brackets. Take away 2.",
+   "11": "11 does not work: pairs adding to 11 give xy = 23, and no whole numbers do that.",
+   "14": "14 would need xy = 20, and the only whole pairs with product 20 do not add to 14."
+  },
+  "tip": "Remember (x + 1)(y + 1) = xy + x + y + 1.",
+  "words": [
+   [
+    "positive whole numbers",
+    "1, 2, 3 and so on"
+   ]
+  ]
+ },
+ "paper-8-advanced-3": {
+  "answer": "150",
+  "ask": "Five different laptops go to three interns, each at least one. Count the ways.",
+  "steps": [
+   "Each laptop can go to any of 3 interns: 3⁵ = 243.",
+   "Take away cases where one chosen intern gets nothing: 3 × 2⁵ = 96.",
+   "Cases where two interns get nothing were taken away twice.",
+   "There are 3 such cases, so add them back.",
+   "243 − 96 + 3 = 150."
+  ],
+  "wrong": {
+   "243": "243 ignores “at least one”.",
+   "6": "6 is 3 × 2 × 1, only the ways to order the interns.",
+   "60": "60 is 5 × 4 × 3. It gives one each but forgets the other 2 laptops."
+  },
+  "tip": "Check groups: 3+1+1 gives 60 ways and 2+2+1 gives 90, together 150.",
+  "words": [
+   [
+    "intern",
+    "a trainee"
+   ]
+  ],
+  "rules": [
+   "counting-probability/distribution/different-items",
+   "counting-probability/distribution/take-away-what-is-not-allowed"
+  ]
+ },
+ "paper-8-advanced-4": {
+  "answer": "26",
+  "ask": "A rider goes 5 east and 3 north. One crossing at (2, 1) is closed. Count the routes.",
+  "steps": [
+   "Every route has 8 moves, 3 of them north: 8C3 = 56.",
+   "Now count routes through the closed crossing.",
+   "Shop to crossing: 2 east, 1 north, so 3C1 = 3 ways.",
+   "Crossing to house: 3 east, 2 north, so 5C2 = 10 ways.",
+   "Through it: 3 × 10 = 30.",
+   "Allowed routes = 56 − 30 = 26."
+  ],
+  "wrong": {
+   "56": "56 ignores the closed crossing.",
+   "30": "30 is the number of routes through the closed crossing.",
+   "43": "43 is 56 − 13. It adds 3 and 10 instead of multiplying."
+  },
+  "tip": "Bad routes = ways to the point × ways from the point.",
+  "words": [
+   [
+    "block",
+    "the distance between two streets"
+   ]
+  ],
+  "rules": [
+   "counting-probability/arrangements/grid-paths"
+  ]
+ },
+ "paper-8-advanced-5": {
+  "answer": "11",
+  "ask": "Men and women dig a pond. The men leave after 9 days. How long do the women need for the rest?",
+  "steps": [
+   "8 men × 12 days = 96 man-days. 12 women × 16 days = 192 woman-days.",
+   "So 96 man-days equal 192 woman-days: one man = 2 women.",
+   "4 men + 6 women = 8 + 6 = 14 women.",
+   "In 9 days they do 14 × 9 = 126 woman-days.",
+   "Work left = 192 − 126 = 66.",
+   "6 women need 66 ÷ 6 = 11 days."
+  ],
+  "wrong": {
+   "20": "20 is 9 + 11, the total days from the start.",
+   "17": "17 takes a man as equal to one woman: 10 women do 90 in 9 days, and the 102 left take 6 women 17 days.",
+   "23": "23 forgets the men in the first 9 days: 6 women do 54, and the 138 left take them 23 days."
+  },
+  "tip": "Turn everyone into women first.",
+  "words": [
+   [
+    "man-days",
+    "number of men × days"
+   ]
+  ],
+  "rules": [
+   "advanced-arithmetic/work/units-stage-by-stage"
+  ]
+ },
+ "paper-8-advanced-6": {
+  "answer": "150 km",
+  "ask": "Stations are 330 km apart. One train starts at 8 am at 60 km/h, the other at 9 am at 75 km/h. How far from the second station do they meet?",
+  "steps": [
+   "From 8 to 9 am the first train goes 60 km.",
+   "Gap left at 9 am = 330 − 60 = 270 km.",
+   "They move towards each other: 60 + 75 = 135 km each hour.",
+   "Time to meet = 270 ÷ 135 = 2 hours.",
+   "The second train goes 75 × 2 = 150 km in that time."
+  ],
+  "wrong": {
+   "180 km": "180 km is the distance of the first train, 60 + 120.",
+   "165 km": "165 km is half of 330. The speeds are different, so they do not meet in the middle.",
+   "135 km": "135 km is the distance both cover in one hour."
+  },
+  "tip": "First cover the head start, then add the speeds.",
+  "words": [
+   [
+    "towards",
+    "in the direction of"
+   ]
+  ],
+  "rules": [
+   "advanced-arithmetic/motion/head-start"
+  ]
+ },
+ "paper-8-advanced-7": {
+  "answer": "₹1,600",
+  "ask": "100 plates at ₹15. Each ₹1 rise sells 4 fewer. Find the biggest daily collection.",
+  "steps": [
+   "Let the price rise by ₹x. Price = 15 + x, plates = 100 − 4x.",
+   "Money = (15 + x)(100 − 4x).",
+   "It is 0 when x = −15 or x = 25.",
+   "This curve is highest halfway between: x = (−15 + 25) ÷ 2 = 5.",
+   "Price = ₹20 and plates = 80.",
+   "20 × 80 = ₹1,600."
+  ],
+  "wrong": {
+   "₹1,500": "₹1,500 is today’s collection, 15 × 100.",
+   "₹1,596": "₹1,596 is at a rise of 4 or 6, just beside the peak: 19 × 84.",
+   "₹2,000": "₹2,000 would be 20 × 100, but sales drop when price rises."
+  },
+  "tip": "The maximum is at the middle of the two zero points.",
+  "words": [
+   [
+    "collect",
+    "take in money"
+   ]
+  ],
+  "rules": [
+   "algebra-geometry/equations/between-or-outside-the-roots"
+  ]
+ },
+ "paper-8-advanced-8": {
+  "answer": "15,000",
+  "ask": "A factory starts in 2020 with no stock. Find the unsold cars at the end of 2023. Read the bar chart.",
+  "steps": [
+   "Made 2020 to 2023: 40 + 45 + 50 + 50 = 185 thousand.",
+   "Sold 2020 to 2023: 30 + 39 + 45 + 56 = 170 thousand.",
+   "Unsold = 185 − 170 = 15 thousand.",
+   "In cars this is 15,000."
+  ],
+  "wrong": {
+   "6,000": "6,000 is 56 − 50 in 2023 alone.",
+   "21,000": "21,000 is the stock at the end of 2022: 10 + 6 + 5.",
+   "12,000": "12,000 is 245 − 233, the total for all five years up to 2024."
+  },
+  "tip": "Keep adding made minus sold year by year: 10, 16, 21, 15.",
+  "words": [
+   [
+    "stock",
+    "goods not yet sold"
+   ]
+  ],
+  "rules": [
+   "advanced-di/charts/revenue"
+  ]
+ },
+ "paper-8-advanced-9": {
+  "answer": "2021",
+  "ask": "Find the year in which sales rose by the biggest percent over the year before.",
+  "steps": [
+   "Percentage rise = rise ÷ previous year’s sales × 100.",
+   "2021: from 30 to 39, 9 ÷ 30 = 30%.",
+   "2022: from 39 to 45, about 15%.",
+   "2023: from 45 to 56, about 24%.",
+   "2024: from 56 to 63, 12.5%.",
+   "The largest is 30%, so 2021."
+  ],
+  "wrong": {
+   "2023": "2023 has the biggest rise in cars, 11 thousand, but only about 24%.",
+   "2022": "2022 rose only about 15%.",
+   "2024": "2024 rose only 12.5%, the smallest."
+  },
+  "tip": "A small starting value makes a rise large in percent.",
+  "words": [
+   [
+    "over the year before",
+    "compared with the last year"
+   ]
+  ],
+  "rules": [
+   "advanced-di/charts/percent-or-points"
+  ]
+ },
+ "paper-8-advanced-10": {
+  "answer": "₹200 crore",
+  "ask": "Making a car costs ₹5 lakh and selling gives ₹6 lakh. In 2022, how much more came in than went out?",
+  "steps": [
+   "From the chart, 2022: made 50,000, sold 45,000.",
+   "Money from sales = 45,000 × 6 lakh = 2,70,000 lakh = ₹2,700 crore.",
+   "Money spent = 50,000 × 5 lakh = 2,50,000 lakh = ₹2,500 crore.",
+   "Difference = ₹200 crore."
+  ],
+  "wrong": {
+   "₹450 crore": "₹450 crore is 45,000 × 1 lakh. It charges cost only for cars sold.",
+   "₹500 crore": "₹500 crore is 50,000 × 1 lakh. It takes all made cars as sold.",
+   "₹20 crore": "₹20 crore is a unit slip: 100 lakh make 1 crore, so 20,000 lakh are 200 crore."
+  },
+  "tip": "Spending is on cars made, income is on cars sold.",
+  "words": [
+   [
+    "receive",
+    "get"
+   ]
+  ],
+  "rules": [
+   "advanced-di/charts/revenue"
+  ]
+ },
+ "paper-8-advanced-11": {
+  "answer": "Jaya",
+  "ask": "Four people joined in 2021 to 2024, with different departments and cities. Find who works in Legal.",
+  "steps": [
+   "Design joined last, so Design is 2024.",
+   "Finance joined one year after Lavanya, and Finance cannot be 2024.",
+   "Jaya joined before Lavanya. So Jaya is 2021, Lavanya 2022, Finance 2023.",
+   "Kabir is not in Finance, so Ishan is in Finance (2023).",
+   "Kabir is then 2024, in Design.",
+   "Lavanya is not in Legal, so Lavanya is in Support and Jaya in Legal."
+  ],
+  "wrong": {
+   "Ishan": "Ishan works in Finance.",
+   "Lavanya": "Lavanya is excluded from Legal by a clue.",
+   "Kabir": "Kabir is not in Legal by a clue."
+  },
+  "tip": "Fix the years first. Departments then follow.",
+  "words": [
+   [
+    "joined",
+    "started work"
+   ]
+  ],
+  "rules": [
+   "complex-arrangements/schedules/grid-method"
+  ]
+ },
+ "paper-8-advanced-12": {
+  "answer": "Agra",
+  "ask": "Using the same plan, find Lavanya’s city.",
+  "steps": [
+   "Jaya joined in 2021, Lavanya in 2022, Ishan in 2023, Kabir in 2024.",
+   "Kochi joined in 2021, so Jaya is from Kochi.",
+   "Ishan is from Pune.",
+   "Delhi joined after Pune, so it is Kabir in 2024.",
+   "The only city left, Agra, goes to Lavanya."
+  ],
+  "wrong": {
+   "Delhi": "Delhi is Kabir’s city, since it must be after 2023.",
+   "Kochi": "Kochi is Jaya’s city.",
+   "Pune": "Pune is Ishan’s city."
+  },
+  "tip": "Give the fixed cities first; the last one is left over.",
+  "words": [
+   [
+    "department",
+    "a section of a company"
+   ]
+  ],
+  "rules": [
+   "complex-arrangements/schedules/last-one-left"
+  ]
+ },
+ "paper-8-advanced-13": {
+  "answer": "3",
+  "ask": "Find how many years after the Kochi person the Delhi person joined.",
+  "steps": [
+   "The Kochi person joined in 2021. That is Jaya.",
+   "The Delhi person joined after the Pune person (Ishan, 2023).",
+   "So the Delhi person joined in 2024.",
+   "2024 − 2021 = 3 years."
+  ],
+  "wrong": {
+   "1": "1 is the gap between Pune (2023) and Delhi (2024).",
+   "2": "2 is the gap between Kochi (2021) and Pune (2023).",
+   "4": "4 counts all four years, but the gap is one less than that."
+  },
+  "tip": "Subtract the years. Do not count both end years.",
+  "words": [
+   [
+    "after",
+    "later than"
+   ]
+  ],
+  "rules": [
+   "complex-arrangements/schedules/grid-method"
+  ]
+ },
+ "paper-8-advanced-14": {
+  "answer": "8",
+  "ask": "PQ + QP must be a perfect square, with P and Q not 0. Count such numbers PQ.",
+  "steps": [
+   "PQ + QP = 11 × (P + Q).",
+   "11 is a prime, so for a square P + Q must also contain 11.",
+   "P + Q is at most 18, so P + Q = 11.",
+   "Then the sum is 121 = 11².",
+   "P can be 2 to 9 with Q = 11 − P.",
+   "The numbers are 29, 38, 47, 56, 65, 74, 83, 92. That is 8."
+  ],
+  "wrong": {
+   "4": "4 counts 29, 38, 47, 56 and forgets their reverses.",
+   "9": "9 counts every digit from 1 to 9 for P, but P = 1 would need Q = 10, which is not a digit.",
+   "11": "11 is the value of P + Q, not the number of numbers."
+  },
+  "tip": "A reverse sum is a square only when the digit sum is 11.",
+  "words": [
+   [
+    "perfect square",
+    "a number like 1, 4, 9, 121"
+   ]
+  ],
+  "rules": [
+   "cryptarithm-logic/letter-sums/two-digit-letters"
+  ]
+ },
+ "paper-8-advanced-15": {
+  "answer": "Nikhil",
+  "ask": "Four places, three speakers, each with one true and one false statement. Who came fourth?",
+  "steps": [
+   "Suppose Meena was second. Then Nikhil’s “I was second” and “Meena was third” are both false. Not allowed.",
+   "So Meena’s “I was second” is false, and “Pallavi was first” is true.",
+   "Om: “Pallavi was third” is false, so “I was second” is true.",
+   "Nikhil: “I was second” is false, so “Meena was third” is true.",
+   "Order: Pallavi, Om, Meena, Nikhil. Fourth is Nikhil."
+  ],
+  "wrong": {
+   "Om": "Om was second.",
+   "Meena": "Meena was third.",
+   "Pallavi": "Pallavi was first."
+  },
+  "tip": "Test the statement that appears in many lines, here “I was second”.",
+  "words": [
+   [
+    "ties",
+    "two people sharing one place"
+   ]
+  ],
+  "rules": [
+   "cryptarithm-logic/truth-games/assume-and-test"
+  ]
+ },
+ "paper-8-numerical-1": {
+  "answer": "500",
+  "ask": "One machine prints 150 books in 6 hours. We must find how many books two machines print in 10 hours.",
+  "steps": [
+   "One machine in one hour prints 150 ÷ 6 = 25 books.",
+   "Two machines print 25 × 2 = 50 books in one hour.",
+   "In 10 hours they print 50 × 10 = 500.",
+   "So the answer is 500."
+  ],
+  "wrong": {
+   "250": "250 is for one machine in 10 hours. There are two.",
+   "300": "300 is 2 × 150, doubling for machines but ignoring the 10 hours.",
+   "360": "360 does not fit: it would mean 18 books an hour for each machine, not 25."
+  },
+  "tip": "Find the rate for one machine for one hour first.",
+  "words": [
+   [
+    "such",
+    "of the same kind"
+   ]
+  ]
+ },
+ "paper-8-numerical-2": {
+  "answer": "10%",
+  "ask": "₹4,800 grows to ₹6,000 in 2 1/2 years at simple interest. We must find the yearly rate.",
+  "steps": [
+   "Interest = 6,000 − 4,800 = 1,200.",
+   "This comes in 2.5 years.",
+   "Interest for one year = 1,200 ÷ 2.5 = 480.",
+   "Rate = 480 ÷ 4,800 × 100 = 10. So the answer is 10%."
+  ],
+  "wrong": {
+   "25%": "25% is 1,200 ÷ 4,800, the whole growth over 2.5 years, not yearly.",
+   "8%": "8% comes from 1,200 ÷ 6,000 ÷ 2.5, using the final amount as the base.",
+   "12.5%": "12.5% is 25% ÷ 2, treating the time as 2 years."
+  },
+  "tip": "Total growth is 25%. Divide by 2.5 years: 10%.",
+  "words": [
+   [
+    "grow",
+    "become bigger"
+   ]
+  ]
+ },
+ "paper-8-numerical-3": {
+  "answer": "6√3",
+  "ask": "We must work out √75 + √48 − √27.",
+  "steps": [
+   "Take out the square numbers from each root.",
+   "√75 = √(25 × 3) = 5√3.",
+   "√48 = √(16 × 3) = 4√3.",
+   "√27 = √(9 × 3) = 3√3.",
+   "Add and subtract: (5 + 4 − 3)√3 = 6√3. So the answer is 6√3."
+  ],
+  "wrong": {
+   "12√3": "12√3 is 5 + 4 + 3. It adds the last part instead of subtracting.",
+   "4√3": "4√3 does not fit, since 5 + 4 − 3 is 6. It takes one part wrongly.",
+   "√96": "√96 is √(75 + 48 − 27). Roots cannot be added under one sign."
+  },
+  "tip": "All three become multiples of √3, so only add the numbers in front.",
+  "words": [
+   [
+    "value",
+    "the result"
+   ]
+  ],
+  "rules": [
+   "simplification/roots-decimals/take-out-squares"
+  ]
+ },
+ "paper-8-numerical-4": {
+  "answer": "0.98",
+  "ask": "The power fails with chance 0.2 and the generator with chance 0.1, independently. We must find the chance at least one works.",
+  "steps": [
+   "At least one working is the opposite of both failing.",
+   "Both fail with chance 0.2 × 0.1, because they are independent.",
+   "0.2 × 0.1 = 0.02.",
+   "At least one works = 1 − 0.02 = 0.98. So the answer is 0.98."
+  ],
+  "wrong": {
+   "0.72": "0.72 is 0.8 × 0.9, the chance that both work.",
+   "0.7": "0.7 is 1 − 0.2 − 0.1. It subtracts the chances instead of multiplying.",
+   "0.02": "0.02 is the chance that both fail, which is the opposite event."
+  },
+  "tip": "For at least one, find the chance of none and subtract from 1.",
+  "words": [
+   [
+    "independently",
+    "one does not affect the other"
+   ],
+   [
+    "at least one",
+    "one or both"
+   ]
+  ]
+ },
+ "paper-8-numerical-5": {
+  "answer": "32",
+  "ask": "A press has 5,000 sheets and each booklet uses 37. We must find how many more sheets give one more booklet.",
+  "steps": [
+   "Divide the sheets by 37.",
+   "37 × 135 = 4,995.",
+   "Left over = 5,000 − 4,995 = 5 sheets.",
+   "One booklet needs 37 sheets, and 5 are already there.",
+   "More sheets needed = 37 − 5 = 32. So the answer is 32."
+  ],
+  "wrong": {
+   "5": "5 is the number left over, not the number needed.",
+   "42": "42 is 37 + 5. The left over sheets must be subtracted.",
+   "27": "27 does not fit: 5 + 27 = 32 sheets, still less than 37."
+  },
+  "tip": "Needed = divisor − remainder.",
+  "words": [
+   [
+    "booklet",
+    "a small book"
+   ]
+  ]
+ },
+ "paper-8-numerical-6": {
+  "answer": "70",
+  "ask": "Cement, sand and gravel are mixed as 1 : 2 : 4 from 12, 20 and 44 bags. We must find the most bags that can be used.",
+  "steps": [
+   "One set uses 1 bag of cement, 2 of sand and 4 of gravel, 7 bags in all.",
+   "Cement allows 12 ÷ 1 = 12 sets.",
+   "Sand allows 20 ÷ 2 = 10 sets.",
+   "Gravel allows 44 ÷ 4 = 11 sets.",
+   "The smallest, 10 sets, is the limit. So 10 × 7 = 70 bags."
+  ],
+  "wrong": {
+   "84": "84 is 12 × 7, using cement as the limit. Then sand would need 24 bags.",
+   "76": "76 is 12 + 20 + 44, all the bags. They are not in the ratio.",
+   "77": "77 is 11 × 7, using gravel as the limit. Sand would need 22 bags."
+  },
+  "tip": "The answer must be a multiple of 7. Pick the material that runs out first.",
+  "words": [
+   [
+    "keeping to",
+    "following"
+   ]
+  ]
+ },
+ "paper-8-numerical-7": {
+  "answer": "62",
+  "ask": "A clerk found an average of 61 from 41 entries, but one mark of 21 was typed twice. We must find the right average for 40 students.",
+  "steps": [
+   "The wrong total = 41 × 61 = 2,501.",
+   "One extra 21 is in it, so remove it: 2,501 − 21 = 2,480.",
+   "The right count is 40 students.",
+   "Correct average = 2,480 ÷ 40 = 62. So the answer is 62."
+  ],
+  "wrong": {
+   "60.5": "60.5 does not fit: 40 × 60.5 = 2,420, which is 81 less than 2,501, not 21.",
+   "61.5": "61.5 comes from a slip: 40 × 61.5 = 2,460, which is 41 less than 2,501, not 21.",
+   "62.53": "62.53 is 2,501 ÷ 40. It changes the count but keeps the extra 21."
+  },
+  "tip": "The extra mark was 40 below 61. Removing it gives 40 ÷ 40 = 1 more: 62.",
+  "words": [
+   [
+    "entries",
+    "items typed in"
+   ]
+  ]
+ },
+ "paper-8-numerical-8": {
+  "answer": "1,575 m²",
+  "ask": "A plot is 10 m longer than wide, and fencing at ₹45 a metre costs ₹7,200. We must find its area.",
+  "steps": [
+   "Fence length = total cost ÷ cost per metre = 7,200 ÷ 45 = 160 m.",
+   "This is the perimeter, so length + width = 160 ÷ 2 = 80 m.",
+   "Length − width = 10.",
+   "So length = (80 + 10) ÷ 2 = 45 and width = 35.",
+   "Area = 45 × 35 = 1,575. So the answer is 1,575 m²."
+  ],
+  "wrong": {
+   "1,600 m²": "1,600 m² is a 40 × 40 square. It ignores the 10 m difference.",
+   "6,375 m²": "6,375 m² is 85 × 75, using the full perimeter 160 as length + width.",
+   "1,500 m²": "1,500 m² is 50 × 30, a gap of 20 m instead of 10 m."
+  },
+  "tip": "Area = 40² − 5² = 1,575, because the sides are 40 + 5 and 40 − 5.",
+  "words": [
+   [
+    "fencing",
+    "a wall or rail around land"
+   ]
+  ]
+ },
+ "paper-8-numerical-9": {
+  "answer": "₹1,470",
+  "ask": "A fan earns ₹150 with a 10% discount and ₹330 with no discount. We must find its cost.",
+  "steps": [
+   "The only difference between the two cases is the discount.",
+   "So 10% of the marked price = 330 − 150 = 180.",
+   "Marked price = 180 × 10 = 1,800.",
+   "With no discount the profit is 330, so cost = 1,800 − 330 = 1,470. So the answer is ₹1,470."
+  ],
+  "wrong": {
+   "₹1,800": "₹1,800 is the marked price, not the cost.",
+   "₹1,620": "₹1,620 is the price after discount. The profit of 150 is still inside it.",
+   "₹1,650": "₹1,650 is 1,800 − 150. It takes away the discount profit from the full marked price."
+  },
+  "tip": "Check: 1,620 − 1,470 = 150.",
+  "words": [
+   [
+    "marked price",
+    "price written on the item"
+   ]
+  ]
+ },
+ "paper-8-numerical-10": {
+  "answer": "41 and 12",
+  "ask": "Marks have mean 12 and spread 4. Every mark is tripled and then 5 is added. We must find the new mean and spread.",
+  "steps": [
+   "The mean follows both changes: 12 × 3 + 5 = 41.",
+   "Multiplying by 3 also makes the gaps between marks 3 times bigger.",
+   "So the standard deviation becomes 4 × 3 = 12.",
+   "Adding 5 moves all marks together, so the spread stays 12.",
+   "So the mean is 41 and the standard deviation is 12, written as 41 and 12."
+  ],
+  "wrong": {
+   "41 and 17": "41 and 17 adds 5 to the spread as well. Adding does not change spread.",
+   "36 and 12": "36 and 12 forgets to add 5 to the mean.",
+   "41 and 4": "41 and 4 forgets that multiplying by 3 also multiplies the spread."
+  },
+  "tip": "Mean gets both × and +. Spread gets only ×.",
+  "words": [
+   [
+    "standard deviation",
+    "how far the values are spread"
+   ]
+  ],
+  "rules": [
+   "statistics/changes/multiply-by-the-same-number",
+   "statistics/changes/add-the-same-number"
+  ]
+ },
+ "paper-8-numerical-11": {
+  "answer": "Tuesday",
+  "ask": "Three people visit the library every 6, 8 and 10 days. All met on a Monday. We must find the weekday of their next meeting.",
+  "steps": [
+   "They meet again after a number of days that 6, 8 and 10 all divide. The first such number is the LCM.",
+   "6 = 2 × 3, 8 = 2³ and 10 = 2 × 5. So LCM = 2³ × 3 × 5 = 120 days.",
+   "A week has 7 days, so find the extra days: 120 = 7 × 17 + 1.",
+   "Full weeks bring us back to Monday. Then 1 extra day gives Tuesday.",
+   "So the answer is Tuesday."
+  ],
+  "wrong": {
+   "Monday": "Monday would be right only if 120 divided by 7 exactly, but 1 day is left over.",
+   "Wednesday": "Wednesday means 2 extra days, but only 1 day is left after 17 weeks.",
+   "Sunday": "Sunday means going back 1 day. The extra day goes forward."
+  },
+  "tip": "Find the LCM, then keep only the remainder after dividing by 7.",
+  "words": [
+   [
+    "library",
+    "a place to read and borrow books"
+   ]
+  ]
+ },
+ "paper-8-numerical-12": {
+  "answer": "610",
+  "ask": "A company had 500 people at the start of 2021. The chart shows who joined and left. We must find the number at the end of 2023.",
+  "steps": [
+   "Only 2021, 2022 and 2023 are needed. Leave out 2024.",
+   "Joined: 120 + 150 + 90 = 360.",
+   "Left: 80 + 60 + 110 = 250.",
+   "People at the end = start + joined − left.",
+   "500 + 360 − 250 = 610. So the answer is 610."
+  ],
+  "wrong": {
+   "860": "860 is 500 + 360. It forgets the people who left.",
+   "695": "695 also counts 2024: 610 + 160 − 75 = 695.",
+   "650": "650 does not fit. The three years add 360 and remove 250, a rise of only 110, not 150."
+  },
+  "tip": "Find the net change each year: +40, +90, −20. Then add to 500.",
+  "words": [
+   [
+    "joined",
+    "started working there"
+   ]
+  ]
+ },
+ "paper-8-numerical-13": {
+  "answer": "62.5%",
+  "ask": "We must find the people who left as a percent of the people who joined, over four years.",
+  "steps": [
+   "From the chart, add all who joined: 120 + 150 + 90 + 160 = 520.",
+   "Add all who left: 80 + 60 + 110 + 75 = 325.",
+   "Left as a percent of joined: the base is joined.",
+   "325 ÷ 520 × 100 = 62.5. So the answer is 62.5%."
+  ],
+  "wrong": {
+   "68.94%": "68.94% is about the average of the four yearly percentages. The years have different sizes.",
+   "160%": "160% is 520 ÷ 325 × 100. It is joined as a percent of left, the wrong way round.",
+   "37.5%": "37.5% is 100 − 62.5, the part of joiners not matched by leavers."
+  },
+  "tip": "The word after percent of is always the bottom number.",
+  "words": [
+   [
+    "together",
+    "all added"
+   ]
+  ]
+ },
+ "paper-8-numerical-14": {
+  "answer": "28",
+  "ask": "A hawker sells half of his guavas plus 2 to three customers in turn and ends with none. We must find how many he had first.",
+  "steps": [
+   "It is easiest to go backwards from the end.",
+   "Each sale takes half and then 2 more. To undo it, first add 2 and then double.",
+   "Before the third customer: (0 + 2) × 2 = 4.",
+   "Before the second: (4 + 2) × 2 = 12.",
+   "Before the first: (12 + 2) × 2 = 28. So he had 28 guavas."
+  ],
+  "wrong": {
+   "24": "24 does not work: 24 gives 10, then 3, and then half of 3 is not a whole number.",
+   "16": "16 does not work: 16 gives 6, then 1. He runs out before the third sale.",
+   "32": "32 does not work: 32 gives 14, then 5, then a half guava, not zero."
+  },
+  "tip": "Undo in reverse order: add first, then double.",
+  "words": [
+   [
+    "hawker",
+    "a street seller"
+   ]
+  ]
+ },
+ "paper-8-numerical-15": {
+  "answer": "20 kg",
+  "ask": "Wheat flour at ₹32 and ragi flour at ₹52 are mixed and sold at ₹48 with 20% profit. We must find ragi in 50 kg.",
+  "steps": [
+   "First find the cost of the mixture, because the profit is on cost.",
+   "48 is 120% of cost, so cost = 48 × 100 ÷ 120 = 40 per kg.",
+   "Use the alligation rule: wheat : ragi = (52 − 40) : (40 − 32) = 12 : 8 = 3 : 2.",
+   "Ragi is 2 parts out of 5.",
+   "Ragi = 2 ÷ 5 × 50 = 20. So the answer is 20 kg."
+  ],
+  "wrong": {
+   "30 kg": "30 kg is the wheat flour, 3 parts out of 5.",
+   "40 kg": "40 kg comes from using 48 as the mixture price, giving wheat : ragi = 1 : 4.",
+   "25 kg": "25 kg is an equal mix, which would cost ₹42 a kg."
+  },
+  "tip": "The mean price 40 is nearer to 32, so there is more wheat than ragi.",
+  "words": [
+   [
+    "mixture",
+    "things mixed together"
+   ]
+  ]
+ },
+ "paper-8-numerical-16": {
+  "answer": "3",
+  "ask": "A code 8a4b is divisible by 36. We must count how many such codes exist.",
+  "steps": [
+   "36 = 4 × 9, and 4 and 9 share no factor. So test both.",
+   "For 4, the last two digits 4b must divide by 4: b = 0, 4 or 8.",
+   "For 9, the digit sum 8 + a + 4 + b = 12 + a + b must divide by 9.",
+   "b = 0 gives a = 6. b = 4 gives a = 2. b = 8 gives a = 7.",
+   "The codes are 8640, 8244 and 8748. So there are 3."
+  ],
+  "wrong": {
+   "2": "2 misses one value of b. All of b = 0, 4 and 8 give a code.",
+   "5": "5 does not fit, because only three values of b pass the test for 4, and each gives one a.",
+   "10": "10 counts every digit for a, ignoring the test for 9."
+  },
+  "tip": "Start with the test on the last two digits, then use the digit sum.",
+  "words": [
+   [
+    "divisible",
+    "divides with nothing left"
+   ]
+  ]
+ },
+ "paper-8-numerical-17": {
+  "answer": "13 years",
+  "ask": "Lakshmi was 26 when her son was born. Now he is one third of her age. We must find when he will be half her age.",
+  "steps": [
+   "The age gap is always 26 years.",
+   "Now let the son be x and Lakshmi 3x. The gap 2x = 26, so x = 13.",
+   "So now he is 13 and she is 39.",
+   "When he is half her age, the gap equals his age. So he is 26 and she is 52.",
+   "Years from now = 26 − 13 = 13. So the answer is 13 years."
+  ],
+  "wrong": {
+   "26 years": "26 years is the age gap, or the son’s age at that time.",
+   "39 years": "39 years is Lakshmi’s age now.",
+   "7 years": "7 years does not fit: he would be 20 and she 46, and half of 46 is 23."
+  },
+  "tip": "A child is half the parent’s age when the child equals the gap.",
+  "words": [
+   [
+    "today",
+    "now"
+   ]
+  ]
+ },
+ "paper-8-numerical-18": {
+  "answer": "40 m",
+  "ask": "A train passes a walker at 3 km/h in 8 seconds and a jogger at 5 km/h in 9 seconds. We must find its length.",
+  "steps": [
+   "Let the train speed be v km/h. It gains on the walker at v − 3 and on the jogger at v − 5.",
+   "The length of the train is the same both times, so (v − 3) × 8 = (v − 5) × 9.",
+   "8v − 24 = 9v − 45, so v = 21.",
+   "Speed against the walker = 21 − 3 = 18 km/h = 18 × 5/18 = 5 m/s.",
+   "Length = 5 × 8 = 40. So the train is 40 m long."
+  ],
+  "wrong": {
+   "45 m": "45 m uses the speed 5 m/s with 9 seconds. For the jogger the gain is only 16 km/h.",
+   "36 m": "36 m comes from 4.5 m/s × 8, a gain that does not fit both passes.",
+   "50 m": "50 m does not fit: at 8 seconds the gain would be 22.5 km/h, and then the 9 second pass fails."
+  },
+  "tip": "Check: 16 km/h for 9 seconds is also 40 m.",
+  "words": [
+   [
+    "jogging",
+    "running slowly"
+   ]
+  ]
+ },
+ "paper-8-numerical-19": {
+  "answer": "250",
+  "ask": "Electricity costs ₹4, ₹6 and ₹8 per unit in three slabs, plus 5% tax. The bill is ₹1,470. We must find the units used.",
+  "steps": [
+   "Remove the tax first: 1,470 × 100 ÷ 105 = 1,400.",
+   "The first 100 units cost 100 × 4 = 400.",
+   "The next 100 units cost 100 × 6 = 600. So 200 units cost 1,000.",
+   "The money left is 1,400 − 1,000 = 400, at ₹8 a unit: 400 ÷ 8 = 50 units.",
+   "Total units = 200 + 50 = 250. So the answer is 250."
+  ],
+  "wrong": {
+   "175": "175 comes from 1,400 ÷ 8, using the top rate for every unit.",
+   "350": "350 comes from 1,400 ÷ 4, using the lowest rate for every unit.",
+   "225": "225 does not fit: 225 units cost 1,200 before tax, only ₹1,260 with tax."
+  },
+  "tip": "Undo the tax first, then fill the slabs one by one.",
+  "words": [
+   [
+    "unit",
+    "one measure of electricity"
+   ]
+  ]
+ },
+ "paper-8-numerical-20": {
+  "answer": "3:00 pm",
+  "ask": "Pumps fill a tank in 12 and 18 hours. They start at 6 am and the faster one stops for 3 hours. We must find when the tank is full.",
+  "steps": [
+   "Let the tank be 36 units. The 12 hour pump fills 3 units an hour and the other fills 2.",
+   "The faster pump misses 3 hours, so it loses 3 × 3 = 9 units.",
+   "Pretend it never stopped. Then the pumps together must make 36 + 9 = 45 units.",
+   "Time = 45 ÷ 5 = 9 hours.",
+   "9 hours after 6:00 am is 3:00 pm. So the answer is 3:00 pm."
+  ],
+  "wrong": {
+   "1:12 pm": "1:12 pm is 7.2 hours, the time with no fault at all.",
+   "4:12 pm": "4:12 pm is 7.2 + 3 = 10.2 hours. It forgets that the other pump kept working.",
+   "2:00 pm": "2:00 pm is 8 hours, giving only 15 + 16 = 31 units, not 36."
+  },
+  "tip": "Add back the lost work, then divide by the full rate.",
+  "words": [
+   [
+    "fault",
+    "a problem that stops a machine"
+   ]
+  ]
+ }
+}

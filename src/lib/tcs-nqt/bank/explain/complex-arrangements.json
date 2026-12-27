@@ -1,0 +1,903 @@
+{
+ "complex-arrangements-seats-1": {
+  "answer": "Neha",
+  "ask": "Six trainees sit in a row facing north, each from one city. Find who sits at the left end.",
+  "steps": [
+   "Seats are 1 to 6 from the left. Rohan is in seat 2. Kavya is third to his right, seat 5.",
+   "Divya is between Rohan and Imran, so Divya is 3 and Imran is 4.",
+   "Seats 1 and 6 are left for Neha and Sahil.",
+   "Seat 6 is Delhi. Neha is from Kochi, so she cannot be in seat 6.",
+   "So Neha is in seat 1 and Sahil in seat 6. The order is Neha, Rohan, Divya, Imran, Kavya, Sahil.",
+   "Neha sits at the left end."
+  ],
+  "wrong": {
+   "Divya": "Divya is fixed in seat 3, in the middle of the row.",
+   "Imran": "Imran is in seat 4, next to Divya.",
+   "Sahil": "Sahil is at the right end, because he is the one from Delhi."
+  },
+  "tip": "Fix the seats first, then add cities.",
+  "words": [
+   [
+    "end",
+    "the first or last seat"
+   ]
+  ]
+ },
+ "complex-arrangements-seats-2": {
+  "answer": "Patna",
+  "ask": "Find Kavya’s city.",
+  "steps": [
+   "Seats from left: Neha, Rohan, Divya, Imran, Kavya, Sahil.",
+   "Neha is Kochi and seat 6 (Sahil) is Delhi.",
+   "Pune is second to the left of Imran (seat 4), so seat 2: Rohan.",
+   "Left cities: Agra, Patna, Surat for Divya, Imran, Kavya.",
+   "Kavya is not Agra or Surat, so she is from Patna.",
+   "Agra is left of Surat, so Divya is Agra and Imran is Surat."
+  ],
+  "wrong": {
+   "Surat": "Surat is ruled out for Kavya by the clue.",
+   "Delhi": "Delhi belongs to the right end, where Sahil sits.",
+   "Agra": "Agra is also ruled out for Kavya, and it belongs to Divya."
+  },
+  "tip": "Use the “not” clue last to finish.",
+  "words": [
+   [
+    "somewhere to the left",
+    "any seat on the left side"
+   ]
+  ]
+ },
+ "complex-arrangements-seats-3": {
+  "answer": "Imran",
+  "ask": "Find the person between the Agra trainee and the Patna trainee.",
+  "steps": [
+   "Order: Neha, Rohan, Divya, Imran, Kavya, Sahil.",
+   "Cities in order: Kochi, Pune, Agra, Surat, Patna, Delhi.",
+   "Agra is Divya in seat 3.",
+   "Patna is Kavya in seat 5.",
+   "Seat 4 lies between them: Imran."
+  ],
+  "wrong": {
+   "Rohan": "Rohan is in seat 2, to the left of both.",
+   "Kavya": "Kavya is the Patna trainee herself.",
+   "Divya": "Divya is the Agra trainee herself."
+  },
+  "tip": "Write the cities under the names to see the gap at once.",
+  "words": [
+   [
+    "exactly between",
+    "the single seat in the middle"
+   ]
+  ]
+ },
+ "complex-arrangements-seats-4": {
+  "answer": "3",
+  "ask": "Count the trainees between Rohan and the Delhi trainee.",
+  "steps": [
+   "Order: Neha, Rohan, Divya, Imran, Kavya, Sahil.",
+   "Rohan is in seat 2.",
+   "The Delhi trainee is at the right end, seat 6 (Sahil).",
+   "Seats 3, 4 and 5 lie between.",
+   "That is 3 people: Divya, Imran and Kavya."
+  ],
+  "wrong": {
+   "2": "2 leaves one of the three in between out.",
+   "4": "4 is 6 − 2. It counts one of the end seats too.",
+   "1": "1 would need Rohan in seat 4."
+  },
+  "tip": "People between seats a and b = b − a − 1.",
+  "words": [
+   [
+    "between",
+    "in the space from one to the other, not including them"
+   ]
+  ]
+ },
+ "complex-arrangements-seats-5": {
+  "answer": "Komal",
+  "ask": "Six friends sit round a table facing the centre, each with a game. Find the tennis player.",
+  "steps": [
+   "Clockwise from Farhan: Harish is opposite, seat 4 of 6.",
+   "Facing the centre, left is clockwise. So Gauri is just after Harish (seat 5). Jatin is seat 6, between Gauri and Farhan.",
+   "Tennis is second left of Farhan, seat 3.",
+   "Seats 2 and 3 are Isha and Komal. Isha plays hockey, so she is in seat 2.",
+   "Clockwise: Farhan, Isha, Komal, Harish, Gauri, Jatin.",
+   "So Komal plays tennis."
+  ],
+  "wrong": {
+   "Isha": "Isha plays hockey, as the clue says.",
+   "Jatin": "Jatin sits next to Farhan on the other side, not in seat 3.",
+   "Gauri": "Gauri is next to Harish, not two seats left of Farhan."
+  },
+  "tip": "Draw six dots and fill the clear seats first.",
+  "words": [
+   [
+    "opposite",
+    "straight across the table"
+   ]
+  ]
+ },
+ "complex-arrangements-seats-6": {
+  "answer": "Farhan",
+  "ask": "Find who sits just to the right of the hockey player.",
+  "steps": [
+   "Clockwise: Farhan, Isha, Komal, Harish, Gauri, Jatin.",
+   "Isha plays hockey.",
+   "They face the centre, so a person’s right is anticlockwise.",
+   "Anticlockwise from Isha is the seat before her.",
+   "That is Farhan."
+  ],
+  "wrong": {
+   "Komal": "Komal sits clockwise from Isha, which is Isha’s left.",
+   "Harish": "Harish is two seats away from Isha, not next to her.",
+   "Gauri": "Gauri sits opposite Isha."
+  },
+  "tip": "Facing the centre, right means anticlockwise.",
+  "words": [
+   [
+    "immediately",
+    "the very next seat"
+   ]
+  ]
+ },
+ "complex-arrangements-seats-7": {
+  "answer": "Kabaddi",
+  "ask": "Find the game of the person across from Isha.",
+  "steps": [
+   "Clockwise: Farhan, Isha, Komal, Harish, Gauri, Jatin.",
+   "With six seats, opposite is three seats away.",
+   "Isha is seat 2, so seat 5 is opposite: Gauri.",
+   "Chess and cricket players sit opposite each other. The only free opposite pair is Farhan and Harish. Harish does not play chess, so Farhan has chess and Harish has cricket.",
+   "Kabaddi is just right of badminton (anticlockwise), so Gauri has kabaddi and Jatin badminton.",
+   "The answer is Kabaddi."
+  ],
+  "wrong": {
+   "Badminton": "Badminton is played by Jatin, who is next to Gauri.",
+   "Cricket": "Cricket is Harish’s game, who sits next to Komal.",
+   "Tennis": "Tennis is Komal’s game, right beside Isha."
+  },
+  "tip": "Keep names and games on the same drawing.",
+  "words": [
+   [
+    "opposite",
+    "facing from across the table"
+   ]
+  ]
+ },
+ "complex-arrangements-seats-8": {
+  "answer": "Nisha",
+  "ask": "Eight people sit round a table, some facing in and some out. Find who is just right of Sameer.",
+  "steps": [
+   "Put Lata (in) at seat 1. Pooja is opposite, seat 5.",
+   "Mohan is second right of Lata, anticlockwise: seat 7. Ritu is right of Mohan: seat 6.",
+   "Nisha is left of Pooja. If Pooja faced in, Nisha would be in seat 6, which is Ritu’s. So Pooja faces out and Nisha is seat 4.",
+   "Seats 2, 3 and 8 are left. Qasim faces out and Sameer is third to his right. This fits only Qasim in seat 8 and Sameer in seat 3. Omkar gets seat 2.",
+   "Lata, Mohan and Omkar face in, so only one more can. Ritu and Sameer face the same way, so both face out. Clockwise: Lata, Omkar, Sameer, Nisha, Pooja, Ritu, Mohan, Qasim.",
+   "So his right is clockwise: Nisha."
+  ],
+  "wrong": {
+   "Omkar": "Omkar sits on Sameer’s left, since Sameer faces out.",
+   "Lata": "Lata is two seats away from Sameer.",
+   "Pooja": "Pooja is two seats clockwise from Sameer."
+  },
+  "tip": "Facing outwards, right means clockwise.",
+  "words": [
+   [
+    "outwards",
+    "away from the centre"
+   ]
+  ]
+ },
+ "complex-arrangements-seats-9": {
+  "answer": "Pooja, Qasim, Ritu and Sameer",
+  "ask": "Find the four people who face outwards.",
+  "steps": [
+   "Lata, Mohan and Omkar face the centre.",
+   "Nisha is left of Pooja only if Pooja faces out. Qasim faces out.",
+   "So far two face out: Pooja and Qasim.",
+   "Only one more person can face the centre, since four face in.",
+   "Ritu and Sameer face the same way, and Nisha the other. So Nisha faces in.",
+   "Outwards: Pooja, Qasim, Ritu and Sameer."
+  ],
+  "wrong": {
+   "Nisha, Pooja, Qasim and Ritu": "Nisha faces the centre, so she cannot be in the outward group.",
+   "Nisha, Pooja, Qasim and Sameer": "Nisha faces the opposite way from Ritu and Sameer, so this group is impossible.",
+   "Mohan, Pooja, Qasim and Sameer": "Mohan faces the centre, as the passage says."
+  },
+  "tip": "Count in and out: four of each.",
+  "words": [
+   [
+    "the other way",
+    "the opposite direction"
+   ]
+  ]
+ },
+ "complex-arrangements-seats-10": {
+  "answer": "Qasim",
+  "ask": "Omkar turns to face outwards. Find who is second to his left.",
+  "steps": [
+   "Clockwise order: Lata, Omkar, Sameer, Nisha, Pooja, Ritu, Mohan, Qasim.",
+   "Omkar now faces out, so his left is anticlockwise.",
+   "One seat anticlockwise is Lata.",
+   "Two seats anticlockwise is Qasim.",
+   "So Qasim is second to his left."
+  ],
+  "wrong": {
+   "Nisha": "Nisha is two seats clockwise from Omkar, which is now his right.",
+   "Lata": "Lata is just one seat to his left, not second.",
+   "Mohan": "Mohan is three seats to his left."
+  },
+  "tip": "When someone turns around, left and right swap.",
+  "words": [
+   [
+    "second to the left",
+    "two seats away on the left"
+   ]
+  ]
+ },
+ "complex-arrangements-schedules-1": {
+  "answer": "Uday",
+  "ask": "Six trainers teach on six days, one topic each. Find the Monday trainer.",
+  "steps": [
+   "Vikram is Wednesday, so Zoya is Tuesday.",
+   "Uday teaches before Zoya, so Uday is Monday.",
+   "Left days are Thursday to Saturday for Esha, Tanvi and Yash.",
+   "Tanvi is just after Yash, and Esha is not Saturday, so Esha is Thursday, Yash Friday and Tanvi Saturday.",
+   "The Monday trainer is Uday."
+  ],
+  "wrong": {
+   "Yash": "Yash trains on Friday, the Testing day.",
+   "Esha": "Esha teaches Email on Thursday.",
+   "Tanvi": "Tanvi trains on Saturday, right after Yash."
+  },
+  "tip": "Start with the fixed day, then the “before” clues.",
+  "words": [
+   [
+    "just before",
+    "on the day right before"
+   ]
+  ]
+ },
+ "complex-arrangements-schedules-2": {
+  "answer": "Cloud",
+  "ask": "Find the topic taught on Wednesday.",
+  "steps": [
+   "Days: Mon Uday, Tue Zoya, Wed Vikram, Thu Esha, Fri Yash, Sat Tanvi.",
+   "Uday has Excel, Esha has Email, Friday is Testing.",
+   "Neither Zoya nor Tanvi teaches Cloud.",
+   "So only Vikram can teach Cloud.",
+   "Wednesday’s topic is Cloud."
+  ],
+  "wrong": {
+   "Python": "Python is on Tuesday, before the Security session.",
+   "Security": "Security is on Saturday, after Python.",
+   "Email": "Email is Esha’s topic on Thursday."
+  },
+  "tip": "Cross out the taken topics and see who is left.",
+  "words": [
+   [
+    "session",
+    "one class"
+   ]
+  ]
+ },
+ "complex-arrangements-schedules-3": {
+  "answer": "Security",
+  "ask": "Find Tanvi’s topic.",
+  "steps": [
+   "Days: Mon Uday (Excel), Tue Zoya, Wed Vikram (Cloud), Thu Esha (Email), Fri Yash (Testing), Sat Tanvi.",
+   "Topics left for Zoya and Tanvi: Python and Security.",
+   "Python comes before Security.",
+   "Zoya is earlier, so she has Python.",
+   "Tanvi has Security."
+  ],
+  "wrong": {
+   "Python": "Python must come first, so it goes to Zoya on Tuesday.",
+   "Testing": "Testing is fixed on Friday, Yash’s day.",
+   "Cloud": "Cloud is not allowed for Tanvi."
+  },
+  "tip": "Two left topics with an order clue solve themselves.",
+  "words": [
+   [
+    "neither",
+    "not one and not the other"
+   ]
+  ]
+ },
+ "complex-arrangements-schedules-4": {
+  "answer": "1",
+  "ask": "Count sessions after Python and before Email.",
+  "steps": [
+   "Python is on Tuesday (Zoya).",
+   "Email is on Thursday (Esha).",
+   "Only Wednesday lies between.",
+   "Wednesday is Vikram’s Cloud session.",
+   "So 1 session."
+  ],
+  "wrong": {
+   "2": "2 counts one end day, such as Thursday, as well.",
+   "3": "3 counts Tuesday, Wednesday and Thursday.",
+   "0": "0 would need Python and Email on days next to each other."
+  },
+  "tip": "Count only the days strictly in between.",
+  "words": [
+   [
+    "held",
+    "takes place"
+   ]
+  ]
+ },
+ "complex-arrangements-schedules-5": {
+  "answer": "May",
+  "ask": "Seven people travel January to July. Find Jai’s month.",
+  "steps": [
+   "Hema is in April. One person travels between Faiz and Hema, so Faiz is February.",
+   "Jai and Leela are in a row, and Manoj is after Leela. These three fit only in May, June, July.",
+   "That gives Jai in May, Leela in June.",
+   "Manoj comes after Leela, in July.",
+   "So Jai travels in May."
+  ],
+  "wrong": {
+   "June": "June is Leela’s month, right after Jai.",
+   "March": "March is Kiran’s month, going to Manali.",
+   "January": "January is for Gita, the Goa trip."
+  },
+  "tip": "Keep blocks of two or three people together and find where they fit.",
+  "words": [
+   [
+    "exactly one",
+    "one and only one"
+   ]
+  ]
+ },
+ "complex-arrangements-schedules-6": {
+  "answer": "Puri",
+  "ask": "Find the place visited in April.",
+  "steps": [
+   "Months: Feb Faiz, Apr Hema, May Jai, Jun Leela, Jul Manoj.",
+   "January is Goa, so Kiran (Manali) is in March and Gita in January. Ooty is just before, in February.",
+   "Leela goes to Coorg.",
+   "Puri, Shimla and Munnar are left for April, May and July.",
+   "Puri is before Shimla, and Manoj is not going to Shimla. So April is Puri."
+  ],
+  "wrong": {
+   "Shimla": "Shimla in April would leave no earlier month for Puri.",
+   "Munnar": "Munnar is in July, the month left for Manoj.",
+   "Ooty": "Ooty is in February, just before Manali."
+  },
+  "tip": "Fix the pair Ooty and Manali first.",
+  "words": [
+   [
+    "trip",
+    "a journey"
+   ]
+  ]
+ },
+ "complex-arrangements-schedules-7": {
+  "answer": "4",
+  "ask": "Count people who travel after the Ooty person and before the Munnar person.",
+  "steps": [
+   "Order of places: Goa, Ooty, Manali, Puri, Shimla, Coorg, Munnar.",
+   "Ooty is in February.",
+   "Munnar is in July.",
+   "March, April, May and June are between them.",
+   "That is 4 people."
+  ],
+  "wrong": {
+   "5": "5 counts one of the two end months as well.",
+   "3": "3 misses one month in the middle.",
+   "2": "2 counts only April and May."
+  },
+  "tip": "Between month a and month b there are b − a − 1 people.",
+  "words": [
+   [
+    "before",
+    "earlier than"
+   ]
+  ]
+ },
+ "complex-arrangements-schedules-8": {
+  "answer": "Vivek",
+  "ask": "Six people in three teams with drinks. Find Tara’s Test partner.",
+  "steps": [
+   "Anil and Preeti are together. Data has Sunil and Test has Tara, so they need the empty team, Web.",
+   "That leaves Rekha and Vivek for Data and Test.",
+   "Rekha is not in Test.",
+   "So Vivek is in Test with Tara."
+  ],
+  "wrong": {
+   "Rekha": "Rekha is clearly said to be out of Test.",
+   "Preeti": "Preeti is with Anil in Web.",
+   "Anil": "Anil must sit with Preeti, and Test has only one free place."
+  },
+  "tip": "A pair that must be together needs a whole free team.",
+  "words": [
+   [
+    "colleagues",
+    "people who work together"
+   ]
+  ]
+ },
+ "complex-arrangements-schedules-9": {
+  "answer": "Milk",
+  "ask": "Find Rekha’s drink.",
+  "steps": [
+   "Teams: Web is Anil and Preeti, Data is Sunil and Rekha, Test is Tara and Vivek.",
+   "Sunil likes coffee. Tea and juice go to one team, which must be Anil and Preeti.",
+   "Anil does not like juice, so Anil has tea.",
+   "Milk is not in Test, so Rekha likes milk."
+  ],
+  "wrong": {
+   "Lassi": "Lassi goes to Tara, the drink left over.",
+   "Tea": "Tea belongs to Anil.",
+   "Soda": "Soda is Vivek’s, since milk is not allowed in Test."
+  },
+  "tip": "A pair of drinks in one team needs two empty places.",
+  "words": [
+   [
+    "exchange",
+    "swap"
+   ]
+  ]
+ },
+ "complex-arrangements-schedules-10": {
+  "answer": "Tea and milk",
+  "ask": "Anil and Sunil swap teams. Find the two drinks in Data then.",
+  "steps": [
+   "Before: Data is Sunil (coffee) and Rekha (milk). Web is Anil (tea) and Preeti (juice).",
+   "Anil moves to Data and Sunil to Web.",
+   "Data is now Anil and Rekha.",
+   "Their drinks are tea and milk."
+  ],
+  "wrong": {
+   "Coffee and milk": "Coffee and milk are the drinks of Data before the swap.",
+   "Tea and juice": "Tea and juice are the drinks of the old Web team.",
+   "Coffee and juice": "Coffee and juice are the drinks of Web after the swap."
+  },
+  "tip": "A drink goes with its person, not with the team.",
+  "words": [
+   [
+    "nobody else",
+    "no other person"
+   ]
+  ]
+ },
+ "complex-arrangements-floors-teams-1": {
+  "answer": "Deepa",
+  "ask": "Six people live on six floors with jobs. Find who is on the top floor.",
+  "steps": [
+   "Fatima is on 4, so Arjun is on 5.",
+   "Two people between Fatima and Elan means a floor gap of 3, so Elan is on 1.",
+   "Chetan is just above Bina. The free floors are 2, 3 and 6, so Chetan is 3 and Bina 2.",
+   "Floor 6 is left for Deepa.",
+   "So Deepa lives on the top floor."
+  ],
+  "wrong": {
+   "Arjun": "Arjun is on floor 5, just above Fatima.",
+   "Bina": "Bina is on floor 2, below Chetan.",
+   "Chetan": "Chetan is on floor 3."
+  },
+  "tip": "Place fixed floors first, then pairs.",
+  "words": [
+   [
+    "even-numbered",
+    "2, 4 or 6"
+   ]
+  ]
+ },
+ "complex-arrangements-floors-teams-2": {
+  "answer": "Floor 2",
+  "ask": "Find the floor of the lawyer.",
+  "steps": [
+   "Floors: 6 Deepa, 5 Arjun, 4 Fatima, 3 Chetan, 2 Bina, 1 Elan.",
+   "The pilot is on 6 and the banker (Chetan) on 3.",
+   "The lawyer is just above the artist: floors 5 and 4, or 2 and 1.",
+   "In the first case, the doctor must be on even floor 2 and the chef on floor 1. That is Elan, who is not the chef.",
+   "So the lawyer is on floor 2."
+  ],
+  "wrong": {
+   "Floor 5": "Floor 5 would force Elan to be the chef.",
+   "Floor 1": "Floor 1 has the artist, under the lawyer.",
+   "Floor 4": "Floor 4 belongs to the doctor."
+  },
+  "tip": "Test both places for the pair, and drop the one that breaks a clue.",
+  "words": [
+   [
+    "just above",
+    "one floor higher"
+   ]
+  ]
+ },
+ "complex-arrangements-floors-teams-3": {
+  "answer": "Chef",
+  "ask": "Find Arjun’s job.",
+  "steps": [
+   "Arjun is on floor 5.",
+   "Jobs fixed: 6 pilot, 3 banker, 2 lawyer, 1 artist.",
+   "The doctor is on an even floor, and the free even floor is 4.",
+   "The only job left is chef for floor 5.",
+   "So Arjun is the chef."
+  ],
+  "wrong": {
+   "Doctor": "Doctor is on floor 4, Fatima’s floor.",
+   "Lawyer": "Lawyer is Bina on floor 2.",
+   "Artist": "Artist is Elan on floor 1."
+  },
+  "tip": "When five jobs are placed, the sixth is free.",
+  "words": [
+   [
+    "banker",
+    "a person who works in a bank"
+   ]
+  ]
+ },
+ "complex-arrangements-floors-teams-4": {
+  "answer": "2",
+  "ask": "Count the people between the doctor and the artist.",
+  "steps": [
+   "The doctor is on floor 4.",
+   "The artist is on floor 1.",
+   "Floors between are 2 and 3.",
+   "Two people live there: Bina and Chetan.",
+   "So the answer is 2."
+  ],
+  "wrong": {
+   "3": "3 is the floor number difference, 4 − 1. The number between is one less.",
+   "1": "1 misses one of the floors 2 and 3.",
+   "4": "4 counts the two end people too."
+  },
+  "tip": "People between = difference of floor numbers − 1.",
+  "words": [
+   [
+    "between",
+    "in the middle of two"
+   ]
+  ]
+ },
+ "complex-arrangements-floors-teams-5": {
+  "answer": "Stamps",
+  "ask": "Seven stacked boxes with colours and items. Find the item in the yellow box.",
+  "steps": [
+   "Black is box 4 from the top. Green is two boxes away, box 1, with white at box 2.",
+   "Blue (wires) and keys are top and bottom. Top is green, so blue is box 7.",
+   "Coins are just above red: red is box 3 and coins box 2. Yellow and pink are boxes 5 and 6.",
+   "Items left for boxes 3 to 6: bulbs, pens, stamps, cards. Stamps above cards, pens below bulbs.",
+   "Pens cannot be in pink (box 6), so bulbs 3, pens 4, stamps 5, cards 6.",
+   "The yellow box holds Stamps."
+  ],
+  "wrong": {
+   "Cards": "Cards are in the pink box, just below the stamps.",
+   "Pens": "Pens are in the black box.",
+   "Bulbs": "Bulbs are in the red box."
+  },
+  "tip": "Draw a column of seven boxes and fill colours first.",
+  "words": [
+   [
+    "exactly in the middle",
+    "the fourth of seven"
+   ]
+  ]
+ },
+ "complex-arrangements-floors-teams-6": {
+  "answer": "White",
+  "ask": "Find the colour of the box with coins.",
+  "steps": [
+   "From the top: green (keys), white (coins), red (bulbs), black (pens), yellow (stamps), pink (cards), blue (wires).",
+   "The clue says coins are just above the red box.",
+   "The box above red is box 2.",
+   "Box 2 is white.",
+   "So the coins are in the White box."
+  ],
+  "wrong": {
+   "Black": "Black is the middle box with the pens.",
+   "Green": "Green is the top box with the keys.",
+   "Red": "Red is under the coins, not holding them."
+  },
+  "tip": "Use the item list after the colour list is complete.",
+  "words": [
+   [
+    "just above",
+    "right on top"
+   ]
+  ]
+ },
+ "complex-arrangements-floors-teams-7": {
+  "answer": "3",
+  "ask": "Count boxes between the bulbs and the wires.",
+  "steps": [
+   "Bulbs are in box 3 from the top (red).",
+   "Wires are in box 7 (blue).",
+   "Boxes between are 4, 5 and 6.",
+   "That is 3 boxes.",
+   "So the answer is 3."
+  ],
+  "wrong": {
+   "4": "4 is 7 − 3. The number between is one less.",
+   "2": "2 misses one box in the middle.",
+   "5": "5 counts both end boxes as well."
+  },
+  "tip": "Boxes between = difference of positions − 1.",
+  "words": [
+   [
+    "between",
+    "in the middle"
+   ]
+  ]
+ },
+ "complex-arrangements-floors-teams-8": {
+  "answer": "Gopal, Hina, Kabir and Leena",
+  "ask": "Choose 4 of 8 people under rules. Find the team that breaks none.",
+  "steps": [
+   "Rules: Farah needs Gopal. Hina and Ishan not both. Jaya needs Kabir. Exactly one of Leena and Mohit. Gopal and Jaya not both.",
+   "Check Gopal, Hina, Kabir, Leena. No Farah, so no rule about her.",
+   "Only Hina, not Ishan. No Jaya.",
+   "Only Leena, not Mohit.",
+   "So Gopal, Hina, Kabir and Leena follows all the rules."
+  ],
+  "wrong": {
+   "Farah, Hina, Kabir and Mohit": "Farah is chosen without Gopal.",
+   "Gopal, Jaya, Kabir and Mohit": "Gopal and Jaya are together.",
+   "Gopal, Kabir, Leena and Mohit": "Leena and Mohit are both chosen."
+  },
+  "tip": "Test each rule against the options and strike out the failures.",
+  "words": [
+   [
+    "both",
+    "the two together"
+   ]
+  ]
+ },
+ "complex-arrangements-floors-teams-9": {
+  "answer": "4",
+  "ask": "Jaya is in the team. Count the possible teams.",
+  "steps": [
+   "Jaya needs Kabir, so two places are used.",
+   "Jaya blocks Gopal. Without Gopal, Farah cannot come.",
+   "Remaining people: Hina, Ishan, Leena, Mohit.",
+   "Exactly one of Leena and Mohit: 2 choices.",
+   "The other place is one of Hina or Ishan: 2 choices.",
+   "2 × 2 = 4 teams."
+  ],
+  "wrong": {
+   "2": "2 picks only Leena or Mohit and fixes Hina or Ishan.",
+   "6": "6 is 4C2, choosing any two of the four, which breaks the rules.",
+   "8": "8 does not fit, since only 4 pairs are allowed."
+  },
+  "tip": "Lock the forced members first, then count the choices.",
+  "words": [
+   [
+    "possible",
+    "that can happen"
+   ]
+  ]
+ },
+ "complex-arrangements-floors-teams-10": {
+  "answer": "Jaya",
+  "ask": "Farah is in the team. Find who cannot be in it.",
+  "steps": [
+   "Farah needs Gopal.",
+   "Gopal and Jaya cannot be together.",
+   "So Jaya cannot be in the team.",
+   "Others can join: Kabir, Hina and Mohit can all be chosen with Farah and Gopal.",
+   "So the answer is Jaya."
+  ],
+  "wrong": {
+   "Kabir": "Kabir can join, for example Farah, Gopal, Kabir, Leena.",
+   "Hina": "Hina can join, for example Farah, Gopal, Hina, Mohit.",
+   "Mohit": "Mohit can join, as long as Leena is left out."
+  },
+  "tip": "Follow the chain: Farah, then Gopal, then not Jaya.",
+  "words": [
+   [
+    "suppose",
+    "imagine that it is true"
+   ]
+  ]
+ },
+ "complex-arrangements-1": {
+  "answer": "F",
+  "ask": "Seven people sit in a row facing north. Find who is at the right end.",
+  "steps": [
+   "D is in seat 4. A is third to the left, seat 1.",
+   "G is just right of D, seat 5.",
+   "B and C are together left of D, so they take seats 2 and 3.",
+   "B is not next to A, so C is seat 2 and B is seat 3.",
+   "E is not at an end, so E is seat 6 and F is seat 7.",
+   "The order is A, C, B, D, G, E, F. F is at the right end."
+  ],
+  "wrong": {
+   "E": "E cannot be at an end, so E is in seat 6.",
+   "G": "G is just right of D, in seat 5.",
+   "B": "B is left of D, in seat 3."
+  },
+  "tip": "Put the middle person first and count from there.",
+  "words": [
+   [
+    "end",
+    "the first or last place"
+   ]
+  ]
+ },
+ "complex-arrangements-2": {
+  "answer": "C",
+  "ask": "Find who sits just to the right of A.",
+  "steps": [
+   "The order is A, C, B, D, G, E, F.",
+   "A is at the left end.",
+   "They face north, so right is toward seat 2.",
+   "Seat 2 has C."
+  ],
+  "wrong": {
+   "B": "B sits two places right of A, and B is not allowed next to A.",
+   "D": "D is in the middle, three places right of A.",
+   "E": "E is near the right end."
+  },
+  "tip": "Facing north, your right is the right side of your drawing.",
+  "words": [
+   [
+    "immediately",
+    "next to"
+   ]
+  ]
+ },
+ "complex-arrangements-3": {
+  "answer": "3",
+  "ask": "Count the people between C and E.",
+  "steps": [
+   "Order: A, C, B, D, G, E, F.",
+   "C is in seat 2.",
+   "E is in seat 6.",
+   "Seats 3, 4 and 5 hold B, D and G.",
+   "That is 3 people."
+  ],
+  "wrong": {
+   "2": "2 misses one of B, D and G.",
+   "4": "4 is 6 − 2, without taking 1 away.",
+   "1": "1 would need E in seat 4."
+  },
+  "tip": "Between seats a and b = b − a − 1.",
+  "words": [
+   [
+    "between",
+    "in the space of the two"
+   ]
+  ]
+ },
+ "complex-arrangements-4": {
+  "answer": "T",
+  "ask": "Five speakers give talks on five days in five languages. Find the Thursday speaker.",
+  "steps": [
+   "P is Monday and S is Friday with Go.",
+   "Java is Wednesday. Q speaks Python just before R.",
+   "Q cannot be Wednesday (Java), so Q is Tuesday and R is Wednesday.",
+   "T is left for Thursday.",
+   "So T speaks on Thursday."
+  ],
+  "wrong": {
+   "R": "R speaks on Wednesday, the Java day.",
+   "Q": "Q speaks on Tuesday with Python.",
+   "P": "P speaks on Monday."
+  },
+  "tip": "Put fixed days first, then the pair Q and R.",
+  "words": [
+   [
+    "per day",
+    "each day"
+   ]
+  ]
+ },
+ "complex-arrangements-5": {
+  "answer": "C",
+  "ask": "Find P’s language.",
+  "steps": [
+   "Days: Mon P, Tue Q, Wed R, Thu T, Fri S.",
+   "Python is Q, Java is R, Go is S.",
+   "C and C++ are left for P and T.",
+   "T does not speak on C, so T has C++.",
+   "So P speaks on C."
+  ],
+  "wrong": {
+   "C++": "C++ goes to T, who cannot take C.",
+   "Java": "Java is on Wednesday, given by R.",
+   "Go": "Go is S’s topic on Friday, and P cannot take it."
+  },
+  "tip": "Use the “not” clue last.",
+  "words": [
+   [
+    "language",
+    "here a programming language"
+   ]
+  ]
+ },
+ "complex-arrangements-6": {
+  "answer": "R",
+  "ask": "Find who gives the Java talk.",
+  "steps": [
+   "Java is on Wednesday.",
+   "P is Monday, S is Friday.",
+   "Q is just before R, so Q is Tuesday and R is Wednesday (Q has Python, so it cannot be Java day).",
+   "So R gives the Java talk."
+  ],
+  "wrong": {
+   "T": "T is on Thursday with C++.",
+   "P": "P is on Monday with C.",
+   "S": "S is on Friday with Go."
+  },
+  "tip": "The day of Java points straight to the speaker.",
+  "words": [
+   [
+    "talk",
+    "a short speech"
+   ]
+  ]
+ },
+ "complex-arrangements-7": {
+  "answer": "G",
+  "ask": "Eight people round a table facing in. Find who sits opposite F.",
+  "steps": [
+   "Count seats going right from A, who is seat 0.",
+   "D is right of A: seat 1. B is second right: seat 2.",
+   "E is opposite A: seat 4. C is opposite B: seat 6.",
+   "H is opposite D: seat 5. G is just left of A: seat 7.",
+   "The empty seat 3 is F. Order: A, D, B, F, E, H, C, G.",
+   "Opposite seat 3 is seat 7, so G."
+  ],
+  "wrong": {
+   "H": "H sits opposite D.",
+   "C": "C sits opposite B.",
+   "D": "D sits opposite H."
+  },
+  "tip": "Opposite pairs differ by four seats.",
+  "words": [
+   [
+    "opposite",
+    "directly across"
+   ]
+  ]
+ },
+ "complex-arrangements-8": {
+  "answer": "H",
+  "ask": "Find who is just right of E.",
+  "steps": [
+   "Order going right: A, D, B, F, E, H, C, G.",
+   "They face the centre, and our order already goes to each person’s right.",
+   "After E comes H.",
+   "So H sits immediately right of E."
+  ],
+  "wrong": {
+   "F": "F is just before E, so it is on E’s left.",
+   "C": "C is two places to the right of E.",
+   "B": "B is two places to the left of E."
+  },
+  "tip": "Read your circle in the direction you built it.",
+  "words": [
+   [
+    "immediately to the right",
+    "the next seat on that side"
+   ]
+  ]
+ },
+ "complex-arrangements-9": {
+  "answer": "4",
+  "ask": "Going right from B, count people between B and G.",
+  "steps": [
+   "Order going right: A, D, B, F, E, H, C, G.",
+   "Start at B.",
+   "Move right: F, E, H, C.",
+   "Then comes G.",
+   "So 4 people sit between them."
+  ],
+  "wrong": {
+   "2": "2 is the count going the other way: D and A.",
+   "3": "3 misses one of F, E, H and C.",
+   "5": "5 counts G or B as well."
+  },
+  "tip": "In a circle, the direction matters. Go only the way asked.",
+  "words": [
+   [
+    "moving",
+    "counting one seat after another"
+   ]
+  ]
+ }
+}

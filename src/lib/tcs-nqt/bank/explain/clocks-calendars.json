@@ -1,0 +1,785 @@
+{
+ "clocks-calendars-angles-1": {
+  "answer": "150°",
+  "ask": "We must find the smaller angle between the hands at 7:00.",
+  "steps": [
+   "The clock circle is 360°. It has 12 equal gaps, so each gap is 360 ÷ 12 = 30°.",
+   "At 7:00 the minute hand is at 12 and the hour hand is at 7.",
+   "From 12 to 7 there are 7 gaps, which is 7 × 30 = 210°.",
+   "210° is more than 180°, so the other way round is smaller: 360 − 210 = 150°.",
+   "So the smaller angle is 150°."
+  ],
+  "wrong": {
+   "210°": "210° is the bigger angle, measured the long way.",
+   "180°": "180° is the angle at 6:00, when the hands make a straight line.",
+   "120°": "120° is the angle at 8:00 or 4:00, which is four gaps."
+  },
+  "tip": "At full hours, count the smaller number of gaps (here 5) and multiply by 30.",
+  "words": [
+   [
+    "smaller angle",
+    "the one not more than 180°"
+   ]
+  ]
+ },
+ "clocks-calendars-angles-2": {
+  "answer": "105°",
+  "ask": "We must find the angle between the hands at 2:30.",
+  "steps": [
+   "The minute hand moves 6° each minute. At 30 minutes it is at 30 × 6 = 180°.",
+   "The hour hand moves 30° each hour and half a degree each minute.",
+   "At 2:30 it is at 2 × 30 + 30 × 0.5 = 75°.",
+   "The angle between them is 180 − 75 = 105°.",
+   "So the angle is 105°."
+  ],
+  "wrong": {
+   "120°": "120° comes from leaving the hour hand exactly on 2 and forgetting its half hour of movement.",
+   "90°": "90° comes from putting the hour hand on 3.",
+   "115°": "115° comes from moving the hour hand only 5° instead of 15°."
+  },
+  "tip": "Formula: 30 × hours − 5.5 × minutes, then ignore the minus sign. If the result is more than 180, take it away from 360 to get the smaller angle.",
+  "words": [
+   [
+    "angle",
+    "the opening between two lines"
+   ]
+  ]
+ },
+ "clocks-calendars-angles-3": {
+  "answer": "135°",
+  "ask": "We must find how far the hour hand turns from 10:00 am to 2:30 pm.",
+  "steps": [
+   "Count the time: 10 am to 2 pm is 4 hours, and then 30 minutes more. That is 4.5 hours.",
+   "The hour hand goes round 360° in 12 hours.",
+   "So in one hour it turns 360 ÷ 12 = 30°.",
+   "In 4.5 hours it turns 4.5 × 30 = 135°.",
+   "So the answer is 135°."
+  ],
+  "wrong": {
+   "120°": "120° counts only the 4 full hours and drops the half hour.",
+   "150°": "150° counts 5 hours.",
+   "270°": "270° uses 60° for each hour, which is double the real speed."
+  },
+  "tip": "The hour hand turns 30° per hour, or half a degree per minute.",
+  "words": [
+   [
+    "degrees",
+    "the unit for measuring a turn"
+   ]
+  ]
+ },
+ "clocks-calendars-angles-4": {
+  "answer": "44",
+  "ask": "We must count how many times in a full day the hands make a right angle (90°).",
+  "steps": [
+   "Compare the two hands. The minute hand runs ahead and laps the hour hand again and again.",
+   "In 12 hours it laps the hour hand 11 times, so in 24 hours it does so 22 times.",
+   "In each lap it is 90° from the hour hand two times, once on each side.",
+   "So the count is 22 × 2 = 44.",
+   "So the answer is 44."
+  ],
+  "wrong": {
+   "48": "48 assumes two right angles in every hour, but some are shared between neighbouring hours.",
+   "24": "24 assumes only one right angle each hour.",
+   "22": "22 is the number of overlaps in a day, not of right angles."
+  },
+  "tip": "Learn these for 24 hours: overlap 22, straight line opposite 22, right angle 44.",
+  "words": [
+   [
+    "right angle",
+    "a turn of 90°"
+   ]
+  ]
+ },
+ "clocks-calendars-angles-5": {
+  "answer": "21 9/11 minutes past 4",
+  "ask": "We must find the time between 4 and 5 when the two hands lie on top of each other.",
+  "steps": [
+   "At 4:00 the hour hand is ahead by 4 × 30 = 120°.",
+   "The minute hand moves 6° a minute and the hour hand 0.5° a minute.",
+   "So the minute hand gains 5.5° every minute.",
+   "To catch up 120° it needs 120 ÷ 5.5 = 240 ÷ 11 minutes.",
+   "That is 21 9/11 minutes past 4."
+  ],
+  "wrong": {
+   "20 minutes past 4": "20 minutes past 4 puts the minute hand on 4 but forgets that the hour hand has moved ahead.",
+   "22 1/11 minutes past 4": "22 1/11 does not fit, because by then the minute hand has gained more than 120° and passed the hour hand.",
+   "23 7/11 minutes past 4": "23 7/11 is even later, well after the meeting point."
+  },
+  "tip": "Overlap time after H o’clock = H × 60 ÷ 11 minutes.",
+  "words": [
+   [
+    "overlap",
+    "lie exactly one over the other"
+   ]
+  ]
+ },
+ "clocks-calendars-angles-6": {
+  "answer": "140°",
+  "ask": "We must find the smaller angle between the hands at 12:40, when the train leaves. The arrival time and the towns do not matter.",
+  "steps": [
+   "At 12:40 the minute hand is at 40 × 6 = 240°.",
+   "The hour hand starts at 12 (0°) and has moved 40 × 0.5 = 20°.",
+   "The difference is 240 − 20 = 220°.",
+   "This is more than 180°, so take 360 − 220 = 140°.",
+   "So the smaller angle is 140°."
+  ],
+  "wrong": {
+   "220°": "220° is the bigger angle going the other way.",
+   "120°": "120° keeps the hour hand fixed on 12 and ignores its 20° movement.",
+   "100°": "100° moves the hour hand the wrong way, taking 120 − 20."
+  },
+  "tip": "For 12 o’clock use 0 hours in the formula.",
+  "words": [
+   [
+    "leaves",
+    "departs, starts the journey"
+   ]
+  ]
+ },
+ "clocks-calendars-angles-7": {
+  "answer": "43 7/11 minutes past 2",
+  "ask": "We must find when the hands are exactly opposite (180° apart) between 2 and 3.",
+  "steps": [
+   "At 2:00 the hour hand is 60° ahead of the minute hand.",
+   "The minute hand must first cover these 60° and then go 180° beyond the hour hand.",
+   "So it must gain 60 + 180 = 240°.",
+   "It gains 5.5° a minute, so time = 240 ÷ 5.5 = 480 ÷ 11 minutes.",
+   "That is 43 7/11 minutes past 2."
+  ],
+  "wrong": {
+   "40 minutes past 2": "40 minutes past 2 ignores that the hour hand keeps moving.",
+   "10 10/11 minutes past 2": "10 10/11 is the time when the hands overlap after 2, not when they are opposite.",
+   "45 5/11 minutes past 2": "45 5/11 is too late, because the gap is then more than 180°."
+  },
+  "tip": "For opposite hands after H o’clock (H below 6), minutes = (30 × H + 180) × 2 ÷ 11.",
+  "words": [
+   [
+    "opposite",
+    "in a straight line, facing away"
+   ]
+  ]
+ },
+ "clocks-calendars-angles-8": {
+  "answer": "3:40",
+  "ask": "A clock seen in a mirror seems to show 8:20. We must find the real time.",
+  "steps": [
+   "A mirror swaps left and right, so the hands appear on the other side.",
+   "The rule is: real time = 12:00 − mirror time.",
+   "To subtract easily, write 12:00 as 11:60.",
+   "11:60 − 8:20 = 3:40.",
+   "So the real time is 3:40."
+  ],
+  "wrong": {
+   "4:40": "4:40 comes from subtracting the minutes from 60 but taking the hour from 12 without borrowing.",
+   "3:20": "3:20 keeps the minutes unchanged.",
+   "4:20": "4:20 subtracts only the hour from 12 and keeps the minutes."
+  },
+  "tip": "Mirror time plus real time always makes 12:00.",
+  "words": [
+   [
+    "mirror",
+    "a glass that shows your image"
+   ]
+  ]
+ },
+ "clocks-calendars-angles-9": {
+  "answer": "192.5°",
+  "ask": "A meeting ran from 3:15 to 3:50. We must find how many more degrees the minute hand turned than the hour hand.",
+  "steps": [
+   "The meeting lasted 50 − 15 = 35 minutes.",
+   "The minute hand turns 6° a minute: 35 × 6 = 210°.",
+   "The hour hand turns 0.5° a minute: 35 × 0.5 = 17.5°.",
+   "The difference is 210 − 17.5 = 192.5°.",
+   "So the answer is 192.5°."
+  ],
+  "wrong": {
+   "210°": "210° is only the turn of the minute hand.",
+   "227.5°": "227.5° adds the two turns instead of subtracting.",
+   "175°": "175° uses a gain of 5° a minute instead of 5.5°."
+  },
+  "tip": "Gain of the minute hand = minutes × 5.5.",
+  "words": [
+   [
+    "more than",
+    "the difference between the two"
+   ]
+  ]
+ },
+ "clocks-calendars-angles-10": {
+  "answer": "6",
+  "ask": "An office works from 10 am to 5 pm. We must count the overlaps of the clock hands in this time.",
+  "steps": [
+   "The hands overlap about every 65 5/11 minutes.",
+   "The overlaps are near 10:55, then exactly 12:00, then near 1:05.",
+   "Then near 2:11, 3:16 and 4:22.",
+   "The next one is near 5:27, which is after closing.",
+   "There is no separate overlap between 11 and 12, because that one happens at 12.",
+   "So the hands overlap 6 times."
+  ],
+  "wrong": {
+   "7": "7 counts one overlap for every hour of the 7 open hours, but 11 to 12 has none of its own.",
+   "5": "5 misses one of the times, often the one near 10:55.",
+   "8": "8 counts overlaps outside office hours."
+  },
+  "tip": "In 12 hours the hands meet only 11 times, not 12.",
+  "words": [
+   [
+    "overlap",
+    "lie exactly one over the other"
+   ]
+  ]
+ },
+ "clocks-calendars-faulty-1": {
+  "answer": "11:36 am",
+  "ask": "A clock loses 4 minutes each hour and was set right at 6 am. We must find what it shows at true noon.",
+  "steps": [
+   "From 6 am to 12 noon is 6 true hours.",
+   "It loses 4 minutes in each hour.",
+   "Total loss = 6 × 4 = 24 minutes.",
+   "Losing means it is behind, so subtract from 12:00.",
+   "It shows 11:36 am."
+  ],
+  "wrong": {
+   "12:24 pm": "12:24 pm adds the 24 minutes, which is what a fast clock would do.",
+   "11:56 am": "11:56 am takes the loss of only one hour.",
+   "11:40 am": "11:40 am counts 5 hours instead of 6."
+  },
+  "tip": "Losing means subtract. Gaining means add.",
+  "words": [
+   [
+    "loses",
+    "runs slow and falls behind"
+   ]
+  ]
+ },
+ "clocks-calendars-faulty-2": {
+  "answer": "12",
+  "ask": "A watch gains 10 seconds every hour. We must find the gain in minutes over 3 days.",
+  "steps": [
+   "One day has 24 hours, so 3 days have 3 × 24 = 72 hours.",
+   "It gains 10 seconds in each hour.",
+   "Total gain = 72 × 10 = 720 seconds.",
+   "One minute is 60 seconds, so 720 ÷ 60 = 12 minutes.",
+   "So it gains 12 minutes."
+  ],
+  "wrong": {
+   "4": "4 minutes is the gain of only one day.",
+   "30": "30 does not fit, as 30 minutes would be 1,800 seconds in just 72 hours, or 25 seconds an hour.",
+   "720": "720 is the gain in seconds, not in minutes."
+  },
+  "tip": "Check the unit asked. The answer is wanted in minutes.",
+  "words": [
+   [
+    "gains",
+    "runs fast and goes ahead"
+   ]
+  ]
+ },
+ "clocks-calendars-faulty-3": {
+  "answer": "240 days",
+  "ask": "A 12 hour clock gains 3 minutes a day and is right now. We must find when it is right again.",
+  "steps": [
+   "A clock face shows only 12 hours.",
+   "It looks right again when it has gained a full 12 hours.",
+   "12 hours = 12 × 60 = 720 minutes.",
+   "It gains 3 minutes each day.",
+   "Days = 720 ÷ 3 = 240 days."
+  ],
+  "wrong": {
+   "480 days": "480 days is the time to gain 24 hours, but the face repeats after 12.",
+   "120 days": "120 days is the time to gain only 6 hours.",
+   "20 days": "20 days gives a gain of only 60 minutes, so it would be one hour ahead."
+  },
+  "tip": "A 12 hour face needs 720 minutes of error to be right again.",
+  "words": [
+   [
+    "right time",
+    "the true time"
+   ]
+  ]
+ },
+ "clocks-calendars-faulty-4": {
+  "answer": "15",
+  "ask": "A clock is 5 minutes slow at 9 am and loses 2 more minutes every hour. We must find how slow it is at 2 pm.",
+  "steps": [
+   "From 9 am to 2 pm is 5 hours.",
+   "New loss = 5 × 2 = 10 minutes.",
+   "It was already 5 minutes slow, so add that.",
+   "Total = 5 + 10 = 15 minutes slow.",
+   "So it is 15 minutes slow."
+  ],
+  "wrong": {
+   "10": "10 forgets the 5 minutes it was already slow.",
+   "17": "17 counts 6 hours instead of 5.",
+   "7": "7 adds the loss of only one hour to 5."
+  },
+  "tip": "Write old error plus new error. Count the hours carefully across noon.",
+  "words": [
+   [
+    "slow",
+    "behind the true time"
+   ]
+  ]
+ },
+ "clocks-calendars-faulty-5": {
+  "answer": "2:00 pm",
+  "ask": "A clock loses 5 minutes every hour and was set right at 7 am. It now shows 1:25 pm. We must find the true time.",
+  "steps": [
+   "When 60 true minutes pass, this clock moves only 55 minutes.",
+   "From 7:00 am to 1:25 pm on the clock is 6 hours 25 minutes, which is 385 minutes.",
+   "Count how many blocks of 55 there are: 385 ÷ 55 = 7.",
+   "Each block is one true hour, so 7 true hours have passed.",
+   "7 am + 7 hours = 2:00 pm."
+  ],
+  "wrong": {
+   "1:57 pm": "1:57 pm adds 5 minutes for each of the 6 shown hours and a bit, instead of using true hours.",
+   "12:53 pm": "12:53 pm takes the loss away, but a slow clock is behind, so true time is later.",
+   "1:30 pm": "1:30 pm adds the loss of only one hour."
+  },
+  "tip": "True time = shown time gap × 60 ÷ 55 for a clock losing 5 minutes.",
+  "words": [
+   [
+    "set right",
+    "made to show the correct time"
+   ]
+  ]
+ },
+ "clocks-calendars-faulty-6": {
+  "answer": "8 am on Tuesday",
+  "ask": "A clock was 2 minutes slow at 8 am Monday and 4 minutes fast at 8 am Thursday. It gains steadily. When was it exactly right?",
+  "steps": [
+   "From 2 minutes slow to 4 minutes fast, the total gain is 2 + 4 = 6 minutes.",
+   "From Monday 8 am to Thursday 8 am is 3 days, which is 72 hours.",
+   "So it gains 1 minute in 72 ÷ 6 = 12 hours.",
+   "To be right it must first gain the 2 minutes it was behind.",
+   "That takes 2 × 12 = 24 hours.",
+   "24 hours after Monday 8 am is 8 am on Tuesday."
+  ],
+  "wrong": {
+   "8 pm on Tuesday": "8 pm on Tuesday is 36 hours later, when it is already 1 minute fast.",
+   "8 am on Wednesday": "8 am on Wednesday is 48 hours later, when it is 2 minutes fast.",
+   "8 pm on Monday": "8 pm on Monday is only 12 hours later, when it is still 1 minute slow."
+  },
+  "tip": "Slow to fast: add the two errors to get the total gain.",
+  "words": [
+   [
+    "steady rate",
+    "the same speed all the time"
+   ]
+  ]
+ },
+ "clocks-calendars-faulty-7": {
+  "answer": "50",
+  "ask": "Two clocks are set right at 8 am. One gains 2 minutes an hour and the other loses 3 minutes an hour. We must find the gap between them at 6 pm.",
+  "steps": [
+   "From 8 am to 6 pm is 10 hours.",
+   "One moves ahead and the other falls behind, so the gap grows by 2 + 3 = 5 minutes each hour.",
+   "Gap = 10 × 5 = 50 minutes.",
+   "So they are 50 minutes apart."
+  ],
+  "wrong": {
+   "10": "10 takes 3 − 2 = 1 minute an hour, which would fit only if both ran slow or both fast.",
+   "30": "30 is only the loss of the second clock.",
+   "20": "20 is only the gain of the first clock."
+  },
+  "tip": "Opposite errors add. Same kind of errors subtract.",
+  "words": [
+   [
+    "apart",
+    "the difference between the two"
+   ]
+  ]
+ },
+ "clocks-calendars-faulty-8": {
+  "answer": "10 days",
+  "ask": "Two 12 hour clocks are set right at noon on Sunday. One gains 1 minute an hour and one loses 2 minutes an hour. When do they first show the same time again?",
+  "steps": [
+   "One goes ahead and the other falls behind. So the gap between them grows by 1 + 2 = 3 minutes every hour.",
+   "A 12 hour face repeats after 12 hours, which is 720 minutes.",
+   "So the two faces look alike again when the gap is 720 minutes.",
+   "Time needed = 720 ÷ 3 = 240 hours.",
+   "240 ÷ 24 = 10 days."
+  ],
+  "wrong": {
+   "30 days": "30 days comes from using a gap of 1 minute an hour, which is only the fast clock.",
+   "15 days": "15 days uses a gap of only 2 minutes an hour, which is only the slow clock.",
+   "20 days": "20 days would be a gap of 1,440 minutes, so it is the second meeting and not the first."
+  },
+  "tip": "The clocks need not show the right time. They only need to agree with each other, so use the gap between them.",
+  "words": [
+   [
+    "first show",
+    "the earliest time it happens"
+   ]
+  ]
+ },
+ "clocks-calendars-faulty-9": {
+  "answer": "60 km/h",
+  "ask": "A car clock loses 2 minutes an hour. It was right at 6:00 am and shows 1:44 pm on arrival after 480 km. We must find the true average speed.",
+  "steps": [
+   "The clock moves only 58 minutes while 60 true minutes pass.",
+   "From 6:00 am to 1:44 pm on the clock is 7 hours 44 minutes, which is 464 minutes.",
+   "464 ÷ 58 = 8, so 8 true hours passed.",
+   "Speed = distance ÷ true time = 480 ÷ 8 = 60 km/h."
+  ],
+  "wrong": {
+   "62 km/h": "62 km/h comes from using the shown time of about 7.73 hours, as if the clock were right.",
+   "58 km/h": "58 km/h mixes up the 58 minutes of the clock with the speed.",
+   "64 km/h": "64 km/h takes a trip of 7.5 hours, moving the time the wrong way from what the clock shows."
+  },
+  "tip": "A slow clock means the true time taken is longer than shown, so the true speed is lower than it looks.",
+  "words": [
+   [
+    "average speed",
+    "total distance divided by total time"
+   ]
+  ]
+ },
+ "clocks-calendars-faulty-10": {
+  "answer": "22",
+  "ask": "A clock takes 6 seconds to strike 4 times. We must find the time for 12 strikes. The gaps are equal.",
+  "steps": [
+   "The time is used up in the gaps between strikes, not in the strikes.",
+   "4 strikes have only 3 gaps (strike, gap, strike, gap, strike, gap, strike).",
+   "Each gap = 6 ÷ 3 = 2 seconds.",
+   "12 strikes have 11 gaps.",
+   "Time = 11 × 2 = 22 seconds."
+  ],
+  "wrong": {
+   "18": "18 comes from 6 × 3, taking 12 as three groups of 4 and missing the gaps between the groups.",
+   "24": "24 takes 12 gaps of 2 seconds instead of 11.",
+   "20": "20 counts only 10 gaps."
+  },
+  "tip": "n strikes have n − 1 gaps. The same idea works for poles on a road and cuts in a log.",
+  "words": [
+   [
+    "strike",
+    "one ring of the clock bell"
+   ]
+  ]
+ },
+ "clocks-calendars-days-dates-1": {
+  "answer": "Tuesday",
+  "ask": "Today is Thursday. We must find the day after 75 days.",
+  "steps": [
+   "Weekdays repeat every 7 days, so full weeks change nothing.",
+   "75 = 7 × 10 + 5.",
+   "So only 5 extra days matter.",
+   "Count 5 days after Thursday: Friday, Saturday, Sunday, Monday, Tuesday.",
+   "The day is Tuesday."
+  ],
+  "wrong": {
+   "Monday": "Monday counts only 4 extra days.",
+   "Wednesday": "Wednesday counts 6 extra days.",
+   "Thursday": "Thursday would need the number of days to be an exact number of weeks, and 75 is not."
+  },
+  "tip": "Divide by 7 and use only the remainder.",
+  "words": [
+   [
+    "remainder",
+    "what is left after division"
+   ]
+  ]
+ },
+ "clocks-calendars-days-dates-2": {
+  "answer": "Monday",
+  "ask": "26 January 2025 was a Sunday. We must find the day of 26 January 2026.",
+  "steps": [
+   "From one date to the same date next year is usually 365 days.",
+   "It is 366 only if a 29 February comes in between.",
+   "2025 is not a leap year, so the gap is 365 days.",
+   "365 = 52 weeks and 1 day, so the weekday moves forward by 1.",
+   "Sunday + 1 = Monday."
+  ],
+  "wrong": {
+   "Tuesday": "Tuesday moves 2 days, which is for a gap with 29 February.",
+   "Sunday": "Sunday would need the year to be exact weeks, but there is 1 extra day.",
+   "Saturday": "Saturday moves one day backwards instead of forwards."
+  },
+  "tip": "Ordinary year moves the day by 1. A leap day moves it by 2.",
+  "words": [
+   [
+    "ordinary year",
+    "a year of 365 days"
+   ]
+  ]
+ },
+ "clocks-calendars-days-dates-3": {
+  "answer": "2400",
+  "ask": "We must find which year is a leap year. All the choices end in 00.",
+  "steps": [
+   "Normally a year divisible by 4 is a leap year.",
+   "But a year ending in 00 must also be divisible by 400.",
+   "2400 ÷ 400 = 6, a whole number. So 2400 is a leap year.",
+   "2200, 2100 and 1900 do not divide exactly by 400.",
+   "So the answer is 2400."
+  ],
+  "wrong": {
+   "2200": "2200 divides by 4 but 2200 ÷ 400 = 5.5, so it has only 365 days.",
+   "2100": "2100 ÷ 400 = 5.25, so it is not a leap year.",
+   "1900": "1900 ÷ 400 = 4.75, so it is not a leap year."
+  },
+  "tip": "For 00 years, drop the two zeros and check if the rest divides by 4. Here only 24 does.",
+  "words": [
+   [
+    "leap year",
+    "a year with 366 days"
+   ]
+  ]
+ },
+ "clocks-calendars-days-dates-4": {
+  "answer": "Saturday",
+  "ask": "5 March 2025 was a Wednesday. We must find the day of 5 April 2025.",
+  "steps": [
+   "Count the days from 5 March to 5 April.",
+   "March has 31 days, so the gap is 31 days.",
+   "31 = 4 × 7 + 3.",
+   "So the weekday moves forward by 3.",
+   "Wednesday + 3 = Saturday."
+  ],
+  "wrong": {
+   "Friday": "Friday moves 2 days, which is for a 30 day month.",
+   "Wednesday": "Wednesday would need exactly 4 weeks, which is 28 days.",
+   "Sunday": "Sunday moves 4 days, one too many."
+  },
+  "tip": "Same date next month: move 3 days after a 31 day month, 2 after a 30 day month.",
+  "words": [
+   [
+    "gap",
+    "the number of days between two dates"
+   ]
+  ]
+ },
+ "clocks-calendars-days-dates-5": {
+  "answer": "Monday",
+  "ask": "2 October 2023 was a Monday. We must find the day of 2 October 2028.",
+  "steps": [
+   "Each year from one 2 October to the next moves the day by 1. A 29 February in between adds 1 more.",
+   "There are 5 years between 2023 and 2028.",
+   "The 29 February days in between are in 2024 and 2028.",
+   "Total extra days = 5 + 2 = 7.",
+   "7 days is one full week, so the day is again Monday."
+  ],
+  "wrong": {
+   "Saturday": "Saturday moves back 2 days, which forgets to add the leap days forward.",
+   "Sunday": "Sunday comes from counting only one leap day, giving 6.",
+   "Tuesday": "Tuesday comes from counting 8, for example by adding one leap day too many."
+  },
+  "tip": "Check if February of the last year falls before your date. October 2028 is after 29 February 2028, so count it.",
+  "words": [
+   [
+    "odd days",
+    "days left over after full weeks"
+   ]
+  ]
+ },
+ "clocks-calendars-days-dates-6": {
+  "answer": "5",
+  "ask": "A 31 day month starts on a Friday. A shop is closed on Sundays. We must count the Sundays.",
+  "steps": [
+   "If the 1st is Friday, the 2nd is Saturday and the 3rd is Sunday.",
+   "Sundays come every 7 days after that.",
+   "So they are 3, 10, 17, 24 and 31.",
+   "All five are inside the month, because it has 31 days.",
+   "So the shop is closed on 5 days."
+  ],
+  "wrong": {
+   "4": "4 stops at the 24th and forgets the 31st.",
+   "6": "6 is not possible, because six Sundays need at least 36 days.",
+   "3": "3 is too few, since every month has at least 4 Sundays."
+  },
+  "tip": "A 31 day month has five of the first three weekdays, here Friday, Saturday and Sunday.",
+  "words": [
+   [
+    "closed",
+    "not open"
+   ]
+  ]
+ },
+ "clocks-calendars-days-dates-7": {
+  "answer": "2031",
+  "ask": "We must find the first year after 2025 whose calendar is exactly the same as 2025.",
+  "steps": [
+   "Two years have the same calendar if they start on the same weekday and are both ordinary or both leap years.",
+   "Add odd days year by year: an ordinary year gives 1, a leap year gives 2.",
+   "For 2025, 2026, 2027, 2028, 2029 and 2030 the odd days are 1, 1, 1, 2, 1, 1.",
+   "Their total is 7, which is a full week. So 2031 starts on the same weekday as 2025.",
+   "2031 is an ordinary year like 2025. So the answer is 2031."
+  ],
+  "wrong": {
+   "2030": "2030 has a total of only 6 odd days before it, so it starts one day earlier in the week.",
+   "2032": "2032 is a leap year, so its calendar has 29 February.",
+   "2036": "2036 is also a leap year, so it cannot match an ordinary year."
+  },
+  "tip": "Throw out leap years at once when the given year is ordinary.",
+  "words": [
+   [
+    "calendar",
+    "a chart of days and dates"
+   ]
+  ]
+ },
+ "clocks-calendars-days-dates-8": {
+  "answer": "Saturday",
+  "ask": "Kavya joined on Monday, 3 June 2024, which is day 1. We must find the weekday of day 90. Working six days a week does not matter.",
+  "steps": [
+   "Day 1 is Monday, so day 90 comes 90 − 1 = 89 days later.",
+   "89 = 7 × 12 + 5.",
+   "So move 5 days after Monday.",
+   "Tuesday, Wednesday, Thursday, Friday, Saturday.",
+   "Day 90 is a Saturday."
+  ],
+  "wrong": {
+   "Sunday": "Sunday comes from moving 90 days instead of 89.",
+   "Friday": "Friday moves only 4 days.",
+   "Monday": "Monday would need 89 to be an exact number of weeks."
+  },
+  "tip": "If the first day is counted as day 1, subtract 1 before dividing by 7.",
+  "words": [
+   [
+    "probation",
+    "a test period in a new job"
+   ]
+  ]
+ },
+ "clocks-calendars-days-dates-9": {
+  "answer": "Thursday",
+  "ask": "The day before yesterday was Friday. We must find the day three days after tomorrow.",
+  "steps": [
+   "The day before yesterday is 2 days back from today.",
+   "So today is Friday + 2 = Sunday.",
+   "Tomorrow is Monday.",
+   "Three days after Monday is Thursday."
+  ],
+  "wrong": {
+   "Wednesday": "Wednesday is three days after today, not after tomorrow.",
+   "Friday": "Friday moves one day too far.",
+   "Tuesday": "Tuesday comes from taking today as Friday, the day given in the question."
+  },
+  "tip": "Fix “today” first. Then count forward one step at a time.",
+  "words": [
+   [
+    "day before yesterday",
+    "two days ago"
+   ]
+  ]
+ },
+ "clocks-calendars-days-dates-10": {
+  "answer": "9",
+  "ask": "A yoga class is on every Monday and Thursday. We must count classes in October 2025, which begins on a Wednesday.",
+  "steps": [
+   "1 October is Wednesday, so 2 October is Thursday.",
+   "Thursdays are 2, 9, 16, 23 and 30. That is 5 classes.",
+   "The first Monday is 6 October.",
+   "Mondays are 6, 13, 20 and 27. That is 4 classes.",
+   "Total = 5 + 4 = 9."
+  ],
+  "wrong": {
+   "8": "8 takes four of each day and misses 30 October.",
+   "10": "10 takes five of each, but the fifth Monday would be 3 November.",
+   "7": "7 is too few, as a month always has at least 4 Mondays and 4 Thursdays."
+  },
+  "tip": "Write the dates of each day by adding 7.",
+  "words": [
+   [
+    "held",
+    "took place"
+   ]
+  ]
+ },
+ "clocks-calendars-1": {
+  "answer": "10°",
+  "ask": "We must find the angle between the hands at 4:20.",
+  "steps": [
+   "The minute hand at 20 minutes is at 20 × 6 = 120°.",
+   "The hour hand at 4 is at 4 × 30 = 120°.",
+   "But in 20 minutes it moves on by 20 × 0.5 = 10°, so it is at 130°.",
+   "The difference is 130 − 120 = 10°.",
+   "So the angle is 10°."
+  ],
+  "wrong": {
+   "0°": "0° forgets that the hour hand has moved past the 4.",
+   "15°": "15° would be the move of the hour hand in 30 minutes, not 20.",
+   "20°": "20° uses one degree a minute for the hour hand, which is double."
+  },
+  "tip": "At 4:20 the hands look together but are not. The hour hand moves half a degree each minute.",
+  "words": [
+   [
+    "hands",
+    "the pointers of a clock"
+   ]
+  ]
+ },
+ "clocks-calendars-2": {
+  "answer": "Wednesday",
+  "ask": "1 January 2024 was a Monday. We must find the day of 1 January 2025.",
+  "steps": [
+   "The gap between the two dates is the whole year 2024.",
+   "2024 divides by 4, so it is a leap year with 366 days.",
+   "366 = 52 weeks and 2 days.",
+   "So the day moves forward by 2.",
+   "Monday + 2 = Wednesday."
+  ],
+  "wrong": {
+   "Monday": "Monday would need no extra days.",
+   "Tuesday": "Tuesday treats 2024 as an ordinary year with 1 extra day.",
+   "Thursday": "Thursday adds 3 days, one too many."
+  },
+  "tip": "Leap year: move 2 days. Ordinary year: move 1.",
+  "words": [
+   [
+    "leap year",
+    "a year with 366 days"
+   ]
+  ]
+ },
+ "clocks-calendars-3": {
+  "answer": "22",
+  "ask": "We must count how many times the two hands overlap in a full day.",
+  "steps": [
+   "The hands meet about once every 65 minutes, not once every 60.",
+   "In 12 hours they meet 11 times.",
+   "The meeting between 11 and 1 happens only once, at 12.",
+   "A day has two rounds of 12 hours.",
+   "So 11 × 2 = 22 times."
+  ],
+  "wrong": {
+   "24": "24 assumes one meeting in every hour, but the hour from 11 to 12 has none of its own.",
+   "23": "23 counts one extra meeting at the join of the two halves of the day.",
+   "44": "44 is the number of right angles in a day."
+  },
+  "tip": "Remember 22 overlaps and 44 right angles.",
+  "words": [
+   [
+    "overlap",
+    "lie exactly one over the other"
+   ]
+  ]
+ },
+ "clocks-calendars-4": {
+  "answer": "8:00 pm",
+  "ask": "A clock gains 5 minutes every hour and was set right at 8:00 am. It now shows 9:00 pm. We must find the true time.",
+  "steps": [
+   "In 60 true minutes this clock moves 65 minutes.",
+   "From 8:00 am to 9:00 pm on the clock is 13 hours, which is 780 minutes.",
+   "780 ÷ 65 = 12, so 12 true hours passed.",
+   "8:00 am + 12 hours = 8:00 pm."
+  ],
+  "wrong": {
+   "7:55 pm": "7:55 pm takes away 65 minutes from 9:00 pm, which follows no rule of gain per hour.",
+   "8:05 pm": "8:05 pm does not fit, since at that time the clock would show about 9:05 pm.",
+   "8:30 pm": "8:30 pm does not fit, because by then the clock would already show about 9:32 pm."
+  },
+  "tip": "A fast clock shows more time than has really passed, so the true time is earlier.",
+  "words": [
+   [
+    "gains",
+    "runs fast"
+   ]
+  ],
+  "rules": [
+   "clocks-calendars/faulty/from-shown-time-to-true-time"
+  ]
+ }
+}

@@ -1,0 +1,1183 @@
+{
+ "interest-simple-1": {
+  "answer": "₹1,680",
+  "ask": "₹6,000 is kept at 7% a year for 4 years with simple interest. We must find the interest.",
+  "steps": [
+   "Formula: interest = P × R × T ÷ 100.",
+   "Here P = 6,000, R = 7 and T = 4.",
+   "One year gives 6,000 × 7 ÷ 100 = 420.",
+   "Four years give 420 × 4 = ₹1,680."
+  ],
+  "wrong": {
+   "₹1,540": "₹1,540 is 22 × 70, but one year gives ₹420, and 1,540 is not 4 times that.",
+   "₹1,860": "₹1,860 is a wrong product with swapped digits. 420 × 4 is 1,680.",
+   "₹2,400": "₹2,400 is 10% for 4 years, but the rate is 7%."
+  },
+  "tip": "Find one year’s interest, then multiply by the years.",
+  "words": [
+   [
+    "simple interest",
+    "interest only on the first money"
+   ]
+  ]
+ },
+ "interest-simple-2": {
+  "answer": "6%",
+  "ask": "₹4,000 earns ₹1,200 in 5 years by simple interest. We must find the yearly rate.",
+  "steps": [
+   "Interest for one year = 1,200 ÷ 5 = ₹240.",
+   "Rate = yearly interest ÷ principal × 100.",
+   "Rate = 240 ÷ 4,000 × 100 = 6%."
+  ],
+  "wrong": {
+   "5%": "5% gives 200 a year, only ₹1,000 in 5 years.",
+   "8%": "8% gives 320 a year, ₹1,600 in 5 years.",
+   "12%": "12% gives 480 a year, ₹2,400 in 5 years."
+  },
+  "tip": "R = I × 100 ÷ (P × T).",
+  "words": [
+   [
+    "rate",
+    "percent per year"
+   ]
+  ]
+ },
+ "interest-simple-3": {
+  "answer": "₹4,600",
+  "ask": "With simple interest, money becomes ₹5,200 in 2 years and ₹5,800 in 4 years. We must find the starting money.",
+  "steps": [
+   "Simple interest is the same every year.",
+   "The amount rose by 5,800 − 5,200 = 600 in 2 years.",
+   "So each year gives ₹300.",
+   "In the first 2 years, interest = ₹600.",
+   "Starting money = 5,200 − 600 = ₹4,600."
+  ],
+  "wrong": {
+   "₹4,400": "₹4,400 takes away 800 from 5,200, more than 2 years of interest.",
+   "₹4,800": "₹4,800 takes away only 400.",
+   "₹5,000": "₹5,000 takes away only 200."
+  },
+  "tip": "The difference of the amounts gives the interest for the difference of the years.",
+  "words": [
+   [
+    "sum",
+    "the starting money"
+   ]
+  ]
+ },
+ "interest-simple-4": {
+  "answer": "20 years",
+  "ask": "At 10% simple interest, money becomes 3 times. We must find the years.",
+  "steps": [
+   "Take the money as 100.",
+   "Three times is 300.",
+   "The interest needed is 300 − 100 = 200.",
+   "Each year gives 10.",
+   "Years = 200 ÷ 10 = 20 years."
+  ],
+  "wrong": {
+   "10 years": "10 years gives only 100 interest, so the money only doubles.",
+   "15 years": "15 years gives 150, so the money becomes 250.",
+   "30 years": "30 years treats the needed interest as 300. Then the money becomes 4 times."
+  },
+  "tip": "Years = (times − 1) × 100 ÷ rate.",
+  "words": [
+   [
+    "three times itself",
+    "3 × the starting money"
+   ]
+  ]
+ },
+ "interest-simple-5": {
+  "answer": "₹3,000",
+  "ask": "₹8,000 is lent, part to A at 5% and the rest to B at 8%. One year’s interest is ₹490. We must find B’s part.",
+  "steps": [
+   "If all the money were at 5%, interest = 8,000 × 5 ÷ 100 = 400.",
+   "The real interest is more by 490 − 400 = 90.",
+   "B pays 8 − 5 = 3% more than A.",
+   "So 3% of B’s money = 90.",
+   "B’s money = 90 × 100 ÷ 3 = ₹3,000."
+  ],
+  "wrong": {
+   "₹5,000": "₹5,000 is A’s part.",
+   "₹3,500": "₹3,500 gives 225 + 280 = 505, not 490.",
+   "₹4,000": "₹4,000 gives 200 + 320 = 520."
+  },
+  "tip": "Assume all at the lower rate. The extra comes from the higher rate part.",
+  "words": [
+   [
+    "lends",
+    "gives money to be returned later"
+   ]
+  ]
+ },
+ "interest-simple-6": {
+  "answer": "₹6,000",
+  "ask": "Money is lent for 3 years. With a 2% higher rate it would earn ₹360 more. We must find the money.",
+  "steps": [
+   "A rate 2% higher adds 2% of the money each year.",
+   "In 3 years that is 3 × 2 = 6% of the money.",
+   "So 6% = ₹360.",
+   "Money = 360 × 100 ÷ 6 = ₹6,000."
+  ],
+  "wrong": {
+   "₹18,000": "₹18,000 is 360 × 100 ÷ 2. It uses the 2% for one year only.",
+   "₹9,000": "₹9,000 gives 6% = ₹540, not ₹360.",
+   "₹5,400": "₹5,400 gives 6% = ₹324."
+  },
+  "tip": "Extra interest = money × extra rate × time. The old rate is not needed.",
+  "words": [
+   [
+    "earned",
+    "got as gain"
+   ]
+  ]
+ },
+ "interest-simple-7": {
+  "answer": "₹225",
+  "ask": "Vikram borrows ₹5,000 at 4% and lends it at 6 1/4% for 2 years. We must find his gain.",
+  "steps": [
+   "He pays 4% and receives 6.25%.",
+   "He keeps 6.25 − 4 = 2.25% each year.",
+   "One year’s gain = 5,000 × 2.25 ÷ 100 = 112.5.",
+   "Two years’ gain = 2 × 112.5 = ₹225."
+  ],
+  "wrong": {
+   "₹112.5": "₹112.5 is the gain for one year only.",
+   "₹450": "₹450 is 2 × 225. It counts the 2 years twice.",
+   "₹250": "₹250 would need a 2.5% gap, but the gap is 2.25%."
+  },
+  "tip": "Work with the difference of the two rates.",
+  "words": [
+   [
+    "borrows",
+    "takes money to give back later"
+   ],
+   [
+    "at once",
+    "immediately"
+   ]
+  ]
+ },
+ "interest-simple-8": {
+  "answer": "8%",
+  "ask": "Simple interest is 16/25 of the money. The rate and the number of years are the same number. We must find the rate.",
+  "steps": [
+   "Take the money P and the rate R. The time is also R years.",
+   "Interest = P × R × R ÷ 100.",
+   "This equals 16/25 × P.",
+   "So R × R = 16 × 100 ÷ 25 = 64.",
+   "R = 8, so the rate is 8%."
+  ],
+  "wrong": {
+   "4%": "4% for 4 years gives 16% of the money, but we need 64%.",
+   "16%": "16% for 16 years gives 256% of the money.",
+   "6%": "6% for 6 years gives 36% only."
+  },
+  "tip": "16/25 = 64%, and 64 = 8 × 8.",
+  "words": [
+   [
+    "yearly",
+    "each year"
+   ]
+  ]
+ },
+ "interest-simple-9": {
+  "answer": "12%",
+  "ask": "With simple interest, money becomes ₹9,800 in 5 years and ₹12,005 in 8 years. We must find the yearly rate.",
+  "steps": [
+   "In 3 extra years, interest = 12,005 − 9,800 = 2,205.",
+   "One year’s interest = 2,205 ÷ 3 = 735.",
+   "In 5 years, interest = 5 × 735 = 3,675.",
+   "Starting money = 9,800 − 3,675 = 6,125.",
+   "Rate = 735 ÷ 6,125 × 100 = 12%."
+  ],
+  "wrong": {
+   "8%": "8% of 6,125 is 490 a year, not 735.",
+   "10%": "10% gives 612.5 a year, not 735.",
+   "15%": "15% gives about 919 a year."
+  },
+  "tip": "Do not divide 735 by 9,800. The rate is on the starting money only.",
+  "words": [
+   [
+    "amount",
+    "money plus interest"
+   ]
+  ]
+ },
+ "interest-simple-10": {
+  "answer": "₹828",
+  "ask": "₹2,379 is split into three parts at 5% simple interest. After 2, 3 and 4 years all three become equal. We must find the first part.",
+  "steps": [
+   "In 2 years a part grows by 10%, in 3 years by 15%, in 4 years by 20%.",
+   "So 110% of first = 115% of second = 120% of third.",
+   "The parts are in the ratio 1/110 : 1/115 : 1/120.",
+   "In whole numbers this is 276 : 264 : 253, a total of 793.",
+   "One unit = 2,379 ÷ 793 = 3.",
+   "First part = 276 × 3 = ₹828."
+  ],
+  "wrong": {
+   "₹793": "₹793 is the total of the ratio units, not a share.",
+   "₹759": "₹759 is 253 × 3, the third part.",
+   "₹792": "₹792 is 264 × 3, the second part."
+  },
+  "tip": "The part that grows for the shortest time must be the biggest. Then check 828 × 1.1 = 910.8.",
+  "words": [
+   [
+    "divided",
+    "split into parts"
+   ]
+  ]
+ },
+ "interest-compound-1": {
+  "answer": "₹7,200",
+  "ask": "₹5,000 is kept for 2 years at 20% compound interest. We must find the total.",
+  "steps": [
+   "Compound means interest is added, then earns interest too.",
+   "Year 1: 20% of 5,000 = 1,000, so the total is 6,000.",
+   "Year 2: 20% of 6,000 = 1,200.",
+   "Total = 6,000 + 1,200 = ₹7,200."
+  ],
+  "wrong": {
+   "₹7,000": "₹7,000 is simple interest. It adds 1,000 each year.",
+   "₹6,800": "₹6,800 adds only 800 in the second year, less than 20% of 6,000.",
+   "₹7,500": "₹7,500 is 5,000 × 1.5, but 1.2 × 1.2 is 1.44."
+  },
+  "tip": "Multiply by 1.44 for two years at 20%.",
+  "words": [
+   [
+    "compound interest",
+    "interest on the money and on old interest"
+   ]
+  ]
+ },
+ "interest-compound-2": {
+  "answer": "₹3,100",
+  "ask": "₹20,000 is kept 2 years. The rate is 5% first and 10% next. We must find the interest.",
+  "steps": [
+   "Year 1: 5% of 20,000 = 1,000, so the total is 21,000.",
+   "Year 2: 10% of 21,000 = 2,100.",
+   "Total = 23,100.",
+   "Interest = 23,100 − 20,000 = ₹3,100."
+  ],
+  "wrong": {
+   "₹3,000": "₹3,000 is 15% of 20,000. It ignores interest on the first interest.",
+   "₹3,200": "₹3,200 is 16% of 20,000. The extra over 3,000 is only 10% of the first ₹1,000, which is 100 and not 200.",
+   "₹2,900": "₹2,900 takes the 100 away instead of adding it."
+  },
+  "tip": "Two rates a and b give a + b + ab ÷ 100 = 5 + 10 + 0.5 = 15.5%.",
+  "words": [
+   [
+    "interest",
+    "the extra money earned"
+   ]
+  ]
+ },
+ "interest-compound-3": {
+  "answer": "₹10,000",
+  "ask": "A sum becomes ₹12,100 in 2 years at 10% compound interest. We must find the sum.",
+  "steps": [
+   "Each year the money is multiplied by 1.1.",
+   "In 2 years it is multiplied by 1.1 × 1.1 = 1.21.",
+   "So sum × 1.21 = 12,100.",
+   "Sum = 12,100 ÷ 1.21 = ₹10,000."
+  ],
+  "wrong": {
+   "₹9,680": "₹9,680 is 12,100 × 0.8. That takes 20% off the final amount.",
+   "₹10,200": "₹10,200 grows to 12,342, not 12,100.",
+   "₹11,000": "₹11,000 is 12,100 ÷ 1.1, only one year back."
+  },
+  "tip": "Divide the final amount by 1.21, not subtract 20%.",
+  "words": [
+   [
+    "sum",
+    "the starting money"
+   ]
+  ]
+ },
+ "interest-compound-4": {
+  "answer": "20%",
+  "ask": "₹2,500 becomes ₹3,600 in 2 years with compound interest. We must find the yearly rate.",
+  "steps": [
+   "Growth in 2 years = 3,600 ÷ 2,500 = 1.44.",
+   "This is one year’s growth used twice.",
+   "√1.44 = 1.2.",
+   "So each year the money grows by 0.2, which is 20%."
+  ],
+  "wrong": {
+   "18%": "18% gives 2,500 × 1.18 × 1.18 = 3,481, too small.",
+   "22%": "22% gives 3,721, too big.",
+   "25%": "25% gives 3,906.25."
+  },
+  "tip": "Learn 1.2² = 1.44. The answer comes at once.",
+  "words": [
+   [
+    "square root",
+    "a number that times itself gives the value"
+   ]
+  ]
+ },
+ "interest-compound-5": {
+  "answer": "5%",
+  "ask": "A deposit is ₹2,400 after 3 years and ₹2,520 after 4 years, with compound interest. We must find the rate.",
+  "steps": [
+   "From year 3 to year 4, the money earns interest for one year.",
+   "The base is the amount after 3 years, ₹2,400.",
+   "Interest = 2,520 − 2,400 = ₹120.",
+   "Rate = 120 ÷ 2,400 × 100 = 5%."
+  ],
+  "wrong": {
+   "4%": "4% of 2,400 is 96, not 120.",
+   "6%": "6% of 2,400 is 144, not 120.",
+   "12%": "12% uses the rise of 120 as a percent of 1,000, but the base is 2,400."
+  },
+  "tip": "Two amounts in a row give the rate directly.",
+  "words": [
+   [
+    "deposit",
+    "money kept in a bank"
+   ]
+  ]
+ },
+ "interest-compound-6": {
+  "answer": "₹1,352",
+  "ask": "A loan of ₹2,550 is paid back in two equal yearly payments at 4% compound interest. We must find each payment.",
+  "steps": [
+   "After year 1 the debt is 2,550 × 1.04 = 2,652.",
+   "Test ₹1,352. After paying, the debt is 2,652 − 1,352 = 1,300.",
+   "After year 2 it is 1,300 × 1.04 = 1,352.",
+   "The second payment of 1,352 clears it exactly.",
+   "So each payment is ₹1,352."
+  ],
+  "wrong": {
+   "₹1,275": "₹1,275 is half of 2,550. It pays no interest at all.",
+   "₹1,326": "₹1,326 is 1,275 × 1.04. It leaves some money unpaid at the end.",
+   "₹1,377": "₹1,377 pays more than needed and leaves a negative debt."
+  },
+  "tip": "Check an option by paying it two times. The debt must end at zero.",
+  "words": [
+   [
+    "repaid",
+    "paid back"
+   ],
+   [
+    "loan",
+    "borrowed money"
+   ]
+  ]
+ },
+ "interest-compound-7": {
+  "answer": "3",
+  "ask": "₹4,000 becomes ₹4,630.50 at 5% compound interest. We must find the number of years.",
+  "steps": [
+   "Year 1: 4,000 × 1.05 = 4,200.",
+   "Year 2: 4,200 × 1.05 = 4,410.",
+   "Year 3: 4,410 × 1.05 = 4,630.50.",
+   "This matches, so it takes 3 years."
+  ],
+  "wrong": {
+   "2": "2 years give only 4,410.",
+   "4": "4 years give about 4,862, more than needed.",
+   "5": "5 years give about 5,105."
+  },
+  "tip": "Keep multiplying by 1.05 until you reach the target.",
+  "words": [
+   [
+    "becomes",
+    "grows into"
+   ]
+  ]
+ },
+ "interest-compound-8": {
+  "answer": "₹11,000",
+  "ask": "Sneha puts ₹10,000 at 10%. After year 1 she takes ₹1,000 out. We must find the amount after year 2.",
+  "steps": [
+   "After year 1: 10,000 × 1.1 = 11,000.",
+   "She takes out 1,000, leaving 10,000.",
+   "In year 2 the 10,000 earns 10% = 1,000.",
+   "Amount = 10,000 + 1,000 = ₹11,000."
+  ],
+  "wrong": {
+   "₹11,100": "₹11,100 is 12,100 − 1,000. It lets the taken 1,000 earn interest too.",
+   "₹12,100": "₹12,100 ignores that she took money out.",
+   "₹10,900": "₹10,900 adds only 900 in year 2, but 10% of 10,000 is 1,000."
+  },
+  "tip": "Work year by year when money is added or taken.",
+  "words": [
+   [
+    "withdraws",
+    "takes out"
+   ]
+  ]
+ },
+ "interest-compound-9": {
+  "answer": "₹1,210",
+  "ask": "₹10,000 is kept 3 years at 10% compound interest. We must find the interest of the third year only.",
+  "steps": [
+   "After year 1: 11,000.",
+   "After year 2: 12,100.",
+   "The third year earns 10% of 12,100.",
+   "That is 12,100 × 10 ÷ 100 = ₹1,210."
+  ],
+  "wrong": {
+   "₹1,000": "₹1,000 is the first year’s interest.",
+   "₹1,100": "₹1,100 is the second year’s interest.",
+   "₹3,310": "₹3,310 is the total interest of all three years."
+  },
+  "tip": "Each year’s interest is 1.1 times the last: 1,000, 1,100, 1,210.",
+  "words": [
+   [
+    "alone",
+    "only that one"
+   ]
+  ]
+ },
+ "interest-compound-10": {
+  "answer": "₹676",
+  "ask": "₹1,301 is split between A and B at 4%. A’s money after 7 years equals B’s money after 9 years. We must find A’s share.",
+  "steps": [
+   "B’s money grows 2 years longer than A’s.",
+   "So A must be bigger by the growth of those 2 years.",
+   "A = B × 1.04 × 1.04 = B × 676/625.",
+   "So A : B = 676 : 625, a total of 1,301.",
+   "The total is ₹1,301, so A = ₹676."
+  ],
+  "wrong": {
+   "₹625": "₹625 is B’s share, the smaller one.",
+   "₹650": "₹650 is about half of 1,301, but the shares are not equal.",
+   "₹651": "₹651 is just above half of 1,301. It leaves ₹650 for B, and 651 : 650 is not 676 : 625."
+  },
+  "tip": "The one with fewer years gets the bigger share.",
+  "words": [
+   [
+    "split",
+    "divided"
+   ]
+  ]
+ },
+ "interest-half-yearly-1": {
+  "answer": "₹1,680",
+  "ask": "₹8,000 is kept for 1 year at 20% a year, and interest is added every half year. We must find the interest.",
+  "steps": [
+   "Half-yearly means interest is added 2 times in one year.",
+   "Each time the rate is half: 20 ÷ 2 = 10%.",
+   "First half: 10% of 8,000 = 800, total 8,800.",
+   "Second half: 10% of 8,800 = 880, total 9,680.",
+   "Interest = 9,680 − 8,000 = ₹1,680."
+  ],
+  "wrong": {
+   "₹1,600": "₹1,600 is 20% of 8,000. It is simple interest and ignores the half-year adding.",
+   "₹1,720": "₹1,720 adds 120 instead of 80 on the first interest.",
+   "₹1,760": "₹1,760 is 22% of 8,000, but two 10% steps give 21%."
+  },
+  "tip": "Two rounds of 10% are 21%. 21% of 8,000 = 1,680.",
+  "words": [
+   [
+    "compounded",
+    "interest added and then earns interest too"
+   ]
+  ]
+ },
+ "interest-half-yearly-2": {
+  "answer": "₹17,640",
+  "ask": "₹16,000 is kept for 6 months at 20% a year, with interest added every 3 months. We must find the total.",
+  "steps": [
+   "Quarterly means every 3 months. The rate per quarter is 20 ÷ 4 = 5%.",
+   "6 months has 2 quarters.",
+   "First quarter: 5% of 16,000 = 800, total 16,800.",
+   "Second quarter: 5% of 16,800 = 840, total 17,640.",
+   "The amount is ₹17,640."
+  ],
+  "wrong": {
+   "₹17,600": "₹17,600 is simple interest, 800 two times.",
+   "₹17,680": "₹17,680 adds 80 on the first interest, but 5% of 800 is only 40.",
+   "₹17,200": "₹17,200 adds only 1,200, less than even simple interest of 1,600."
+  },
+  "tip": "Multiply by 1.05 × 1.05 = 1.1025.",
+  "words": [
+   [
+    "quarterly",
+    "every three months"
+   ],
+   [
+    "amount",
+    "money plus interest"
+   ]
+  ]
+ },
+ "interest-half-yearly-3": {
+  "answer": "21%",
+  "ask": "We have 20% a year, added every half year. We must find the single yearly rate that gives the same interest.",
+  "steps": [
+   "Each half year the rate is 20 ÷ 2 = 10%.",
+   "Take ₹100. After 6 months it is 110.",
+   "After the next 6 months, 10% of 110 = 11, so it is 121.",
+   "The growth in one year is 21, so the rate is 21%."
+  ],
+  "wrong": {
+   "20%": "20% is the named rate. It ignores interest on interest.",
+   "22%": "22% would mean interest on interest of 2, but it is only 1.",
+   "24%": "24% is 20 plus 4, which has no basis. Two 10% steps give 21."
+  },
+  "tip": "a then b percent = a + b + ab ÷ 100 = 10 + 10 + 1.",
+  "words": [
+   [
+    "yearly rate",
+    "percent for one year"
+   ]
+  ]
+ },
+ "interest-half-yearly-4": {
+  "answer": "₹1,331",
+  "ask": "₹1,000 is kept for 18 months at 20% a year, added every half year. We must find the total.",
+  "steps": [
+   "Half-year rate = 20 ÷ 2 = 10%.",
+   "18 months has 3 half years.",
+   "After first: 1,100. After second: 1,210.",
+   "After third: 1,210 + 121 = 1,331.",
+   "The amount is ₹1,331."
+  ],
+  "wrong": {
+   "₹1,300": "₹1,300 is simple interest, 100 three times.",
+   "₹1,310": "₹1,310 adds only 10 extra, less than the interest on interest of 31.",
+   "₹1,320": "₹1,320 is 1,000 × 1.2 × 1.1. It counts a full year as one step."
+  },
+  "tip": "1.1³ = 1.331. Learn it.",
+  "words": [
+   [
+    "period",
+    "one round of adding interest"
+   ]
+  ]
+ },
+ "interest-half-yearly-5": {
+  "answer": "₹36",
+  "ask": "Bank P adds 12% once a year. Bank Q adds 6% every half year. On ₹10,000 for one year, we must find how much more Q pays.",
+  "steps": [
+   "Bank P: 12% of 10,000 = 1,200, total 11,200.",
+   "Bank Q: half year rate = 6%. First half: 10,600.",
+   "Second half: 6% of 10,600 = 636, total 11,236.",
+   "Difference = 11,236 − 11,200 = ₹36."
+  ],
+  "wrong": {
+   "₹0": "₹0 thinks both banks are the same, but Q also pays interest on the first 600.",
+   "₹60": "₹60 is 6% of 1,000. The extra is 6% of 600 only.",
+   "₹72": "₹72 is 2 × 36, counted twice."
+  },
+  "tip": "The extra is interest on the first half’s interest: 6% of 600 = 36.",
+  "words": [
+   [
+    "every six months",
+    "half-yearly"
+   ]
+  ]
+ },
+ "interest-half-yearly-6": {
+  "answer": "₹6,305",
+  "ask": "₹40,000 is kept for 18 months at 10% a year, added every half year. We must find the interest.",
+  "steps": [
+   "Half-year rate = 5%. There are 3 half years.",
+   "After first: 40,000 + 2,000 = 42,000.",
+   "After second: 42,000 + 2,100 = 44,100.",
+   "After third: 44,100 + 2,205 = 46,305.",
+   "Interest = 46,305 − 40,000 = ₹6,305."
+  ],
+  "wrong": {
+   "₹6,000": "₹6,000 is simple interest for 1.5 years.",
+   "₹6,200": "₹6,200 adds only ₹200 to the simple interest of ₹6,000, but the interest on interest is ₹305.",
+   "₹6,400": "₹6,400 is more than the three steps give, 2,000 + 2,100 + 2,205."
+  },
+  "tip": "Do not use 10% for the half year. Halve it first.",
+  "words": [
+   [
+    "interest",
+    "extra money earned"
+   ]
+  ]
+ },
+ "interest-half-yearly-7": {
+  "answer": "1.5",
+  "ask": "₹1,000 becomes ₹1,331 at 20% a year, added every half year. We must find the years.",
+  "steps": [
+   "Half-year rate = 10%.",
+   "1,000 to 1,100 to 1,210 to 1,331 is 3 steps.",
+   "Each step is half a year.",
+   "Time = 3 ÷ 2 = 1.5 years."
+  ],
+  "wrong": {
+   "3": "3 is the number of half years, not years.",
+   "2": "2 years is 4 half years and gives 1,464.",
+   "1": "1 year is only 2 half years and gives 1,210."
+  },
+  "tip": "Count the steps, then halve.",
+  "words": [
+   [
+    "becomes",
+    "grows into"
+   ]
+  ]
+ },
+ "interest-half-yearly-8": {
+  "answer": "₹7,804",
+  "ask": "₹62,500 is kept 9 months at 16% a year, added every 3 months. We must find the interest.",
+  "steps": [
+   "Quarter rate = 16 ÷ 4 = 4%. 9 months has 3 quarters.",
+   "After first: 62,500 + 2,500 = 65,000.",
+   "After second: 65,000 + 2,600 = 67,600.",
+   "After third: 67,600 + 2,704 = 70,304.",
+   "Interest = 70,304 − 62,500 = ₹7,804."
+  ],
+  "wrong": {
+   "₹7,500": "₹7,500 is simple interest, 2,500 three times.",
+   "₹7,650": "₹7,650 adds only part of the interest on interest.",
+   "₹7,904": "₹7,904 is 100 more than the correct three steps."
+  },
+  "tip": "Using 25 × 25 = 625 helps: 4% of 62,500 is 2,500.",
+  "words": [
+   [
+    "quarter",
+    "three months"
+   ]
+  ]
+ },
+ "interest-half-yearly-9": {
+  "answer": "₹50,000",
+  "ask": "Money earns ₹4,080 in one year at 8%, added every half year. We must find the money.",
+  "steps": [
+   "Half-year rate = 4%.",
+   "Two steps of 4%: 4 + 4 + 0.16 = 8.16%.",
+   "So 8.16% of the money = 4,080.",
+   "Money = 4,080 × 100 ÷ 8.16 = ₹50,000."
+  ],
+  "wrong": {
+   "₹51,000": "₹51,000 is 4,080 ÷ 0.08. It uses 8% and forgets the half-year adding.",
+   "₹48,000": "₹48,000 earns 3,916.8, not 4,080.",
+   "₹52,000": "₹52,000 earns 4,243.2, which is too much."
+  },
+  "tip": "Change the two half years into one yearly rate first.",
+  "words": [
+   [
+    "earns",
+    "gains"
+   ]
+  ]
+ },
+ "interest-half-yearly-10": {
+  "answer": "₹200",
+  "ask": "Ravi gets 20% a year added every half year. Mani gets 20% simple interest. Both put ₹20,000 for one year. We must find how much more Ravi earns.",
+  "steps": [
+   "Ravi: 10% twice. After 6 months: 22,000. After 1 year: 24,200.",
+   "Mani: 20% of 20,000 = 4,000, so 24,000.",
+   "Ravi earns more by 24,200 − 24,000 = ₹200."
+  ],
+  "wrong": {
+   "₹0": "₹0 ignores that Ravi gets interest on the first 2,000.",
+   "₹100": "₹100 is half of the real extra.",
+   "₹400": "₹400 doubles it. The extra is 10% of 2,000 only."
+  },
+  "tip": "Extra = 10% of the first half’s interest = 200.",
+  "words": [
+   [
+    "scheme",
+    "a saving plan"
+   ]
+  ]
+ },
+ "interest-ci-si-1": {
+  "answer": "₹150",
+  "ask": "We must find the gap between compound and simple interest on ₹15,000 for 2 years at 10%.",
+  "steps": [
+   "Both give the same interest in year 1: 1,500.",
+   "In year 2 compound interest also earns on that 1,500.",
+   "Extra = 10% of 1,500 = 150.",
+   "The difference is ₹150."
+  ],
+  "wrong": {
+   "₹100": "₹100 would be the extra on ₹10,000, not ₹15,000.",
+   "₹120": "₹120 does not equal 10% of 1,500.",
+   "₹300": "₹300 is 2 × 150. The extra happens only once, in year 2."
+  },
+  "tip": "2 years: difference = P × (R ÷ 100)² = 15,000 × 0.01.",
+  "words": [
+   [
+    "difference",
+    "the gap between two values"
+   ]
+  ]
+ },
+ "interest-ci-si-2": {
+  "answer": "₹8,000",
+  "ask": "The gap between compound and simple interest for 2 years at 5% is ₹20. We must find the money.",
+  "steps": [
+   "For 2 years the gap = P × (R ÷ 100)².",
+   "Here (5 ÷ 100)² = 0.0025.",
+   "So P × 0.0025 = 20.",
+   "P = 20 ÷ 0.0025 = ₹8,000."
+  ],
+  "wrong": {
+   "₹4,000": "₹4,000 gives a gap of only ₹10.",
+   "₹6,000": "₹6,000 gives a gap of ₹15.",
+   "₹10,000": "₹10,000 gives a gap of ₹25."
+  },
+  "tip": "0.0025 is one out of 400, so money = 20 × 400.",
+  "words": [
+   [
+    "sum",
+    "money at the start"
+   ]
+  ]
+ },
+ "interest-ci-si-3": {
+  "answer": "₹31",
+  "ask": "We must find the gap between compound and simple interest on ₹1,000 for 3 years at 10%.",
+  "steps": [
+   "Simple interest = 100 × 3 = 300.",
+   "Compound total = 1,000 × 1.331 = 1,331.",
+   "Compound interest = 1,331 − 1,000 = 331.",
+   "Gap = 331 − 300 = ₹31."
+  ],
+  "wrong": {
+   "₹10": "₹10 is the gap for 2 years only.",
+   "₹30": "₹30 counts 10 three times but misses the extra ₹1.",
+   "₹33": "₹33 is too big. 10% on interest adds 10, then 21, total 31."
+  },
+  "tip": "3 years at 10% compound is 33.1%, simple is 30%. Gap 3.1% of 1,000 = 31."
+ },
+ "interest-ci-si-4": {
+  "answer": "10%",
+  "ask": "In 2 years simple interest is ₹800 and compound is ₹840. We must find the rate.",
+  "steps": [
+   "Simple interest each year = 800 ÷ 2 = 400.",
+   "Compound also gives 400 in year 1.",
+   "In year 2 it gives 40 more.",
+   "That 40 is interest on the first 400.",
+   "Rate = 40 ÷ 400 × 100 = 10%."
+  ],
+  "wrong": {
+   "5%": "5% of 400 is only 20, so the gap would be ₹20.",
+   "8%": "8% of 400 is 32, so the gap would be ₹32.",
+   "20%": "20% of 400 is 80, so the gap would be ₹80."
+  },
+  "tip": "Rate = gap ÷ one year’s simple interest × 100.",
+  "words": [
+   [
+    "extra",
+    "added on top"
+   ]
+  ]
+ },
+ "interest-ci-si-5": {
+  "answer": "₹8,000",
+  "ask": "The gap between compound and simple interest for 3 years at 5% is ₹61. We must find the money.",
+  "steps": [
+   "For 3 years the gap = P × (R ÷ 100)² × (3 + R ÷ 100).",
+   "(0.05)² = 0.0025.",
+   "3 + 0.05 = 3.05.",
+   "0.0025 × 3.05 = 0.007625.",
+   "P = 61 ÷ 0.007625 = ₹8,000."
+  ],
+  "wrong": {
+   "₹6,100": "₹6,100 gives a gap of about ₹46.5.",
+   "₹8,133": "₹8,133 is 61 ÷ 0.0075. It uses 3 in place of 3.05.",
+   "₹24,400": "₹24,400 is 61 ÷ 0.0025, using the 2-year formula."
+  },
+  "tip": "Check: 5% compound for 3 years is 15.7625% against 15%.",
+  "words": [
+   [
+    "compound",
+    "interest that also earns interest"
+   ]
+  ]
+ },
+ "interest-ci-si-6": {
+  "answer": "₹1,750",
+  "ask": "Simple interest on a sum for 3 years at 8% is half the compound interest on ₹4,000 for 2 years at 10%. We must find the sum.",
+  "steps": [
+   "Compound total = 4,000 × 1.21 = 4,840.",
+   "Compound interest = 4,840 − 4,000 = 840.",
+   "Half of it = 420.",
+   "Simple interest rate over 3 years = 8 × 3 = 24% of the sum.",
+   "Sum = 420 ÷ 0.24 = ₹1,750."
+  ],
+  "wrong": {
+   "₹1,650": "₹1,650 gives 24% = 396, not 420.",
+   "₹1,840": "₹1,840 gives 441.6, not 420.",
+   "₹3,500": "₹3,500 is 840 ÷ 0.24. It forgets to take half."
+  },
+  "tip": "Work out the known side first, then use 24%.",
+  "words": [
+   [
+    "certain sum",
+    "an amount of money we do not know yet"
+   ]
+  ]
+ },
+ "interest-ci-si-7": {
+  "answer": "₹4,000",
+  "ask": "For 2 years, simple interest is ₹400 and compound is ₹410. We must find the money.",
+  "steps": [
+   "One year’s simple interest = 400 ÷ 2 = 200.",
+   "The extra 10 is interest on 200.",
+   "Rate = 10 ÷ 200 × 100 = 5%.",
+   "5% of the money = 200.",
+   "Money = 200 × 100 ÷ 5 = ₹4,000."
+  ],
+  "wrong": {
+   "₹2,000": "₹2,000 would need a 10% rate, giving a gap of ₹20.",
+   "₹5,000": "₹5,000 would need 4%, giving a gap of ₹8.",
+   "₹8,000": "₹8,000 would need 2.5%, giving a gap of ₹5."
+  },
+  "tip": "First find the rate from the gap, then the money from the yearly interest."
+ },
+ "interest-ci-si-8": {
+  "answer": "₹132",
+  "ask": "A and B each put ₹12,000 for 2 years at 10%. A gets simple interest. B gets compound interest but pays a fee of 10% of it. We must find how much more A gets.",
+  "steps": [
+   "A’s interest = 12,000 × 10 × 2 ÷ 100 = 2,400.",
+   "B’s compound interest = 12,000 × 0.21 = 2,520.",
+   "B’s fee = 10% of 2,520 = 252.",
+   "B keeps 2,520 − 252 = 2,268.",
+   "Difference = 2,400 − 2,268 = ₹132."
+  ],
+  "wrong": {
+   "₹0": "₹0 thinks the fee just cancels the extra, but it is bigger than 120.",
+   "₹120": "₹120 is the compound extra before the fee.",
+   "₹252": "₹252 is only the fee."
+  },
+  "tip": "Fee 252 minus extra 120 gives 132.",
+  "words": [
+   [
+    "fee",
+    "money paid as a charge"
+   ],
+   [
+    "invest",
+    "put money to earn more"
+   ]
+  ]
+ },
+ "interest-ci-si-9": {
+  "answer": "₹2,500",
+  "ask": "At 8%, the second year’s interest is ₹16 more with compound than with simple. We must find the money.",
+  "steps": [
+   "Year 1 interest is the same in both: 8% of P.",
+   "In year 2, compound also earns on that first interest.",
+   "Extra = 8% of (8% of P).",
+   "Now 0.08 × 0.08 = 0.0064, so 0.0064 of P is 16.",
+   "P = 16 ÷ 0.0064 = ₹2,500."
+  ],
+  "wrong": {
+   "₹200": "₹200 is 16 ÷ 0.08. It uses the rate only once.",
+   "₹2,000": "₹2,000 gives an extra of 12.8.",
+   "₹3,200": "₹3,200 gives an extra of 20.48."
+  },
+  "tip": "Second-year gap = interest on interest, so square the rate."
+ },
+ "interest-ci-si-10": {
+  "answer": "10%",
+  "ask": "For 2 years, compound minus simple interest is 1/100 of the money. We must find the rate.",
+  "steps": [
+   "The gap = P × (R ÷ 100)².",
+   "This equals P ÷ 100.",
+   "So (R ÷ 100)² = 1/100.",
+   "Take the square root: R ÷ 100 = 1/10.",
+   "R = 10%."
+  ],
+  "wrong": {
+   "1%": "1% gives a gap of only 1/10,000 of the money.",
+   "5%": "5% gives 1/400 of the money.",
+   "20%": "20% gives 1/25 of the money."
+  },
+  "tip": "Take the square root of the fraction to get the rate."
+ },
+ "interest-growing-1": {
+  "answer": "16 years",
+  "ask": "A sum doubles in 4 years with compound interest. We must find when it is 16 times.",
+  "steps": [
+   "Every 4 years the money is multiplied by 2.",
+   "16 = 2 × 2 × 2 × 2.",
+   "So it needs 4 doublings.",
+   "Time = 4 × 4 = 16 years."
+  ],
+  "wrong": {
+   "8 years": "8 years is only 2 doublings, giving 4 times.",
+   "12 years": "12 years is 3 doublings, giving 8 times.",
+   "32 years": "32 years is 8 × 4. It gives 256 times."
+  },
+  "tip": "Count how many times you double to reach the target.",
+  "words": [
+   [
+    "doubles",
+    "becomes 2 times"
+   ]
+  ]
+ },
+ "interest-growing-2": {
+  "answer": "21 years",
+  "ask": "A sum doubles in 7 years with simple interest. We must find when it is 4 times.",
+  "steps": [
+   "To double, the interest must equal the sum once. That takes 7 years.",
+   "To become 4 times, the interest must equal 3 sums.",
+   "Simple interest is the same every 7 years.",
+   "Time = 3 × 7 = 21 years."
+  ],
+  "wrong": {
+   "14 years": "14 years gives interest of 2 sums, so it is 3 times.",
+   "28 years": "28 years gives 5 times.",
+   "35 years": "35 years gives 6 times."
+  },
+  "tip": "Simple interest: count the gain needed, which is (times − 1).",
+  "words": [
+   [
+    "gain",
+    "money added"
+   ]
+  ]
+ },
+ "interest-growing-3": {
+  "answer": "15 years",
+  "ask": "A sum becomes 3 times in 5 years with compound interest. We must find when it is 27 times.",
+  "steps": [
+   "Every 5 years the money is multiplied by 3.",
+   "27 = 3 × 3 × 3.",
+   "So it needs 3 such periods.",
+   "Time = 3 × 5 = 15 years."
+  ],
+  "wrong": {
+   "10 years": "10 years gives 3 × 3 = 9 times.",
+   "45 years": "45 years is 9 × 5. It divides 27 by 3 and takes 9 periods, but only 3 periods are needed.",
+   "25 years": "25 years gives 3⁵ = 243 times."
+  },
+  "tip": "Write the target as a power of the growth number."
+ },
+ "interest-growing-4": {
+  "answer": "5%",
+  "ask": "A sum doubles in 20 years with simple interest. We must find the rate.",
+  "steps": [
+   "To double, total interest = the sum, which is 100%.",
+   "This happens in 20 years.",
+   "Rate per year = 100 ÷ 20 = 5%."
+  ],
+  "wrong": {
+   "4%": "4% takes 25 years to double.",
+   "8%": "8% takes 12.5 years.",
+   "10%": "10% takes 10 years."
+  },
+  "tip": "Doubling with simple interest: rate × years = 100.",
+  "words": [
+   [
+    "rate",
+    "percent each year"
+   ]
+  ]
+ },
+ "interest-growing-5": {
+  "answer": "6",
+  "ask": "A sum becomes 8 times in 9 years with compound interest. We must find when it becomes 4 times.",
+  "steps": [
+   "8 = 2 × 2 × 2, so 9 years has 3 doublings.",
+   "One doubling takes 9 ÷ 3 = 3 years.",
+   "4 = 2 × 2, so it needs 2 doublings.",
+   "Time = 2 × 3 = 6 years."
+  ],
+  "wrong": {
+   "4": "4 years is 9 × 4 ÷ 8 rounded down. Compound growth is not a straight share.",
+   "5": "5 years is not a whole number of doublings.",
+   "3": "3 years gives only 2 times."
+  },
+  "tip": "Find the doubling time first."
+ },
+ "interest-growing-6": {
+  "answer": "₹16,000",
+  "ask": "₹2,000 becomes ₹4,000 in 5 years with compound interest. We must find the value after 15 years.",
+  "steps": [
+   "The money doubles every 5 years.",
+   "15 years has 3 periods of 5 years.",
+   "2,000 → 4,000 → 8,000 → 16,000.",
+   "The value is ₹16,000."
+  ],
+  "wrong": {
+   "₹8,000": "₹8,000 is after 10 years only.",
+   "₹12,000": "₹12,000 is 4,000 × 3. It multiplies by the number of periods, but the money doubles in each period.",
+   "₹6,000": "₹6,000 is 4,000 plus 2,000, like simple interest at 10 years."
+  },
+  "tip": "Multiply by 2 for every 5 years.",
+  "words": [
+   [
+    "in all",
+    "in total"
+   ]
+  ]
+ },
+ "interest-growing-7": {
+  "answer": "15%",
+  "ask": "With simple interest a sum becomes 7/4 of itself in 5 years. We must find the yearly rate.",
+  "steps": [
+   "The final amount is 7/4 of the sum.",
+   "Interest = 7/4 − 1 = 3/4 of the sum.",
+   "3/4 = 75%.",
+   "Each year = 75 ÷ 5 = 15%."
+  ],
+  "wrong": {
+   "12%": "12% for 5 years is 60%, giving 8/5 of the sum.",
+   "20%": "20% for 5 years is 100%, giving 2 times.",
+   "35%": "35% is 7 × 5. It uses the 7 in 7/4 directly."
+  },
+  "tip": "Subtract 1 first, then change to percent.",
+  "words": [
+   [
+    "of itself",
+    "of the starting money"
+   ]
+  ]
+ },
+ "interest-growing-8": {
+  "answer": "4 : 3",
+  "ask": "Two equal sums grow by simple interest. One doubles in 8 years, the other in 12 years. We must find the ratio of their values after 24 years.",
+  "steps": [
+   "Take each sum as 1.",
+   "First gains 1 every 8 years. In 24 years it gains 3, so it is worth 4.",
+   "Second gains 1 every 12 years. In 24 years it gains 2, so it is worth 3.",
+   "Ratio = 4 : 3."
+  ],
+  "wrong": {
+   "3 : 2": "3 : 2 is the ratio of gains, 3 : 2. The starting sum must be added.",
+   "2 : 1": "2 : 1 does not match values 4 and 3.",
+   "5 : 4": "5 : 4 would need values such as 5 and 4."
+  },
+  "tip": "Value = 1 + number of gains."
+ },
+ "interest-growing-9": {
+  "answer": "8",
+  "ask": "With simple interest, money becomes 3 times in 16 years. We must find when it doubles.",
+  "steps": [
+   "Three times means the interest is 2 sums.",
+   "Doubling needs interest of 1 sum.",
+   "Half the interest takes half the time.",
+   "Time = 16 ÷ 2 = 8 years."
+  ],
+  "wrong": {
+   "10": "10 years gives interest of 1.25 sums, more than needed.",
+   "12": "12 years gives 1.5 sums of interest.",
+   "4": "4 years gives only half a sum."
+  },
+  "tip": "Divide by (times − 1): 16 ÷ 2."
+ },
+ "interest-growing-10": {
+  "answer": "₹7,200",
+  "ask": "₹5,000 becomes ₹6,000 in 4 years with compound interest. We must find the value after 8 years.",
+  "steps": [
+   "In 4 years the money is multiplied by 6,000 ÷ 5,000 = 1.2.",
+   "In the next 4 years it is multiplied by 1.2 again.",
+   "6,000 × 1.2 = 7,200.",
+   "The value is ₹7,200."
+  ],
+  "wrong": {
+   "₹7,000": "₹7,000 adds 1,000 twice, which is simple interest.",
+   "₹7,500": "₹7,500 multiplies by 1.25 instead of 1.2.",
+   "₹8,640": "₹8,640 is 6,000 × 1.44. It grows two more periods after 6,000, so it is the value after 12 years."
+  },
+  "tip": "The same time gives the same multiplier."
+ },
+ "interest-1": {
+  "answer": "5%",
+  "ask": "With simple interest, money becomes ₹6,900 in 3 years and ₹7,500 in 5 years. We must find the yearly rate.",
+  "steps": [
+   "In 2 extra years the gain is 7,500 − 6,900 = 600.",
+   "One year’s interest = 300.",
+   "Principal = 6,900 − 3 × 300 = 6,000.",
+   "Rate = 300 ÷ 6,000 × 100 = 5%."
+  ],
+  "wrong": {
+   "4%": "4% of 6,000 is 240, not 300.",
+   "6%": "6% of 6,000 is 360, not 300.",
+   "8%": "8% of 6,000 is 480, too much."
+  },
+  "tip": "Divide the yearly interest by the starting money, never by the amount.",
+  "words": [
+   [
+    "annual",
+    "yearly"
+   ],
+   [
+    "principal",
+    "the starting money"
+   ]
+  ]
+ },
+ "interest-2": {
+  "answer": "₹3,310",
+  "ask": "We must find the compound interest on ₹10,000 at 10% for 3 years.",
+  "steps": [
+   "Year 1: 11,000.",
+   "Year 2: 12,100.",
+   "Year 3: 13,310.",
+   "Interest = 13,310 − 10,000 = ₹3,310."
+  ],
+  "wrong": {
+   "₹3,000": "₹3,000 is simple interest.",
+   "₹3,100": "₹3,100 adds interest on interest only partly.",
+   "₹3,641": "₹3,641 is 14,641 − 11,000. It goes on to a 4th year and takes away the first year’s total instead of 10,000."
+  },
+  "tip": "3 years at 10% compound is 33.1%.",
+  "words": [
+   [
+    "compound interest",
+    "interest on interest too"
+   ]
+  ]
+ },
+ "interest-3": {
+  "answer": "₹10,000",
+  "ask": "The gap between compound and simple interest for 2 years at 8% is ₹64. We must find the money.",
+  "steps": [
+   "Gap = P × (R ÷ 100)².",
+   "(0.08)² = 0.0064.",
+   "P × 0.0064 = 64.",
+   "P = 64 ÷ 0.0064 = ₹10,000."
+  ],
+  "wrong": {
+   "₹8,000": "₹8,000 gives a gap of ₹51.2.",
+   "₹12,000": "₹12,000 gives a gap of ₹76.8.",
+   "₹12,500": "₹12,500 gives a gap of ₹80."
+  },
+  "tip": "Square the rate, then divide the gap by it."
+ },
+ "interest-4": {
+  "answer": "12.5%",
+  "ask": "With simple interest a sum doubles in 8 years. We must find the rate.",
+  "steps": [
+   "Doubling means the interest equals the sum, 100%.",
+   "It takes 8 years.",
+   "Rate = 100 ÷ 8 = 12.5%."
+  ],
+  "wrong": {
+   "10%": "10% takes 10 years to double.",
+   "12%": "12% gives only 96% interest in 8 years.",
+   "15%": "15% gives 120% interest, more than double."
+  },
+  "tip": "1/8 = 12.5%.",
+  "words": [
+   [
+    "principal",
+    "the starting money"
+   ]
+  ]
+ },
+ "interest-5": {
+  "answer": "15",
+  "ask": "A sum doubles in 5 years with compound interest. We must find when it is 8 times.",
+  "steps": [
+   "Each 5 years multiplies it by 2.",
+   "8 = 2 × 2 × 2.",
+   "So there are 3 periods.",
+   "Time = 3 × 5 = 15 years."
+  ],
+  "wrong": {
+   "20": "20 years is 4 doublings, giving 16 times.",
+   "25": "25 years is 5 doublings, giving 32 times.",
+   "40": "40 years is 8 × 5. It treats 8 times as 8 periods."
+  },
+  "tip": "8 is 2³, so multiply the doubling time by 3."
+ }
+}

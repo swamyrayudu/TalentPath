@@ -1,0 +1,838 @@
+{
+ "coding-decoding-letter-shift-1": {
+  "answer": "OHPRQ",
+  "ask": "MANGO is written in code as PDQJR. We must write LEMON in the same code.",
+  "steps": [
+   "Compare the letters place by place, using A = 1 to Z = 26.",
+   "M (13) became P (16), and A (1) became D (4). Each moved forward 3 places.",
+   "N, G and O also move forward 3: they become Q, J and R.",
+   "Now move LEMON forward 3. L (12) gives O (15) and E (5) gives H (8).",
+   "M (13) gives P (16), O (15) gives R (18) and N (14) gives Q (17).",
+   "The code is OHPRQ."
+  ],
+  "wrong": {
+   "OHPQR": "OHPQR has the last two letters in the wrong order. O gives R and N gives Q.",
+   "IBJLK": "IBJLK moves each letter back 3 places, not forward.",
+   "NGOQP": "NGOQP moves each letter forward only 2 places."
+  },
+  "tip": "Code just the first two letters and remove the options that do not match."
+ },
+ "coding-decoding-letter-shift-2": {
+  "answer": "OZNK",
+  "ask": "DESK is written as WVHP. We must write LAMP in the same code.",
+  "steps": [
+   "D is the 4th letter and W is the 23rd. Their places add to 27.",
+   "E (5) and V (22) also add to 27. This is the reversed alphabet, where A pairs with Z.",
+   "So each letter’s partner is at place 27 minus its own place.",
+   "L (12) gives 15, which is O. A (1) gives 26, which is Z.",
+   "M (13) gives 14, which is N. P (16) gives 11, which is K.",
+   "The code is OZNK."
+  ],
+  "wrong": {
+   "OZMK": "OZMK keeps M as it is. The partner of M is N.",
+   "PZNK": "PZNK gives the wrong partner for L. The partner of L is O.",
+   "OANK": "OANK keeps A as it is. The partner of A is Z."
+  },
+  "tip": "Learn a few pairs: A and Z, D and W, L and O, M and N.",
+  "words": [
+   [
+    "reversed",
+    "turned the other way round"
+   ]
+  ]
+ },
+ "coding-decoding-letter-shift-3": {
+  "answer": "SNOW",
+  "ask": "RAIN is written as QZHM. We must find which word is written as RMNV.",
+  "steps": [
+   "R became Q, so the code moved 1 place back.",
+   "A became Z (going back from A wraps round to Z), I became H and N became M.",
+   "We are given a code and want the word, so we do the opposite. Move 1 place forward.",
+   "R gives S and M gives N.",
+   "N gives O and V gives W.",
+   "The word is SNOW."
+  ],
+  "wrong": {
+   "SHOW": "SHOW would be coded as RGNV, not RMNV.",
+   "SLOW": "SLOW would be coded as RKNV. Its second letter does not match.",
+   "SNAP": "SNAP would be coded as RMZO, so the last two letters do not match."
+  },
+  "tip": "When asked for the word, reverse the step. Forward in the code means back in the word, and the other way too."
+ },
+ "coding-decoding-letter-shift-4": {
+  "answer": "ENOTS",
+  "ask": "PLATE is written as ETALP. We must write STONE in the same code.",
+  "steps": [
+   "Look at the letters. ETALP uses the same letters as PLATE.",
+   "Read PLATE from the end: E, T, A, L, P. That is ETALP.",
+   "So the code is just the word written backwards.",
+   "Read STONE from the end: E, N, O, T, S.",
+   "The code is ENOTS."
+  ],
+  "wrong": {
+   "ENTOS": "ENTOS has T and O in the wrong order.",
+   "NEOTS": "NEOTS swaps the first two letters. Backwards reading starts with E.",
+   "ESNOT": "ESNOT moves S to the second place. S must come last."
+  },
+  "tip": "If the code uses the same letters as the word, look for reversing or swapping, not shifting."
+ },
+ "coding-decoding-letter-shift-5": {
+  "answer": "UCEPJ",
+  "ask": "CHAIR is written as DJDMW. We must write TABLE in the same code. The number of teams is not needed.",
+  "steps": [
+   "Compare letters one by one. C to D is +1 and H to J is +2.",
+   "A to D is +3, I to M is +4 and R to W is +5.",
+   "So the step grows by 1 with each place.",
+   "T (20) + 1 = 21 = U. A (1) + 2 = 3 = C.",
+   "B (2) + 3 = 5 = E. L (12) + 4 = 16 = P.",
+   "E (5) + 5 = 10 = J. The code is UCEPJ."
+  ],
+  "wrong": {
+   "UBCMF": "UBCMF adds 1 to every letter. The step must grow.",
+   "VDFQK": "VDFQK starts with a step of 2 instead of 1.",
+   "UCEPI": "UCEPI adds only 4 to the last letter. It needs 5."
+  },
+  "tip": "Check the last letter when two options look almost the same."
+ },
+ "coding-decoding-letter-shift-6": {
+  "answer": "SFXPMG",
+  "ask": "GARDEN is written as OFESBH. We must write FLOWER in the same code.",
+  "steps": [
+   "GARDEN backwards is NEDRAG.",
+   "Compare NEDRAG with OFESBH: N to O, E to F, D to E, R to S, A to B, G to H.",
+   "So each letter of the backward word moved forward by 1.",
+   "FLOWER backwards is REWOLF.",
+   "Move each letter forward by 1: R to S, E to F, W to X, O to P, L to M, F to G.",
+   "The code is SFXPMG."
+  ],
+  "wrong": {
+   "GMPXFS": "GMPXFS adds 1 to each letter but forgets to turn the word backwards.",
+   "QDVNKE": "QDVNKE turns the word backwards but moves each letter back by 1.",
+   "SFXPLG": "SFXPLG leaves L unchanged. L must become M."
+  },
+  "tip": "If no shift fits, read the word backwards and try again."
+ },
+ "coding-decoding-letter-shift-7": {
+  "answer": "UYVSTL",
+  "ask": "PLANET is written as RJCLGR. We must write SATURN in the same code.",
+  "steps": [
+   "P to R is +2 and L to J is −2.",
+   "A to C is +2 and N to L is −2.",
+   "E to G is +2 and T to R is −2. So the steps are +2, −2 in turns.",
+   "S (19) + 2 = U. A (1) − 2 wraps back to Y (25).",
+   "T (20) + 2 = V. U (21) − 2 = S.",
+   "R (18) + 2 = T. N (14) − 2 = L.",
+   "The code is UYVSTL."
+  ],
+  "wrong": {
+   "UCVWTP": "UCVWTP adds 2 to every letter. Every second letter must go back.",
+   "QCRWPP": "QCRWPP does the steps the other way round, starting with −2.",
+   "UYVSTP": "UYVSTP adds 2 to the last letter. The sixth letter must go back."
+  },
+  "tip": "Before A comes Z, then Y. So A − 2 is Y."
+ },
+ "coding-decoding-letter-shift-8": {
+  "answer": "GATE",
+  "ask": "Ajay codes each letter in two steps: partner letter, then one step forward. We must decode the note UAHW into the real word. The time 4 pm is not needed.",
+  "steps": [
+   "To decode, undo the steps in the opposite order.",
+   "First go one step back: U to T, A to Z, H to G, W to V.",
+   "This gives TZGV.",
+   "Now take each partner in the reversed alphabet. Their places add to 27.",
+   "T (20) gives 7 = G. Z (26) gives 1 = A.",
+   "G (7) gives 20 = T. V (22) gives 5 = E. The word is GATE."
+  ],
+  "wrong": {
+   "CAFE": "CAFE would be coded as YAVW, which is not the note.",
+   "LAKE": "LAKE would be coded as PAQW, which is not the note.",
+   "GAME": "GAME would be coded as UAOW. Its third letter does not match."
+  },
+  "tip": "In the exam you can also code each option and compare. The third letter decides this one quickly.",
+  "words": [
+   [
+    "decode",
+    "turn a code back into the word"
+   ]
+  ]
+ },
+ "coding-decoding-letter-shift-9": {
+  "answer": "MRTSG",
+  "ask": "E is written as V and H as S. All letters follow one rule. We must write NIGHT.",
+  "steps": [
+   "E is place 5 and V is place 22. 5 + 22 = 27.",
+   "H is place 8 and S is place 19. 8 + 19 = 27.",
+   "So this is the reversed alphabet: new place = 27 − old place.",
+   "N (14) gives 13 = M. I (9) gives 18 = R.",
+   "G (7) gives 20 = T. H (8) gives 19 = S.",
+   "T (20) gives 7 = G. So NIGHT is MRTSG."
+  ],
+  "wrong": {
+   "YRTSG": "YRTSG gives the wrong partner for N. The partner of N is M.",
+   "MRSTG": "MRSTG has the codes of G and H in the wrong order.",
+   "EZXYK": "EZXYK adds 17 to every letter, the step from E to V. It does not fit H to S."
+  },
+  "tip": "Check a rule on both given letters before you use it."
+ },
+ "coding-decoding-letter-shift-10": {
+  "answer": "ISVLRE",
+  "ask": "MARKET is written as AMKRTE. We must write SILVER in the same code.",
+  "steps": [
+   "Cut MARKET into pairs: MA, RK, ET.",
+   "Cut the code into pairs: AM, KR, TE.",
+   "Each pair has simply changed places.",
+   "Cut SILVER into pairs: SI, LV, ER.",
+   "Turn each pair round: IS, VL, RE. The code is ISVLRE."
+  ],
+  "wrong": {
+   "REVLIS": "REVLIS is the whole word written backwards. Only the pairs turn round.",
+   "ISLVRE": "ISLVRE does not turn the middle pair LV.",
+   "SIVLER": "SIVLER turns only the middle pair and keeps the other two."
+  },
+  "tip": "If each letter has moved just one place left or right, look for pair swapping."
+ },
+ "coding-decoding-number-codes-1": {
+  "answer": "57",
+  "ask": "SUN = 54 and SKY = 55. We must find the number for MOON.",
+  "steps": [
+   "Write the letter places for SUN: S = 19, U = 21, N = 14.",
+   "19 + 21 + 14 = 54. So the rule is to add the places.",
+   "Check SKY: 19 + 11 + 25 = 55. It fits.",
+   "MOON is M = 13, O = 15, O = 15, N = 14.",
+   "13 + 15 + 15 + 14 = 57."
+  ],
+  "wrong": {
+   "42": "42 counts the letter O only once. 13 + 15 + 14 = 42.",
+   "58": "58 is one more than the true total, an adding slip.",
+   "56": "56 is one less than the true total, often from taking N as 13."
+  },
+  "tip": "Test the rule on both given words. Count every letter, even when it repeats."
+ },
+ "coding-decoding-number-codes-2": {
+  "answer": "17495",
+  "ask": "LIME is 4817 and STONE is 62957. We must write MELON in digits.",
+  "steps": [
+   "Each letter stands for one digit, in the same order.",
+   "From LIME: L = 4, I = 8, M = 1, E = 7.",
+   "From STONE: S = 6, T = 2, O = 9, N = 5, E = 7.",
+   "E is 7 in both, so the list is consistent.",
+   "Now MELON: M = 1, E = 7, L = 4, O = 9, N = 5.",
+   "The number is 17495."
+  ],
+  "wrong": {
+   "17459": "17459 swaps the digits of O and N.",
+   "71495": "71495 swaps the digits of M and E.",
+   "17485": "17485 uses 8, which is the digit for I, in place of 9 for O."
+  },
+  "tip": "These digits are not alphabet places. Just copy them from the given words."
+ },
+ "coding-decoding-number-codes-3": {
+  "answer": "25",
+  "ask": "Here the alphabet is counted backwards: A = 26 and Z = 1. We must add the letters of ZOO.",
+  "steps": [
+   "In this code the value is 27 minus the normal place.",
+   "Z is normally 26, so its value is 27 − 26 = 1.",
+   "O is normally 15, so its value is 27 − 15 = 12.",
+   "ZOO has one Z and two O letters.",
+   "The total is 1 + 12 + 12 = 25."
+  ],
+  "wrong": {
+   "56": "56 uses the normal places (26 + 15 + 15). The question counts backwards.",
+   "24": "24 adds only the two O letters and leaves out Z.",
+   "28": "28 does not come from the rule. One Z and two O letters give 1 + 12 + 12, which is only 25."
+  },
+  "tip": "Read the direction of counting first. Backward value = 27 minus normal place."
+ },
+ "coding-decoding-number-codes-4": {
+  "answer": "25",
+  "ask": "PEN = 9 and BOOK = 16. We must find the number for PAPER.",
+  "steps": [
+   "PEN has 3 letters and gets 9. That is 3 × 3.",
+   "BOOK has 4 letters and gets 16. That is 4 × 4.",
+   "So the rule is: number of letters, squared.",
+   "PAPER has 5 letters: P, A, P, E, R.",
+   "5 × 5 = 25."
+  ],
+  "wrong": {
+   "20": "20 is 5 × 4. The count must be multiplied by itself.",
+   "36": "36 is 6 × 6, but PAPER has only 5 letters.",
+   "15": "15 is 5 × 3, using the 3 from PEN."
+  },
+  "tip": "Small square numbers like 9 and 16 often point to the count of letters."
+ },
+ "coding-decoding-number-codes-5": {
+  "answer": "152",
+  "ask": "BUS = 126 and BALL = 108. We must find the number for GOLD.",
+  "steps": [
+   "BUS has places 2 + 21 + 19 = 42.",
+   "126 ÷ 42 = 3, which is the number of letters in BUS.",
+   "Check BALL: 2 + 1 + 12 + 12 = 27, and 27 × 4 = 108. It fits.",
+   "So the rule is: sum of places × number of letters.",
+   "GOLD: 7 + 15 + 12 + 4 = 38.",
+   "GOLD has 4 letters, so 38 × 4 = 152."
+  ],
+  "wrong": {
+   "38": "38 is only the sum of the places. It still must be multiplied by 4.",
+   "114": "114 is 38 × 3, using the letter count of BUS.",
+   "156": "156 is 39 × 4, from an adding slip of 1."
+  },
+  "tip": "When the number is large, divide it by the letter sum to find the multiplier."
+ },
+ "coding-decoding-number-codes-6": {
+  "answer": "24",
+  "ask": "ACE = 15 and BED = 40. We must find the number for FAD.",
+  "steps": [
+   "ACE has places 1, 3, 5. Adding gives 9, not 15.",
+   "Multiplying gives 1 × 3 × 5 = 15. This fits.",
+   "Check BED: 2 × 5 × 4 = 40. It fits too.",
+   "FAD has places 6, 1, 4.",
+   "6 × 1 × 4 = 24."
+  ],
+  "wrong": {
+   "11": "11 is 6 + 1 + 4. The rule multiplies, it does not add.",
+   "28": "28 is 7 × 4, which adds 6 and 1 first and then multiplies.",
+   "25": "25 is 6 × 4 with the 1 added at the end."
+  },
+  "tip": "If adding does not give the number, try multiplying."
+ },
+ "coding-decoding-number-codes-7": {
+  "answer": "162",
+  "ask": "The locker code is (first letter place + last letter place) × number of letters. We must find the code for Suresh. The month March is not needed.",
+  "steps": [
+   "Check with Meera: M = 13 and A = 1, so the total is 14.",
+   "Meera has 5 letters, and 14 × 5 = 70. The rule fits.",
+   "In Suresh the first letter is S = 19 and the last is H = 8.",
+   "19 + 8 = 27.",
+   "Suresh has 6 letters.",
+   "27 × 6 = 162."
+  ],
+  "wrong": {
+   "135": "135 is 27 × 5. That uses the letter count of Meera.",
+   "540": "540 multiplies too much, since the rule uses only two letters, not all six.",
+   "152": "152 is 19 × 8, which multiplies the two places instead of adding them."
+  },
+  "tip": "Write the rule as a formula first, then put the new name into it."
+ },
+ "coding-decoding-number-codes-8": {
+  "answer": "ALIGN",
+  "ask": "TRAIN is 36142 and LIGHT is 54793. We must find the word written as 15472.",
+  "steps": [
+   "Match TRAIN: T = 3, R = 6, A = 1, I = 4, N = 2.",
+   "Match LIGHT: L = 5, I = 4, G = 7, H = 9, T = 3.",
+   "Now read 15472 digit by digit.",
+   "1 = A and 5 = L.",
+   "4 = I, 7 = G and 2 = N.",
+   "The word is ALIGN."
+  ],
+  "wrong": {
+   "GRAIN": "GRAIN would be 76142.",
+   "AGAIN": "AGAIN would be 17142.",
+   "TRIAL": "TRIAL would be 36415."
+  },
+  "tip": "The first digit 1 means A, so only words starting with A can be right."
+ },
+ "coding-decoding-number-codes-9": {
+  "answer": "GUAVA",
+  "ask": "A vowel gives 5 points and a consonant gives 3. We must pick the fruit that gives exactly 21 points. The time and number of rounds are not needed.",
+  "steps": [
+   "Vowels are A, E, I, O, U.",
+   "GUAVA has vowels U, A, A (3) and consonants G, V (2). 15 + 6 = 21.",
+   "MANGO has 2 vowels and 3 consonants: 10 + 9 = 19.",
+   "GRAPES has 2 vowels and 4 consonants: 10 + 12 = 22.",
+   "ORANGE has 3 vowels and 3 consonants: 15 + 9 = 24.",
+   "Only GUAVA gives 21."
+  ],
+  "wrong": {
+   "MANGO": "MANGO gives 19, which is 2 points short.",
+   "GRAPES": "GRAPES gives 22, which is 1 point too many.",
+   "ORANGE": "ORANGE gives 24, which is 3 points too many."
+  },
+  "tip": "Count the vowels first. The rest are consonants.",
+  "words": [
+   [
+    "vowel",
+    "one of the letters A, E, I, O, U"
+   ],
+   [
+    "consonant",
+    "any letter that is not a vowel"
+   ]
+  ]
+ },
+ "coding-decoding-number-codes-10": {
+  "answer": "39",
+  "ask": "ONE = 34, TWO = 58 and SIX = 52. We must find the number for TEN.",
+  "steps": [
+   "These are number names, but do not use their number values.",
+   "Add the letter places for ONE: 15 + 14 + 5 = 34. It fits.",
+   "Check TWO: 20 + 23 + 15 = 58. It fits.",
+   "Check SIX: 19 + 9 + 24 = 52. It fits.",
+   "TEN is 20 + 5 + 14 = 39."
+  ],
+  "wrong": {
+   "29": "29 is 10 less than the true total, an adding slip.",
+   "40": "40 is one more than the true total, for example from taking N as 15.",
+   "10": "10 is the meaning of the word. The code uses its letters only."
+  },
+  "tip": "Ignore what the word means. Look only at the letters."
+ },
+ "coding-decoding-sentence-codes-1": {
+  "answer": "da",
+  "ask": "Two sentences and their codes are given. We must find the code for “mango”.",
+  "steps": [
+   "Find the words that are in both sentences. Only “mango” is common.",
+   "Find the codes that are in both. “pi lo da” and “su da ve” share only “da”.",
+   "A common word must have the common code.",
+   "So the code for “mango” is da."
+  ],
+  "wrong": {
+   "lo": "lo is only in the first code, so it stands for “fresh” or “juice”.",
+   "su": "su is only in the second code, so it stands for “cold” or “milk”.",
+   "pi": "pi is only in the first code, so it cannot be “mango”."
+  },
+  "tip": "The order of code words does not tell you anything. Use only common words."
+ },
+ "coding-decoding-sentence-codes-2": {
+  "answer": "si",
+  "ask": "Two sentences and their codes are given. We must find the code for “old”.",
+  "steps": [
+   "The words in both sentences are “this” and “book”.",
+   "The codes in both are “fa” and “gu”.",
+   "So “this” and “book” are fa and gu, in some order.",
+   "In the second code, “gu fa si”, only “si” is left.",
+   "The only word left in that sentence is “old”. So old = si."
+  ],
+  "wrong": {
+   "fa": "fa is a common code, so it stands for “this” or “book”.",
+   "gu": "gu is a common code too, so it cannot be “old”.",
+   "ne": "ne is only in the first code, so it stands for “read”."
+  },
+  "tip": "Cross out the common words and codes. What remains is your answer."
+ },
+ "coding-decoding-sentence-codes-3": {
+  "answer": "1",
+  "ask": "Each digit stands for a word. We must find the digit for “milk”.",
+  "steps": [
+   "“416” means “milk is white”.",
+   "“175” means “hot milk shop”.",
+   "The only word in both is “milk”.",
+   "The only digit in both 416 and 175 is 1.",
+   "So “milk” is 1."
+  ],
+  "wrong": {
+   "4": "4 is only in 416, so it stands for “is” or “white”.",
+   "6": "6 is only in 416, so it cannot be “milk”.",
+   "7": "7 is only in 175, so it stands for “hot” or “shop”."
+  },
+  "tip": "Do not match by position. The first digit need not be the first word."
+ },
+ "coding-decoding-sentence-codes-4": {
+  "answer": "mo",
+  "ask": "“rain is good” is “ba ke lu” and “good tea” is “lu mo”. We must find the code for “tea”.",
+  "steps": [
+   "The word in both sentences is “good”.",
+   "The code in both is “lu”.",
+   "So good = lu.",
+   "The second sentence has only two words, “good” and “tea”.",
+   "The other code there is “mo”, so tea = mo."
+  ],
+  "wrong": {
+   "lu": "lu is the code for “good”.",
+   "ba": "ba is only in the first code, so it stands for “rain” or “is”.",
+   "ke": "ke is also only in the first code."
+  },
+  "tip": "Start with the shortest sentence. It gives the answer fastest."
+ },
+ "coding-decoding-sentence-codes-5": {
+  "answer": "ti",
+  "ask": "Four coded sentences are given in the passage. We must find the code for “wins”.",
+  "steps": [
+   "“wins” is in the first sentence only: “zo ra ti pe”.",
+   "“team” is in the first and third sentences. The common code is zo, so team = zo.",
+   "“big” and “match” are in the first and second sentences. Their common codes are pe and ra.",
+   "So the first sentence uses zo for team, and pe and ra for big and match.",
+   "Only “ti” is left, so wins = ti."
+  ],
+  "wrong": {
+   "zo": "zo is the code for “team”.",
+   "pe": "pe is the code for “big” or “match”.",
+   "ra": "ra is also the code for “big” or “match”."
+  },
+  "tip": "A word that appears only once usually gets the code left over in its sentence."
+ },
+ "coding-decoding-sentence-codes-6": {
+  "answer": "pe",
+  "ask": "Using the same coded sentences, we must find the code for “big”.",
+  "steps": [
+   "“match” is in the first, second and fourth sentences.",
+   "The fourth sentence “match ends” is “ra ku”. The code shared with the others is ra, so match = ra.",
+   "“big” and “match” are both in the first two sentences.",
+   "The codes common to these two are pe and ra.",
+   "ra is taken by “match”, so big = pe."
+  ],
+  "wrong": {
+   "ra": "ra is the code for “match”.",
+   "ku": "ku is only in the fourth sentence, so it means “ends”.",
+   "ti": "ti is only in the first sentence, so it means “wins”."
+  },
+  "tip": "Use the short sentence “match ends” to fix “match” first."
+ },
+ "coding-decoding-sentence-codes-7": {
+  "answer": "It is mu or sa",
+  "ask": "Using the same coded sentences, we must say what is certain about the code for “loves”.",
+  "steps": [
+   "“loves” is in the second and third sentences.",
+   "“crowd” is also in exactly these two sentences.",
+   "The codes in both are “mu” and “sa” (“pe mu ra sa” and “sa zo mu”).",
+   "So crowd and loves are mu and sa, but we cannot tell which is which.",
+   "So for sure we can only say: it is mu or sa."
+  ],
+  "wrong": {
+   "It is mu": "mu is possible, but it could also belong to “crowd”. It is not sure.",
+   "It is sa": "sa is possible, but not sure either.",
+   "It is mu or zo": "zo is the code for “team”, so “loves” cannot be zo."
+  },
+  "tip": "If two words always appear together, the answer is “one of these two”.",
+  "words": [
+   [
+    "for sure",
+    "with no doubt"
+   ]
+  ]
+ },
+ "coding-decoding-sentence-codes-8": {
+  "answer": "re he",
+  "ask": "Three messages are given in code. We must find the code for “close window”. The 12 screens are not needed.",
+  "steps": [
+   "“gate” is in messages 1 and 2. The common code is na, so gate = na.",
+   "“open” is in messages 1 and 3. The common code is ki, so open = ki.",
+   "“now” is in messages 2 and 3. The common code is fo, so now = fo.",
+   "In “re na fo” the word left is “close”, so close = re.",
+   "In “ki fo he” the word left is “window”, so window = he.",
+   "So “close window” is re he."
+  ],
+  "wrong": {
+   "fo he": "fo he means “now window”, because fo is the code for “now”.",
+   "re na": "re na means “close gate”.",
+   "ki he": "ki he means “open window”."
+  },
+  "tip": "Three sentences make three pairs. Compare each pair once."
+ },
+ "coding-decoding-sentence-codes-9": {
+  "answer": "ka",
+  "ask": "Three sentences and codes are given. We must find the code for “fly”.",
+  "steps": [
+   "“can” is in the first and second sentences. The common code is mo, so can = mo.",
+   "“birds” is in the first and third. The common code is te, so birds = te.",
+   "The first sentence is “birds can fly” = “mo te ka”.",
+   "Take out mo and te.",
+   "Only ka is left, so fly = ka."
+  ],
+  "wrong": {
+   "mo": "mo is the code for “can”.",
+   "te": "te is the code for “birds”.",
+   "lu": "lu is in the third sentence only, so it means “high”."
+  },
+  "tip": "Solve only the words in the sentence that has your target word."
+ },
+ "coding-decoding-sentence-codes-10": {
+  "answer": "li da ne",
+  "ask": "Three coded sentences are given. We must pick a possible code for “new office rules”.",
+  "steps": [
+   "“late” is in sentences 1 and 2, so late = go.",
+   "“bus” is in sentences 2 and 3, so bus = jo.",
+   "“opens” is in sentences 1 and 3, so opens = fi.",
+   "Left over: office = da, today = hu and new = li.",
+   "“rules” is a new word, so it needs a code that is not used yet, such as ne.",
+   "A possible code is li da ne."
+  ],
+  "wrong": {
+   "li da hu": "li da hu uses hu for “rules”, but hu already means “today”.",
+   "li fi ne": "li fi ne uses fi, which means “opens”, and leaves out da for “office”.",
+   "jo da ne": "jo da ne uses jo, which means “bus”, instead of li for “new”."
+  },
+  "tip": "“Can be” questions allow one unknown code. Check the known codes first."
+ },
+ "coding-decoding-symbols-1": {
+  "answer": "17",
+  "ask": "The signs × and + have swapped meanings. We must work out 4 + 3 × 5.",
+  "steps": [
+   "First rewrite the line with the real signs.",
+   "+ means ×, and × means +.",
+   "The line becomes 4 × 3 + 5.",
+   "Multiply first: 4 × 3 = 12.",
+   "Then add: 12 + 5 = 17."
+  ],
+  "wrong": {
+   "19": "19 is 4 + 3 × 5 worked without swapping the signs.",
+   "32": "32 adds 3 and 5 first and then multiplies by 4. Multiplication comes first.",
+   "35": "35 adds 4 and 3 first and then multiplies by 5."
+  },
+  "tip": "Always rewrite the whole line before you calculate.",
+  "words": [
+   [
+    "BODMAS",
+    "the order: brackets, divide and multiply, then add and subtract"
+   ]
+  ]
+ },
+ "coding-decoding-symbols-2": {
+  "answer": "8",
+  "ask": "÷ means − and − means ×. We must work out 20 ÷ 3 − 4.",
+  "steps": [
+   "Replace the signs: ÷ becomes − and − becomes ×.",
+   "The line is 20 − 3 × 4.",
+   "Multiply first: 3 × 4 = 12.",
+   "Then subtract: 20 − 12 = 8."
+  ],
+  "wrong": {
+   "68": "68 subtracts first (20 − 3 = 17) and then multiplies by 4.",
+   "13": "13 is 20 − 3 − 4, where only the first sign was changed.",
+   "32": "32 is 20 + 3 × 4, which adds instead of subtracting."
+  },
+  "tip": "After swapping, keep the BODMAS order. Do not just go left to right."
+ },
+ "coding-decoding-symbols-3": {
+  "answer": "16",
+  "ask": "$ means ×, # means + and @ means ÷. We must work out 18 @ 3 # 2 $ 5.",
+  "steps": [
+   "Replace the signs: 18 ÷ 3 + 2 × 5.",
+   "Divide first: 18 ÷ 3 = 6.",
+   "Multiply next: 2 × 5 = 10.",
+   "Add: 6 + 10 = 16."
+  ],
+  "wrong": {
+   "40": "40 goes left to right: 6 + 2 = 8, then 8 × 5.",
+   "20": "20 does not come from the right order. The two parts are 6 and 10, and they add to 16.",
+   "8": "8 is 6 + 2 and stops before using the 5."
+  },
+  "tip": "Put a small box round each multiply or divide part, solve it, and add at the end."
+ },
+ "coding-decoding-symbols-4": {
+  "answer": "2&%7",
+  "ask": "Each letter has a code: B = 4, K = %, E = 7, T = 2, A = &. We must code TAKE.",
+  "steps": [
+   "Write the word letter by letter: T, A, K, E.",
+   "T = 2.",
+   "A = &.",
+   "K = %.",
+   "E = 7. The code is 2&%7."
+  ],
+  "wrong": {
+   "2%&7": "2%&7 swaps the codes of A and K.",
+   "7%&2": "7%&2 is the code written backwards, which is EKAT.",
+   "2&7%": "2&7% swaps the codes of K and E."
+  },
+  "tip": "B = 4 is extra and is not used. Follow the letter order of the word."
+ },
+ "coding-decoding-symbols-5": {
+  "answer": "17",
+  "ask": "All four signs have changed meaning. We must work out 36 + 9 − 5 ÷ 4 × 7.",
+  "steps": [
+   "+ means ÷, − means +, × means −, and ÷ means ×.",
+   "The line becomes 36 ÷ 9 + 5 × 4 − 7.",
+   "Divide: 36 ÷ 9 = 4.",
+   "Multiply: 5 × 4 = 20.",
+   "Now 4 + 20 − 7 = 17."
+  ],
+  "wrong": {
+   "29": "29 works left to right: 4 + 5 = 9, then 9 × 4 = 36, then 36 − 7.",
+   "31": "31 adds 7 at the end instead of taking it away.",
+   "13": "13 is 20 − 7 and forgets the first part, 4."
+  },
+  "tip": "Change the signs one at a time and tick each one."
+ },
+ "coding-decoding-symbols-6": {
+  "answer": "+ and ×",
+  "ask": "In 12 ÷ 3 + 5 × 2 − 4, two signs must change places so the answer is 18. We must find the pair.",
+  "steps": [
+   "Try each option and calculate.",
+   "Swap + and ×: the line is 12 ÷ 3 × 5 + 2 − 4.",
+   "12 ÷ 3 = 4, and 4 × 5 = 20.",
+   "20 + 2 − 4 = 18. This matches.",
+   "So the pair is + and ×."
+  ],
+  "wrong": {
+   "÷ and ×": "÷ and × gives 12 × 3 + 5 ÷ 2 − 4 = 34.5, not 18.",
+   "+ and −": "+ and − gives 12 ÷ 3 − 5 × 2 + 4, which is −2.",
+   "× and −": "× and − gives 12 ÷ 3 + 5 − 2 × 4, which is 1."
+  },
+  "tip": "Test the options that make a big multiplication first, because 18 is larger than the parts."
+ },
+ "coding-decoding-symbols-7": {
+  "answer": "4572%",
+  "ask": "Letters have codes in the table, with three conditions about the first and last letter. We must code UMTRP.",
+  "steps": [
+   "From the table: U = %, M = 5, T = 7, R = 2, P = 4.",
+   "The basic code is %5724.",
+   "Now check the ends. The first letter U is a vowel. The last letter P is a consonant.",
+   "That is condition 1: the two end codes change places.",
+   "So % goes to the end and 4 comes to the front: 4572%."
+  ],
+  "wrong": {
+   "%5724": "%5724 uses only the table and forgets condition 1.",
+   "$572$": "$572$ uses condition 2, which needs both ends to be vowels. P is not a vowel.",
+   "%572%": "%572% gives both ends the first letter’s code. No condition says this here."
+  },
+  "tip": "Always look at the first and last letter before you mark the answer.",
+  "words": [
+   [
+    "condition",
+    "an extra rule"
+   ]
+  ]
+ },
+ "coding-decoding-symbols-8": {
+  "answer": "@245@",
+  "ask": "Using the same table and conditions, we must code TRPME.",
+  "steps": [
+   "From the table: T = 7, R = 2, P = 4, M = 5, E = @.",
+   "The basic code is 7245@.",
+   "The first letter T is a consonant. The last letter E is a vowel.",
+   "That is condition 3: both ends get the code of the last letter.",
+   "So both ends become @, giving @245@."
+  ],
+  "wrong": {
+   "7245@": "7245@ forgets the condition.",
+   "72457": "72457 gives both ends the code of the first letter. It must be the last letter.",
+   "$245$": "$245$ uses condition 2, which needs two vowels at the ends."
+  },
+  "tip": "Match the end letters to the condition: vowel and consonant order matters."
+ },
+ "coding-decoding-symbols-9": {
+  "answer": "58@27",
+  "ask": "Using the same table and conditions, we must code MAERT.",
+  "steps": [
+   "From the table: M = 5, A = 8, E = @, R = 2, T = 7.",
+   "The first letter M is a consonant.",
+   "The last letter T is also a consonant.",
+   "No condition is about two consonants, so the table alone is used.",
+   "The code is 58@27."
+  ],
+  "wrong": {
+   "78@25": "78@25 changes the places of the two end codes. No condition asks for that here.",
+   "$8@2$": "$8@2$ uses $ for the ends, which needs two vowels.",
+   "58@25": "58@25 gives both ends the code of M. No condition fits this word."
+  },
+  "tip": "The vowels in the middle do not matter. Only the first and last letter count."
+ },
+ "coding-decoding-symbols-10": {
+  "answer": "44",
+  "ask": "On a faulty calculator, + multiplies, × subtracts, − adds and ÷ is normal. We must find what 7 + 6 − 20 ÷ 4 × 3 shows. The price and year are not needed.",
+  "steps": [
+   "Change each key into what it really does.",
+   "The line becomes 7 × 6 + 20 ÷ 4 − 3.",
+   "Multiply: 7 × 6 = 42.",
+   "Divide: 20 ÷ 4 = 5.",
+   "Then 42 + 5 − 3 = 44."
+  ],
+  "wrong": {
+   "50": "50 adds the 3 at the end instead of taking it away.",
+   "47": "47 stops at 42 + 5 and does not take away the 3.",
+   "41": "41 takes away 3 twice."
+  },
+  "tip": "Make a small key list first, then rewrite the line."
+ },
+ "coding-decoding-1": {
+  "answer": "QMBOF",
+  "ask": "TIGER is written as UJHFS. We must write PLANE in the same code.",
+  "steps": [
+   "T to U is +1, and I to J is +1.",
+   "G, E and R also move 1 step forward.",
+   "So each letter moves forward by 1.",
+   "P to Q, L to M, A to B.",
+   "N to O and E to F. The code is QMBOF."
+  ],
+  "wrong": {
+   "QMBNF": "QMBNF keeps N unchanged. N must become O.",
+   "OKZMD": "OKZMD moves each letter back by 1.",
+   "QLBOF": "QLBOF keeps L unchanged. L must become M."
+  },
+  "tip": "Check each letter of the options. The wrong ones usually fail in just one place."
+ },
+ "coding-decoding-2": {
+  "answer": "33",
+  "ask": "CAT = 24 and DOG = 26. We must find the number for BIRD.",
+  "steps": [
+   "Use letter places, A = 1 to Z = 26.",
+   "CAT = 3 + 1 + 20 = 24. So the rule is to add.",
+   "DOG = 4 + 15 + 7 = 26. It fits.",
+   "BIRD = 2 + 9 + 18 + 4.",
+   "The total is 33."
+  ],
+  "wrong": {
+   "31": "31 is 2 less than the true total, for example from taking R as 16.",
+   "32": "32 is 1 less than the true total, from a small adding slip.",
+   "34": "34 is 1 more than the true total, from taking one letter a place too high."
+  },
+  "tip": "Keep EJOTY in mind: R is 3 after O, so 15 + 3 = 18."
+ },
+ "coding-decoding-3": {
+  "answer": "TLOW",
+  "ask": "ROAD is written as ILZW. We must write GOLD in the same code.",
+  "steps": [
+   "R is 18 and I is 9. They add to 27.",
+   "O (15) and L (12) also add to 27. So this is the reversed alphabet.",
+   "G (7) gives 20 = T.",
+   "O (15) gives 12 = L.",
+   "L (12) gives 15 = O, and D (4) gives 23 = W.",
+   "The code is TLOW."
+  ],
+  "wrong": {
+   "TLPW": "TLPW gives the wrong partner for L. It is O, not P.",
+   "SLOW": "SLOW gives the wrong partner for G. It is T.",
+   "TMOW": "TMOW gives the wrong partner for O. It is L."
+  },
+  "tip": "Partner place = 27 minus letter place."
+ },
+ "coding-decoding-4": {
+  "answer": "pe",
+  "ask": "Three sentences and codes are given. We must find the code for “high”.",
+  "steps": [
+   "“blue” is in sentences 1 and 2. The common code is ro, so blue = ro.",
+   "“sky” is in sentences 2 and 3. The common code is to, so sky = to.",
+   "Sentence 2 is “blue sky high” = “ro to pe”.",
+   "Take away ro and to.",
+   "Only pe is left, so high = pe."
+  ],
+  "wrong": {
+   "ro": "ro is the code for “blue”.",
+   "to": "to is the code for “sky”.",
+   "mi": "mi is the code for “is”, which is in sentences 1 and 3."
+  },
+  "tip": "Work only on the sentence that contains the asked word."
+ },
+ "coding-decoding-5": {
+  "answer": "50",
+  "ask": "All four signs have changed meaning. We must work out 8 + 6 × 12 − 4 ÷ 5.",
+  "steps": [
+   "+ means ×, × means −, − means ÷ and ÷ means +.",
+   "The line becomes 8 × 6 − 12 ÷ 4 + 5.",
+   "8 × 6 = 48.",
+   "12 ÷ 4 = 3.",
+   "48 − 3 + 5 = 50."
+  ],
+  "wrong": {
+   "45": "45 is 48 − 3 and forgets to add the 5.",
+   "53": "53 is 48 + 5 and forgets to take away the 3.",
+   "47": "47 does not come from the right steps. The parts are 48, 3 and 5, and they give 50."
+  },
+  "tip": "Rewrite first, then do multiply and divide, then add and subtract."
+ },
+ "coding-decoding-6": {
+  "answer": "8945",
+  "ask": "FACE is written as 6135. We must write HIDE in the same code.",
+  "steps": [
+   "F is the 6th letter, A the 1st, C the 3rd and E the 5th.",
+   "So each letter becomes its place number.",
+   "H is the 8th letter.",
+   "I is the 9th and D is the 4th.",
+   "E is the 5th. The code is 8945."
+  ],
+  "wrong": {
+   "8954": "8954 swaps the numbers of D and E.",
+   "7945": "7945 takes H as 7. H is 8, G is 7.",
+   "8935": "8935 takes D as 3. D is 4, C is 3."
+  },
+  "tip": "Count A to J on your fingers if you are unsure: H = 8, I = 9."
+ }
+}

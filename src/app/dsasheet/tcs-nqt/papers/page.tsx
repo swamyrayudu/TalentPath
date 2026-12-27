@@ -5,9 +5,11 @@ import { ArrowRight, ExternalLink } from 'lucide-react';
 
 import { DifficultyBadge } from '@/components/ui/difficulty-badge';
 import { RowLink } from '@/components/tcs-nqt/bits';
+import { PracticeLinks } from '@/components/tcs-nqt/practice-links';
+import { BestScore } from '@/components/tcs-nqt/report';
 import { NqtShell, PageHeading } from '@/components/tcs-nqt/shell';
 import { CODING_PROBLEMS, NQT_BASE, PAPERS, SECTIONS, codingKey } from '@/lib/tcs-nqt';
-import { RESOURCES, TOTAL_MINUTES } from '@/lib/tcs-nqt/exam';
+import { PATTERN, RESOURCES, TOTAL_MINUTES, attemptSlug } from '@/lib/tcs-nqt/exam';
 
 export const metadata: Metadata = { title: 'TCS NQT papers and previous-year questions | TalentPath' };
 
@@ -17,6 +19,13 @@ const RECALLED = [
   'https://www.youtube.com/playlist?list=PLIUso1jSUd-aNKQySIoypDkeeFlMHk99J',
   'https://www.youtube.com/playlist?list=PLravv7D3PJJaBJ9uSBVGcWA79pdRN7AOm',
 ];
+
+const SECTION_NAMES: Record<string, string> = {
+  numerical: 'Numerical',
+  verbal: 'Verbal',
+  reasoning: 'Reasoning',
+  advanced: 'Advanced',
+};
 
 /** Newest first. */
 const DRIVES = [
@@ -43,30 +52,44 @@ export default function NqtPapersPage() {
         copy the test’s structure with our own questions.
       </PageHeading>
 
+      <PracticeLinks className="mt-8" />
+
       <section className="mt-10">
-        <h2 className="text-lg font-semibold tracking-tight">Full timed papers</h2>
-        <p className="mt-1 text-sm text-muted-foreground tabular-nums">
-          {questions} questions and 2 programs in {TOTAL_MINUTES} minutes, with a clock for each section. No question
-          repeats between papers, but they do share questions with the topic pages.
+        <h2 className="text-lg font-semibold tracking-tight">{PAPERS.length} timed papers</h2>
+        <p className="mt-1 max-w-2xl text-sm leading-relaxed text-muted-foreground tabular-nums">
+          A full paper has {questions} questions and 2 programs in {TOTAL_MINUTES} minutes. Short on time? Take one
+          section in 25 minutes. The questions are new: they are not in the topic pages, and no two papers share one.
         </p>
-        <div className="mt-4 grid gap-3 sm:grid-cols-3">
+        <div className="mt-4 grid gap-3 sm:grid-cols-2">
           {PAPERS.map((paper) => (
-            <Link
-              key={paper.slug}
-              href={`${NQT_BASE}/papers/${paper.slug}`}
-              className="group rounded-2xl border bg-card p-5 transition-colors hover:border-primary/40"
-            >
-              <span className="flex items-center justify-between gap-3">
-                <span className="text-base font-semibold tracking-tight">{paper.title}</span>
-                <ArrowRight className="size-4 text-muted-foreground transition-transform group-hover:translate-x-0.5" />
-              </span>
-              <span className="mt-2 block text-sm text-muted-foreground">
-                Programs:{' '}
-                {paper.codingSlugs
-                  .map((slug) => CODING_PROBLEMS.find((p) => p.slug === slug)?.title)
-                  .join(' and ')}
-              </span>
-            </Link>
+            <div key={paper.slug} className="rounded-2xl border bg-card">
+              <Link href={`${NQT_BASE}/papers/${paper.slug}`} className="group block rounded-t-2xl p-5 pb-4">
+                <span className="flex items-center gap-3">
+                  <span className="text-base font-semibold tracking-tight">{paper.title}</span>
+                  <BestScore slug={attemptSlug(paper.slug)} />
+                  <ArrowRight className="ml-auto size-4 text-muted-foreground transition-transform group-hover:translate-x-0.5" />
+                </span>
+                <span className="mt-1 block text-sm text-muted-foreground group-hover:text-foreground">
+                  Full paper, {TOTAL_MINUTES} minutes. Programs:{' '}
+                  {paper.codingSlugs.map((slug) => CODING_PROBLEMS.find((p) => p.slug === slug)?.title).join(' and ')}
+                </span>
+              </Link>
+              <ul className="flex flex-wrap gap-2 border-t p-4">
+                {PATTERN.filter((r) => r.slug !== 'coding').map((r) => (
+                  <li key={r.slug}>
+                    <Link
+                      href={`${NQT_BASE}/papers/${paper.slug}/${r.slug}`}
+                      prefetch={false}
+                      aria-label={`${paper.title}, only ${r.section}`}
+                      className="flex items-center gap-2 rounded-lg border px-3 py-1.5 text-sm transition-colors hover:border-primary/40 hover:bg-muted"
+                    >
+                      {SECTION_NAMES[r.slug]}
+                      <BestScore slug={attemptSlug(paper.slug, r.slug)} />
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
           ))}
         </div>
       </section>

@@ -1,11 +1,33 @@
 import { ADVANCED } from './advanced';
+import advancedBank from './bank/advanced.json';
+import mixedBank from './bank/mixed.json';
+import numericalBank from './bank/numerical.json';
+import paperBank from './bank/papers.json';
+import reasoningBank from './bank/reasoning.json';
+import verbalBank from './bank/verbal.json';
+import writingBank from './bank/writing.json';
 import { CODING_SHEET } from './coding-sheet';
 import { topicKey } from './keys';
 import { FORMULA_LINKS } from './formula-links';
 import { NUMERICAL } from './numerical';
 import { NUMERICAL_SUBTOPICS } from './numerical-subtopics';
+import { RATINGS } from './ratings';
 import { REASONING } from './reasoning';
-import type { FormulaLink, NqtQuestion, NqtSection, NqtTopic, RawSubtopic, RawTopic, SectionSlug } from './types';
+import type {
+  BankPaperPart,
+  BankSubtopic,
+  FormulaLink,
+  Level,
+  NqtQuestion,
+  NqtSection,
+  NqtSubtopic,
+  NqtTopic,
+  RawSubtopic,
+  RawTopic,
+  SectionSlug,
+  Stars,
+  WritingTask,
+} from './types';
 import { VERBAL } from './verbal';
 
 export * from './types';
@@ -25,9 +47,17 @@ function placeAnswer(q: NqtQuestion): NqtQuestion {
   hash = Math.imul(hash ^ (hash >>> 15), 2246822507) >>> 0;
   const answer = (hash ^ (hash >>> 13)) >>> 0;
   const position = answer % q.options.length;
-  const options = q.options.filter((_, i) => i !== q.answer);
-  options.splice(position, 0, q.options[q.answer]);
-  return { ...q, options, answer: position };
+  const place = <T>(list: T[]) => {
+    const rest = list.filter((_, i) => i !== q.answer);
+    rest.splice(position, 0, list[q.answer]);
+    return rest;
+  };
+  return {
+    ...q,
+    options: place(q.options),
+    ...(q.optionFigures && { optionFigures: place(q.optionFigures) }),
+    answer: position,
+  };
 }
 
 /** `topic/label` or `topic/subtopic/label`, with the label written as a slug: "Profit %" is "profit-percent". */
@@ -48,8 +78,15 @@ export function formulaKey(parent: string, label: string) {
 
 const formulaHref = (key: string) => `${NQT_BASE}/formula/${key}`;
 
+/** Subtopics written as data. Their questions name their rules, so they need no entry in formula-links.ts. */
+const BANK = [numericalBank, verbalBank, reasoningBank, advancedBank].flat() as unknown as BankSubtopic[];
+/** Mixed practice of the topics that exist only in the bank. */
+const MIXED_BANK = mixedBank as unknown as Record<string, BankSubtopic['questions']>;
+const PAPER_BANK = paperBank as unknown as BankPaperPart[];
+
 const FORMULA_LABELS = new Map(
   [
+    ...BANK.map((s) => ({ parent: `${s.topic}/${s.slug}`, formulas: s.formulas })),
     ...[ADVANCED, REASONING, VERBAL].flat().map((t) => ({ parent: t.slug, formulas: t.formulas })),
     ...Object.entries(NUMERICAL_SUBTOPICS).flatMap(([topic, subs]) =>
       subs.map((s) => ({ parent: `${topic}/${s.slug}`, formulas: s.formulas }))
@@ -67,25 +104,56 @@ function formulaLinks(keys: string[] = []): FormulaLink[] {
   });
 }
 
+/** Stars and level of a topic or subtopic. */
+function rating(key: string) {
+  const found = RATINGS[key];
+  if (!found) throw new Error(`No rating in ratings.ts for: ${key}`);
+  return { stars: found[0], level: found[1] };
+}
+
+function bankSubtopic({ topic, slug, title, formulas, example, questions }: BankSubtopic): NqtSubtopic {
+  const parent = `${topic}/${slug}`;
+  const links = (rules: string[] = []) => formulaLinks(rules.map((label) => formulaKey(parent, label)));
+  const { rules, ...solved } = example;
+  return {
+    slug,
+    title,
+    ...rating(parent),
+    formulas: formulas.map((f) => ({ ...f, href: formulaHref(formulaKey(parent, f.label)) })),
+    example: { ...solved, formulas: links(rules) },
+    questions: questions.map(({ rules: used, ...q }, i) =>
+      placeAnswer({ ...q, id: `${topic}-${slug}-${i + 1}`, formulas: links(used) })
+    ),
+  };
+}
+
 function build(raw: RawTopic[], shuffle = false, subtopics: Record<string, RawSubtopic[]> = {}): NqtTopic[] {
   return raw.map((topic) => {
     const links = FORMULA_LINKS[topic.slug];
+    const bank = BANK.filter((s) => s.topic === topic.slug);
+    const extraWriting = (writingBank as WritingTask[]).filter((w) => topic.writing?.[0]?.kind === w.kind);
+    const { stars, level } = rating(topic.slug);
     return {
       ...topic,
+      stars,
+      level,
+      priority: stars === 5 ? 'must' : stars === 4 ? 'high' : 'good',
+      ...(topic.writing && { writing: [...topic.writing, ...extraWriting] }),
       // A numerical topic repeats formulas of its subtopics, so those rows open the subtopic's page.
       formulas: topic.formulas.map((f, i) => ({
         ...f,
         href: formulaHref(links?.formulas?.[i] ?? formulaKey(topic.slug, f.label)),
       })),
-      questions: topic.questions.map((q, i) => {
+      questions: (MIXED_BANK[topic.slug] ?? topic.questions).map((q, i) => {
         const question = { ...q, id: `${topic.slug}-${i + 1}`, formulas: formulaLinks(links?.questions[i]) };
-        return shuffle ? placeAnswer(question) : question;
+        return shuffle || topic.slug in MIXED_BANK ? placeAnswer(question) : question;
       }),
-      subtopics: subtopics[topic.slug]?.map((sub) => {
+      subtopics: bank.length > 0 ? bank.map(bankSubtopic) : subtopics[topic.slug]?.map((sub) => {
         const parent = `${topic.slug}/${sub.slug}`;
         const subLinks = FORMULA_LINKS[parent];
         return {
           ...sub,
+          ...rating(parent),
           formulas: sub.formulas.map((f) => ({ ...f, href: formulaHref(formulaKey(parent, f.label)) })),
           example: { ...sub.example, formulas: formulaLinks(subLinks?.example) },
           questions: sub.questions.map((q, i) =>
@@ -126,7 +194,7 @@ export const SECTIONS: NqtSection[] = [
     part: 'Foundation',
     questionCount: 20,
     minutes: 25,
-    description: 'Series, codes, family trees, arrangements and logic.',
+    description: 'Series, codes, family trees, arrangements, logic and pictures.',
     topics: build(REASONING),
   },
   {
@@ -154,11 +222,11 @@ const GROUPS = [
   { priority: 'good', title: 'If you have time' },
 ] as const;
 
-/** The section's topics in learning order: most important group first. */
+/** The section's topics in learning order: most important first. */
 export function topicGroups(section: NqtSection) {
   return GROUPS.map(({ priority, title }) => ({
     title,
-    topics: section.topics.filter((t) => t.priority === priority),
+    topics: section.topics.filter((t) => t.priority === priority).sort((a, b) => b.stars - a.stars),
   })).filter((g) => g.topics.length > 0);
 }
 
@@ -169,6 +237,9 @@ export interface TopicPart {
   key: string;
   href: string;
   title: string;
+  /** Mixed practice has no rating. */
+  stars?: Stars;
+  level?: Level;
 }
 
 /** The pages inside a topic, in learning order. Empty when the topic is a single page. */
@@ -180,14 +251,38 @@ export function topicParts(section: NqtSection, topic: NqtTopic): TopicPart[] {
       key: topicKey(section.slug, `${topic.slug}/${s.slug}`),
       href: `${base}/${s.slug}`,
       title: s.title,
+      stars: s.stars,
+      level: s.level,
     })),
     { key: topicKey(section.slug, topic.slug), href: `${base}/${MIXED.slug}`, title: MIXED.title },
   ];
 }
 
+/** A section's topics for the lists that sort them. With `notes`, the links open the notes instead. */
+export function browserTopics(section: NqtSection, notes = false) {
+  return section.topics.map((topic) => {
+    const page = `${NQT_BASE}/notes/${topic.slug}`;
+    return {
+      key: topicKey(section.slug, topic.slug),
+      href: notes ? page : `${NQT_BASE}/${section.slug}/${topic.slug}`,
+      title: topic.title,
+      detail: topic.summary,
+      section: section.title,
+      stars: topic.stars,
+      level: topic.level,
+      parts: notes
+        ? topicParts(section, topic).flatMap((p, i) => {
+            const sub = topic.subtopics?.[i];
+            return sub ? [{ ...p, href: `${page}#${sub.slug}` }] : [];
+          })
+        : topicParts(section, topic),
+    };
+  });
+}
+
 export interface PaperQuestion extends NqtQuestion {
-  topicSlug: string;
-  topicTitle: string;
+  /** The page that teaches it. */
+  part: { title: string; href: string };
 }
 
 export interface PaperSection {
@@ -204,26 +299,48 @@ export interface Paper {
   codingMinutes: number;
 }
 
-export const PAPERS: Paper[] = [
-  { slug: 'paper-1', title: 'Paper 1', codingSlugs: ['sign-count', 'best-trading-streak'], codingMinutes: 90 },
-  { slug: 'paper-2', title: 'Paper 2', codingSlugs: ['parking-fee', 'budget-shopping'], codingMinutes: 90 },
-  { slug: 'paper-3', title: 'Paper 3', codingSlugs: ['runner-up-score', 'cheapest-network'], codingMinutes: 90 },
+/** No program is used twice. */
+const PAPER_PROGRAMS: [string, string][] = [
+  ['sign-count', 'best-trading-streak'],
+  ['parking-fee', 'budget-shopping'],
+  ['runner-up-score', 'cheapest-network'],
+  ['gym-plan-fee', 'transaction-check'],
+  ['store-discount', 'guard-line'],
+  ['clean-palindrome', 'balloon-ride'],
+  ['painted-line', 'pair-up-factor'],
+  ['shared-ranks', 'two-villages'],
+  ['reverse-signed-number', 'longest-dark-stretch'],
+  ['full-alphabet', 'night-charging'],
 ];
 
-/**
- * Paper k takes the k-th block of `perPaper` questions from every topic, so the
- * papers never share a question and passage sets stay together.
- */
+export const PAPERS: Paper[] = PAPER_PROGRAMS.map((codingSlugs, i) => ({
+  slug: `paper-${i + 1}`,
+  title: `Paper ${i + 1}`,
+  codingSlugs,
+  codingMinutes: 90,
+}));
+
+/** `topic/subtopic` as a link with a readable name. */
+function partOf(section: NqtSection, at: string) {
+  const [topicSlug, subSlug] = at.split('/');
+  const topic = getTopic(section, topicSlug);
+  const sub = topic?.subtopics?.find((s) => s.slug === subSlug);
+  if (!topic || !sub) throw new Error(`Unknown page in papers.json: ${section.slug}/${at}`);
+  return { title: `${topic.title}: ${sub.title}`, href: `${NQT_BASE}/${section.slug}/${at}` };
+}
+
+/** The questions of a paper. They are written for the papers and appear nowhere else. */
 export function paperSections(paper: Paper): PaperSection[] {
-  const k = PAPERS.indexOf(paper);
+  const n = PAPERS.indexOf(paper) + 1;
   return SECTIONS.map((section) => ({
     slug: section.slug,
     title: section.title,
     minutes: section.minutes,
-    questions: section.topics.flatMap((topic) =>
-      topic.questions
-        .slice(k * topic.perPaper, (k + 1) * topic.perPaper)
-        .map((q) => ({ ...q, topicSlug: topic.slug, topicTitle: topic.title }))
+    questions: PAPER_BANK.filter((p) => p.paper === n && p.section === section.slug).flatMap((p) =>
+      p.questions.map(({ at, rules, ...q }, i) => ({
+        ...placeAnswer({ ...q, id: `${paper.slug}-${section.slug}-${i + 1}`, formulas: formulaLinks(rules) }),
+        part: partOf(section, at),
+      }))
     ),
   }));
 }
@@ -235,6 +352,7 @@ export function nqtTotals() {
     questions: topics
       .flatMap((t) => [t, ...(t.subtopics ?? [])])
       .reduce((n, t) => n + t.questions.length, 0),
+    paperQuestions: PAPER_BANK.reduce((n, p) => n + p.questions.length, 0),
     coding: CODING_SHEET.reduce((n, g) => n + g.problems.length, 0),
     papers: PAPERS.length,
   };

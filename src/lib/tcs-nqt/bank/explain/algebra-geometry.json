@@ -1,0 +1,621 @@
+{
+ "algebra-geometry-equations-1": {
+  "answer": "x < y",
+  "ask": "There are two equations, one for x and one for y. Each has two answers. We must say how x and y always compare.",
+  "steps": [
+   "For x² − 7x + 12 = 0, find two numbers with product 12 and sum 7. They are 3 and 4.",
+   "So x = 3 or x = 4.",
+   "For y² − 12y + 35 = 0, find two numbers with product 35 and sum 12. They are 5 and 7.",
+   "So y = 5 or y = 7.",
+   "Compare every x with every y. The biggest x is 4 and the smallest y is 5.",
+   "Even the biggest x is less than the smallest y. So x < y is always true."
+  ],
+  "wrong": {
+   "x > y": "x > y is the reverse. No value of x, 3 or 4, is bigger than 5.",
+   "x = y": "x = y would need a shared root, but 3, 4 and 5, 7 have none.",
+   "No fixed relation": "No fixed relation applies only when the roots overlap. Here they do not."
+  },
+  "tip": "Just compare the largest root of one side with the smallest root of the other.",
+  "words": [
+   [
+    "root",
+    "a value that makes the equation true; relation = how two things compare"
+   ]
+  ]
+ },
+ "algebra-geometry-equations-2": {
+  "answer": "4",
+  "ask": "We must count the whole numbers x for which x² − 9x + 14 is less than 0.",
+  "steps": [
+   "Factorise: two numbers with product 14 and sum 9 are 2 and 7.",
+   "So the expression is (x − 2)(x − 7).",
+   "A product is below 0 only when one bracket is positive and the other negative.",
+   "This happens when x is between 2 and 7.",
+   "The ends 2 and 7 give exactly 0, which is not less than 0, so leave them out.",
+   "The whole numbers are 3, 4, 5 and 6. That is 4 numbers."
+  ],
+  "wrong": {
+   "6": "6 counts both ends, 2 to 7. At the ends the value is 0.",
+   "5": "5 is the difference 7 − 2. The true count is one less than the difference.",
+   "2": "2 counts only the two roots, which are not allowed at all."
+  },
+  "tip": "For “x² − 9x + 14 < 0”, count the whole numbers strictly between the roots: 7 − 2 − 1 = 4. This short count works when both roots are whole numbers.",
+  "words": [
+   [
+    "satisfy",
+    "make the statement true"
+   ]
+  ]
+ },
+ "algebra-geometry-equations-3": {
+  "answer": "32",
+  "ask": "We know log₂ x + log₂ 4 = 7. We must find x.",
+  "steps": [
+   "log₂ 4 asks: 2 to what power gives 4? The answer is 2.",
+   "So the equation is log₂ x + 2 = 7.",
+   "Take 2 from both sides: log₂ x = 5.",
+   "log₂ x = 5 means x = 2⁵.",
+   "2⁵ = 2 × 2 × 2 × 2 × 2 = 32. So x is 32."
+  ],
+  "wrong": {
+   "124": "124 comes from 2⁷ − 4 = 128 − 4. Logs cannot be undone term by term like that.",
+   "28": "28 is 7 × 4. It treats log as a simple multiplier.",
+   "64": "64 is 2⁶. It takes log₂ 4 as 1 instead of 2."
+  },
+  "tip": "Check by putting it back: log₂ 32 + log₂ 4 = 5 + 2 = 7.",
+  "words": [
+   [
+    "log",
+    "the power needed to get a number from the base"
+   ]
+  ]
+ },
+ "algebra-geometry-equations-4": {
+  "answer": "98",
+  "ask": "In an AP the same number is added each time. The 5th term is 23 and the 9th is 43. We need the 20th term.",
+  "steps": [
+   "From term 5 to term 9 there are 9 − 5 = 4 steps.",
+   "The value grows by 43 − 23 = 20 in those steps.",
+   "So one step, the common difference, is 20 ÷ 4 = 5.",
+   "From term 9 to term 20 there are 20 − 9 = 11 steps.",
+   "20th term = 43 + 11 × 5 = 43 + 55 = 98."
+  ],
+  "wrong": {
+   "103": "103 takes 12 steps after the 9th term instead of 11.",
+   "93": "93 takes only 10 steps after the 9th term.",
+   "100": "100 is 20 × 5. It forgets that the first term is 3, not 5."
+  },
+  "tip": "Work from the nearest known term. You do not need the first term at all.",
+  "words": [
+   [
+    "AP",
+    "a list that grows by the same step; term = one number of the list"
+   ]
+  ]
+ },
+ "algebra-geometry-equations-5": {
+  "answer": "x ≤ y",
+  "ask": "We solve one equation for x and one for y, then compare all their values.",
+  "steps": [
+   "2x² − 11x + 15 = 0. Split −11x into −5x and −6x: (2x − 5)(x − 3) = 0.",
+   "So x = 2.5 or x = 3.",
+   "y² − 7y + 12 = 0 gives (y − 3)(y − 4) = 0, so y = 3 or y = 4.",
+   "Compare all pairs: 2.5 < 3, 2.5 < 4, 3 = 3, 3 < 4.",
+   "x is never bigger than y, but they can be equal. So the answer is x ≤ y."
+  ],
+  "wrong": {
+   "x < y": "x < y fails for the pair x = 3 and y = 3.",
+   "x ≥ y": "x ≥ y fails for the pair x = 2.5 and y = 3.",
+   "No fixed relation": "No fixed relation would need x sometimes bigger and sometimes smaller. It is never bigger."
+  },
+  "tip": "When the largest x equals the smallest y, the sign gets the “equal to” line.",
+  "words": [
+   [
+    "≤",
+    "less than or equal to"
+   ]
+  ]
+ },
+ "algebra-geometry-equations-6": {
+  "answer": "4",
+  "ask": "x must be a whole number that satisfies two conditions together. We count such numbers.",
+  "steps": [
+   "x² − 4x − 12 = (x − 6)(x + 2).",
+   "(x − 6)(x + 2) ≤ 0 means x is from −2 to 6, both ends included.",
+   "|x − 1| > 2 means the distance of x from 1 is more than 2.",
+   "So x is below −1, or above 3.",
+   "From the range −2 to 6, below −1 gives only −2.",
+   "Above 3 gives 4, 5 and 6.",
+   "The integers are −2, 4, 5 and 6. That is 4 integers."
+  ],
+  "wrong": {
+   "9": "9 counts all of −2 to 6 and ignores the second condition.",
+   "5": "5 also counts −1 or 3, where the distance from 1 is exactly 2, not more than 2.",
+   "3": "3 counts only 4, 5 and 6 and misses −2."
+  },
+  "tip": "Draw a number line, mark the first range and cross out −1 to 3.",
+  "words": [
+   [
+    "integer",
+    "a whole number, which may be negative; |x − 1| = distance between x and 1"
+   ]
+  ]
+ },
+ "algebra-geometry-equations-7": {
+  "answer": "(1 + 3a)/2",
+  "ask": "We are told log₂ 3 = a. We must write log₄ 54 using a.",
+  "steps": [
+   "Break 54 into primes: 54 = 2 × 27 = 2 × 3³.",
+   "So log₂ 54 = log₂ 2 + 3 × log₂ 3.",
+   "log₂ 2 = 1, so log₂ 54 = 1 + 3a.",
+   "The base needed is 4 = 2². With base 4, every log is half of the log with base 2.",
+   "So log₄ 54 = (1 + 3a)/2."
+  ],
+  "wrong": {
+   "2(1 + 3a)": "2(1 + 3a) doubles instead of halving. A bigger base gives a smaller log.",
+   "(3 + a)/2": "(3 + a)/2 puts the 3 on the wrong term. It treats 54 as 2³ × 3.",
+   "1 + 3a/2": "1 + 3a/2 halves only the second part. The whole sum must be halved."
+  },
+  "tip": "Check with a about 1.6: log₂ 54 is between 5 and 6, so log₄ 54 is near 2.9.",
+  "words": [
+   [
+    "in terms of a",
+    "write the answer using a"
+   ]
+  ]
+ },
+ "algebra-geometry-equations-8": {
+  "answer": "₹3,000",
+  "ask": "Two jobs start at ₹3,00,000. P adds a fixed ₹30,000 each year. Q adds 10% each year. We compare three-year totals. The city does not matter.",
+  "steps": [
+   "P pays 3,00,000, then 3,30,000, then 3,60,000.",
+   "P total = 9,90,000.",
+   "Q pays 3,00,000 first. 10% of it is 30,000, so year 2 is 3,30,000.",
+   "In year 3, Q adds 10% of 3,30,000, which is 33,000. So Q pays 3,63,000.",
+   "Q total = 9,93,000.",
+   "Difference = 9,93,000 − 9,90,000 = 3,000. So the answer is ₹3,000."
+  ],
+  "wrong": {
+   "₹33,000": "₹33,000 is only Q’s raise in the third year, not the difference in totals.",
+   "₹30,000": "₹30,000 is P’s yearly raise.",
+   "₹6,300": "₹6,300 does not match the pay list. Years 1 and 2 are equal, and year 3 differs by exactly 3,000."
+  },
+  "tip": "Years 1 and 2 are the same for both. Compare only year 3: 3,63,000 and 3,60,000.",
+  "words": [
+   [
+    "offer",
+    "a job that a company is willing to give"
+   ]
+  ]
+ },
+ "algebra-geometry-equations-9": {
+  "answer": "32",
+  "ask": "One root of x² − 12x + k = 0 is two times the other. We must find k.",
+  "steps": [
+   "Call the roots r and 2r.",
+   "For x² − 12x + k = 0, the sum of the roots is 12 and the product is k.",
+   "So r + 2r = 12, which gives 3r = 12 and r = 4.",
+   "The roots are 4 and 8.",
+   "k = 4 × 8 = 32."
+  ],
+  "wrong": {
+   "36": "36 is from roots 6 and 6. They add to 12, but one is not twice the other.",
+   "27": "27 is from roots 3 and 9. There one root is three times the other.",
+   "24": "24 does not work: the roots of x² − 12x + 24 = 0 are not whole numbers and neither is twice the other."
+  },
+  "tip": "When x² has no number in front, sum of roots = minus the middle number, and product of roots = last number.",
+  "words": [
+   [
+    "twice",
+    "two times"
+   ]
+  ]
+ },
+ "algebra-geometry-equations-10": {
+  "answer": "29",
+  "ask": "New members grow by the same number d every week. We know the totals of 5 weeks and of 10 weeks. We need week 10 alone. The fee is not needed.",
+  "steps": [
+   "Let week 1 have a members. Then the weekly counts form an AP.",
+   "The average of the first 5 weeks is the middle week, week 3: a + 2d = 40 ÷ 5 = 8.",
+   "For 10 weeks, the total is 5 pairs of (first + last). So first + last = 155 ÷ 5 = 31.",
+   "That is 2a + 9d = 31.",
+   "Double the first equation: 2a + 4d = 16. Subtract: 5d = 15, so d = 3.",
+   "Then a = 8 − 6 = 2.",
+   "Week 10 = a + 9d = 2 + 27 = 29."
+  ],
+  "wrong": {
+   "31": "31 is week 1 plus week 10 together.",
+   "26": "26 is week 9, since 2 + 24 = 26.",
+   "32": "32 is week 11, one step too far."
+  },
+  "tip": "For an AP, total ÷ number of terms gives the middle value. It saves the long formula.",
+  "words": [
+   [
+    "yearly fee",
+    "money paid for one year"
+   ]
+  ]
+ },
+ "algebra-geometry-geometry-1": {
+  "answer": "24 cm",
+  "ask": "A circle has radius 13 cm. A chord is 5 cm from the centre. We need the length of the chord.",
+  "steps": [
+   "Draw a line from the centre straight to the chord. It meets the chord at 90° and cuts it in half.",
+   "Join the centre to one end of the chord. This is a radius, 13 cm.",
+   "We now have a right triangle with long side 13 and one side 5.",
+   "Half chord² = 13² − 5² = 169 − 25 = 144.",
+   "Half chord = 12 cm.",
+   "Full chord = 2 × 12 = 24 cm."
+  ],
+  "wrong": {
+   "12 cm": "12 cm is only half of the chord.",
+   "26 cm": "26 cm is the diameter. It would pass through the centre, not 5 cm away.",
+   "18 cm": "18 cm is 13 + 5. Sides of a right triangle are not added like this."
+  },
+  "tip": "Remember 5, 12, 13. Then just double the 12.",
+  "words": [
+   [
+    "chord",
+    "a straight line joining two points on a circle"
+   ]
+  ]
+ },
+ "algebra-geometry-geometry-2": {
+  "answer": "It stays the same",
+  "ask": "The room’s length and breadth become half and the height becomes double. What happens to the area of the four walls?",
+  "steps": [
+   "Area of four walls = 2 × (length + breadth) × height.",
+   "New length + new breadth = half of the old sum.",
+   "New height = 2 × old height.",
+   "New area = 1/2 × 2 × old area = old area.",
+   "Example: l = 6, b = 4, h = 3 gives 60. New: l = 3, b = 2, h = 6 also gives 60.",
+   "So it stays the same."
+  ],
+  "wrong": {
+   "It doubles": "It doubles looks only at the height and forgets the shorter walls.",
+   "It becomes half": "It becomes half looks only at the length and breadth and forgets the height.",
+   "It becomes one-quarter": "It becomes one-quarter is what happens to the floor area, not to the walls."
+  },
+  "tip": "Multiply the change factors: 1/2 × 2 = 1, so nothing changes.",
+  "words": [
+   [
+    "breadth",
+    "width; halved = made half"
+   ]
+  ]
+ },
+ "algebra-geometry-geometry-3": {
+  "answer": "12 cm",
+  "ask": "Two triangles have the same shape. Their areas are 36 and 81 cm². The short side of the small one is 8 cm. We need the matching side of the big one.",
+  "steps": [
+   "For same-shape figures, areas are in the ratio of the squares of the sides.",
+   "Area ratio = 36 : 81.",
+   "Take square roots: side ratio = 6 : 9 = 2 : 3.",
+   "The small side is 8, so 2 parts = 8 and 1 part = 4.",
+   "The big side = 3 parts = 12 cm."
+  ],
+  "wrong": {
+   "18 cm": "18 cm is 8 × 81 ÷ 36. It uses the area ratio directly on the side.",
+   "10 cm": "10 cm adds 2 cm to the side. Sides are scaled by multiplying, not adding.",
+   "16 cm": "16 cm doubles the side. Then the area would be 4 times, that is 144."
+  },
+  "tip": "Area ratio to side ratio: take the square root first.",
+  "words": [
+   [
+    "same shape",
+    "similar, only the size is different"
+   ]
+  ]
+ },
+ "algebra-geometry-geometry-4": {
+  "answer": "12 cm",
+  "ask": "A metal cylinder is melted into a cone. We know both radii and the cylinder’s height. We need the cone’s height.",
+  "steps": [
+   "Melting does not change the amount of metal. So the two volumes are equal.",
+   "Cylinder = π × r² × h = π × 16 × 9 = 144π.",
+   "Cone = 1/3 × π × 6² × h = 12πh.",
+   "So 12πh = 144π.",
+   "h = 144 ÷ 12 = 12 cm."
+  ],
+  "wrong": {
+   "4 cm": "4 cm forgets the 1/3 of the cone, giving 144 ÷ 36 = 4.",
+   "18 cm": "18 cm is 9 × 2. A cone of radius 6 and height 18 holds 216π, but we have only 144π of metal.",
+   "36 cm": "36 cm does not fit: a cone of radius 6 and height 36 holds 432π, three times too much."
+  },
+  "tip": "π is on both sides, so cancel it at once.",
+  "words": [
+   [
+    "melted",
+    "heated until it becomes liquid"
+   ]
+  ]
+ },
+ "algebra-geometry-geometry-5": {
+  "answer": "It rises by 8%",
+  "ask": "A hall is 12 m by 8 m by 5 m. Length rises 50%, breadth falls 25%, height falls 10%. How does the four-wall area change?",
+  "steps": [
+   "Wall area = 2 × (l + b) × h, so we need only l + b and h.",
+   "New length = 12 × 1.5 = 18 m.",
+   "New breadth = 8 × 0.75 = 6 m.",
+   "l + b goes from 20 to 24. That is × 1.2.",
+   "Height goes down 10%, so it is × 0.9.",
+   "Total factor = 1.2 × 0.9 = 1.08. So it rises by 8%."
+  ],
+  "wrong": {
+   "It rises by 15%": "It rises by 15% comes from adding 50 − 25 − 10. Percentages of different things cannot be added.",
+   "It rises by 1.25%": "It rises by 1.25% comes from multiplying 1.5 × 0.75 × 0.9 = 1.0125. That is the volume change.",
+   "It falls by 10%": "It falls by 10% looks only at the height and ignores the longer walls."
+  },
+  "tip": "Check in numbers: old area 200 m², new area 216 m², a rise of 16 on 200.",
+  "words": [
+   [
+    "plan",
+    "a drawing of a building"
+   ]
+  ]
+ },
+ "algebra-geometry-geometry-6": {
+  "answer": "2.5 m",
+  "ask": "Rain 7 cm deep falls on a 22 m by 10 m roof and runs into a round tank 2.8 m wide. We need the water height in the tank. The roof height of 4 m is not needed.",
+  "steps": [
+   "Change 7 cm to metres: 0.07 m.",
+   "Volume of rain = 22 × 10 × 0.07 = 15.4 m³.",
+   "The tank is 2.8 m across. This is the diameter, so radius = 1.4 m.",
+   "Area of the tank base = π × radius². Radius² = 1.96, and 1.96 × 22/7 gives 6.16 m².",
+   "Height of water = 15.4 ÷ 6.16 = 2.5 m."
+  ],
+  "wrong": {
+   "0.625 m": "0.625 m uses 2.8 m as the radius. The base is then 4 times too big.",
+   "5 m": "5 m is double the true height. It comes from using half of the correct base area.",
+   "1.25 m": "1.25 m is half the true height, as 1.25 × 6.16 is only 7.7 m³ of water."
+  },
+  "tip": "Keep all lengths in metres, and halve the word “across” to get the radius.",
+  "words": [
+   [
+    "across",
+    "from one side to the other through the centre; upright = standing straight"
+   ]
+  ]
+ },
+ "algebra-geometry-geometry-7": {
+  "answer": "12 cm",
+  "ask": "Circles of radius 9 and 4 cm touch each other. One straight line touches both at P and Q. We need PQ.",
+  "steps": [
+   "The circles touch from outside, so the distance between centres = 9 + 4 = 13 cm.",
+   "A radius meets a touching line at 90°. So both radii to P and Q are parallel.",
+   "From the small centre, draw a line parallel to PQ up to the big radius.",
+   "This gives a right triangle. Its long side is 13 and one side is 9 − 4 = 5.",
+   "The other side equals PQ: √(13² − 5²) = √144.",
+   "So PQ = 12 cm."
+  ],
+  "wrong": {
+   "13 cm": "13 cm is the distance between the centres, which is a slanted line.",
+   "5 cm": "5 cm is only the difference of the radii.",
+   "6 cm": "6 cm is √(9 × 4). The real length is twice this."
+  },
+  "tip": "For two circles touching outside, the common tangent is 2 × √(R × r) = 2 × 6 = 12.",
+  "words": [
+   [
+    "touch from outside",
+    "meet at one point, neither inside the other"
+   ]
+  ]
+ },
+ "algebra-geometry-geometry-8": {
+  "answer": "20 cm",
+  "ask": "A 30 cm cone is cut parallel to its base. The top small cone has 1/27 of the whole volume. How high above the base is the cut?",
+  "steps": [
+   "The small top cone has the same shape as the big cone.",
+   "For same shapes, the volume ratio is the cube of the length ratio.",
+   "1/27 = 1/3 × 1/3 × 1/3, so the length ratio is 1/3.",
+   "The small cone is 30 ÷ 3 = 10 cm high.",
+   "The question asks from the base: 30 − 10 = 20 cm."
+  ],
+  "wrong": {
+   "10 cm": "10 cm is the height of the small top cone, measured from the tip.",
+   "15 cm": "15 cm cuts at half height. Then the top cone would be 1/8 of the volume.",
+   "27 cm": "27 cm comes from the number 27 itself. The top cone would then be only 3 cm high."
+  },
+  "tip": "Read carefully whether the height is asked from the top or from the base.",
+  "words": [
+   [
+    "parallel to its base",
+    "flat in the same direction as the bottom"
+   ]
+  ]
+ },
+ "algebra-geometry-geometry-9": {
+  "answer": "2 : 1",
+  "ask": "One circle fits inside a square and another goes around it. We compare the big area with the small area.",
+  "steps": [
+   "Take the side of the square as 2.",
+   "The inside circle touches all sides, so its diameter is 2 and its radius is 1.",
+   "The outside circle passes through the corners, so its diameter is the diagonal of the square.",
+   "Diagonal = √(2² + 2²) = √8 = 2√2. So the radius is √2.",
+   "Area is in proportion to radius². (√2)² : 1² = 2 : 1."
+  ],
+  "wrong": {
+   "4 : 1": "4 : 1 takes the big radius as twice the small one. It is only √2 times.",
+   "√2 : 1": "√2 : 1 is the ratio of the radii, not of the areas.",
+   "3 : 2": "3 : 2 takes the big radius as about 1.22, but the half diagonal is about 1.41."
+  },
+  "tip": "For a square, the outer circle always has double the area of the inner one.",
+  "words": [
+   [
+    "diagonal",
+    "line joining opposite corners"
+   ]
+  ]
+ },
+ "algebra-geometry-geometry-10": {
+  "answer": "₹6,300",
+  "ask": "We paint the four walls and ceiling of a room, but not the door or windows. The rate is ₹30 per m². We need the bill.",
+  "steps": [
+   "Wall area = 2 × (10 + 8) × 4 = 144 m².",
+   "Ceiling area = 10 × 8 = 80 m².",
+   "Total = 144 + 80 = 224 m².",
+   "Door and two windows = 4 + 5 + 5 = 14 m².",
+   "Painted area = 224 − 14 = 210 m².",
+   "Bill = 210 × 30 = ₹6,300."
+  ],
+  "wrong": {
+   "₹8,700": "₹8,700 paints the floor too: (224 + 80 − 14) × 30 = 290 × 30.",
+   "₹6,720": "₹6,720 is 224 × 30. It does not take away the door and windows.",
+   "₹3,900": "₹3,900 paints only the walls: (144 − 14) × 30."
+  },
+  "tip": "Underline “ceiling” and “two windows” before you calculate.",
+  "words": [
+   [
+    "ceiling",
+    "the top surface inside a room"
+   ]
+  ]
+ },
+ "algebra-geometry-1": {
+  "answer": "18",
+  "ask": "We know x − 1/x = 4. We need x² + 1/x².",
+  "steps": [
+   "Square both sides of x − 1/x = 4.",
+   "Use (a − b)² = a² − 2ab + b².",
+   "Here ab = x × 1/x = 1.",
+   "So x² − 2 + 1/x² = 16.",
+   "Add 2 to both sides: x² + 1/x² = 18."
+  ],
+  "wrong": {
+   "16": "16 is just 4². It forgets the middle term −2.",
+   "14": "14 takes away 2 instead of adding it.",
+   "20": "20 adds 4 to 16. The middle term is 2, not 4."
+  },
+  "tip": "With a minus sign, answer = k² + 2. With a plus sign, answer = k² − 2.",
+  "words": [
+   [
+    "square",
+    "multiply a number by itself"
+   ]
+  ]
+ },
+ "algebra-geometry-2": {
+  "answer": "3",
+  "ask": "A cone and a cylinder have equal base and height. How many cones of water fill the cylinder?",
+  "steps": [
+   "Volume of a cylinder = π × r² × h.",
+   "Volume of a cone = 1/3 × π × r² × h.",
+   "Both have the same r and h.",
+   "So the cylinder is 3 times the cone.",
+   "We need 3 full cones."
+  ],
+  "wrong": {
+   "2": "2 is the guess from the flat picture, where a triangle is half of a rectangle. In solids it is one third.",
+   "4": "4 does not fit, since 4 cones make 4/3 of the cylinder and it would overflow.",
+   "6": "6 would fill the cylinder twice."
+  },
+  "tip": "Cone = one third of cylinder. Learn this as a fixed fact.",
+  "words": [
+   [
+    "base",
+    "the flat bottom face"
+   ]
+  ]
+ },
+ "algebra-geometry-3": {
+  "answer": "7",
+  "ask": "We must add two logs: log₂ 8 and log₃ 81.",
+  "steps": [
+   "log₂ 8 asks how many 2s multiply to give 8.",
+   "2 × 2 × 2 = 8, so log₂ 8 = 3.",
+   "log₃ 81 asks how many 3s multiply to give 81.",
+   "3 × 3 × 3 × 3 = 81, so log₃ 81 = 4.",
+   "Sum = 3 + 4 = 7."
+  ],
+  "wrong": {
+   "5": "5 takes log₃ 81 as 2, which would only give 9.",
+   "12": "12 multiplies 3 and 4 instead of adding them.",
+   "11": "11 does not come from the two logs. The true values are 3 and 4, and they add to 7."
+  },
+  "tip": "Find each log alone. Different bases cannot be joined into one log.",
+  "words": [
+   [
+    "base",
+    "the small number written under log"
+   ]
+  ]
+ },
+ "algebra-geometry-4": {
+  "answer": "Rises by 8 m²",
+  "ask": "A hall is 15 m by 10 m by 4 m. Length goes up 20% and breadth goes down 20%. How does the four-wall area change?",
+  "steps": [
+   "Old wall area = 2 × (15 + 10) × 4 = 200 m².",
+   "New length = 15 + 3 = 18 m.",
+   "New breadth = 10 − 2 = 8 m.",
+   "New wall area = 2 × (18 + 8) × 4 = 208 m².",
+   "Change = 208 − 200 = 8. So it rises by 8 m²."
+  ],
+  "wrong": {
+   "Falls by 8 m²": "Falls by 8 m² gets the size right but the direction wrong. The new sum 26 is bigger than 25.",
+   "Falls by 6 m²": "Falls by 6 m² is the change in floor area, from 150 to 144.",
+   "It does not change": "It does not change assumes +20% and −20% cancel. They act on different lengths, 3 m and 2 m."
+  },
+  "tip": "Only l + b matters: it rose by 1, so area rose by 2 × 1 × 4 = 8.",
+  "words": [
+   [
+    "unchanged",
+    "stays the same"
+   ]
+  ],
+  "rules": [
+   "algebra-geometry/geometry/four-walls"
+  ]
+ },
+ "algebra-geometry-5": {
+  "answer": "24",
+  "ask": "The two roots of x² − 11x + k = 0 differ by 5. We need k.",
+  "steps": [
+   "The sum of the roots is 11.",
+   "The difference of the roots is 5.",
+   "Bigger root = (11 + 5) ÷ 2 = 8.",
+   "Smaller root = 11 − 8 = 3.",
+   "k is the product of the roots: 8 × 3 = 24."
+  ],
+  "wrong": {
+   "30": "30 is from roots 5 and 6. Their sum is 11 but they differ by 1.",
+   "18": "18 is from roots 2 and 9. They differ by 7.",
+   "28": "28 is from roots 4 and 7. They differ by 3."
+  },
+  "tip": "Sum and difference give the two numbers at once: add them and halve.",
+  "words": [
+   [
+    "root",
+    "a solution of the equation"
+   ]
+  ],
+  "rules": [
+   "algebra-geometry/equations/two-facts-two-letters"
+  ]
+ },
+ "algebra-geometry-6": {
+  "answer": "12",
+  "ask": "Three numbers go up by equal steps. Their sum is 27 and their product is 648. We need the largest.",
+  "steps": [
+   "Write them as 9 − d, 9, 9 + d, because the middle one is 27 ÷ 3 = 9.",
+   "Product: (9 − d) × 9 × (9 + d) = 648.",
+   "Divide by 9: (9 − d)(9 + d) = 72.",
+   "So 81 − d² = 72, which gives d² = 9 and d = 3.",
+   "The numbers are 6, 9, 12. The largest is 12."
+  ],
+  "wrong": {
+   "15": "15 gives 3, 9, 15, and their product is 405.",
+   "18": "18 gives 0, 9, 18, and their product is 0.",
+   "9": "9 is the middle number, not the largest."
+  },
+  "tip": "Test options: the largest L gives numbers 18 − L, 9, L. Only 6 × 9 × 12 = 648.",
+  "words": [
+   [
+    "product",
+    "answer of multiplication"
+   ]
+  ],
+  "rules": [
+   "algebra-geometry/equations/two-facts-two-letters"
+  ]
+ }
+}

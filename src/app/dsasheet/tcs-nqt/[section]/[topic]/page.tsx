@@ -1,12 +1,15 @@
 import React from 'react';
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import { notFound } from 'next/navigation';
 
 import { FormulaTable, PartLinks, VideoCard } from '@/components/tcs-nqt/bits';
+import { StudyNotes } from '@/components/tcs-nqt/study-notes';
 import { TopicFrame } from '@/components/tcs-nqt/topic-frame';
 import { TopicQuiz } from '@/components/tcs-nqt/topic-quiz';
 import { WritingPractice } from '@/components/tcs-nqt/writing-practice';
-import { SECTIONS, getSection, getTopic, topicKey, topicParts } from '@/lib/tcs-nqt';
+import { NQT_BASE, SECTIONS, getSection, getTopic, topicKey, topicParts } from '@/lib/tcs-nqt';
+import { getStudyNote } from '@/lib/tcs-nqt/study-notes';
 
 type Params = { params: Promise<{ section: string; topic: string }> };
 
@@ -28,6 +31,7 @@ export default async function NqtTopicPage({ params }: Params) {
   if (!section || !topic) notFound();
 
   const progressKey = topicKey(section.slug, topic.slug);
+  const note = getStudyNote(topic.slug);
   const isQuant = section.slug === 'numerical' || section.slug === 'advanced';
 
   return (
@@ -42,7 +46,7 @@ export default async function NqtTopicPage({ params }: Params) {
         <section className="mt-8">
           <h2 className="text-base font-semibold tracking-tight">Subtopics</h2>
           <p className="mt-0.5 text-sm text-muted-foreground">
-            Learn these one at a time. Each has its own formulas, a solved example and questions.
+            Learn these one at a time. Each has its own {isQuant ? 'formulas' : 'rules'}, a solved example and questions.
           </p>
           <div className="mt-3 rounded-2xl border bg-card p-3">
             <PartLinks parts={topicParts(section, topic)} />
@@ -50,9 +54,28 @@ export default async function NqtTopicPage({ params }: Params) {
         </section>
       )}
 
+      {note && (
+        <section className="mt-8">
+          <div className="flex flex-wrap items-baseline justify-between gap-2">
+            <h2 className="text-base font-semibold tracking-tight">
+              {topic.subtopics ? 'Notes: the topic in short' : 'Notes'}
+            </h2>
+            {topic.subtopics && (
+              <Link
+                href={`${NQT_BASE}/notes/${topic.slug}`}
+                className="text-sm font-medium text-primary hover:underline"
+              >
+                All notes of this topic on one page
+              </Link>
+            )}
+          </div>
+          <StudyNotes note={note} overview={!!topic.subtopics} />
+        </section>
+      )}
+
       <section className="mt-8">
         <h2 className="text-base font-semibold tracking-tight">
-          {topic.subtopics ? 'Most used formulas' : isQuant ? 'Formulas and methods' : 'Rules to remember'}
+          {topic.subtopics && isQuant ? 'Most used formulas' : isQuant ? 'Formulas and methods' : 'Rules to remember'}
         </h2>
         <FormulaTable formulas={topic.formulas} />
       </section>
@@ -71,7 +94,11 @@ export default async function NqtTopicPage({ params }: Params) {
           {topic.writing ? (
             <WritingPractice tasks={topic.writing} progressKey={progressKey} />
           ) : (
-            <TopicQuiz questions={topic.questions} progressKey={progressKey} />
+            <TopicQuiz
+              questions={topic.questions}
+              progressKey={progressKey}
+              page={{ title: topic.title, href: `${NQT_BASE}/${section.slug}/${topic.slug}` }}
+            />
           )}
         </div>
       )}

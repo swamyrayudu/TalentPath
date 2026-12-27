@@ -5,6 +5,7 @@ import { ArrowRight, Check, Code2, ExternalLink, Lock, PencilLine, Timer } from 
 
 import { ProgressLine, Reveal } from '@/components/tcs-nqt/bits';
 import { NextStep, type Step } from '@/components/tcs-nqt/next-step';
+import { PracticeLinks } from '@/components/tcs-nqt/practice-links';
 import { DevelopedBy, NqtShell, PageHeading } from '@/components/tcs-nqt/shell';
 import { CODING_SHEET, NQT_BASE, PAPERS, SECTIONS, sheetKey, topicKey, type Priority } from '@/lib/tcs-nqt';
 import {
@@ -165,12 +166,13 @@ export default function TcsNqtPage() {
           <span>
             <span className="block text-base font-semibold tracking-tight">Finished learning? Take a full paper</span>
             <span className="mt-0.5 block text-sm leading-relaxed text-muted-foreground">
-              {PAPERS.length} papers with the same sections and clocks as the test, plus previous-year
-              programs you can run here.
+              {PAPERS.length} papers with the same sections and clocks as the test, 25-minute section tests, and
+              previous-year programs you can run here.
             </span>
           </span>
           <ArrowRight className="size-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5" />
         </Link>
+        <PracticeLinks className="mt-3" />
       </section>
 
       {/* ── Rules ───────────────────────────────────────────── */}

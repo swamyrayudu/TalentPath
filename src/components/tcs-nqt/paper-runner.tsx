@@ -8,6 +8,7 @@ import { Button } from '@/components/ui/button';
 import { CodingWorkspace, clearDrafts, type HiddenTests, type Starters } from '@/components/tcs-nqt/coding-workspace';
 import { useSheetProgress } from '@/components/dsa/use-sheet-progress';
 import { LoginNote, useLogin } from '@/components/tcs-nqt/login';
+import { usePracticeStore, type TopicScore } from '@/components/tcs-nqt/practice-store';
 import { ProblemText } from '@/components/tcs-nqt/problem-text';
 import { QuestionCard, sharesContext } from '@/components/tcs-nqt/question-card';
 import { FIT_SCREEN, SplitView } from '@/components/tcs-nqt/split-view';
@@ -27,6 +28,8 @@ interface Attempt {
   deadline: number;
   answers: Record<string, number>;
   coding: Record<string, { passed: number; total: number }>;
+  /** Seconds spent in each stage that has ended. */
+  used?: Record<number, number>;
   finished: boolean;
 }
 
@@ -75,8 +78,8 @@ export function PaperRunner({
   exam = TCS_NQT,
 }: {
   slug: string;
-  /** Marked done when the paper is finished. */
-  progressKey: string;
+  /** Marked done when the paper is finished. Left out for a one-section test. */
+  progressKey?: string;
   title: string;
   sections: PaperSection[];
   problems: PaperProblem[];
@@ -85,10 +88,14 @@ export function PaperRunner({
 }) {
   const { signedIn, signedOut } = useLogin();
   const { setStatus } = useSheetProgress();
+  const { addResult, addMistakes } = usePracticeStore();
   const [attempt, setAttempt] = useState<Attempt | null>(null);
   const [loaded, setLoaded] = useState(false);
   const [now, setNow] = useState(() => Date.now());
   const [openProblem, setOpenProblem] = useState(0);
+  const [reviewAll, setReviewAll] = useState(false);
+  // The coding round is the last stage. A one-section test has none.
+  const lastStage = problems.length > 0 ? sections.length : sections.length - 1;
 
   // A refresh in the middle of a paper must not lose it.
   useEffect(() => {
@@ -114,13 +121,6 @@ export function PaperRunner({
   const running = !!attempt && !attempt.finished;
   const finished = !!attempt?.finished;
 
-  // Only when it ends here: a finished attempt found in the browser may be another user's.
-  const wasRunning = useRef(false);
-  useEffect(() => {
-    if (finished && wasRunning.current) setStatus(progressKey, 'solved');
-    wasRunning.current = running;
-  }, [running, finished, progressKey, setStatus]);
-
   useEffect(() => {
     if (!running) return;
     const id = setInterval(() => setNow(Date.now()), 500);
@@ -136,13 +136,15 @@ export function PaperRunner({
     const t = Date.now();
     setAttempt((a) => {
       if (!a) return a;
-      if (a.stage >= sections.length) return { ...a, finished: true };
+      const left = Math.max(0, a.deadline - t) / 1000;
+      const used = { ...a.used, [a.stage]: Math.round(minutesFor(a.stage) * 60 - left) };
+      if (a.stage >= lastStage) return { ...a, used, finished: true };
       const stage = a.stage + 1;
-      return { ...a, stage, question: 0, deadline: t + minutesFor(stage) * 60_000 };
+      return { ...a, used, stage, question: 0, deadline: t + minutesFor(stage) * 60_000 };
     });
     setNow(t);
     window.scrollTo({ top: 0 });
-  }, [sections.length, minutesFor]);
+  }, [lastStage, minutesFor]);
 
   const expired = running && now >= attempt.deadline;
   useEffect(() => {
@@ -167,12 +169,61 @@ export function PaperRunner({
 
   const scores = useMemo(() => {
     if (!attempt) return [];
-    return sections.map((s) => ({
+    return sections.map((s, i) => ({
       ...s,
+      seconds: attempt.used?.[i] ?? 0,
       right: s.questions.filter((q) => attempt.answers[q.id] === q.answer).length,
       skipped: s.questions.filter((q) => attempt.answers[q.id] === undefined).length,
     }));
   }, [attempt, sections]);
+
+  /** Score on each page that teaches something this paper asked. */
+  const topics = useMemo(() => {
+    const byPage = new Map<string, TopicScore>();
+    if (attempt?.finished) {
+      sections.forEach((s) =>
+        s.questions.forEach((q) => {
+          const entry = byPage.get(q.part.href) ?? { ...q.part, section: s.title, right: 0, total: 0 };
+          entry.total++;
+          if (attempt.answers[q.id] === q.answer) entry.right++;
+          byPage.set(q.part.href, entry);
+        })
+      );
+    }
+    return [...byPage.values()];
+  }, [attempt, sections]);
+
+  // Only when it ends here: a finished attempt found in the browser may be another user's.
+  const wasRunning = useRef(false);
+  useEffect(() => {
+    if (finished && wasRunning.current) {
+      if (progressKey) setStatus(progressKey, 'solved');
+      if (sections.length > 0) {
+        addResult({
+          slug,
+          title,
+          at: Date.now(),
+          sections: scores.map((s) => ({
+            slug: s.slug,
+            title: s.title,
+            right: s.right,
+            total: s.questions.length,
+            seconds: s.seconds,
+          })),
+          topics,
+        });
+        // A skipped question is not a mistake: often the clock ran out.
+        addMistakes(
+          sections.flatMap((s) =>
+            s.questions
+              .filter((q) => attempt!.answers[q.id] !== undefined && attempt!.answers[q.id] !== q.answer)
+              .map(({ part, ...question }) => ({ question, ...part }))
+          )
+        );
+      }
+    }
+    wasRunning.current = running;
+  }, [running, finished, attempt, progressKey, setStatus, sections, scores, topics, slug, title, addResult, addMistakes]);
 
   if (!loaded) return <p className="py-16 text-center text-sm text-muted-foreground">Loading paper…</p>;
 
@@ -194,12 +245,14 @@ export function PaperRunner({
               </span>
             </li>
           ))}
-          <li className="flex justify-between gap-4 px-4 py-3">
-            <span>Coding</span>
-            <span className="shrink-0 text-muted-foreground tabular-nums">
-              {problems.length} programs · {codingMinutes} min
-            </span>
-          </li>
+          {problems.length > 0 && (
+            <li className="flex justify-between gap-4 px-4 py-3">
+              <span>Coding</span>
+              <span className="shrink-0 text-muted-foreground tabular-nums">
+                {problems.length} programs · {codingMinutes} min
+              </span>
+            </li>
+          )}
         </ol>
         <ul className="mt-5 list-disc space-y-1.5 pl-5 text-sm text-muted-foreground">
           {exam.rules.map((rule) => (
@@ -221,16 +274,10 @@ export function PaperRunner({
   if (attempt.finished) {
     const right = scores.reduce((n, s) => n + s.right, 0);
     const total = scores.reduce((n, s) => n + s.questions.length, 0);
-    const weak = new Map<string, { title: string; section: string; wrong: number }>();
-    sections.forEach((s) =>
-      s.questions.forEach((q) => {
-        if (attempt.answers[q.id] === q.answer) return;
-        const entry = weak.get(q.topicSlug) ?? { title: q.topicTitle, section: s.slug, wrong: 0 };
-        entry.wrong++;
-        weak.set(q.topicSlug, entry);
-      })
-    );
-    const weakest = [...weak].sort((a, b) => b[1].wrong - a[1].wrong).slice(0, 6);
+    const weakest = topics
+      .filter((t) => t.right < t.total)
+      .sort((a, b) => b.total - b.right - (a.total - a.right))
+      .slice(0, 6);
 
     return (
       <div className="space-y-8">
@@ -240,7 +287,11 @@ export function PaperRunner({
               <h1 className="text-xl font-semibold tracking-tight">{title}: your result</h1>
               {total > 0 && (
                 <p className="mt-1 text-sm text-muted-foreground tabular-nums">
-                  {right} of {total} questions right
+                  {right} of {total} questions right. Wrong answers are saved in{' '}
+                  <Link href={`${BASE}/mistakes`} className="underline underline-offset-4">
+                    your mistakes
+                  </Link>
+                  .
                 </p>
               )}
             </div>
@@ -257,7 +308,10 @@ export function PaperRunner({
                   <span className="font-semibold">
                     {s.right}/{s.questions.length}
                   </span>
-                  {s.skipped > 0 && <span className="text-muted-foreground"> · {s.skipped} skipped</span>}
+                  <span className="text-muted-foreground">
+                    {s.skipped > 0 && ` · ${s.skipped} skipped`}
+                    {s.seconds > 0 && ` · ${clock(s.seconds * 1000)} used`}
+                  </span>
                 </span>
               </li>
             ))}
@@ -283,41 +337,90 @@ export function PaperRunner({
 
         {weakest.length > 0 && (
           <section>
-            <h2 className="text-base font-semibold tracking-tight">Revise these topics first</h2>
+            <div className="flex flex-wrap items-baseline justify-between gap-2">
+              <h2 className="text-base font-semibold tracking-tight">Practise these next</h2>
+              <Link href={`${BASE}/report`} className="text-sm font-medium text-primary hover:underline">
+                See your full report
+              </Link>
+            </div>
             <div className="mt-3 grid gap-2 sm:grid-cols-2">
-              {weakest.map(([topicSlug, t]) => (
+              {weakest.map((t) => (
                 <Link
-                  key={topicSlug}
-                  href={`${BASE}/${t.section}/${topicSlug}`}
+                  key={t.href}
+                  href={t.href}
                   className="flex justify-between gap-3 rounded-xl border bg-card px-4 py-3 text-sm transition-colors hover:border-primary/40"
                 >
                   <span className="font-medium">{t.title}</span>
-                  <span className="shrink-0 text-muted-foreground tabular-nums">{t.wrong} missed</span>
+                  <span className="shrink-0 text-muted-foreground tabular-nums">
+                    {t.right} of {t.total} right
+                  </span>
                 </Link>
               ))}
             </div>
           </section>
         )}
 
-        {sections.map((s) => (
-          <details key={s.slug} className="group">
-            <summary className="cursor-pointer text-base font-semibold tracking-tight">
-              Review: {s.title}
-            </summary>
-            <div className="mt-3 space-y-3">
-              {s.questions.map((q, i) => (
-                <QuestionCard
-                  key={q.id}
-                  question={q}
-                  number={i + 1}
-                  chosen={attempt.answers[q.id]}
-                  reveal
-                  showContext={!sharesContext(s.questions, i)}
-                />
-              ))}
+        {sections.length > 0 && (
+          <section>
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <h2 className="text-base font-semibold tracking-tight">Check your answers</h2>
+              <div className="inline-flex rounded-full border bg-card p-1 text-sm">
+                {[false, true].map((all) => (
+                  <button
+                    key={String(all)}
+                    type="button"
+                    aria-pressed={reviewAll === all}
+                    onClick={() => setReviewAll(all)}
+                    className={`rounded-full px-3 py-1 transition-colors ${
+                      reviewAll === all ? 'bg-muted font-medium' : 'text-muted-foreground hover:text-foreground'
+                    }`}
+                  >
+                    {all ? 'All questions' : 'Wrong and skipped'}
+                  </button>
+                ))}
+              </div>
             </div>
-          </details>
-        ))}
+            <div className="mt-3 space-y-3">
+              {scores.map((s) => {
+                const shown = s.questions.filter((q) => reviewAll || attempt.answers[q.id] !== q.answer);
+                return (
+                  <details key={s.slug} className="rounded-2xl border bg-card">
+                    <summary className="cursor-pointer p-5 text-sm font-semibold tracking-tight">
+                      {s.title}{' '}
+                      <span className="font-normal text-muted-foreground tabular-nums">
+                        {shown.length} {shown.length === 1 ? 'question' : 'questions'}
+                      </span>
+                    </summary>
+                    <div className="space-y-3 px-3 pb-3">
+                      {shown.length === 0 && (
+                        <p className="px-2 pb-2 text-sm text-muted-foreground">Everything here was right.</p>
+                      )}
+                      {shown.map((q, i) => (
+                        <QuestionCard
+                          key={q.id}
+                          question={q}
+                          number={s.questions.indexOf(q) + 1}
+                          chosen={attempt.answers[q.id]}
+                          reveal
+                          showContext={!sharesContext(shown, i)}
+                          footer={
+                            <Link
+                              href={q.part.href}
+                              target="_blank"
+                              className="mt-3 inline-block text-sm font-medium text-primary hover:underline"
+                            >
+                              Practise {q.part.title}
+                            </Link>
+                          }
+                        />
+                      ))}
+                    </div>
+                  </details>
+                );
+              })}
+            </div>
+          </section>
+        )}
       </div>
     );
   }
@@ -336,7 +439,9 @@ export function PaperRunner({
           <p className="truncate text-sm font-semibold">{section?.title ?? 'Coding'}</p>
           <p className="text-xs text-muted-foreground tabular-nums">
             {sections.length > 0
-              ? `Section ${attempt.stage + 1} of ${sections.length + 1}`
+              ? lastStage > 0
+                ? `Section ${attempt.stage + 1} of ${lastStage + 1}`
+                : 'One section'
               : `${problems.filter((p) => attempt.coding[p.slug]).length} of ${problems.length} submitted`}
             {section && ` · Question ${attempt.question + 1} of ${section.questions.length}`}
           </p>

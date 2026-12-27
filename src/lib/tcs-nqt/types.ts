@@ -1,11 +1,37 @@
 export type SectionSlug = 'numerical' | 'verbal' | 'reasoning' | 'advanced';
 
 export type Priority = 'must' | 'high' | 'good';
+/** Importance for the exam. */
+export type Stars = 1 | 2 | 3 | 4 | 5;
+export type Level = 'easy' | 'medium' | 'hard';
 
 export interface NqtTable {
   caption?: string;
   head: string[];
   rows: string[][];
+}
+
+/** A pie has one series. Every value is printed on the chart. */
+export interface NqtChart {
+  kind: 'pie' | 'bar' | 'line';
+  caption: string;
+  /** Printed with each value: '%', '°' or '₹'. Any other unit belongs in the caption. */
+  unit: string;
+  labels: string[];
+  series: { name: string; values: number[] }[];
+}
+
+/** A line drawing in units of its own `w` × `h` box. */
+export interface NqtFigure {
+  /** Description for screen readers. */
+  alt: string;
+  w: number;
+  h: number;
+  shapes: (
+    | { t: 'text'; x: number; y: number; s: string; size: number; h?: boolean; v?: boolean }
+    | { t: 'path'; d: string; dash?: boolean; soft?: boolean; width?: number }
+    | { t: 'dot'; x: number; y: number; r: number; solid: boolean }
+  )[];
 }
 
 export interface NqtFormula {
@@ -41,6 +67,10 @@ export interface NqtQuestion {
   why: string;
   passage?: string;
   table?: NqtTable;
+  chart?: NqtChart;
+  figure?: NqtFigure;
+  /** Drawings to choose from, in the order of `options`, which then only describe them. */
+  optionFigures?: NqtFigure[];
   /** Longer, trickier questions, shown under their own heading. */
   level?: 'exam';
   /** The formulas it uses, added in index.ts from formula-links.ts. */
@@ -57,6 +87,8 @@ export interface NqtVideo {
 export interface NqtSubtopic {
   slug: string;
   title: string;
+  stars: Stars;
+  level: Level;
   formulas: NqtFormula[];
   example: { question: string; steps: string[]; answer: string; formulas: FormulaLink[] };
   questions: NqtQuestion[];
@@ -65,14 +97,15 @@ export interface NqtSubtopic {
 export interface NqtTopic {
   slug: string;
   title: string;
+  stars: Stars;
+  level: Level;
+  /** Learning group, from the stars. */
   priority: Priority;
   summary: string;
   /** Formulas for quant, rules for reasoning and verbal. */
   formulas: NqtFormula[];
   tips: string[];
   video?: NqtVideo;
-  /** How many questions each mock paper takes from this topic. */
-  perPaper: number;
   questions: NqtQuestion[];
   /** Small topics to learn one at a time. `questions` is then the mixed practice after them. */
   subtopics?: NqtSubtopic[];
@@ -99,11 +132,28 @@ export type WritingTask =
 
 type RawFormula = Omit<NqtFormula, 'href'>;
 export type RawQuestion = Omit<NqtQuestion, 'id' | 'formulas'>;
-export type RawTopic = Omit<NqtTopic, 'questions' | 'subtopics' | 'formulas'> & {
+/** A question of the `bank` files. `rules` are rule names of its subtopic; in a numerical paper, full formula keys. */
+export type BankQuestion = RawQuestion & { rules?: string[] };
+export interface BankSubtopic {
+  topic: string;
+  slug: string;
+  title: string;
+  formulas: RawFormula[];
+  example: { question: string; steps: string[]; answer: string; rules: string[] };
+  questions: BankQuestion[];
+}
+export interface BankPaperPart {
+  /** 1 to 10. */
+  paper: number;
+  section: SectionSlug;
+  /** `at` is the page that teaches it, as `topic/subtopic`. */
+  questions: (BankQuestion & { at: string })[];
+}
+export type RawTopic = Omit<NqtTopic, 'questions' | 'subtopics' | 'formulas' | 'stars' | 'level' | 'priority'> & {
   formulas: RawFormula[];
   questions: RawQuestion[];
 };
-export type RawSubtopic = Omit<NqtSubtopic, 'questions' | 'formulas' | 'example'> & {
+export type RawSubtopic = Omit<NqtSubtopic, 'questions' | 'formulas' | 'example' | 'stars' | 'level'> & {
   formulas: RawFormula[];
   example: Omit<NqtSubtopic['example'], 'formulas'>;
   questions: RawQuestion[];

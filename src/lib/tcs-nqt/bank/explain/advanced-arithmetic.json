@@ -1,0 +1,1084 @@
+{
+ "advanced-arithmetic-work-1": {
+  "answer": "5 days",
+  "ask": "Rahul needs 15 days and Sunil 10 days for a job. They work 4 days together, then Rahul works alone. Find his remaining days.",
+  "steps": [
+   "Take the job as 30 units, the LCM of 15 and 10.",
+   "Rahul does 30 ÷ 15 = 2 units a day. Sunil does 30 ÷ 10 = 3.",
+   "Together they do 5 units a day.",
+   "In 4 days: 4 × 5 = 20 units.",
+   "Left: 30 − 20 = 10 units.",
+   "Rahul needs 10 ÷ 2 = 5 days."
+  ],
+  "wrong": {
+   "9 days": "9 days comes from 15 − 6, taking the joint time of 6 days away from the 15 days of Rahul. They worked together for only 4 days.",
+   "6 days": "6 days comes from finding the total together time, 30 ÷ 5 = 6, which is not asked.",
+   "4 days": "4 days is the time they worked together, not the time left for Rahul."
+  },
+  "tip": "Use the LCM as the job size. Then only add and subtract units.",
+  "words": [
+   [
+    "unit",
+    "a small equal piece of the job"
+   ]
+  ]
+ },
+ "advanced-arithmetic-work-2": {
+  "answer": "8 days",
+  "ask": "Meena needs 12 days and Tara 6 days. They work one day each in turn, Meena first. Find the total days.",
+  "steps": [
+   "Let the job be 12 units.",
+   "Meena does 1 unit a day. Tara does 2 units a day.",
+   "In a pair of days they do 1 + 2 = 3 units.",
+   "12 ÷ 3 = 4 pairs of days.",
+   "4 pairs × 2 days = 8 days.",
+   "The job takes 8 days."
+  ],
+  "wrong": {
+   "4 days": "4 days is the time if both work together every day. Here they take turns.",
+   "9 days": "9 days is more than needed. After 8 days the 12 units are done.",
+   "6 days": "6 days is Tara’s time alone, and alternate work with a slower partner takes longer."
+  },
+  "tip": "Find the work of one full cycle of 2 days, then multiply.",
+  "words": [
+   [
+    "alternate days",
+    "one person one day, the other the next day"
+   ]
+  ]
+ },
+ "advanced-arithmetic-work-3": {
+  "answer": "₹4,000",
+  "ask": "Hari is twice as fast as Ganesh. Ganesh works 6 days, Hari 4 days, and ₹7,000 is paid. Find Hari’s share.",
+  "steps": [
+   "Let Ganesh do 1 unit a day. Then Hari does 2 units a day.",
+   "Ganesh: 6 × 1 = 6 units.",
+   "Hari: 4 × 2 = 8 units.",
+   "Total: 14 units.",
+   "Pay follows work, so Hari gets 8/14 of 7,000.",
+   "7,000 ÷ 14 = 500, and 500 × 8 = 4,000. Hari gets ₹4,000."
+  ],
+  "wrong": {
+   "₹2,800": "2,800 is 2/5 of 7,000. It splits by days only, 4 against 6.",
+   "₹4,667": "4,667 is 2/3 of 7,000. It splits by speed only and ignores the days.",
+   "₹3,000": "3,000 is Ganesh’s share, 6 units of 500."
+  },
+  "tip": "Share = speed × days for each person.",
+  "words": [
+   [
+    "share",
+    "the part of money one person gets"
+   ]
+  ]
+ },
+ "advanced-arithmetic-work-4": {
+  "answer": "15 minutes",
+  "ask": "Two taps fill a tank and a drain empties it. All are open together. Find the filling time.",
+  "steps": [
+   "Take the tank as 60 units, the LCM of 12, 20 and 15.",
+   "Tap one adds 60 ÷ 12 = 5 units a minute.",
+   "Tap two adds 60 ÷ 20 = 3 units a minute.",
+   "The drain removes 60 ÷ 15 = 4 units a minute.",
+   "Net gain = 5 + 3 − 4 = 4 units a minute.",
+   "Time = 60 ÷ 4 = 15 minutes."
+  ],
+  "wrong": {
+   "7.5 minutes": "7.5 minutes is the time with only the two taps: 60 ÷ 8 = 7.5.",
+   "30 minutes": "30 minutes would need a net gain of 2 units, but it is 4.",
+   "12 minutes": "12 minutes is the time of the first tap alone."
+  },
+  "tip": "A drain gets a minus sign. Add the rates, then divide.",
+  "words": [
+   [
+    "drain",
+    "a pipe that takes water out"
+   ]
+  ]
+ },
+ "advanced-arithmetic-work-5": {
+  "answer": "16 days",
+  "ask": "Arjun takes 20 days and Bharat 30 days to paint a school. Arjun works alone first, then both, then Bharat alone at the end. Find the total days.",
+  "steps": [
+   "Let the job be 60 units. Arjun does 3 a day, Bharat 2.",
+   "Arjun alone for the first 4 days: 4 × 3 = 12 units.",
+   "Arjun leaves 4 days before the end. So Bharat works alone for the last 4 days: 4 × 2 = 8 units.",
+   "Middle work: 60 − 12 − 8 = 40 units.",
+   "Together they do 5 a day: 40 ÷ 5 = 8 days.",
+   "Total: 4 + 8 + 4 = 16 days."
+  ],
+  "wrong": {
+   "12 days": "12 days is the time if both had worked from start to end: 60 ÷ 5 = 12.",
+   "14 days": "14 days misses part of the last stretch. 4 + 8 + 4 must be 16.",
+   "20 days": "20 days is Arjun’s time alone, but Bharat helps, so it is quicker."
+  },
+  "tip": "Cut the story into three parts and find the units in each.",
+  "words": [
+   [
+    "alone",
+    "without any helper"
+   ]
+  ]
+ },
+ "advanced-arithmetic-work-6": {
+  "answer": "₹2,000",
+  "ask": "Dev and Eshan start. Dev leaves after 3 days and Farid takes his place for 5 days. ₹12,000 is shared by work. Find Farid’s pay.",
+  "steps": [
+   "Let the job be 30 units. Dev does 3 a day, Eshan 2.",
+   "Dev works 3 days: 3 × 3 = 9 units.",
+   "Eshan works all 3 + 5 = 8 days: 8 × 2 = 16 units.",
+   "Farid does the rest: 30 − 9 − 16 = 5 units.",
+   "Farid’s share = 5/30 = 1/6 of the money.",
+   "12,000 ÷ 6 = 2,000. He gets ₹2,000."
+  ],
+  "wrong": {
+   "₹3,600": "3,600 is Dev’s share: 9/30 of 12,000 = 3,600.",
+   "₹4,800": "4,800 would be 12/30 of the money, but Farid did only 5 units.",
+   "₹4,000": "4,000 is one third, as if three people shared equally."
+  },
+  "tip": "Find the units of the people you know. The new person does what is left.",
+  "words": [
+   [
+    "according to",
+    "in line with"
+   ]
+  ]
+ },
+ "advanced-arithmetic-work-7": {
+  "answer": "59 hours",
+  "ask": "A tank has two filling taps and one drain. Each is opened for one hour in turn. Find when the tank first becomes full.",
+  "steps": [
+   "Take the tank as 24 units. Fast tap +3, slow tap +2, drain −4.",
+   "One round of 3 hours adds 3 + 2 − 4 = 1 unit.",
+   "In a round the level first rises by up to 5 units, then the drain lowers it.",
+   "So stop when 5 more units will fill the tank: 24 − 5 = 19 units.",
+   "19 units need 19 rounds = 57 hours.",
+   "Then +3 and +2 fill the rest in 2 hours: 59 hours."
+  ],
+  "wrong": {
+   "72 hours": "72 hours is 24 rounds × 3. It forgets the tank fills before the drain opens.",
+   "57 hours": "57 hours has only 19 units. The tank is not yet full.",
+   "60 hours": "60 hours is after the drain has run again, so the tank was full before this."
+  },
+  "tip": "In alternate filling and emptying, stop the cycles early and finish by hand.",
+  "words": [
+   [
+    "for the first time",
+    "the earliest moment"
+   ]
+  ]
+ },
+ "advanced-arithmetic-work-8": {
+  "answer": "4 days",
+  "ask": "24 workers must do a job in 30 days. After 10 days 4 leave. Find the delay.",
+  "steps": [
+   "Total work = 24 × 30 = 720 worker-days.",
+   "In 10 days they did 24 × 10 = 240.",
+   "Work left: 720 − 240 = 480.",
+   "Workers now: 24 − 4 = 20.",
+   "Days needed: 480 ÷ 20 = 24.",
+   "Total days = 10 + 24 = 34. That is 34 − 30 = 4 days late."
+  ],
+  "wrong": {
+   "24 days": "24 days is the time for the remaining work, not the delay.",
+   "5 days": "5 days would mean 35 days in all, but it is 34.",
+   "6 days": "6 days comes from 720 ÷ 20 = 36, as if only 20 worked from the start."
+  },
+  "tip": "Count work as workers × days.",
+  "words": [
+   [
+    "late",
+    "after the planned day"
+   ]
+  ]
+ },
+ "advanced-arithmetic-work-9": {
+  "answer": "₹4,000",
+  "ask": "Kavya, Latha and Meera need 10, 15 and 30 days alone. Two leave early. ₹15,000 is shared by work. Find Latha’s pay.",
+  "steps": [
+   "Let the job be 30 units. Their daily units are 3, 2 and 1.",
+   "Kavya leaves 2 days early and Latha 3 days early.",
+   "Pretend nobody left. Extra work = 2 × 3 + 3 × 2 = 12 units.",
+   "Total would be 30 + 12 = 42 units, done at 6 a day: 7 days.",
+   "Latha worked 7 − 3 = 4 days, so 4 × 2 = 8 units.",
+   "Her pay = 8/30 of 15,000 = 4,000."
+  ],
+  "wrong": {
+   "₹5,000": "5,000 is one third of the money, an equal split.",
+   "₹7,500": "7,500 is the share of Kavya, who did 15 of the 30 units.",
+   "₹3,750": "3,750 is one quarter. It does not come from 8 out of 30 units."
+  },
+  "tip": "“Left some days before the end”: add their missing work, then divide by the full rate.",
+  "words": [
+   [
+    "until the end",
+    "up to the last day"
+   ]
+  ]
+ },
+ "advanced-arithmetic-work-10": {
+  "answer": "14 days",
+  "ask": "Nisha is 50% faster than Om. They work 6 days together, then Om works 6 more days. Find Nisha’s time alone.",
+  "steps": [
+   "Say Om does 2 units a day. Nisha does 50% more: 3 units.",
+   "Together they do 5 a day.",
+   "In 6 days: 6 × 5 = 30 units.",
+   "Om alone in 6 days: 6 × 2 = 12 units.",
+   "Total job: 30 + 12 = 42 units.",
+   "Nisha alone: 42 ÷ 3 = 14 days."
+  ],
+  "wrong": {
+   "21 days": "21 days is Om’s time: 42 ÷ 2 = 21.",
+   "12 days": "12 days is the number of days Om worked in all: 6 + 6 = 12.",
+   "18 days": "18 days would need 54 units, which is more than the job has."
+  },
+  "tip": "Turn “50% faster” into the ratio 3 : 2 first.",
+  "words": [
+   [
+    "50% faster",
+    "does one and a half times as much"
+   ]
+  ]
+ },
+ "advanced-arithmetic-motion-1": {
+  "answer": "400 seconds",
+  "ask": "Two cyclists ride the same way on a round track. Find when the faster one first passes the slower one.",
+  "steps": [
+   "To pass, the faster one must gain one full lap on the slower one.",
+   "A full lap is 1,200 m.",
+   "Each second he gains 9 − 6 = 3 m.",
+   "Time = 1,200 ÷ 3 = 400 seconds.",
+   "So the answer is 400 seconds."
+  ],
+  "wrong": {
+   "80 seconds": "80 seconds is 1,200 ÷ 15. That is for riding in opposite directions.",
+   "200 seconds": "200 seconds is 1,200 ÷ 6, the slow rider’s time for one lap.",
+   "133 seconds": "133 seconds is about 1,200 ÷ 9, the fast rider’s time for one lap."
+  },
+  "tip": "Same direction: subtract speeds. Opposite directions: add them.",
+  "words": [
+   [
+    "lap",
+    "one full round of the track"
+   ]
+  ]
+ },
+ "advanced-arithmetic-motion-2": {
+  "answer": "11:30 am",
+  "ask": "A bus leaves at 7:00 and a car at 8:30 on the same road. Find when the car catches the bus.",
+  "steps": [
+   "The bus gets a head start of 1.5 hours.",
+   "In that time it travels 40 × 1.5 = 60 km.",
+   "The car gains 60 − 40 = 20 km each hour.",
+   "Time to catch up = 60 ÷ 20 = 3 hours.",
+   "8:30 am + 3 hours = 11:30 am."
+  ],
+  "wrong": {
+   "10:00 am": "10:00 am is only 1.5 hours after the car starts. The car has gained 30 km, not 60.",
+   "12:00 noon": "12:00 noon gives the car 3.5 hours, so it would be ahead of the bus by then.",
+   "10:30 am": "10:30 am gives 2 hours, a gain of only 40 km."
+  },
+  "tip": "Gap at the start ÷ difference of speeds = time.",
+  "words": [
+   [
+    "head start",
+    "starting earlier than the other"
+   ]
+  ]
+ },
+ "advanced-arithmetic-motion-3": {
+  "answer": "200 m",
+  "ask": "We know how Ajay compares with Binu, and Binu with Chirag. Find Chirag’s distance when Ajay runs 300 m.",
+  "steps": [
+   "In equal time, Ajay : Binu = 5 : 4.",
+   "So when Ajay runs 300 m, Binu runs 300 × 4 ÷ 5 = 240 m.",
+   "Binu : Chirag = 6 : 5.",
+   "So when Binu runs 240 m, Chirag runs 240 × 5 ÷ 6.",
+   "240 × 5 ÷ 6 = 200 m.",
+   "Chirag runs 200 m."
+  ],
+  "wrong": {
+   "250 m": "250 m uses only the second ratio on 300: 300 × 5 ÷ 6 = 250.",
+   "240 m": "240 m is Binu’s distance, not Chirag’s.",
+   "210 m": "210 m does not come from the ratios. 300 × 4/5 × 5/6 is exactly 200."
+  },
+  "tip": "Multiply the two fractions: 4/5 × 5/6 = 2/3 of 300.",
+  "words": [
+   [
+    "how far",
+    "what distance"
+   ]
+  ]
+ },
+ "advanced-arithmetic-motion-4": {
+  "answer": "10 seconds",
+  "ask": "A 150 m train passes a cyclist going the same way. Find the time.",
+  "steps": [
+   "The cyclist has almost no length, so the train must gain its own length, 150 m.",
+   "They go in the same direction, so subtract speeds: 20 − 5 = 15 m/s.",
+   "Time = distance ÷ speed.",
+   "150 ÷ 15 = 10 seconds.",
+   "The train takes 10 seconds."
+  ],
+  "wrong": {
+   "7.5 seconds": "7.5 seconds is 150 ÷ 20. It treats the cyclist as standing still.",
+   "6 seconds": "6 seconds is 150 ÷ 25, which adds speeds. That is for opposite directions.",
+   "30 seconds": "30 seconds is 150 ÷ 5, using the cyclist’s speed only."
+  },
+  "tip": "Same direction: difference of speeds.",
+  "words": [
+   [
+    "completely",
+    "the whole train goes past"
+   ]
+  ]
+ },
+ "advanced-arithmetic-motion-5": {
+  "answer": "120 seconds",
+  "ask": "Rohan and Imran run the same way on an 800 m track. After 100 seconds Rohan turns back. Find when they first meet.",
+  "steps": [
+   "In 100 seconds Rohan runs 600 m and Imran 400 m.",
+   "So Rohan is 200 m ahead. In this time the gap never reached a full 800 m lap, so they had not met.",
+   "Now Rohan runs back towards Imran, who comes forward.",
+   "They close the gap at 6 + 4 = 10 m/s.",
+   "Time = 200 ÷ 10 = 20 seconds.",
+   "Total = 100 + 20 = 120 seconds."
+  ],
+  "wrong": {
+   "20 seconds": "20 seconds counts only the time after Rohan turned back. The question asks from the start.",
+   "400 seconds": "400 seconds is 800 ÷ 2, the first meeting if Rohan never turned.",
+   "180 seconds": "180 seconds does not fit. After turning they meet in only 20 seconds."
+  },
+  "tip": "Draw the gap at the moment of turning, then add the speeds.",
+  "words": [
+   [
+    "turns round",
+    "changes direction"
+   ]
+  ]
+ },
+ "advanced-arithmetic-motion-6": {
+  "answer": "40 minutes",
+  "ask": "Kiran starts 15 minutes late and drives slower, and arrives 25 minutes late. Find her usual driving time.",
+  "steps": [
+   "She started 15 minutes late but arrived 25 minutes late.",
+   "So the slow driving alone cost 25 − 15 = 10 minutes.",
+   "Speed becomes 4/5 of usual. For the same road, time becomes 5/4 of usual.",
+   "So the extra time is 1/4 of the usual time.",
+   "1/4 of usual time = 10 minutes.",
+   "Usual time = 10 × 4 = 40 minutes."
+  ],
+  "wrong": {
+   "50 minutes": "50 minutes is the time she takes on that slow day (40 + 10), not the usual time.",
+   "100 minutes": "100 minutes is 25 × 4. It forgets that 15 minutes came from starting late.",
+   "60 minutes": "60 minutes is 15 × 4. It uses the late start instead of the extra driving time."
+  },
+  "tip": "At speed a/b of usual, the time is b/a of usual. The difference gives the answer.",
+  "words": [
+   [
+    "usual",
+    "normal, as on most days"
+   ]
+  ]
+ },
+ "advanced-arithmetic-motion-7": {
+  "answer": "2 km/h",
+  "ask": "A boat goes 36 km downstream in the same time as 24 km upstream. Both trips together take 6 hours. Find the stream speed.",
+  "steps": [
+   "The two trips take equal time, and they add to 6 hours. So each takes 3 hours.",
+   "Downstream speed = 36 ÷ 3 = 12 km/h.",
+   "Upstream speed = 24 ÷ 3 = 8 km/h.",
+   "Downstream is boat plus stream. Upstream is boat minus stream.",
+   "Stream = (12 − 8) ÷ 2 = 2 km/h."
+  ],
+  "wrong": {
+   "10 km/h": "10 km/h is the speed of the boat in still water: (12 + 8) ÷ 2 = 10.",
+   "4 km/h": "4 km/h is the gap 12 − 8. It must be halved.",
+   "12 km/h": "12 km/h is the downstream speed, not the stream."
+  },
+  "tip": "Boat = half the sum, stream = half the difference of the two speeds.",
+  "words": [
+   [
+    "downstream",
+    "in the direction the water flows"
+   ],
+   [
+    "upstream",
+    "against the water flow"
+   ]
+  ]
+ },
+ "advanced-arithmetic-motion-8": {
+  "answer": "4:00 pm",
+  "ask": "A thief starts at 1:00 pm at 40 km/h. The owner starts at 1:30 pm at 50 km/h and stops 6 minutes. Find when he catches the thief. The petrol price is not needed.",
+  "steps": [
+   "By 1:30 pm the thief is 40 × 0.5 = 20 km ahead.",
+   "During the 6 minute stop the thief rides 40 × 6 ÷ 60 = 4 km more.",
+   "So the owner must close 20 + 4 = 24 km while riding.",
+   "He gains 50 − 40 = 10 km each hour.",
+   "Riding time = 2.4 hours = 2 hours 24 minutes. Add the 6 minute stop: 2 hours 30 minutes.",
+   "1:30 pm + 2:30 = 4:00 pm."
+  ],
+  "wrong": {
+   "3:30 pm": "3:30 pm ignores the petrol stop: 2 hours after 1:30 pm.",
+   "3:54 pm": "3:54 pm counts the riding time of 2 hours 24 minutes but forgets the 6 minutes of the stop.",
+   "3:36 pm": "3:36 pm just adds 6 minutes to 3:30. It misses the 4 km the thief gains."
+  },
+  "tip": "While one person stops, the other keeps moving. Add that distance to the gap.",
+  "words": [
+   [
+    "at once",
+    "immediately"
+   ]
+  ]
+ },
+ "advanced-arithmetic-motion-9": {
+  "answer": "72 km/h",
+  "ask": "Two trains, 200 m and 160 m long, cross in 12 s going opposite ways and in 36 s going the same way. Find the faster speed.",
+  "steps": [
+   "Each time the distance covered is the two lengths: 200 + 160 = 360 m.",
+   "Opposite directions add the speeds: 360 ÷ 12 = 30 m/s.",
+   "Same direction subtracts them: 360 ÷ 36 = 10 m/s.",
+   "Faster speed = (30 + 10) ÷ 2 = 20 m/s.",
+   "Convert to km/h: 20 × 18 ÷ 5 = 72 km/h."
+  ],
+  "wrong": {
+   "108 km/h": "108 km/h is the sum of the speeds, 30 m/s.",
+   "36 km/h": "36 km/h is the slower train: 10 m/s, or the difference of speeds.",
+   "54 km/h": "54 km/h is 15 m/s, half of the sum. It ignores the difference."
+  },
+  "tip": "Faster = half of (sum + difference). Multiply by 18/5 to get km/h.",
+  "words": [
+   [
+    "parallel",
+    "side by side, never meeting"
+   ]
+  ]
+ },
+ "advanced-arithmetic-motion-10": {
+  "answer": "5",
+  "ask": "Nila and Omar run opposite ways on a round track from one point. Count their meetings until they are both at the start again.",
+  "steps": [
+   "Lap times are 60 s and 90 s.",
+   "They are both at the start again after LCM(60, 90) = 180 s.",
+   "Nila runs 180 ÷ 60 = 3 laps. Omar runs 180 ÷ 90 = 2 laps.",
+   "Running opposite ways, they meet once for every lap they cover together.",
+   "3 + 2 = 5 laps, so 5 meetings, counting the last one."
+  ],
+  "wrong": {
+   "6": "6 counts the start as a meeting, which the question says to leave out.",
+   "1": "1 is 3 − 2, the number of meetings if they ran the same way.",
+   "3": "3 is only the laps of Nila, not the meetings."
+  },
+  "tip": "Opposite ways: add the laps. Same way: subtract them.",
+  "words": [
+   [
+    "moment",
+    "the exact point in time"
+   ]
+  ]
+ },
+ "advanced-arithmetic-money-1": {
+  "answer": "10%",
+  "ask": "Money at compound interest is ₹4,840 after 2 years and ₹5,324 after 3 years. Find the yearly rate.",
+  "steps": [
+   "In compound interest, each year’s interest is on the last total.",
+   "The third year interest is 5,324 − 4,840 = 484.",
+   "This is interest on ₹4,840.",
+   "Rate = 484 ÷ 4,840 × 100.",
+   "That is 10%."
+  ],
+  "wrong": {
+   "9%": "9% of 4,840 is 435.60, which is less than 484.",
+   "11%": "11% of 4,840 is 532.40, which is more than 484.",
+   "12%": "12% of 4,840 is 580.80, too high."
+  },
+  "tip": "Rate = difference ÷ earlier amount × 100.",
+  "words": [
+   [
+    "compound interest",
+    "interest that is added and earns interest again"
+   ]
+  ]
+ },
+ "advanced-arithmetic-money-2": {
+  "answer": "₹20,000",
+  "ask": "Farhan and Gita invest 3 : 2. Farhan first takes ₹5,000 salary from ₹30,000. Find his total.",
+  "steps": [
+   "Take out the salary first: 30,000 − 5,000 = 25,000.",
+   "Share 25,000 in the ratio 3 : 2. There are 5 parts.",
+   "One part = 25,000 ÷ 5 = 5,000.",
+   "Farhan’s share = 3 × 5,000 = 15,000.",
+   "Add the salary: 15,000 + 5,000 = 20,000."
+  ],
+  "wrong": {
+   "₹15,000": "15,000 is only the share of the rest. It forgets the salary.",
+   "₹23,000": "23,000 is 3/5 of 30,000 plus 5,000. It counts the salary twice.",
+   "₹18,000": "18,000 is 3/5 of 30,000. It ignores the salary rule."
+  },
+  "tip": "Salary first, then ratio, then add the salary back.",
+  "words": [
+   [
+    "in all",
+    "in total"
+   ]
+  ]
+ },
+ "advanced-arithmetic-money-3": {
+  "answer": "₹300",
+  "ask": "A toy sold at 10% profit would give 25% profit if the price was ₹45 higher. Find the cost.",
+  "steps": [
+   "Both profits are on the same cost price.",
+   "The difference is 25% − 10% = 15% of the cost.",
+   "This 15% equals ₹45.",
+   "1% of cost = 45 ÷ 15 = 3.",
+   "Cost = 100 × 3 = ₹300."
+  ],
+  "wrong": {
+   "₹450": "450 is 45 × 10. It treats 45 as the 10% profit.",
+   "₹180": "180 is 45 × 4. It treats 45 as 25% of the cost.",
+   "₹330": "330 is the first selling price (300 + 10%), not the cost."
+  },
+  "tip": "Extra money ÷ extra percent gives 1% of the cost.",
+  "words": [
+   [
+    "cost",
+    "the price the seller paid"
+   ]
+  ]
+ },
+ "advanced-arithmetic-money-4": {
+  "answer": "₹6,600",
+  "ask": "Nidhi borrows ₹10,000 at 10% compound interest, pays ₹5,000 after year 1. Find what she owes after year 2.",
+  "steps": [
+   "Year 1 interest: 10% of 10,000 = 1,000.",
+   "She owes 11,000.",
+   "She pays 5,000, so 6,000 is left.",
+   "Year 2 interest: 10% of 6,000 = 600.",
+   "She owes 6,000 + 600 = ₹6,600."
+  ],
+  "wrong": {
+   "₹7,100": "7,100 is 12,100 − 5,000. It takes the payment at the end, not after year 1.",
+   "₹6,000": "6,000 is the debt after year 1. The second year’s interest is missing.",
+   "₹5,500": "5,500 is half of 11,000 and has no link to the payment."
+  },
+  "tip": "Go year by year: add interest, then subtract payment.",
+  "words": [
+   [
+    "owe",
+    "must still pay"
+   ]
+  ]
+ },
+ "advanced-arithmetic-money-5": {
+  "answer": "₹800",
+  "ask": "A heater is marked 60% above cost, sold with 25% off and ₹80 cashback, and still earns 10%. Find the cost.",
+  "steps": [
+   "Let the cost be 100 parts. Marked price is 160 parts.",
+   "25% discount: 160 × 75% = 120 parts.",
+   "The profit must be 10%, so the net price is 110 parts.",
+   "The cashback takes the price from 120 parts to 110 parts.",
+   "So 10 parts = ₹80, and 1 part = ₹8.",
+   "Cost = 100 parts = ₹800."
+  ],
+  "wrong": {
+   "₹1,280": "1,280 is 1.6 × 800, the marked price.",
+   "₹400": "400 does not work: 1.2 × 400 − 80 = 400, so there would be no profit at all.",
+   "₹960": "960 is 1.2 × 800, the price before the cashback."
+  },
+  "tip": "Take cost = 100 and follow each step in order.",
+  "words": [
+   [
+    "cash back",
+    "money returned to the buyer"
+   ]
+  ]
+ },
+ "advanced-arithmetic-money-6": {
+  "answer": "₹70,000",
+  "ask": "Amar puts ₹60,000 for 12 months, Bala ₹90,000 for 6 months. Amar first takes 10% of profit. Bala gets ₹27,000. Find the total profit.",
+  "steps": [
+   "Shares follow money × months: 60 × 12 = 720 and 90 × 6 = 540.",
+   "Ratio 720 : 540 = 4 : 3.",
+   "Bala’s 3 parts = 27,000, so 1 part = 9,000.",
+   "All 7 parts = 63,000. This is what is left after Amar’s 10%.",
+   "So 90% of the profit = 63,000.",
+   "Profit = 63,000 ÷ 90 × 100 = ₹70,000."
+  ],
+  "wrong": {
+   "₹63,000": "63,000 is only the part shared in the ratio. It forgets Amar’s 10%.",
+   "₹69,300": "69,300 adds 10% to 63,000. But the 10% is of the total, not of 63,000.",
+   "₹50,000": "50,000 does not fit: 90% of it is 45,000, and 3/7 of that is under 27,000."
+  },
+  "tip": "When 10% is taken first, divide the rest by 0.9 to get the total.",
+  "words": [
+   [
+    "exactly 6 months later",
+    "half a year after"
+   ]
+  ]
+ },
+ "advanced-arithmetic-money-7": {
+  "answer": "₹6,000",
+  "ask": "The interest in year 2 is ₹660 and in year 3 is ₹726. Find the money invested.",
+  "steps": [
+   "In compound interest, each year’s interest grows by the rate.",
+   "726 − 660 = 66.",
+   "Rate = 66 ÷ 660 × 100 = 10%.",
+   "Year 1 interest = 660 ÷ 1.1 = 600.",
+   "This is 10% of the sum.",
+   "Sum = 600 × 10 = ₹6,000."
+  ],
+  "wrong": {
+   "₹6,600": "6,600 is 660 × 10. It uses the second year interest as if it were the first.",
+   "₹7,260": "7,260 is 726 × 10, using the third year interest.",
+   "₹5,455": "5,455 is 600 × 100 ÷ 11. It uses a rate of 11%, but 66 on 660 is 10%."
+  },
+  "tip": "Divide the later interest by (1 + rate) to go back one year.",
+  "words": [
+   [
+    "interest",
+    "extra money paid for using money"
+   ]
+  ]
+ },
+ "advanced-arithmetic-money-8": {
+  "answer": "₹12,100",
+  "ask": "A ₹21,000 phone at 10% compound interest is paid in two equal amounts. Find each amount.",
+  "steps": [
+   "After year 1 the debt is 21,000 × 1.1 = 23,100.",
+   "She pays x. The debt left is 23,100 − x.",
+   "In year 2 it grows by 10%: 1.1 × (23,100 − x).",
+   "This must equal the second payment x.",
+   "25,410 − 1.1x = x, so 2.1x = 25,410.",
+   "x = ₹12,100."
+  ],
+  "wrong": {
+   "₹11,550": "11,550 is half of 23,100. It ignores the second year’s interest on what is left.",
+   "₹12,705": "12,705 is half of 25,410. It charges interest on the full sum for both years.",
+   "₹10,500": "10,500 is half of 21,000, with no interest at all."
+  },
+  "tip": "Check an option: 23,100 − 12,100 = 11,000, and 11,000 × 1.1 = 12,100.",
+  "words": [
+   [
+    "instalment",
+    "one of the parts of a payment"
+   ]
+  ]
+ },
+ "advanced-arithmetic-money-9": {
+  "answer": "It rises by 40%",
+  "ask": "A tea stall raises its price from ₹12 to ₹15 and sells 20% fewer cups. Find the change in daily profit.",
+  "steps": [
+   "Old profit per cup = 12 − 8 = 4. Old daily profit = 100 × 4 = 400.",
+   "New cups = 100 − 20 = 80.",
+   "New profit per cup = 15 − 8 = 7.",
+   "New daily profit = 80 × 7 = 560.",
+   "Rise = 560 − 400 = 160.",
+   "160 ÷ 400 × 100 = 40%. It rises by 40%."
+  ],
+  "wrong": {
+   "It does not change": "Not changing is true for sales money (₹1,200 both days), but not for profit.",
+   "It falls by 20%": "20% fall looks only at the cups sold and ignores the higher price.",
+   "It rises by 75%": "75% is the rise in profit per cup (4 to 7). Fewer cups lower the total rise."
+  },
+  "tip": "Profit = cups × profit per cup. Compare the two days.",
+  "words": [
+   [
+    "fewer",
+    "less in number"
+   ]
+  ]
+ },
+ "advanced-arithmetic-money-10": {
+  "answer": "₹8",
+  "ask": "200 mangoes cost ₹1,500, 20 rot, half of the good ones sell at ₹12. Find the price for the rest to earn 20% on the whole lot.",
+  "steps": [
+   "Target money is 1,500 plus 20% of it, which is 1,500 + 300 = ₹1,800.",
+   "Good mangoes = 200 − 20 = 180.",
+   "Half are 90. At ₹12 they bring 1,080.",
+   "Still needed: 1,800 − 1,080 = 720.",
+   "The other 90 mangoes must bring 720.",
+   "720 ÷ 90 = ₹8 each."
+  ],
+  "wrong": {
+   "₹10": "10 is 1,800 ÷ 180, the average price needed for all good mangoes.",
+   "₹9": "9 is 1,800 ÷ 200, as if the rotten mangoes could be sold.",
+   "₹7.20": "7.20 is 720 ÷ 100, as if all the second half of 200 were good."
+  },
+  "tip": "Find the total money needed first, then subtract what you already got.",
+  "words": [
+   [
+    "rotten",
+    "spoiled"
+   ]
+  ]
+ },
+ "advanced-arithmetic-mixtures-averages-1": {
+  "answer": "32 litres",
+  "ask": "From a 50 litre drum of juice, 10 litres are removed and water is added, twice. Find the juice left.",
+  "steps": [
+   "Each time 10 of 50 litres are removed, that is 1/5.",
+   "So 4/5 of the juice stays each time.",
+   "After the first time: 50 × 4/5 = 40 litres.",
+   "After the second time: 40 × 4/5 = 32 litres.",
+   "32 litres of juice are left."
+  ],
+  "wrong": {
+   "30 litres": "30 litres is 50 − 20. The second time, not all of the 10 litres removed is juice.",
+   "40 litres": "40 litres is after one removal only.",
+   "18 litres": "18 litres is 50 − 32, the amount of water."
+  },
+  "tip": "Multiply by the fraction that stays, once for every round.",
+  "words": [
+   [
+    "once more",
+    "one more time"
+   ]
+  ]
+ },
+ "advanced-arithmetic-mixtures-averages-2": {
+  "answer": "₹43,000",
+  "ask": "8 clerks average ₹25,000. A manager joins and the average of 9 rises by ₹2,000. Find the manager’s salary.",
+  "steps": [
+   "Old total = 8 × 25,000 = 2,00,000.",
+   "New average = 25,000 + 2,000 = 27,000.",
+   "New total = 9 × 27,000 = 2,43,000.",
+   "Manager = 2,43,000 − 2,00,000.",
+   "That is ₹43,000."
+  ],
+  "wrong": {
+   "₹41,000": "41,000 is 25,000 + 8 × 2,000. All 9 people rise by 2,000, so it must be 9 × 2,000.",
+   "₹27,000": "27,000 is the new average, not the salary.",
+   "₹45,000": "45,000 is 27,000 + 9 × 2,000. It starts from the new average, not the old one."
+  },
+  "tip": "Newcomer = old average + new count × rise: 25,000 + 9 × 2,000 = 43,000.",
+  "words": [
+   [
+    "average",
+    "total divided by how many"
+   ]
+  ]
+ },
+ "advanced-arithmetic-mixtures-averages-3": {
+  "answer": "9 years",
+  "ask": "Ages of Reena and mother are 2 : 5, mother is 27 years older. Find when she will be twice Reena’s age.",
+  "steps": [
+   "The ratio gap is 5 − 2 = 3 parts, equal to 27 years.",
+   "1 part = 9. Reena is 18 and mother 45.",
+   "The gap of 27 years never changes.",
+   "Mother is twice Reena when Reena’s age equals the gap, that is 27.",
+   "27 − 18 = 9 years."
+  ],
+  "wrong": {
+   "18 years": "18 years is Reena’s age today, not the waiting time.",
+   "27 years": "27 years is the age gap. It is Reena’s age at that time, not the years to wait.",
+   "6 years": "6 years gives 24 and 51, and 51 is not double 24."
+  },
+  "tip": "“Twice as old” happens when the younger age equals the gap.",
+  "words": [
+   [
+    "ratio",
+    "a comparison of two amounts"
+   ]
+  ]
+ },
+ "advanced-arithmetic-mixtures-averages-4": {
+  "answer": "10 litres",
+  "ask": "Milk costs ₹60 a litre. Find the water to add to 30 litres so the mix costs ₹45 a litre.",
+  "steps": [
+   "Cost of the milk = 30 × 60 = 1,800.",
+   "Water is free, so the total cost stays 1,800.",
+   "At ₹45 a litre, the mixture is 1,800 ÷ 45 = 40 litres.",
+   "Water = 40 − 30 = 10 litres."
+  ],
+  "wrong": {
+   "15 litres": "15 litres would make 45 litres, costing 40 rupees a litre.",
+   "40 litres": "40 litres is the whole mixture, not only the water.",
+   "7.5 litres": "7.5 litres gives 37.5 litres at ₹48 a litre, not 45."
+  },
+  "tip": "The total cost does not change when water is added.",
+  "words": [
+   [
+    "mixture",
+    "two or more things put together"
+   ]
+  ]
+ },
+ "advanced-arithmetic-mixtures-averages-5": {
+  "answer": "7 : 5",
+  "ask": "60 litres of milk and water are 7 : 3. 10 litres come out and 10 litres of water go in. Find the new ratio.",
+  "steps": [
+   "Milk = 7/10 of 60 = 42 litres.",
+   "Removing 10 of 60 litres takes 1/6 of everything.",
+   "Milk left = 42 × 5/6 = 35 litres.",
+   "The can holds 60 litres again, so water = 60 − 35 = 25.",
+   "Ratio 35 : 25 = 7 : 5."
+  ],
+  "wrong": {
+   "8 : 7": "8 : 7 comes from taking all 10 litres out of the milk: 32 : 28 = 8 : 7. Water leaves too.",
+   "7 : 4": "7 : 4 is 35 : 20. It does not add the 10 litres of water back into a full 60.",
+   "2 : 1": "2 : 1 would need 40 litres of milk, but only 35 are left."
+  },
+  "tip": "Milk only goes out. Find the milk left, and water is the rest.",
+  "words": [
+   [
+    "pour",
+    "make a liquid flow in"
+   ]
+  ]
+ },
+ "advanced-arithmetic-mixtures-averages-6": {
+  "answer": "20 litres",
+  "ask": "An 80 litre can of milk: 16 litres replaced with water, then more in the evening. 48 litres of milk remain. Find the evening amount.",
+  "steps": [
+   "Morning: milk left = 80 − 16 = 64 litres.",
+   "Evening: milk left = 48 litres.",
+   "So 48 ÷ 64 = 3/4 of the milk stayed.",
+   "That means 1/4 of the mixture was taken out.",
+   "1/4 of 80 = 20 litres."
+  ],
+  "wrong": {
+   "16 litres": "16 litres is 64 − 48, the milk removed. The mixture also contained water.",
+   "32 litres": "32 litres is 80 − 48, the water now in the can.",
+   "12 litres": "12 litres would leave 64 × 68/80 = 54.4 litres of milk."
+  },
+  "tip": "The fraction of milk left equals the fraction of mixture left in the can.",
+  "words": [
+   [
+    "fill up",
+    "make full again"
+   ]
+  ]
+ },
+ "advanced-arithmetic-mixtures-averages-7": {
+  "answer": "65",
+  "ask": "25 students averaged 64. Two scores were typed wrong, and one extra student was counted. Find the correct average.",
+  "steps": [
+   "Wrong total = 25 × 64 = 1,600.",
+   "84 was typed as 48: add 84 − 48 = 36.",
+   "35 was typed as 53: subtract 53 − 35 = 18.",
+   "New total = 1,600 + 36 − 18 = 1,618.",
+   "Remove the extra student: 1,618 − 58 = 1,560.",
+   "Students = 24, so average = 1,560 ÷ 24 = 65."
+  ],
+  "wrong": {
+   "62.4": "62.4 is 1,560 ÷ 25. It forgets to reduce the count to 24.",
+   "64.72": "64.72 is 1,618 ÷ 25. It does not remove the extra student.",
+   "66": "66 does not fit: 66 × 24 = 1,584, not 1,560."
+  },
+  "tip": "Fix the total and the count separately, then divide.",
+  "words": [
+   [
+    "entered",
+    "typed into the record"
+   ]
+  ]
+ },
+ "advanced-arithmetic-mixtures-averages-8": {
+  "answer": "36 years",
+  "ask": "Kamal is twice as old as Lata was when Kamal had Lata’s age now. Their ages total 63. Find Kamal’s age.",
+  "steps": [
+   "Let Lata’s age now be L and the age gap be d. Kamal is L + d.",
+   "Kamal was L years old d years ago.",
+   "At that time Lata was L − d.",
+   "The clue says: L + d = 2 × (L − d), so L = 3d.",
+   "Kamal = 4d and Lata = 3d, total 7d = 63.",
+   "d = 9, so Kamal is 36 years old."
+  ],
+  "wrong": {
+   "27 years": "27 years is Lata’s age, not Kamal’s.",
+   "42 years": "42 is 2/3 of 63. It reads the ratio as 2 : 1 and ignores the time shift.",
+   "40 years": "40 leaves Lata 23. Then 17 years ago she was 6, and 40 is not twice 6."
+  },
+  "tip": "The gap between two ages stays the same. Write both times using it.",
+  "words": [
+   [
+    "add up to",
+    "make a total of"
+   ]
+  ]
+ },
+ "advanced-arithmetic-mixtures-averages-9": {
+  "answer": "25 years",
+  "ask": "A family of 5 averages 30 years. The youngest is 10. Find the average of the other four when the youngest was born.",
+  "steps": [
+   "Total age now = 5 × 30 = 150.",
+   "Without the youngest: 150 − 10 = 140.",
+   "Ten years ago each of the four was 10 years younger.",
+   "Their total then = 140 − 4 × 10 = 100.",
+   "Average = 100 ÷ 4 = 25 years."
+  ],
+  "wrong": {
+   "20 years": "20 is 30 − 10. It takes 10 years off the whole family average.",
+   "28 years": "28 does not fit: the four are on average 35 today, and 10 years before is 25.",
+   "35 years": "35 is the average of the four today. It forgets to go back 10 years."
+  },
+  "tip": "Find the average of the four now (35), then take away 10.",
+  "words": [
+   [
+    "youngest",
+    "having the smallest age"
+   ]
+  ]
+ },
+ "advanced-arithmetic-mixtures-averages-10": {
+  "answer": "9 litres",
+  "ask": "30% acid and 60% acid are mixed, then 5 litres water gives 20 litres of 36%. Find the litres of 60% acid.",
+  "steps": [
+   "Acid in the final mix = 36% of 20 = 7.2 litres.",
+   "Before water was added there were 20 − 5 = 15 litres. Water has no acid.",
+   "So the strength of the 15 litres = 7.2 ÷ 15 = 48%.",
+   "Cross rule: 30% part : 60% part = (60 − 48) : (48 − 30) = 12 : 18 = 2 : 3.",
+   "60% acid = 3/5 of 15 = 9 litres."
+  ],
+  "wrong": {
+   "4 litres": "4 litres comes from mixing 30% and 60% to get 36% in 20 litres, and ignores the water.",
+   "6 litres": "6 litres is the 30% acid, the other part of the 2 : 3 ratio.",
+   "15 litres": "15 litres is all the acid mixture, not only the 60% one."
+  },
+  "tip": "Remove the water first, then mix the two acids.",
+  "words": [
+   [
+    "plain water",
+    "water with nothing in it"
+   ]
+  ]
+ },
+ "advanced-arithmetic-1": {
+  "answer": "200 s",
+  "ask": "Two runners go the same way on a 400 m track. Find when they first meet again.",
+  "steps": [
+   "The faster one must gain one full lap of 400 m.",
+   "He gains 6 − 4 = 2 m each second.",
+   "Time = 400 ÷ 2 = 200 seconds.",
+   "So they meet after 200 s."
+  ],
+  "wrong": {
+   "40 s": "40 s is 400 ÷ 10, for runners going opposite ways.",
+   "100 s": "100 s is 400 ÷ 4, the slow runner’s lap time.",
+   "400 s": "400 s divides by 1 m/s, but the gap closes at 2 m/s."
+  },
+  "tip": "Same direction: lap length ÷ difference of speeds.",
+  "words": [
+   [
+    "again",
+    "one more time after the start"
+   ]
+  ]
+ },
+ "advanced-arithmetic-2": {
+  "answer": "12 days",
+  "ask": "A takes 10 days and B 15 days. They work on alternate days, A first. Find the total time.",
+  "steps": [
+   "Let the job be 30 units.",
+   "A does 3 units a day, B does 2.",
+   "Two days give 5 units.",
+   "30 ÷ 5 = 6 pairs of days.",
+   "6 × 2 = 12 days."
+  ],
+  "wrong": {
+   "11 days": "11 days gives only 5 pairs (25 units) plus A’s 3 units, which is 28.",
+   "12.5 days": "12.5 days goes past the finish. After 12 days all 30 units are done.",
+   "13 days": "13 days is more than needed for the same reason."
+  },
+  "tip": "Use the LCM of the days as the job size.",
+  "words": [
+   [
+    "alternate",
+    "taking turns"
+   ]
+  ]
+ },
+ "advanced-arithmetic-3": {
+  "answer": "12 noon",
+  "ask": "One train leaves at 6 am at 60 km/h and another at 8 am at 90 km/h. Find when the second catches the first.",
+  "steps": [
+   "By 8 am the first train is 2 × 60 = 120 km ahead.",
+   "The second gains 90 − 60 = 30 km each hour.",
+   "Time needed = 120 ÷ 30 = 4 hours.",
+   "8 am + 4 hours = 12 noon."
+  ],
+  "wrong": {
+   "11 am": "11 am is 3 hours after 8 am, a gain of only 90 km.",
+   "1 pm": "1 pm is 5 hours, a gain of 150 km, so it would be past.",
+   "2 pm": "2 pm is 6 hours, much too long."
+  },
+  "tip": "Gap ÷ difference of speeds.",
+  "words": [
+   [
+    "route",
+    "the path or line a train follows"
+   ]
+  ]
+ },
+ "advanced-arithmetic-4": {
+  "answer": "1/3",
+  "ask": "Milk and water are 3 : 1. Some part is replaced with water to make them equal. Find that part.",
+  "steps": [
+   "Milk is 3/4 of the vessel.",
+   "We want milk to be 1/2.",
+   "Replacing only removes milk in the same share f.",
+   "So 3/4 × (1 − f) = 1/2.",
+   "1 − f = 2/3, so f = 1/3."
+  ],
+  "wrong": {
+   "1/4": "1/4 is the drop in milk, 3/4 − 1/2. But the liquid removed also has water.",
+   "1/5": "1/5 would leave 3/5 milk, not 1/2.",
+   "2/5": "2/5 would leave 9/20 milk, which is less than half."
+  },
+  "tip": "Fraction of milk left = new share ÷ old share. The rest is what you replace.",
+  "words": [
+   [
+    "vessel",
+    "a container"
+   ]
+  ]
+ },
+ "advanced-arithmetic-5": {
+  "answer": "₹600",
+  "ask": "An article gives 20% profit. With 10% lower cost and ₹18 lower price, the profit is 30%. Find the cost.",
+  "steps": [
+   "Let the cost be C. Selling price = 1.2C.",
+   "New cost = 0.9C.",
+   "New selling price = 1.3 × 0.9C = 1.17C.",
+   "It is also 1.2C − 18.",
+   "So 1.2C − 1.17C = 18, and 0.03C = 18.",
+   "C = ₹600."
+  ],
+  "wrong": {
+   "₹500": "500 gives a price drop of 3% of 500 = 15, not 18.",
+   "₹720": "720 is 1.2 × 600, the first selling price.",
+   "₹900": "900 gives a drop of 27, not 18."
+  },
+  "tip": "The price drop is 3% of cost. So 18 ÷ 3 × 100 gives 600.",
+  "words": [
+   [
+    "article",
+    "any item for sale"
+   ]
+  ]
+ },
+ "advanced-arithmetic-6": {
+  "answer": "₹5,000",
+  "ask": "A sum becomes ₹6,050 in 2 years and ₹6,655 in 3 years. Find the sum.",
+  "steps": [
+   "Third year interest = 6,655 − 6,050 = 605.",
+   "Rate = 605 ÷ 6,050 × 100 = 10%.",
+   "In 2 years the money is multiplied by 1.1 × 1.1 = 1.21.",
+   "Sum = 6,050 ÷ 1.21.",
+   "That gives ₹5,000."
+  ],
+  "wrong": {
+   "₹4,800": "4,800 × 1.21 = 5,808, not 6,050.",
+   "₹5,200": "5,200 × 1.21 = 6,292, not 6,050.",
+   "₹5,500": "5,500 is 6,050 ÷ 1.1. It goes back only one year."
+  },
+  "tip": "Go back two years by dividing by 1.21.",
+  "words": [
+   [
+    "sum",
+    "the money first invested"
+   ]
+  ]
+ }
+}

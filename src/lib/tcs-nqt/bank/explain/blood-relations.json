@@ -1,0 +1,641 @@
+{
+ "blood-relations-pointing-1": {
+  "answer": "Nephew",
+  "ask": "Neha talks about a boy. He is the son of her only brother. We must find how the boy is related to Neha.",
+  "steps": [
+   "Start with the person linked to “my”: Neha’s only brother.",
+   "The boy is the son of this brother.",
+   "A brother’s son is called a nephew.",
+   "So the boy is Neha’s nephew."
+  ],
+  "wrong": {
+   "Cousin": "Cousin is the child of your uncle or aunt. This boy is the child of her brother.",
+   "Brother": "Brother would mean they share parents. The boy is one generation below her.",
+   "Son": "Son would mean Neha is his mother. His father is her brother, so she is his aunt."
+  },
+  "tip": "A child of your brother or sister is a nephew (boy) or niece (girl).",
+  "words": [
+   [
+    "nephew",
+    "son of your brother or sister"
+   ]
+  ]
+ },
+ "blood-relations-pointing-2": {
+  "answer": "Mother-in-law",
+  "ask": "A man says the lady is the mother of his wife. We must find how she is related to him.",
+  "steps": [
+   "Start with “my wife”.",
+   "The lady is the mother of that wife.",
+   "The mother of your husband or wife is your mother-in-law.",
+   "So the lady is his mother-in-law."
+  ],
+  "wrong": {
+   "Aunt": "Aunt is the sister of his mother or father, not his wife’s mother.",
+   "Mother": "Mother would be true only if she were his own mother.",
+   "Sister-in-law": "Sister-in-law is his wife’s sister, who is in the same generation as his wife."
+  },
+  "tip": "“In-law” means related through marriage.",
+  "words": [
+   [
+    "in-law",
+    "a relative because of marriage"
+   ]
+  ]
+ },
+ "blood-relations-pointing-3": {
+  "answer": "Brother",
+  "ask": "A woman says, “He is the only son of my father.” We must find how the man is related to her.",
+  "steps": [
+   "“My father” is the woman’s father.",
+   "The man is that father’s only son.",
+   "The speaker is a woman, so she cannot be the son herself.",
+   "So the son is another child of her father.",
+   "He is her brother."
+  ],
+  "wrong": {
+   "Husband": "Husband does not fit, because a husband is not her father’s son.",
+   "Son": "Son would be her own child, not her father’s child.",
+   "Father": "Father cannot be, since the man is the son of her father."
+  },
+  "tip": "“Only son of my father” means me if the speaker is a man, and brother if the speaker is a woman."
+ },
+ "blood-relations-pointing-4": {
+  "answer": "Cousin",
+  "ask": "Arun says the girl is the daughter of his mother’s brother. We must find their relation.",
+  "steps": [
+   "Start from “my mother”.",
+   "Her brother is Arun’s uncle.",
+   "The girl is the daughter of this uncle.",
+   "The child of an uncle is a cousin. So she is Arun’s cousin."
+  ],
+  "wrong": {
+   "Niece": "Niece would be the daughter of Arun’s own brother or sister.",
+   "Sister": "Sister would be the daughter of Arun’s own mother or father.",
+   "Aunt": "Aunt is one generation above Arun. The girl is in his generation."
+  },
+  "tip": "Work from the end of the sentence: my mother, then her brother, then his daughter.",
+  "words": [
+   [
+    "introducing",
+    "telling who a person is"
+   ]
+  ]
+ },
+ "blood-relations-pointing-5": {
+  "answer": "Sister",
+  "ask": "A man says the woman’s only brother is the father of his son. We must find how she is related to the man.",
+  "steps": [
+   "Start at the end: “the father of my son”.",
+   "The father of a man’s son is the man himself.",
+   "So the sentence says: her only brother is me.",
+   "That means the man is her brother.",
+   "Then she is his sister."
+  ],
+  "wrong": {
+   "Wife": "Wife would make the man her husband. But he is her only brother, so she cannot be his wife.",
+   "Mother": "Mother would make the man her son. The sentence makes him her brother.",
+   "Sister-in-law": "Sister-in-law is linked by marriage. She shares the same parents with him, so no marriage is needed."
+  },
+  "tip": "Replace “the father of my son” with “me” when a man speaks."
+ },
+ "blood-relations-pointing-6": {
+  "answer": "Son",
+  "ask": "A woman says the boy’s mother is the only daughter of her mother. We must find how the boy is related to her.",
+  "steps": [
+   "“My mother” is the mother of the woman who speaks.",
+   "That mother has only one daughter, so it is the speaker herself.",
+   "So the sentence says: the boy’s mother is me.",
+   "So he is her son."
+  ],
+  "wrong": {
+   "Nephew": "Nephew would be a child of her brother or sister. Here the boy’s mother is the woman herself.",
+   "Brother": "Brother would be a child of her mother. The boy is one step lower.",
+   "Grandson": "Grandson would need the boy to be her child’s child."
+  },
+  "tip": "“Only daughter of my mother” said by a woman means “I”."
+ },
+ "blood-relations-pointing-7": {
+  "answer": "Mother-in-law",
+  "ask": "Rakesh says, “Her only daughter is the mother of my wife’s son.” We must find how the old lady is related to him. His age, job and city are not needed.",
+  "steps": [
+   "Start at the end: “my wife’s son”.",
+   "The mother of his wife’s son is his wife.",
+   "So the sentence says: her only daughter is my wife.",
+   "So the old lady is his wife’s mother.",
+   "She is his mother-in-law."
+  ],
+  "wrong": {
+   "Mother": "Mother would make his wife his own sister.",
+   "Aunt": "Aunt would be a sister of his parent, but she is the parent of his wife.",
+   "Grandmother": "Grandmother is two steps above him. She is only one step above."
+  },
+  "tip": "Shorten long phrases first: “mother of my wife’s son” = “my wife”."
+ },
+ "blood-relations-pointing-8": {
+  "answer": "Mother",
+  "ask": "Deepa says the girl’s father is the only son of her father-in-law. We must find what Deepa is to the girl.",
+  "steps": [
+   "Deepa’s father-in-law is her husband’s father.",
+   "His only son is Deepa’s husband.",
+   "So the girl’s father is Deepa’s husband.",
+   "Then the girl is the daughter of Deepa and her husband.",
+   "The question asks what Deepa is to the girl. She is her mother."
+  ],
+  "wrong": {
+   "Daughter": "Daughter is what the girl is to Deepa. The question asks the reverse.",
+   "Aunt": "Aunt would fit if the girl’s father were her husband’s brother. There is only one son.",
+   "Sister": "Sister would put them in the same generation. Deepa is one step above."
+  },
+  "tip": "Read the last line again and check who is asked about whom."
+ },
+ "blood-relations-pointing-9": {
+  "answer": "Brother",
+  "ask": "Farah says the boy’s mother is the only daughter of her mother’s father. We must find how the boy is related to Farah. The photo details are not needed.",
+  "steps": [
+   "Start with “my mother’s father”: Farah’s grandfather.",
+   "His only daughter is Farah’s own mother.",
+   "So the boy’s mother is Farah’s mother.",
+   "The boy and Farah have the same mother.",
+   "So the boy is her brother."
+  ],
+  "wrong": {
+   "Cousin": "Cousin would need the boy’s mother to be a sister of Farah’s mother, but there is only one daughter.",
+   "Nephew": "Nephew would be a child of Farah’s brother or sister.",
+   "Uncle": "Uncle would be a brother of her parent, but his mother is her mother."
+  },
+  "tip": "“Only daughter of my mother’s father” = my mother."
+ },
+ "blood-relations-pointing-10": {
+  "answer": "Aunt",
+  "ask": "A man tells a lady that her brother’s son is the brother of his wife. We must find how the lady is related to the wife.",
+  "steps": [
+   "The lady’s brother has a son.",
+   "That son is the brother of the man’s wife.",
+   "So the wife and the son have the same father: the lady’s brother.",
+   "The lady is the sister of the wife’s father.",
+   "A father’s sister is an aunt. So she is the wife’s aunt."
+  ],
+  "wrong": {
+   "Mother": "Mother would make the son of her brother her own child, which is not so.",
+   "Sister": "Sister would put the lady in the same generation as the wife.",
+   "Grandmother": "Grandmother is two steps above. She is one step above."
+  },
+  "tip": "Draw two levels: the lady and her brother on top, the son and the wife below."
+ },
+ "blood-relations-family-tree-1": {
+  "answer": "Uncle",
+  "ask": "Tarun is Leela’s son. Mohan is Leela’s brother. We must find Mohan’s relation to Tarun.",
+  "steps": [
+   "Draw Leela and Mohan side by side as sister and brother.",
+   "Put Tarun below Leela, as her son.",
+   "Mohan is the brother of Tarun’s mother.",
+   "A mother’s brother is an uncle. So Mohan is Tarun’s uncle."
+  ],
+  "wrong": {
+   "Cousin": "Cousin is in the same generation as Tarun. Mohan is one above.",
+   "Grandfather": "Grandfather would be the father of Leela, not her brother.",
+   "Brother": "Brother would be another son of Leela."
+  },
+  "tip": "Put people of one generation on the same line.",
+  "words": [
+   [
+    "generation",
+    "one level in a family, such as parents or children"
+   ]
+  ]
+ },
+ "blood-relations-family-tree-2": {
+  "answer": "Granddaughter",
+  "ask": "P is Q’s mother, Q is R’s father and R is a girl. We must find R’s relation to P.",
+  "steps": [
+   "Put P at the top.",
+   "Q is P’s child, and Q is a father, so Q is her son.",
+   "R is Q’s child, and R is a girl.",
+   "So R is the daughter of P’s son.",
+   "That makes R the granddaughter of P."
+  ],
+  "wrong": {
+   "Daughter": "Daughter would be P’s own child. R is two steps below.",
+   "Niece": "Niece would be the child of P’s brother or sister.",
+   "Grandmother": "Grandmother is what you would get by reading the relation upside down."
+  },
+  "tip": "Count the steps down. One step is child, two steps is grandchild."
+ },
+ "blood-relations-family-tree-3": {
+  "answer": "Brother-in-law",
+  "ask": "Kiran is Asha’s husband. Vijay is Asha’s brother. We must find Vijay’s relation to Kiran.",
+  "steps": [
+   "Kiran and Asha are a married couple.",
+   "Vijay is the brother of Asha, so he is the brother of Kiran’s wife.",
+   "The brother of your wife is your brother-in-law.",
+   "So Vijay is Kiran’s brother-in-law."
+  ],
+  "wrong": {
+   "Uncle": "Uncle is one generation higher. Vijay is in Asha’s generation.",
+   "Brother": "Brother would need Vijay and Kiran to share parents.",
+   "Cousin": "Cousin would need their parents to be brothers or sisters."
+  },
+  "tip": "The brother of your husband or wife is your brother-in-law."
+ },
+ "blood-relations-family-tree-4": {
+  "answer": "Cousin",
+  "ask": "G is H’s brother. K is G’s son and J is H’s daughter. We must find K’s relation to J.",
+  "steps": [
+   "G and H are on the same line as brother and sister, or two brothers.",
+   "K is the child of G.",
+   "J is the child of H.",
+   "Children of two siblings are cousins. So K is J’s cousin."
+  ],
+  "wrong": {
+   "Nephew": "Nephew would be one generation below J. K and J are on the same line.",
+   "Brother": "Brother would need K and J to have the same parents.",
+   "Uncle": "Uncle is one generation above J."
+  },
+  "tip": "The sex of H does not matter here. The answer is cousin either way.",
+  "words": [
+   [
+    "siblings",
+    "brothers and sisters"
+   ]
+  ]
+ },
+ "blood-relations-family-tree-5": {
+  "answer": "Brother-in-law",
+  "ask": "A family of seven is given in the passage. We must find how Kabir is related to Ishaan.",
+  "steps": [
+   "Gopal and Hema are a couple with one son, Ishaan, and one daughter, Jaya.",
+   "Kabir is the husband of Jaya.",
+   "So Kabir married Ishaan’s sister.",
+   "A sister’s husband is a brother-in-law. So Kabir is Ishaan’s brother-in-law."
+  ],
+  "wrong": {
+   "Brother": "Brother would need Kabir to be a child of Gopal. Gopal has only one son.",
+   "Cousin": "Cousin needs parents who are siblings. Nothing says that.",
+   "Son-in-law": "Son-in-law is what Kabir is to Gopal and Hema, not to Ishaan."
+  },
+  "tip": "Draw the tree once and use it for all three questions."
+ },
+ "blood-relations-family-tree-6": {
+  "answer": "Mother",
+  "ask": "Using the same family, we must find how Lalita is related to Manav.",
+  "steps": [
+   "Lalita is the daughter-in-law of Hema, so she married Hema’s son.",
+   "Hema has only one son, Ishaan. So Lalita is Ishaan’s wife.",
+   "Manav is the only grandson of Gopal.",
+   "Jaya is Manav’s aunt, so Manav is not Jaya’s child.",
+   "So Manav is the child of Ishaan and Lalita.",
+   "Lalita is Manav’s mother."
+  ],
+  "wrong": {
+   "Aunt": "Aunt is Jaya’s relation to Manav, not Lalita’s.",
+   "Sister": "Sister would put Lalita and Manav in one generation. Lalita is above him.",
+   "Grandmother": "Grandmother of Manav is Hema, not Lalita."
+  },
+  "tip": "“Only” words are strong clues. One son means only one possible wife for him."
+ },
+ "blood-relations-family-tree-7": {
+  "answer": "4",
+  "ask": "Among the seven people we must count the men and boys.",
+  "steps": [
+   "Gopal is the husband, so he is male.",
+   "Ishaan is a son, so male. Kabir is a husband, so male.",
+   "Manav is a grandson, so male.",
+   "Hema (wife), Jaya (daughter) and Lalita (daughter-in-law) are female.",
+   "That gives 4 males."
+  ],
+  "wrong": {
+   "3": "3 misses one male, often Manav or Kabir.",
+   "5": "5 counts one of the women as a man.",
+   "2": "2 counts only Gopal and Ishaan and forgets Kabir and Manav."
+  },
+  "tip": "Mark + for male and − for female in your tree."
+ },
+ "blood-relations-family-tree-8": {
+  "answer": "Mother-in-law",
+  "ask": "A family of six is given. We must find P’s relation to T. The trip and the city are not needed.",
+  "steps": [
+   "S is the father and P is the mother of Q and R.",
+   "Q is the wife of T.",
+   "So T married P’s daughter.",
+   "The mother of your wife is your mother-in-law. So P is T’s mother-in-law."
+  ],
+  "wrong": {
+   "Mother": "Mother would make Q and T sister and brother.",
+   "Aunt": "Aunt is a sister of a parent, and nothing says that.",
+   "Sister-in-law": "Sister-in-law is in the same generation as T. P is one above."
+  },
+  "tip": "“Wife” in the clue means T is the husband."
+ },
+ "blood-relations-family-tree-9": {
+  "answer": "Nephew or niece",
+  "ask": "In the same family we must find how U is related to R.",
+  "steps": [
+   "Q and R are both children of S and P. So they are siblings.",
+   "U is the child of Q.",
+   "So U is the child of R’s sister.",
+   "A sister’s child is a nephew if a boy and a niece if a girl.",
+   "The text does not say which, so the answer is nephew or niece."
+  ],
+  "wrong": {
+   "Nephew": "Nephew alone assumes U is a boy, which is not given.",
+   "Niece": "Niece alone assumes U is a girl, which is not given.",
+   "Cousin": "Cousin would need U and R to be on the same level. U is one below."
+  },
+  "tip": "If the sex of a person is never stated, choose the option that keeps both."
+ },
+ "blood-relations-family-tree-10": {
+  "answer": "Cousin",
+  "ask": "R marries V and they have a daughter W. We must find how W is related to U.",
+  "steps": [
+   "R and Q are brother and sister.",
+   "W is the daughter of R.",
+   "U is the child of Q.",
+   "Children of a brother and a sister are cousins. So W is U’s cousin."
+  ],
+  "wrong": {
+   "Niece": "Niece would be a child of U’s brother or sister. W is R’s child.",
+   "Aunt": "Aunt is one generation above U.",
+   "Sister": "Sister would need the same parents. Their parents differ."
+  },
+  "tip": "Cousins have parents who are siblings."
+ },
+ "blood-relations-coded-1": {
+  "answer": "Father",
+  "ask": "@ means “mother of” and # means “husband of”. We must find K’s relation to M in K # L @ M.",
+  "steps": [
+   "K # L means K is the husband of L.",
+   "L @ M means L is the mother of M.",
+   "So K is married to M’s mother.",
+   "In such questions that makes K the father of M."
+  ],
+  "wrong": {
+   "Brother": "Brother would be in the same generation as M.",
+   "Uncle": "Uncle would be a brother of M’s parent, but K is the husband of M’s mother.",
+   "Son": "Son would be one generation below M. K is above."
+  },
+  "tip": "Write the words under each sign before you think."
+ },
+ "blood-relations-coded-2": {
+  "answer": "Aunt",
+  "ask": "$ means “father of” and * means “sister of”. We must find G’s relation to K in G * H $ K.",
+  "steps": [
+   "G * H means G is the sister of H.",
+   "H $ K means H is the father of K.",
+   "So G is the sister of K’s father.",
+   "A father’s sister is an aunt. So G is K’s aunt."
+  ],
+  "wrong": {
+   "Mother": "Mother would be the wife of H, not his sister.",
+   "Sister": "Sister would be a child of H, like K.",
+   "Grandmother": "Grandmother would be the mother of H."
+  },
+  "tip": "Start from the right end, K, and go left."
+ },
+ "blood-relations-coded-3": {
+  "answer": "Grandson",
+  "ask": "& means “son of”. We must find X’s relation to Z in X & Y & Z.",
+  "steps": [
+   "X & Y means X is the son of Y.",
+   "Y & Z means Y is the son of Z.",
+   "So X is the son of Z’s son.",
+   "That makes X the grandson of Z."
+  ],
+  "wrong": {
+   "Grandfather": "Grandfather is Z’s side of the link, not X’s. X is the younger one.",
+   "Brother": "Brother would need X and Z in one generation.",
+   "Nephew": "Nephew would be the son of Z’s brother or sister, but Y is Z’s son."
+  },
+  "tip": "Check who is older before you pick grand-words."
+ },
+ "blood-relations-coded-4": {
+  "answer": "Brother-in-law",
+  "ask": "% means “wife of” and = means “brother of”. We must find M’s relation to O in M = N % O.",
+  "steps": [
+   "M = N means M is the brother of N.",
+   "N % O means N is the wife of O.",
+   "So M is the brother of O’s wife.",
+   "A wife’s brother is a brother-in-law. So M is O’s brother-in-law."
+  ],
+  "wrong": {
+   "Uncle": "Uncle is one generation above O, but M is in his wife’s generation.",
+   "Brother": "Brother would mean M and O share parents. M shares parents with O’s wife.",
+   "Son-in-law": "Son-in-law would be the husband of O’s daughter."
+  },
+  "tip": "N % O says N is a woman, so O is her husband."
+ },
+ "blood-relations-coded-5": {
+  "answer": "Aunt",
+  "ask": "Four signs are given in the passage. We must find J’s relation to M in J ÷ K + L × M.",
+  "steps": [
+   "J ÷ K means J is the sister of K.",
+   "K + L means K is the father of L.",
+   "L × M means L is the brother of M.",
+   "L and M are siblings, so K is also the father of M.",
+   "J is the sister of M’s father.",
+   "A father’s sister is an aunt. So J is M’s aunt."
+  ],
+  "wrong": {
+   "Mother": "Mother would be K’s wife, not K’s sister.",
+   "Sister": "Sister would be a child of K.",
+   "Grandmother": "Grandmother would be the mother of K."
+  },
+  "tip": "Join the two brothers or sisters first, then give them the same father."
+ },
+ "blood-relations-coded-6": {
+  "answer": "S + V − T",
+  "ask": "With the same signs, we must find which line says S is T’s grandfather on the mother’s side.",
+  "steps": [
+   "S must be the father of T’s mother.",
+   "So we need a middle person V, where S is the father of V and V is the mother of T.",
+   "“Father of” is + and “mother of” is −.",
+   "So the line is S + V − T."
+  ],
+  "wrong": {
+   "S + V + T": "S + V + T makes V the father of T, so S is the grandfather on the father’s side.",
+   "S − V + T": "S − V + T makes S the mother of V, so S is a grandmother.",
+   "S − V − T": "S − V − T makes S a grandmother on the mother’s side."
+  },
+  "tip": "Grandfather needs + first. Mother’s side needs − second."
+ },
+ "blood-relations-coded-7": {
+  "answer": "W × Y + X",
+  "ask": "We must find which line means W is the uncle of X.",
+  "steps": [
+   "An uncle is the brother of a parent.",
+   "So W should be the brother of someone, say Y, who is the parent of X.",
+   "“Brother of” is × and “father of” is +.",
+   "Test W × Y + X: W is the brother of Y, and Y is the father of X.",
+   "So the line is W × Y + X."
+  ],
+  "wrong": {
+   "W ÷ Y − X": "W ÷ Y − X makes W a sister, so she is an aunt.",
+   "W + Y × X": "W + Y × X makes W the father of Y and also of X.",
+   "X × Y + W": "X × Y + W makes X the uncle of W, the other way round."
+  },
+  "tip": "The first letter must be the one you ask about, and it must use the brother sign."
+ },
+ "blood-relations-coded-8": {
+  "answer": "Son or daughter",
+  "ask": "@ means “father of” and # means “brother of”. We must find G’s relation to E in E @ F # G.",
+  "steps": [
+   "E @ F means E is the father of F.",
+   "F # G means F is the brother of G.",
+   "So G has the same father as F. G is a child of E.",
+   "No sign tells if G is male or female.",
+   "So G is E’s son or daughter."
+  ],
+  "wrong": {
+   "Son": "Son assumes G is a boy, but # only tells that F is male.",
+   "Daughter": "Daughter assumes G is a girl, which is not given.",
+   "Brother": "Brother is F’s relation to G, not G’s relation to E."
+  },
+  "tip": "A sign gives the sex of the first person only. The last person stays open."
+ },
+ "blood-relations-coded-9": {
+  "answer": "Daughter-in-law",
+  "ask": "1 means “wife of” and 2 means “son of”. We must find Rani’s relation to Tara in “Rani 1 Sohan 2 Tara”. The date and drawing are not needed.",
+  "steps": [
+   "Rani 1 Sohan means Rani is the wife of Sohan.",
+   "Sohan 2 Tara means Sohan is the son of Tara.",
+   "So Rani is married to Tara’s son.",
+   "A son’s wife is a daughter-in-law. So Rani is Tara’s daughter-in-law."
+  ],
+  "wrong": {
+   "Sister-in-law": "Sister-in-law is in the same generation as Tara. Rani is one below.",
+   "Daughter": "Daughter would be Tara’s own child. Rani is married into the family.",
+   "Mother-in-law": "Mother-in-law is Tara’s side. It reads the link the wrong way round."
+  },
+  "tip": "The question order matters: Rani to Tara, so name Rani."
+ },
+ "blood-relations-coded-10": {
+  "answer": "Cousin",
+  "ask": "& means “daughter of”, $ means “brother of” and @ means “mother of”. We must find H’s relation to K in H & I $ J @ K.",
+  "steps": [
+   "H & I means H is the daughter of I.",
+   "I $ J means I is the brother of J.",
+   "J @ K means J is the mother of K.",
+   "So H’s father I and K’s mother J are brother and sister.",
+   "Children of siblings are cousins. So H is K’s cousin."
+  ],
+  "wrong": {
+   "Niece": "Niece would be one generation below K. They are on the same level.",
+   "Aunt": "Aunt is one generation above K.",
+   "Sister": "Sister would need the same parents."
+  },
+  "tip": "Draw I and J on one line, then drop H and K below them."
+ },
+ "blood-relations-1": {
+  "answer": "Sister",
+  "ask": "Ravi says the woman is the daughter of his father’s father’s only son. We must find her relation to Ravi.",
+  "steps": [
+   "“My father’s father” is Ravi’s grandfather.",
+   "The grandfather’s only son is Ravi’s father.",
+   "So the girl is the daughter of Ravi’s father.",
+   "A daughter of your father is your sister. So she is his sister."
+  ],
+  "wrong": {
+   "Mother": "Mother would be his father’s wife, not his father’s daughter.",
+   "Aunt": "Aunt would be a daughter of the grandfather, not of the father.",
+   "Cousin": "Cousin needs an uncle, but the grandfather has only one son."
+  },
+  "tip": "Solve the long phrase from left to right, one person at a time."
+ },
+ "blood-relations-2": {
+  "answer": "Grandfather",
+  "ask": "A is B’s brother, C is A’s mother and D is C’s father. We must find D’s relation to B.",
+  "steps": [
+   "A and B are siblings.",
+   "C is the mother of A, so C is also the mother of B.",
+   "D is the father of C.",
+   "So D is the father of B’s mother.",
+   "He is B’s grandfather."
+  ],
+  "wrong": {
+   "Uncle": "Uncle would be a brother of B’s parent, not a parent of the parent.",
+   "Father": "Father of B would be C’s husband. D is C’s father.",
+   "Brother": "Brother would be in B’s own generation."
+  },
+  "tip": "Count steps up: mother is one, her father is two. Two steps up is a grandparent.",
+  "rules": [
+   "blood-relations/family-tree/draw-the-tree"
+  ]
+ },
+ "blood-relations-3": {
+  "answer": "A is the mother of C",
+  "ask": "+ means “father of”, − means “wife of”. We must read A − B + C.",
+  "steps": [
+   "A − B means A is the wife of B.",
+   "B + C means B is the father of C.",
+   "So A is married to C’s father.",
+   "So A is the mother of C."
+  ],
+  "wrong": {
+   "A is the aunt of C": "A is the aunt of C would need A to be a sister of C’s parent, but A is B’s wife.",
+   "A is the sister of C": "A is the sister of C would make A a child of B, not his wife.",
+   "A is the grandmother of C": "A is the grandmother of C would need one more generation."
+  },
+  "tip": "A wife of the father is taken as the mother in these questions.",
+  "rules": [
+   "blood-relations/coded/read-one-sign-at-a-time"
+  ]
+ },
+ "blood-relations-4": {
+  "answer": "Maternal uncle",
+  "ask": "Meena’s mother is the only daughter of Anil’s father. We must find Anil’s relation to Meena.",
+  "steps": [
+   "Anil’s father has only one daughter.",
+   "That daughter is Meena’s mother.",
+   "So Meena’s mother and Anil share a father. Anil is her brother.",
+   "A mother’s brother is a maternal uncle. So Anil is Meena’s maternal uncle."
+  ],
+  "wrong": {
+   "Father": "Father would be the husband of Meena’s mother, but Anil is her brother.",
+   "Brother": "Brother would need Anil to be a child of Meena’s mother.",
+   "Grandfather": "Grandfather is Anil’s father, not Anil."
+  },
+  "tip": "“Maternal” means on the mother’s side.",
+  "words": [
+   [
+    "maternal",
+    "through the mother"
+   ]
+  ]
+ },
+ "blood-relations-5": {
+  "answer": "Aunt",
+  "ask": "X is Y’s husband, Z is X’s sister and W is the daughter of X and Y. We must find Z’s relation to W.",
+  "steps": [
+   "X and Y are the parents of W.",
+   "X is the father, as he is the husband.",
+   "Z is the sister of X.",
+   "A father’s sister is an aunt. So Z is W’s aunt."
+  ],
+  "wrong": {
+   "Mother": "Mother of W is Y, not Z.",
+   "Sister": "Sister of W would be another child of X and Y.",
+   "Cousin": "Cousin would be a child of an uncle or aunt, one level lower than Z."
+  },
+  "tip": "Find the generation first: Z is level with W’s parents.",
+  "rules": [
+   "blood-relations/family-tree/draw-the-tree"
+  ]
+ },
+ "blood-relations-6": {
+  "answer": "Uncle",
+  "ask": "K is L’s brother, L is M’s sister and M is N’s father. We must find K’s relation to N.",
+  "steps": [
+   "K and L are siblings.",
+   "L and M are siblings.",
+   "So K, L and M are all children of the same parents.",
+   "K is male and is the brother of N’s father.",
+   "A father’s brother is an uncle. So K is N’s uncle."
+  ],
+  "wrong": {
+   "Father": "Father of N is M, not K.",
+   "Brother": "Brother would be another child of M.",
+   "Grandfather": "Grandfather would be the father of M, but K is M’s brother."
+  },
+  "tip": "Siblings of siblings are on one line."
+ }
+}

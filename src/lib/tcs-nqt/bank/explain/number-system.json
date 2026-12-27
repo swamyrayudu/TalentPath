@@ -1,0 +1,1758 @@
+{
+ "number-system-primes-1": {
+  "answer": "28",
+  "ask": "We must find the first five prime numbers and add them. A prime number has exactly two factors, 1 and itself.",
+  "steps": [
+   "Start counting from 2. The number 1 is not prime because it has only one factor.",
+   "The first five primes are 2, 3, 5, 7 and 11. We skip 4, 6, 8, 9 and 10 because other numbers divide them.",
+   "Add them one by one: 2 + 3 = 5, then 5 + 5 = 10, then 10 + 7 = 17, then 17 + 11 = 28.",
+   "The sum is 28."
+  ],
+  "wrong": {
+   "18": "18 is 1 + 2 + 3 + 5 + 7. It wrongly counts 1 as a prime and stops before 11.",
+   "26": "26 is 2 + 3 + 5 + 7 + 9. It treats 9 as prime, but 9 = 3 × 3.",
+   "39": "39 is 28 + 11. It comes from counting 11 twice. A quick re-add of the list shows the total is 28."
+  },
+  "tip": "Learn the first primes by heart: 2, 3, 5, 7, 11, 13. Remember that 1 is never prime.",
+  "words": [
+   [
+    "prime number",
+    "a number that only 1 and itself can divide"
+   ]
+  ]
+ },
+ "number-system-primes-2": {
+  "answer": "89",
+  "ask": "We have four numbers. We must find the one that no smaller number (except 1) can divide.",
+  "steps": [
+   "A number is prime if no prime up to its square root divides it. These numbers are below 100, so we only test 2, 3, 5 and 7.",
+   "91 = 7 × 13, so 91 is not prime.",
+   "87 has digit sum 8 + 7 = 15, which divides by 3. So 87 = 3 × 29.",
+   "93 has digit sum 9 + 3 = 12, so 93 = 3 × 31.",
+   "89 is not even, its digit sum is 17, it does not end in 0 or 5, and 7 × 13 = 91 jumps past it. So 89 is prime."
+  ],
+  "wrong": {
+   "91": "91 looks prime, but 7 × 13 = 91.",
+   "87": "87 is 3 × 29. The digit sum 15 shows that 3 divides it.",
+   "93": "93 is 3 × 31. The digit sum 12 shows that 3 divides it."
+  },
+  "tip": "First test 3 with the digit sum, then test 7. The number 91 is a very common trap."
+ },
+ "number-system-primes-3": {
+  "answer": "13",
+  "ask": "We want to check if 211 is prime. We must find the biggest prime we need to try as a divisor.",
+  "steps": [
+   "If a number has a factor, one factor is always no bigger than its square root. So we only test primes up to √211.",
+   "14 × 14 = 196 and 15 × 15 = 225. So √211 is between 14 and 15.",
+   "The primes up to 14 are 2, 3, 5, 7, 11 and 13.",
+   "The largest of these is 13."
+  ],
+  "wrong": {
+   "11": "11 stops too early. 13 is also below √211, so it must be tested.",
+   "17": "17 is bigger than √211. Since 17 × 17 = 289 is more than 211, testing it is wasted work.",
+   "19": "19 is also far above √211, because 19 × 19 = 361."
+  },
+  "tip": "Find the two squares around the number, here 196 and 225. Then take the biggest prime below the root.",
+  "words": [
+   [
+    "divide by",
+    "try to share the number equally using this number"
+   ]
+  ]
+ },
+ "number-system-primes-4": {
+  "answer": "24",
+  "ask": "Two prime numbers multiply to give 143. We must find the two numbers and then add them.",
+  "steps": [
+   "Product means the result of multiplying. So we split 143 into two prime factors.",
+   "Test small primes. 2, 3, 5 and 7 do not divide 143.",
+   "The next prime is 11, and 11 × 13 = 143. Both 11 and 13 are prime.",
+   "Their sum is 11 + 13 = 24."
+  ],
+  "wrong": {
+   "22": "22 is 11 + 11, but 11 × 11 = 121, not 143.",
+   "26": "26 is 13 + 13, but 13 × 13 = 169, not 143.",
+   "30": "30 would need pairs like 13 and 17, and 13 × 17 = 221, which is too big."
+  },
+  "tip": "To test for 11, take the digits in turn with minus and plus: 1 − 4 + 3 = 0. So 11 divides 143.",
+  "words": [
+   [
+    "product",
+    "answer of a multiplication"
+   ]
+  ]
+ },
+ "number-system-primes-5": {
+  "answer": "8",
+  "ask": "We need two-digit primes that stay prime when the digits are swapped. The new number must be different from the old one.",
+  "steps": [
+   "The two-digit primes are 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89 and 97.",
+   "Swap the digits of each and see if the result is also prime.",
+   "The good pairs are 13 and 31, 17 and 71, 37 and 73, 79 and 97.",
+   "We do not count 11, because swapping its digits gives 11 again.",
+   "Four pairs give 4 × 2 = 8 numbers, because Ravi could use either number of a pair. The answer is 8."
+  ],
+  "wrong": {
+   "4": "4 counts the pairs, but each pair has two possible phone locks.",
+   "9": "9 also counts 11, but the question says the new number must be different.",
+   "10": "10 is too many. Numbers like 19 fail because 91 = 7 × 13."
+  },
+  "tip": "A first digit of 2, 4, 5, 6 or 8 fails, because the swapped number would be even or end in 5. So only digits 1, 3, 7 and 9 can be used.",
+  "words": [
+   [
+    "opposite order",
+    "the last digit comes first"
+   ]
+  ]
+ },
+ "number-system-primes-6": {
+  "answer": "67",
+  "ask": "Three primes add to 100. One of them is 36 bigger than another. We must find the biggest one.",
+  "steps": [
+   "All primes are odd except 2. Three odd numbers always add to an odd number.",
+   "But 100 is even, so one of the three primes must be 2.",
+   "The other two add to 100 − 2 = 98.",
+   "The 36 gap must be between these two. A gap with 2 would need 38, which is not prime.",
+   "The bigger one is (98 + 36) ÷ 2 = 67, and the smaller one is 98 − 67 = 31.",
+   "Check: 2 + 31 + 67 = 100, and all are prime. The largest is 67."
+  ],
+  "wrong": {
+   "31": "31 is the smaller of the two odd primes, not the largest.",
+   "61": "61 would leave 98 − 61 = 37. The gap is then only 24, not 36.",
+   "79": "79 would leave 98 − 79 = 19. The gap is then 60, not 36."
+  },
+  "tip": "When an odd count of primes adds to an even total, one of them is always 2."
+ },
+ "number-system-primes-7": {
+  "answer": "1",
+  "ask": "We want primes p below 100 where p + 10 and p + 14 are also prime. We must count how many such p exist.",
+  "steps": [
+   "Divide the three numbers by 3 and look at what is left over.",
+   "10 leaves 1 and 14 leaves 2 when divided by 3. So p, p + 10 and p + 14 leave three different remainders.",
+   "That means one of the three is always a multiple of 3.",
+   "The only prime that is a multiple of 3 is 3 itself. So one of the three numbers must be 3.",
+   "p + 10 and p + 14 are bigger than 3, so p = 3. This gives 3, 13 and 17, all prime.",
+   "So the number of values of p is 1."
+  ],
+  "wrong": {
+   "0": "0 forgets that p = 3 works, because 3, 13 and 17 are all prime.",
+   "2": "2 may come from a number like p = 7, but then p + 14 = 21 = 3 × 7, so it fails.",
+   "4": "4 cannot happen, because every p except 3 makes one of the three numbers divide by 3."
+  },
+  "tip": "For “p, p + something, p + something” questions, try p = 3 and think about division by 3."
+ },
+ "number-system-primes-8": {
+  "answer": "29",
+  "ask": "Boxes are numbered 1 to 50. A prime box gets a pen, and the box just after a prime gets a chocolate. We must count boxes with at least one gift.",
+  "steps": [
+   "There are 15 primes up to 50: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43 and 47.",
+   "So 15 boxes get a pen.",
+   "The boxes one more than these primes get a chocolate. The last one is box 48, so that is also 15 boxes.",
+   "Some box may get both. It must be a prime that comes right after another prime.",
+   "Only 2 and 3 are next to each other, so only box 3 gets both.",
+   "Boxes with a gift = 15 + 15 − 1 = 29."
+  ],
+  "wrong": {
+   "15": "15 counts only the pen boxes and forgets the chocolate boxes.",
+   "28": "28 takes away 2 for overlap, but only box 3 has both gifts.",
+   "30": "30 is 15 + 15. It counts box 3 two times."
+  },
+  "tip": "In “at least one” counting, add the two groups and subtract the common part once.",
+  "words": [
+   [
+    "at least one",
+    "one or more"
+   ]
+  ]
+ },
+ "number-system-primes-9": {
+  "answer": "31",
+  "ask": "Three cousins have whole number ages, each more than 1. The ages multiply to 1,001. We must add the ages.",
+  "steps": [
+   "We need to split 1,001 into three factors, so we find its prime factors.",
+   "2, 3 and 5 do not divide 1,001. But 7 does: 1,001 ÷ 7 = 143.",
+   "Next, 143 = 11 × 13.",
+   "So 1,001 = 7 × 11 × 13. There are exactly three primes, so these are the three ages.",
+   "Their sum is 7 + 11 + 13 = 31."
+  ],
+  "wrong": {
+   "29": "29 cannot be made. The only three ages above 1 with product 1,001 are 7, 11 and 13, and they add to 31.",
+   "33": "33 is 13 + 13 + 7, but 13 × 13 × 7 = 1,183, not 1,001.",
+   "41": "41 is too big. No other set of three ages above 1 has product 1,001, so the total must be 31."
+  },
+  "tip": "Remember that 1,001 = 7 × 11 × 13. It appears often in exams.",
+  "words": [
+   [
+    "whole number",
+    "a number with no fraction part"
+   ]
+  ]
+ },
+ "number-system-primes-10": {
+  "answer": "4",
+  "ask": "We look at numbers from 1 to 100. We must count those that have exactly three factors.",
+  "steps": [
+   "Factors usually come in pairs, so most numbers have an even count of factors.",
+   "A count of exactly three happens only for the square of a prime. For example, 9 has factors 1, 3 and 9.",
+   "So we need primes whose squares are 100 or less.",
+   "These are 2² = 4, 3² = 9, 5² = 25 and 7² = 49. The next one, 11² = 121, is too big.",
+   "So 4 numbers can open the lock."
+  ],
+  "wrong": {
+   "3": "3 misses one square. All four of 4, 9, 25 and 49 are needed.",
+   "5": "5 may come from adding 1 to the list, but 1 has only one factor.",
+   "10": "10 counts all perfect squares. Squares like 16 and 36 have more than three factors."
+  },
+  "tip": "“Exactly three factors” always means “square of a prime”.",
+  "words": [
+   [
+    "factor",
+    "a number that divides another number exactly"
+   ]
+  ]
+ },
+ "number-system-divisibility-1": {
+  "answer": "5,432",
+  "ask": "We have four numbers. We must find the one that 8 divides with nothing left over.",
+  "steps": [
+   "1,000 is a multiple of 8. So only the last three digits of a number matter.",
+   "For 5,432 the last three digits are 432, and 8 × 54 = 432. So it works.",
+   "For the others the last three digits are 434, 436 and 438.",
+   "These are 2, 4 and 6 more than 432, so 8 cannot divide them.",
+   "The answer is 5,432."
+  ],
+  "wrong": {
+   "5,434": "5,434 leaves 2 when divided by 8. It only passes the test for 2.",
+   "5,436": "5,436 passes the test for 4, since 36 divides by 4. But it leaves 4 when divided by 8.",
+   "5,438": "5,438 leaves 6 when divided by 8. It is even, but that is not enough."
+  },
+  "tip": "For 2 look at one last digit, for 4 look at two, and for 8 look at three.",
+  "words": [
+   [
+    "divisible by",
+    "can be divided with no remainder"
+   ]
+  ]
+ },
+ "number-system-divisibility-2": {
+  "answer": "8",
+  "ask": "We must add the smallest possible number to 1,234 so that 9 divides the result.",
+  "steps": [
+   "A number divides by 9 when the sum of its digits divides by 9.",
+   "The digit sum of 1,234 is 1 + 2 + 3 + 4 = 10.",
+   "The next multiple of 9 after 10 is 18.",
+   "So we must add 18 − 10 = 8.",
+   "Check: 1,234 + 8 = 1,242, and 9 × 138 = 1,242. The answer is 8."
+  ],
+  "wrong": {
+   "1": "1 is what 1,234 leaves when divided by 9. That is the number to subtract, not to add.",
+   "5": "5 gives 1,239, with digit sum 15. That divides by 3 but not by 9.",
+   "7": "7 gives 1,241, with digit sum 8. That does not divide by 9."
+  },
+  "tip": "Number to add = 9 − remainder. Here the remainder is 1, so add 8.",
+  "words": [
+   [
+    "least",
+    "smallest"
+   ]
+  ]
+ },
+ "number-system-divisibility-3": {
+  "answer": "3",
+  "ask": "In the number 6d4, d is a missing digit. We must count how many digits d make the number divisible by 3.",
+  "steps": [
+   "A number divides by 3 when its digit sum divides by 3.",
+   "The digit sum is 6 + d + 4 = 10 + d.",
+   "d is a single digit from 0 to 9, so the sum runs from 10 to 19.",
+   "The multiples of 3 in this range are 12, 15 and 18.",
+   "So d can be 2, 5 or 8. That is 3 values."
+  ],
+  "wrong": {
+   "2": "2 misses one of the digits. All of 2, 5 and 8 work.",
+   "4": "4 is one too many. The next value would be d = 11, which is not a single digit.",
+   "5": "5 is one of the values of d, but the question asks how many values there are."
+  },
+  "tip": "Good digits come in steps of 3. Find the first one and keep adding 3."
+ },
+ "number-system-divisibility-4": {
+  "answer": "9,944",
+  "ask": "We must find the biggest number with four digits that 88 divides exactly.",
+  "steps": [
+   "The biggest four-digit number is 9,999.",
+   "Divide it by 88. We have 88 × 113 = 9,944.",
+   "What is left over is 9,999 − 9,944 = 55.",
+   "Take away this remainder to reach the last multiple of 88.",
+   "The answer is 9,944."
+  ],
+  "wrong": {
+   "9,988": "9,988 is 44 more than 9,944. It is half a step of 88, so 88 does not divide it.",
+   "9,968": "9,968 is only 24 more than 9,944, so 88 does not divide it.",
+   "9,900": "9,900 is divisible by 11 but not by 8, so it is not a multiple of 88."
+  },
+  "tip": "88 = 8 × 11. In the exam, test the options for 8 using the last three digits, then test for 11."
+ },
+ "number-system-divisibility-5": {
+  "answer": "8",
+  "ask": "In 4x573y, the letters x and y are missing digits. The number divides by 72, and we must find x + y.",
+  "steps": [
+   "72 = 8 × 9, and 8 and 9 share no factor. So the number must pass both tests.",
+   "Test for 8: the last three digits are 73y. Among 730 to 739, only 736 divides by 8, because 8 × 92 = 736.",
+   "So y = 6.",
+   "Test for 9: the digit sum is 4 + x + 5 + 7 + 3 + 6 = 25 + x.",
+   "The next multiple of 9 is 27, so x = 2.",
+   "Therefore x + y = 2 + 6 = 8."
+  ],
+  "wrong": {
+   "6": "6 is only the value of y. We still need to add x = 2.",
+   "9": "9 would need x = 3, but then the digit sum is 28, which 9 does not divide.",
+   "12": "12 would need x = 6, giving digit sum 31. That does not divide by 9."
+  },
+  "tip": "Solve the 8 test first, because it fixes y without knowing x."
+ },
+ "number-system-divisibility-6": {
+  "answer": "₹511",
+  "ask": "72 calculators cost a five-digit total where the first and last digits are lost. The digits are _679_. We must find the price of one.",
+  "steps": [
+   "Each price is a whole number, so the total divides by 72. That means it divides by 8 and by 9.",
+   "Test for 8: the last three digits are 79_. Only 792 divides by 8, so the last digit is 2.",
+   "Test for 9: the digit sum is a + 6 + 7 + 9 + 2 = a + 24, where a is the first digit.",
+   "The next multiple of 9 is 27, so a = 3.",
+   "The total is 36,792.",
+   "One calculator costs 36,792 ÷ 72 = ₹511."
+  ],
+  "wrong": {
+   "₹501": "₹501 gives 501 × 72 = 36,072. The middle digits 679 do not appear.",
+   "₹521": "₹521 gives 521 × 72 = 37,512, which does not match the bill.",
+   "₹611": "₹611 gives 611 × 72 = 43,992, which does not match either."
+  },
+  "tip": "In the exam, multiply each price by 72 and see which total has 679 in the middle.",
+  "words": [
+   [
+    "faded",
+    "became too weak to read"
+   ]
+  ]
+ },
+ "number-system-divisibility-7": {
+  "answer": "68",
+  "ask": "Tickets go from 100 to 500. A winner divides by 4 but not by 6. We must count the winners.",
+  "steps": [
+   "Count multiples of 4 from 100 to 500. They are 4 × 25 up to 4 × 125.",
+   "That gives 125 − 25 + 1 = 101 numbers.",
+   "We must remove those that also divide by 6. A number that divides by 4 and 6 divides by their LCM, which is 12.",
+   "Multiples of 12 in the range are 12 × 9 = 108 up to 12 × 41 = 492.",
+   "That gives 41 − 9 + 1 = 33 numbers.",
+   "Winners = 101 − 33 = 68."
+  ],
+  "wrong": {
+   "34": "34 does not come from the right counting. Winners are two out of every three multiples of 4, so there are about 67 of them.",
+   "67": "67 comes from counting the multiples of 4 as 125 − 25 = 100, without adding 1. Then 100 − 33 = 67.",
+   "101": "101 counts all multiples of 4 and forgets to remove the multiples of 12."
+  },
+  "tip": "When you count from first to last multiple, always add 1.",
+  "words": [
+   [
+    "LCM",
+    "the smallest number that both numbers divide"
+   ]
+  ]
+ },
+ "number-system-divisibility-8": {
+  "answer": "10",
+  "ask": "A pass number looks like 5ab5, where a and b are digits. We must count how many of these divide by 11.",
+  "steps": [
+   "For 11, take the digits from the right and use plus, minus, plus, minus. The result must be 0 or a multiple of 11.",
+   "For 5ab5 this is 5 − b + a − 5 = a − b.",
+   "a and b are single digits, so a − b is between −9 and 9.",
+   "The only multiple of 11 in that range is 0. So a = b.",
+   "a can be any digit from 0 to 9, and b is the same. That is 10 passes."
+  ],
+  "wrong": {
+   "9": "9 forgets the case a = b = 0, which gives 5005 = 11 × 455.",
+   "11": "11 is the divisor in the question, not the count. There are only 10 digits.",
+   "20": "20 is two times the real count. Since b must equal a, each of the 10 digits gives only one pass."
+  },
+  "tip": "A pattern like 5005, 5115, 5225 goes up by 110 each time, and each one divides by 11."
+ },
+ "number-system-divisibility-9": {
+  "answer": "945",
+  "ask": "A three-digit number divides by 5, 7 and 9. Its digits add to 18. We must find the number.",
+  "steps": [
+   "5, 7 and 9 share no common factor. So the number is a multiple of 5 × 7 × 9 = 315.",
+   "The three-digit multiples of 315 are 315, 630 and 945.",
+   "Find the digit sums: 3 + 1 + 5 = 9, then 6 + 3 + 0 = 9, then 9 + 4 + 5 = 18.",
+   "Only 945 has digit sum 18, so her number is 945."
+  ],
+  "wrong": {
+   "315": "315 divides by all three, but its digits add to 9 only.",
+   "630": "630 divides by all three, but its digits add to 9 only.",
+   "990": "990 has digit sum 18, but 7 does not divide it."
+  },
+  "tip": "In the exam, check the digit sum of each option first, then test 7 on the ones left.",
+  "words": [
+   [
+    "exactly",
+    "with nothing left over"
+   ]
+  ]
+ },
+ "number-system-divisibility-10": {
+  "answer": "100",
+  "ask": "There are 1,00,000 leaflets. The number used must share equally among 12, 15 or 18 schools. We must find how many are left out.",
+  "steps": [
+   "The used number must divide by 12, 15 and 18. So it is a multiple of their LCM.",
+   "12 = 2² × 3, 15 = 3 × 5 and 18 = 2 × 3². The LCM is 2² × 3² × 5 = 180.",
+   "Divide 1,00,000 by 180. We get 180 × 555 = 99,900.",
+   "This is the largest multiple of 180 that fits.",
+   "Leaflets left out = 1,00,000 − 99,900 = 100."
+  ],
+  "wrong": {
+   "60": "60 would use 99,940 leaflets, and 180 does not divide that number.",
+   "80": "80 would use 99,920, which is not a multiple of 180.",
+   "120": "120 would use 99,880, which is 20 short of 99,900 and is not a multiple of 180."
+  },
+  "tip": "“Equally among 12, 15 or 18” means think of the LCM.",
+  "words": [
+   [
+    "leave out",
+    "not use"
+   ]
+  ]
+ },
+ "number-system-unit-digits-1": {
+  "answer": "8",
+  "ask": "We must find the last digit of 2 multiplied by itself 51 times.",
+  "steps": [
+   "The last digits of powers of 2 repeat in a cycle: 2, 4, 8, 6.",
+   "The cycle has 4 numbers, so we divide the power by 4.",
+   "51 = 4 × 12 + 3, so the remainder is 3.",
+   "Remainder 3 means take the 3rd number of the cycle.",
+   "The unit digit is 8."
+  ],
+  "wrong": {
+   "2": "2 is the 1st number of the cycle. It fits a remainder of 1.",
+   "4": "4 is the 2nd number of the cycle. It fits a remainder of 2.",
+   "6": "6 is the 4th number of the cycle. It fits a remainder of 0."
+  },
+  "tip": "Only the last two digits of the power are needed to find the remainder by 4.",
+  "words": [
+   [
+    "unit digit",
+    "the last digit of a number"
+   ]
+  ]
+ },
+ "number-system-unit-digits-2": {
+  "answer": "0",
+  "ask": "We add two big powers of 264. We only need the last digit of the sum.",
+  "steps": [
+   "Only the last digit of 264 matters, and that is 4.",
+   "Powers of 4 end in 4, 6, 4, 6 and so on. Odd powers end in 4 and even powers end in 6.",
+   "The power 102 is even, so 264¹⁰² ends in 6.",
+   "The power 103 is odd, so 264¹⁰³ ends in 4.",
+   "6 + 4 = 10, so the last digit of the sum is 0."
+  ],
+  "wrong": {
+   "4": "4 is the last digit of the second power only. We still must add the first.",
+   "6": "6 is the last digit of the first power only. We still must add the second.",
+   "8": "8 would come from 4 + 4, which treats both powers as odd."
+  },
+  "tip": "One power of 4 plus the next power of 4 always ends in 0, because the digits are 4 and 6."
+ },
+ "number-system-unit-digits-3": {
+  "answer": "3",
+  "ask": "We add the factorials from 1! to 50!. We want only the last digit of the total.",
+  "steps": [
+   "n! means 1 × 2 × 3 up to n.",
+   "From 5! = 120 onwards, every factorial has both 2 and 5 inside, so it ends in 0.",
+   "These big ones do not change the last digit.",
+   "So we only add 1! + 2! + 3! + 4! = 1 + 2 + 6 + 24 = 33.",
+   "The unit digit is 3."
+  ],
+  "wrong": {
+   "0": "0 looks only at the big factorials and forgets the first four.",
+   "1": "1 comes from the last digits of 1! alone. The other small factorials must be added too.",
+   "9": "9 is 1 + 2 + 6, which ends in 9. It leaves out 4! = 24."
+  },
+  "tip": "In factorial sums, stop as soon as the terms start ending in 0.",
+  "words": [
+   [
+    "factorial",
+    "the product of all whole numbers from 1 up to that number"
+   ]
+  ]
+ },
+ "number-system-unit-digits-4": {
+  "answer": "4",
+  "ask": "We multiply a power of 7 by a power of 8. We need the last digit of the result.",
+  "steps": [
+   "Powers of 7 end in 7, 9, 3, 1 and then repeat.",
+   "123 = 4 × 30 + 3, so take the 3rd value. 7¹²³ ends in 3.",
+   "Powers of 8 end in 8, 4, 2, 6 and then repeat.",
+   "45 = 4 × 11 + 1, so take the 1st value. 8⁴⁵ ends in 8.",
+   "Multiply the last digits: 3 × 8 = 24. So the unit digit is 4."
+  ],
+  "wrong": {
+   "2": "2 would come from using 9 for the power of 7, since 9 × 8 = 72. The remainder is 3, not 2.",
+   "6": "6 would come from using 2 for the power of 8, since 3 × 2 = 6. The remainder is 1, not 3.",
+   "8": "8 is only the last digit of 8⁴⁵. The power of 7 must be used too."
+  },
+  "tip": "Handle each power alone, then multiply only the two last digits."
+ },
+ "number-system-unit-digits-5": {
+  "answer": "5",
+  "ask": "We raise each number 1 to 9 to the power 5 and add the results. We want the last digit of the total.",
+  "steps": [
+   "Last digits repeat every 4 powers.",
+   "Power 5 is one more than 4, so it gives the same last digit as power 1.",
+   "For example, 2⁵ = 32 ends in 2, and 3⁵ = 243 ends in 3.",
+   "So the last digit of the total is the same as for 1 + 2 + up to 9.",
+   "That sum is 9 × 10 ÷ 2 = 45. The last digit is 5."
+  ],
+  "wrong": {
+   "0": "0 would need the last digits to add to a round number, but 1 to 9 add to 45.",
+   "1": "1 is only the value of the first term, 1⁵. All nine terms must be added.",
+   "9": "9 is the last digit of 9⁵ only. All nine terms must be added."
+  },
+  "tip": "For every number, n⁵ ends in the same digit as n."
+ },
+ "number-system-unit-digits-6": {
+  "answer": "0",
+  "ask": "We add 3²⁰²⁵ and 7²⁰²⁵. The calculator shows only the last digit of the sum.",
+  "steps": [
+   "Powers of 3 end in 3, 9, 7, 1 and repeat.",
+   "Powers of 7 end in 7, 9, 3, 1 and repeat.",
+   "Divide the power by 4. 2,025 = 4 × 506 + 1, so the remainder is 1.",
+   "Take the 1st value of each cycle. 3²⁰²⁵ ends in 3 and 7²⁰²⁵ ends in 7.",
+   "3 + 7 = 10, so the calculator shows 0."
+  ],
+  "wrong": {
+   "4": "4 would come from 7 + 7 = 14, using the 3rd value for the power of 3. The remainder is 1, so use the 1st value.",
+   "6": "6 would come from 3 + 3, using the 3rd value for the power of 7. The remainder is 1, so it ends in 7.",
+   "8": "8 would come from 9 + 9 = 18, using the 2nd values. That fits remainder 2, not 1."
+  },
+  "tip": "When the power is odd, the last digits of 3ⁿ and 7ⁿ always add to 10.",
+  "words": [
+   [
+    "result",
+    "the answer of a calculation"
+   ]
+  ]
+ },
+ "number-system-unit-digits-7": {
+  "answer": "5",
+  "ask": "We multiply all odd numbers from 1 to 99. We want the last digit of this very big product.",
+  "steps": [
+   "The list 1, 3, 5, 7 up to 99 contains 5.",
+   "So the product is a multiple of 5. It must end in 0 or 5.",
+   "To end in 0 it must also have a factor 2.",
+   "All the numbers are odd, so there is no factor 2. The product is odd.",
+   "An odd multiple of 5 ends in 5."
+  ],
+  "wrong": {
+   "0": "0 needs an even number in the product, and there is none.",
+   "1": "1 is impossible, because a multiple of 5 cannot end in 1.",
+   "9": "9 is impossible, because a multiple of 5 cannot end in 9."
+  },
+  "tip": "A product of odd numbers that includes 5 always ends in 5.",
+  "words": [
+   [
+    "product",
+    "answer of a multiplication"
+   ]
+  ]
+ },
+ "number-system-unit-digits-8": {
+  "answer": "10",
+  "ask": "n goes from 1 to 40. We must count how many times 2ⁿ has last digit 6.",
+  "steps": [
+   "Powers of 2 end in 2, 4, 8, 6 and then repeat.",
+   "The digit 6 is the 4th place of this cycle.",
+   "So 2ⁿ ends in 6 only when n is 4, 8, 12 and so on, up to 40.",
+   "There are 40 ÷ 4 = 10 such values.",
+   "The answer is 10."
+  ],
+  "wrong": {
+   "8": "8 misses two of the multiples of 4. From 4 to 40 there are ten of them.",
+   "9": "9 usually comes from leaving out n = 40, but 40 is included.",
+   "20": "20 counts every even n. Even values like n = 2 give 4, not 6."
+  },
+  "tip": "Each full block of 4 powers gives each last digit once."
+ },
+ "number-system-unit-digits-9": {
+  "answer": "6",
+  "ask": "We multiply two powers and then take away a third power. We want the last digit of the result.",
+  "steps": [
+   "347²³ ends like 7²³. The cycle of 7 is 7, 9, 3, 1.",
+   "23 = 4 × 5 + 3, so it ends in 3.",
+   "4⁵⁶ has an even power, so it ends in 6.",
+   "The product ends like 3 × 6 = 18, so it ends in 8.",
+   "2⁴¹: 41 = 4 × 10 + 1, so it ends in 2.",
+   "Now 8 − 2 = 6. The product is far bigger than 2⁴¹, so this is safe. The unit digit is 6."
+  ],
+  "wrong": {
+   "2": "2 is the last digit of 2⁴¹ only. It still has to be taken away from the product.",
+   "4": "4 would come from 8 − 4, using 4 as the last digit of 2⁴¹. The remainder is 1, so it is 2.",
+   "8": "8 is the last digit of the product only. The last part was not subtracted."
+  },
+  "tip": "Work one power at a time and keep only last digits."
+ },
+ "number-system-unit-digits-10": {
+  "answer": "3",
+  "ask": "The number is 7 raised to the power 3⁵. We need its last digit.",
+  "steps": [
+   "First find the power. 3⁵ = 3 × 3 × 3 × 3 × 3 = 243.",
+   "So the number is 7²⁴³.",
+   "Powers of 7 end in 7, 9, 3, 1 and repeat every 4.",
+   "243 = 4 × 60 + 3, so the remainder is 3.",
+   "The 3rd value of the cycle is 3. So the unit digit is 3."
+  ],
+  "wrong": {
+   "1": "1 is the 4th value. It would need a power that divides by 4 exactly.",
+   "7": "7 is the 1st value. It would need remainder 1.",
+   "9": "9 is the 2nd value. It would need remainder 2."
+  },
+  "tip": "In a tower of powers, work out the top part first, then find its remainder by 4."
+ },
+ "number-system-remainders-1": {
+  "answer": "4",
+  "ask": "We must find what is left over when 47 × 53 × 61 is divided by 9. We do not need to find the big product.",
+  "steps": [
+   "In a product, each number can be replaced by its own remainder.",
+   "47 − 45 = 2, 53 − 45 = 8 and 61 − 54 = 7.",
+   "Multiply the remainders: 2 × 8 × 7 = 112.",
+   "9 × 12 = 108, and 112 − 108 = 4.",
+   "The remainder is 4."
+  ],
+  "wrong": {
+   "2": "2 is only the remainder of 47. The other two numbers must be used.",
+   "5": "5 is the value you get by going the wrong way, since 9 − 4 = 5.",
+   "7": "7 is only the remainder of 61. The other two numbers must be used."
+  },
+  "tip": "For 9, the digit sum gives the remainder: 4 + 7 = 11, which leaves 2.",
+  "words": [
+   [
+    "remainder",
+    "what is left over after dividing"
+   ]
+  ]
+ },
+ "number-system-remainders-2": {
+  "answer": "1",
+  "ask": "We need the remainder when 7 multiplied by itself 84 times is divided by 8.",
+  "steps": [
+   "7 is one less than 8. So 7 behaves like −1 when we divide by 8.",
+   "So 7⁸⁴ behaves like (−1)⁸⁴.",
+   "−1 to an even power is +1.",
+   "So the remainder is 1.",
+   "Quick check: 7² = 49 = 48 + 1, so every pair of 7s leaves 1."
+  ],
+  "wrong": {
+   "3": "3 is not possible, because powers of 7 leave only 7 or 1 when divided by 8.",
+   "5": "5 is not possible for the same reason. The remainders only switch between 7 and 1.",
+   "7": "7 is the remainder for an odd power. Here 84 is even."
+  },
+  "tip": "Divisor one more than the base: even power leaves 1, odd power leaves the base."
+ },
+ "number-system-remainders-3": {
+  "answer": "5",
+  "ask": "A number leaves 29 when divided by 56. We must find what it leaves when divided by 8.",
+  "steps": [
+   "Write the number as 56 × k + 29, where k is some whole number.",
+   "56 = 8 × 7, so the part 56 × k divides by 8 with nothing left.",
+   "Only the 29 matters.",
+   "8 × 3 = 24, and 29 − 24 = 5. The remainder is 5."
+  ],
+  "wrong": {
+   "3": "3 is how many times 8 goes into 29. It is the quotient, not the remainder.",
+   "1": "1 is the remainder of 29 when divided by 7, not by 8.",
+   "7": "7 is 56 ÷ 8. It is not a remainder of 29."
+  },
+  "tip": "If the new divisor divides the old divisor, just divide the old remainder by the new divisor.",
+  "words": [
+   [
+    "quotient",
+    "how many times the divisor goes in"
+   ]
+  ]
+ },
+ "number-system-remainders-4": {
+  "answer": "2",
+  "ask": "We need the remainder when 3 to the power 50 is divided by 7.",
+  "steps": [
+   "7 is a prime and does not divide 3. So 3⁶ leaves remainder 1.",
+   "Check: 3⁶ = 729, and 7 × 104 = 728.",
+   "Split the power into groups of 6: 50 = 6 × 8 + 2.",
+   "All the groups of 6 leave 1, so only 3² is left.",
+   "3² = 9, and 9 − 7 = 2. The remainder is 2."
+  ],
+  "wrong": {
+   "1": "1 would be right for 3⁴⁸. Two more 3s are still left.",
+   "3": "3 would fit 3⁴⁹, which has only one extra 3.",
+   "5": "5 is the remainder of 3⁵, so it uses the wrong leftover power."
+  },
+  "tip": "For a prime p, cut the power into blocks of p − 1 and keep only what is left."
+ },
+ "number-system-remainders-5": {
+  "answer": "88",
+  "ask": "The number of buns is between 60 and 100. Packing by 5 leaves 3, and packing by 7 leaves 4. We must find the number.",
+  "steps": [
+   "“7 to a box, 4 left over” means the number is 7 × k + 4.",
+   "Between 60 and 100 these are 60, 67, 74, 81, 88 and 95.",
+   "“5 to a box, 3 left over” means the number must end in 3 or 8.",
+   "In our list only 88 ends in 3 or 8.",
+   "Check: 88 = 5 × 17 + 3 and 88 = 7 × 12 + 4. So he has 88 buns."
+  ],
+  "wrong": {
+   "67": "67 leaves 4 by 7, but leaves 2 by 5.",
+   "78": "78 leaves 3 by 5, but leaves 1 by 7.",
+   "93": "93 leaves 3 by 5, but leaves 2 by 7."
+  },
+  "tip": "In the exam, just test each option with both conditions. Start with the 5 test, since it only needs the last digit.",
+  "words": [
+   [
+    "left over",
+    "remaining after packing"
+   ]
+  ]
+ },
+ "number-system-remainders-6": {
+  "answer": "4,848",
+  "ask": "The divisor is 12 times the quotient and also 5 times the remainder. The remainder is 48. We must find the number that was divided.",
+  "steps": [
+   "Divisor = 5 × remainder = 5 × 48 = 240.",
+   "The divisor is 12 times the quotient, so quotient = 240 ÷ 12 = 20.",
+   "Division rule: number = divisor × quotient + remainder.",
+   "Number = 240 × 20 + 48 = 4,800 + 48 = 4,848.",
+   "The answer is 4,848."
+  ],
+  "wrong": {
+   "4,800": "4,800 is divisor × quotient only. The remainder 48 was not added.",
+   "5,088": "5,088 is 4,848 + 240. It adds one extra divisor.",
+   "2,448": "2,448 is 240 × 10 + 48. It uses 10 as the quotient, but the quotient is 20."
+  },
+  "tip": "Always end with “+ remainder”. The number must be a little more than a clean multiple.",
+  "words": [
+   [
+    "divisor",
+    "the number you divide by"
+   ],
+   [
+    "quotient",
+    "how many times it goes in"
+   ]
+  ]
+ },
+ "number-system-remainders-7": {
+  "answer": "9",
+  "ask": "We add all factorials from 1! to 100!. We must find the remainder when this total is divided by 12.",
+  "steps": [
+   "4! = 24, and 12 divides 24.",
+   "Every bigger factorial contains 4!, so 12 divides all of them too.",
+   "So from 4! to 100! every term leaves remainder 0.",
+   "Only 1! + 2! + 3! = 1 + 2 + 6 = 9 is left.",
+   "9 is smaller than 12, so the remainder is 9."
+  ],
+  "wrong": {
+   "0": "0 looks only at the big factorials and forgets the first three.",
+   "3": "3 is 1! + 2! only. It leaves out 3! = 6, which 12 does not divide.",
+   "6": "6 is only the value of 3!. The first two terms must be added."
+  },
+  "tip": "Find the first factorial that the divisor divides. Add only the ones before it."
+ },
+ "number-system-remainders-8": {
+  "answer": "2",
+  "ask": "A number leaves 19 when divided by 36. We double it and divide by 12. We must find the new remainder.",
+  "steps": [
+   "Write the number as 36 × k + 19.",
+   "Doubled, it is 72 × k + 38.",
+   "72 = 12 × 6, so the first part divides by 12 exactly.",
+   "Only 38 matters. 12 × 3 = 36, and 38 − 36 = 2.",
+   "The new remainder is 2."
+  ],
+  "wrong": {
+   "7": "7 is the remainder of 19 by 12. It forgets to double the number.",
+   "1": "1 is what 19 leaves by 6 or by 9, but we need 38 divided by 12.",
+   "10": "10 is 12 − 2. It goes the wrong way from the next multiple of 12."
+  },
+  "tip": "Put the smallest value, 19, in place of the number. Double it to get 38 and divide by 12.",
+  "words": [
+   [
+    "doubled",
+    "made two times as big"
+   ]
+  ]
+ },
+ "number-system-remainders-9": {
+  "answer": "7 pm",
+  "ask": "A machine starts at 10 am and runs 3⁵⁰ hours. We must find the clock time when it stops.",
+  "steps": [
+   "The clock shows the same time every 24 hours. So we need the remainder of 3⁵⁰ divided by 24.",
+   "Look at small powers: 3 leaves 3, 9 leaves 9, 27 leaves 3, and 81 leaves 9.",
+   "So odd powers leave 3 and even powers leave 9.",
+   "50 is even, so the remainder is 9.",
+   "Nine hours after 10 am is 7 pm."
+  ],
+  "wrong": {
+   "1 pm": "1 pm is 3 hours after 10 am. That fits an odd power.",
+   "10 am": "10 am would mean 24 divides 3⁵⁰, which is impossible since 3⁵⁰ is odd.",
+   "5 am": "5 am is 19 hours after 10 am, but powers of 3 leave only 3 or 9 by 24."
+  },
+  "tip": "In clock questions, divide by 24 and move forward by the remainder.",
+  "words": [
+   [
+    "without stopping",
+    "non stop"
+   ]
+  ]
+ },
+ "number-system-remainders-10": {
+  "answer": "Tuesday",
+  "ask": "Today is Monday. We must find the day after 2⁶⁰ days.",
+  "steps": [
+   "Days of the week repeat every 7 days. So we need the remainder of 2⁶⁰ divided by 7.",
+   "2³ = 8, and 8 leaves 1 when divided by 7.",
+   "2⁶⁰ = (2³)²⁰, so it is 8 multiplied by itself 20 times.",
+   "Each 8 acts like 1, so the remainder is 1.",
+   "One day after Monday is Tuesday."
+  ],
+  "wrong": {
+   "Monday": "Monday would need remainder 0, but 7 does not divide any power of 2.",
+   "Wednesday": "Wednesday is 2 days ahead. That would fit 2⁶¹, not 2⁶⁰.",
+   "Thursday": "Thursday is 3 days ahead. Powers of 2 leave only 1, 2 or 4 by 7."
+  },
+  "tip": "Find a power that is one more than 7, here 8, and use it to shrink the big power."
+ },
+ "number-system-factors-1": {
+  "answer": "15",
+  "ask": "We must count all the numbers that divide 144 exactly.",
+  "steps": [
+   "Write 144 as primes: 144 = 16 × 9 = 2⁴ × 3².",
+   "A factor can use 2 zero to 4 times. That is 5 choices.",
+   "A factor can use 3 zero to 2 times. That is 3 choices.",
+   "Multiply the choices: 5 × 3 = 15.",
+   "So 144 has 15 factors."
+  ],
+  "wrong": {
+   "12": "12 does not come from the right rule. It may come from (4 + 2) × 2, but we must add 1 to each power and multiply.",
+   "14": "14 leaves out one factor. A square like 144 always has an odd number of factors.",
+   "18": "18 is (5 + 1) × (2 + 1), which adds 1 too many to the power of 2."
+  },
+  "tip": "Add 1 to each power and multiply. A perfect square must give an odd answer.",
+  "words": [
+   [
+    "factor",
+    "a number that divides another exactly"
+   ]
+  ]
+ },
+ "number-system-factors-2": {
+  "answer": "4",
+  "ask": "We must count only the odd factors of 240.",
+  "steps": [
+   "Write 240 as primes: 240 = 2⁴ × 3 × 5.",
+   "An odd factor cannot contain any 2.",
+   "So we remove 2⁴ and look at 3 × 5.",
+   "The count is (1 + 1) × (1 + 1) = 4.",
+   "The odd factors are 1, 3, 5 and 15, so the answer is 4."
+  ],
+  "wrong": {
+   "5": "5 is the number of choices for the power of 2, not the number of odd factors.",
+   "8": "8 would need a third odd prime. There are only 3 and 5.",
+   "16": "16 counts only the even factors, since 240 has 20 factors and 20 − 4 = 16."
+  },
+  "tip": "For odd factors, throw away the 2s first."
+ },
+ "number-system-factors-3": {
+  "answer": "56",
+  "ask": "We must add up every factor of 28, including 1 and 28.",
+  "steps": [
+   "Find factor pairs: 1 × 28, 2 × 14 and 4 × 7.",
+   "So the factors are 1, 2, 4, 7, 14 and 28.",
+   "Add them: 1 + 2 + 4 + 7 + 14 + 28 = 56.",
+   "Check with primes: 28 = 2² × 7, and (1 + 2 + 4) × (1 + 7) = 56."
+  ],
+  "wrong": {
+   "28": "28 is the sum without 28 itself. The question asks for all factors.",
+   "48": "48 is 56 − 8. It comes from missing factors, such as 1 and 7.",
+   "54": "54 is 56 − 2. It comes from leaving out the factor 2."
+  },
+  "tip": "28 is a perfect number, so the sum of all its factors is twice the number."
+ },
+ "number-system-factors-4": {
+  "answer": "2",
+  "ask": "We multiply 72 by a small number to get a perfect square. We must find the smallest such number.",
+  "steps": [
+   "Write 72 as primes: 72 = 2³ × 3².",
+   "In a perfect square, every prime has an even power.",
+   "The power of 3 is 2, which is already even.",
+   "The power of 2 is 3, which is odd. One more 2 makes it 4.",
+   "So multiply by 2. Check: 72 × 2 = 144 = 12². The answer is 2."
+  ],
+  "wrong": {
+   "3": "3 gives 216, which is not a square. It makes the power of 3 odd.",
+   "6": "6 gives 432, which is not a square, because the power of 3 becomes odd.",
+   "8": "8 gives 576, which is a square, but 8 is not the smallest choice."
+  },
+  "tip": "Multiply by each prime that has an odd power, once.",
+  "words": [
+   [
+    "perfect square",
+    "a number like 4, 9 or 144 made by a number times itself"
+   ]
+  ]
+ },
+ "number-system-factors-5": {
+  "answer": "18",
+  "ask": "We look at the factors of 1,080. We must count only those that 6 divides.",
+  "steps": [
+   "Write 1,080 as primes: 1,080 = 2³ × 3³ × 5.",
+   "A factor divisible by 6 needs at least one 2 and at least one 3.",
+   "So the power of 2 can be 1, 2 or 3. That is 3 choices.",
+   "The power of 3 can be 1, 2 or 3. That is 3 choices.",
+   "The power of 5 can be 0 or 1. That is 2 choices.",
+   "Total = 3 × 3 × 2 = 18."
+  ],
+  "wrong": {
+   "14": "14 is what remains from 32 after taking away 18. Those are the factors that 6 does not divide.",
+   "16": "16 does not match any count here. The choices 3, 3 and 2 multiply to 18.",
+   "32": "32 counts all factors, (3 + 1) × (3 + 1) × (1 + 1), and ignores the 6."
+  },
+  "tip": "Divide 1,080 by 6 and count the factors of what is left. 180 has 18 factors."
+ },
+ "number-system-factors-6": {
+  "answer": "10",
+  "ask": "100 lockers start closed. Each student flips the lockers that are multiples of his own number. We must count the open lockers at the end.",
+  "steps": [
+   "Locker n is flipped by each student whose number divides n. So it is flipped once per factor.",
+   "It ends open only if it is flipped an odd number of times.",
+   "Factors come in pairs, so most numbers have an even count.",
+   "Perfect squares have one factor paired with itself, so their count is odd.",
+   "The squares up to 100 are 1, 4, 9, 16, 25, 36, 49, 64, 81 and 100.",
+   "So 10 lockers are open."
+  ],
+  "wrong": {
+   "9": "9 forgets one square, usually locker 1, which only student 1 touches.",
+   "25": "25 counts the primes below 100, but a prime locker is flipped twice and ends closed.",
+   "50": "50 guesses that half the lockers stay open. Only the squares do."
+  },
+  "tip": "Open lockers = number of squares = the whole part of √100.",
+  "words": [
+   [
+    "corridor",
+    "a long passage in a building"
+   ]
+  ]
+ },
+ "number-system-factors-7": {
+  "answer": "14",
+  "ask": "120 chairs go in equal rows. There must be at least 2 rows and at least 2 chairs in a row. We must count the plans.",
+  "steps": [
+   "The number of rows must be a factor of 120. Then chairs per row = 120 ÷ rows.",
+   "120 = 2³ × 3 × 5.",
+   "Number of factors = 4 × 2 × 2 = 16.",
+   "We cannot use 1 row, because at least 2 rows are needed.",
+   "We cannot use 120 rows, because each row would have only 1 chair.",
+   "So the number of plans is 16 − 2 = 14."
+  ],
+  "wrong": {
+   "7": "7 counts each pair once, but 2 rows of 60 and 60 rows of 2 are different plans.",
+   "15": "15 removes only one of the two bad cases.",
+   "16": "16 is the number of factors. It keeps 1 row and 120 rows."
+  },
+  "tip": "Count the factors, then remove the cases the question does not allow.",
+  "words": [
+   [
+    "at least",
+    "this many or more"
+   ]
+  ]
+ },
+ "number-system-factors-8": {
+  "answer": "60",
+  "ask": "We want the smallest number that has exactly 12 factors.",
+  "steps": [
+   "For a number written with primes, the factor count is the product of (power + 1).",
+   "12 can be written as 3 × 2 × 2. That gives powers 2, 1 and 1.",
+   "Put the biggest power on the smallest prime: 2² × 3 × 5 = 60.",
+   "Other shapes are bigger: 2³ × 3² = 72 and 2⁵ × 3 = 96.",
+   "So the smallest is 60."
+  ],
+  "wrong": {
+   "48": "48 = 2⁴ × 3 has only 10 factors.",
+   "72": "72 has 12 factors, but it is bigger than 60.",
+   "96": "96 has 12 factors, but it is also bigger than 60."
+  },
+  "tip": "Check the options from the smallest upwards and stop at the first one with 12 factors.",
+  "words": [
+   [
+    "whole number",
+    "a number with no fraction part"
+   ]
+  ]
+ },
+ "number-system-factors-9": {
+  "answer": "12",
+  "ask": "We must count the factors of 3,600 that are perfect squares, like 1, 4 or 25.",
+  "steps": [
+   "Write 3,600 as primes: 3,600 = 2⁴ × 3² × 5².",
+   "A square factor uses only even powers.",
+   "For 2 we can use power 0, 2 or 4. That is 3 choices.",
+   "For 3 we can use 0 or 2, and for 5 we can use 0 or 2. That is 2 choices each.",
+   "Total = 3 × 2 × 2 = 12."
+  ],
+  "wrong": {
+   "9": "9 does not fit the choices. It may come from 3 × 3, which forgets one of the primes.",
+   "8": "8 is 2 × 2 × 2. It misses the power 4 choice for the prime 2.",
+   "15": "15 is 5 × 3, which counts all powers of 2 and also odd powers."
+  },
+  "tip": "3,600 = 60². Count even powers only and multiply the choices."
+ },
+ "number-system-factors-10": {
+  "answer": "49",
+  "ask": "A roll number has exactly three factors. Their sum is 57. We must find the roll number.",
+  "steps": [
+   "Only the square of a prime has exactly three factors.",
+   "If the prime is p, the factors are 1, p and p².",
+   "So 1 + p + p² = 57, which means p × (p + 1) = 56.",
+   "7 × 8 = 56, so p = 7.",
+   "The roll number is 7² = 49. Check: 1 + 7 + 49 = 57."
+  ],
+  "wrong": {
+   "25": "25 has factors 1, 5 and 25. They add to 31.",
+   "36": "36 has nine factors, so it does not fit.",
+   "56": "56 is the value of p + p². It has eight factors, not three."
+  },
+  "tip": "Test the square options only: add 1, the root and the number."
+ },
+ "number-system-factorial-zeros-1": {
+  "answer": "24",
+  "ask": "We must count the zeros at the end of 100!, which is 1 × 2 × 3 up to 100.",
+  "steps": [
+   "Each end zero comes from one 10, and 10 = 2 × 5.",
+   "There are many more 2s than 5s, so we count the 5s.",
+   "Numbers that give one 5: 100 ÷ 5 = 20.",
+   "Numbers like 25, 50, 75 and 100 give an extra 5: 100 ÷ 25 = 4.",
+   "Total zeros = 20 + 4 = 24."
+  ],
+  "wrong": {
+   "20": "20 forgets the second 5 inside 25, 50, 75 and 100.",
+   "21": "21 adds only one extra 5 instead of four.",
+   "25": "25 is one too many. 125 is bigger than 100, so there is no third step."
+  },
+  "tip": "Keep dividing by 5 and add the answers: 20 and then 4.",
+  "words": [
+   [
+    "factorial",
+    "the product of all whole numbers from 1 up to that number"
+   ]
+  ]
+ },
+ "number-system-factorial-zeros-2": {
+  "answer": "14",
+  "ask": "We must find how many times 3 divides 30!. That means counting all the 3s inside it.",
+  "steps": [
+   "Numbers that are multiples of 3 give one 3 each: 30 ÷ 3 = 10.",
+   "Multiples of 9 give one more: 9, 18 and 27, so 3 more.",
+   "Multiples of 27 give one more again: only 27, so 1 more.",
+   "Total = 10 + 3 + 1 = 14.",
+   "The highest power is 14."
+  ],
+  "wrong": {
+   "10": "10 counts each multiple of 3 only once.",
+   "13": "13 stops at 9 and forgets the third 3 inside 27.",
+   "15": "15 is half of 30, which is not the right method. The real count is 14."
+  },
+  "tip": "Divide by 3 again and again, keeping whole parts: 10, 3, 1.",
+  "words": [
+   [
+    "highest power",
+    "the biggest number of times it fits"
+   ]
+  ]
+ },
+ "number-system-factorial-zeros-3": {
+  "answer": "16",
+  "ask": "We must find how many 7s are inside 100!.",
+  "steps": [
+   "Count multiples of 7 up to 100. The whole part of 100 ÷ 7 is 14.",
+   "Multiples of 49 have a second 7. These are 49 and 98, so 2 more.",
+   "The next power, 343, is bigger than 100, so we stop.",
+   "Total = 14 + 2 = 16."
+  ],
+  "wrong": {
+   "14": "14 forgets the second 7 inside 49 and 98.",
+   "15": "15 adds only one extra 7, but both 49 and 98 give one.",
+   "18": "18 adds too many. There are only 2 multiples of 49 up to 100."
+  },
+  "tip": "Divide 100 by 7, then divide the answer by 7 again: 14 and 2."
+ },
+ "number-system-factorial-zeros-4": {
+  "answer": "25",
+  "ask": "We want the smallest n whose factorial ends in exactly 6 zeros.",
+  "steps": [
+   "Zeros come from 5s, so we count 5s as n grows.",
+   "From 5, 10, 15 and 20 we get 4 zeros. So 20! to 24! end in 4 zeros.",
+   "25 = 5 × 5 brings two 5s at once.",
+   "So 25! ends in 4 + 2 = 6 zeros.",
+   "The smallest n is 25."
+  ],
+  "wrong": {
+   "24": "24 gives only 4 zeros.",
+   "30": "30 gives 7 zeros, since 6 + 1 = 7.",
+   "26": "26 does give 6 zeros, but it is not the smallest n."
+  },
+  "tip": "The count jumps by 2 at 25, so 5 zeros never happens and 6 starts at 25."
+ },
+ "number-system-factorial-zeros-5": {
+  "answer": "49",
+  "ask": "We write 200! in full. We must count the zeros at its right end.",
+  "steps": [
+   "Each zero needs one 5 and one 2, and the 5s are fewer. So count the 5s.",
+   "The whole part of 200 ÷ 5 is 40.",
+   "200 ÷ 25 = 8, which gives extra 5s.",
+   "The whole part of 200 ÷ 125 is 1.",
+   "Total = 40 + 8 + 1 = 49 zeros."
+  ],
+  "wrong": {
+   "40": "40 counts only one 5 from each multiple of 5.",
+   "48": "48 forgets the third 5 inside 125.",
+   "50": "50 is 200 ÷ 4, which is only a rough guess. The real count is 49."
+  },
+  "tip": "Divide by 5 again and again: 200 gives 40, then 8, then 1.",
+  "words": [
+   [
+    "non-zero",
+    "any digit that is not 0"
+   ]
+  ]
+ },
+ "number-system-factorial-zeros-6": {
+  "answer": "18",
+  "ask": "We multiply all multiples of 5 from 5 to 100. We must count the zeros at the end.",
+  "steps": [
+   "There are 20 such numbers, 5 × 1 up to 5 × 20. So the product is 5²⁰ × 20!.",
+   "A zero needs one 2 and one 5.",
+   "There are at least 20 fives, so this time the 2s run out first.",
+   "Count the 2s in 20!: 10 + 5 + 2 + 1 = 18.",
+   "So there are 18 zeros."
+  ],
+  "wrong": {
+   "24": "24 counts the 5s, but there are not enough 2s to pair with all of them.",
+   "20": "20 counts one zero for each of the 20 numbers, without checking the 2s.",
+   "21": "21 is not the count of 2s. Halving 20, 10, 5, 2 gives 10 + 5 + 2 + 1 = 18."
+  },
+  "tip": "Usually the 5s run out first. But when every number is a multiple of 5, count the 2s too and take the smaller count."
+ },
+ "number-system-factorial-zeros-7": {
+  "answer": "22",
+  "ask": "We must find the biggest k such that 12 to the power k divides 50!.",
+  "steps": [
+   "12 = 2² × 3. So each 12 needs two 2s and one 3.",
+   "2s in 50!: 25 + 12 + 6 + 3 + 1 = 47. That gives 23 pairs of 2s.",
+   "3s in 50!: 16 + 5 + 1 = 22.",
+   "We can make only as many 12s as the smaller number allows.",
+   "The smaller of 23 and 22 is 22."
+  ],
+  "wrong": {
+   "23": "23 looks only at the 2s and forgets that the 3s run out first.",
+   "47": "47 is the number of single 2s, not the number of 12s.",
+   "25": "25 is only the first step, 50 ÷ 2 = 25."
+  },
+  "tip": "Break the number into primes, count each, and take the smallest supply."
+ },
+ "number-system-factorial-zeros-8": {
+  "answer": "5",
+  "ask": "We must count how many values of n give exactly 8 zeros at the end of n!.",
+  "steps": [
+   "The zeros count 5s. The count changes only when n reaches a new multiple of 5.",
+   "For 30! the count is 6 + 1 = 7.",
+   "For 35! it is 7 + 1 = 8.",
+   "It stays 8 until 40!, which has 9.",
+   "So n can be 35, 36, 37, 38 or 39. That is 5 values."
+  ],
+  "wrong": {
+   "1": "1 counts only n = 35, but the next four factorials have the same number of zeros.",
+   "4": "4 forgets one of the five values, often 35 itself.",
+   "10": "10 takes two blocks of five. Only one block has exactly 8 zeros."
+  },
+  "tip": "If a zero count is possible, there are always exactly 5 values of n for it."
+ },
+ "number-system-factorial-zeros-9": {
+  "answer": "59",
+  "ask": "n! ends in exactly 13 zeros. We want the largest such n.",
+  "steps": [
+   "For 50! the zeros are 10 + 2 = 12.",
+   "For 55! the zeros are 11 + 2 = 13.",
+   "The count stays 13 for n = 55 to 59.",
+   "At 60! it becomes 12 + 2 = 14.",
+   "So the largest n is 59."
+  ],
+  "wrong": {
+   "55": "55 is the smallest n with 13 zeros, not the largest.",
+   "54": "54 has only 12 zeros.",
+   "60": "60 has 14 zeros, one too many."
+  },
+  "tip": "The largest n is one less than the next multiple of 5 that adds a zero.",
+  "words": [
+   [
+    "largest",
+    "biggest"
+   ]
+  ]
+ },
+ "number-system-factorial-zeros-10": {
+  "answer": "5 zeros",
+  "ask": "Four claims give a number of end zeros. We must find the number that no factorial can have.",
+  "steps": [
+   "Zeros rise in steps as n passes each multiple of 5.",
+   "5!, 10!, 15! and 20! end in 1, 2, 3 and 4 zeros.",
+   "25! has two new 5s, so it jumps from 4 to 6 zeros.",
+   "So no factorial ends in 5 zeros.",
+   "30! ends in 7 zeros, so 6 and 7 are both possible. The impossible claim is 5 zeros."
+  ],
+  "wrong": {
+   "4 zeros": "4 zeros is possible, for example 20!.",
+   "6 zeros": "6 zeros is possible, for example 25!.",
+   "7 zeros": "7 zeros is possible, for example 30!."
+  },
+  "tip": "The first missing counts are 5, then 11, because of the jumps at 25 and 50.",
+  "words": [
+   [
+    "claim",
+    "something a person says is true"
+   ]
+  ]
+ },
+ "number-system-number-bases-1": {
+  "answer": "101101",
+  "ask": "We must write the ordinary number 45 in binary. Binary uses only the digits 0 and 1.",
+  "steps": [
+   "The binary places are worth 32, 16, 8, 4, 2 and 1, from left to right.",
+   "Start with the biggest place that fits. 32 fits, and 45 − 32 = 13.",
+   "16 does not fit into 13. 8 fits, and 13 − 8 = 5.",
+   "4 fits, and 5 − 4 = 1. 2 does not fit, and 1 fits.",
+   "Writing 1 for used places and 0 for unused ones gives 101101."
+  ],
+  "wrong": {
+   "101011": "101011 is 32 + 8 + 2 + 1 = 43.",
+   "110101": "110101 is 32 + 16 + 4 + 1 = 53.",
+   "101110": "101110 is 32 + 8 + 4 + 2 = 46."
+  },
+  "tip": "45 is odd, so the binary form must end in 1. Then add up the places to check.",
+  "words": [
+   [
+    "binary",
+    "base 2, a way of writing numbers with only 0 and 1"
+   ]
+  ]
+ },
+ "number-system-number-bases-2": {
+  "answer": "42",
+  "ask": "2A is a number written in base 16. We must write it as a normal decimal number.",
+  "steps": [
+   "In base 16 the letters stand for numbers. A means 10.",
+   "The places are worth 16 and 1.",
+   "So 2A = 2 × 16 + 10 × 1.",
+   "That is 32 + 10 = 42."
+  ],
+  "wrong": {
+   "26": "26 is 16 + 10. It forgets to multiply 16 by 2.",
+   "32": "32 is only the first part, 2 × 16. The A is not added.",
+   "210": "210 comes from writing 2 and 10 side by side, which is not how places work."
+  },
+  "tip": "Multiply the left digit by 16 and add the right digit.",
+  "words": [
+   [
+    "decimal",
+    "our normal counting system with digits 0 to 9"
+   ]
+  ]
+ },
+ "number-system-number-bases-3": {
+  "answer": "180",
+  "ask": "The number 345 is written in base 7. We must change it to a decimal number.",
+  "steps": [
+   "In base 7 the places are worth 49, 7 and 1.",
+   "The first digit gives 3 × 49 = 147.",
+   "The second digit gives 4 × 7 = 28.",
+   "The last digit gives 5 × 1 = 5.",
+   "Total: 147 + 28 + 5 = 180."
+  ],
+  "wrong": {
+   "173": "173 is 180 − 7. It uses only 3 sevens in the middle instead of 4.",
+   "187": "187 is 180 + 7. It uses 5 sevens in the middle.",
+   "245": "245 is 5 × 49, which uses the wrong digit and place. The answer must be 180."
+  },
+  "tip": "The places in base 7 are 7², 7 and 1."
+ },
+ "number-system-number-bases-4": {
+  "answer": "144",
+  "ask": "We must write the decimal number 100 in base 8.",
+  "steps": [
+   "In base 8 the places are worth 64, 8 and 1.",
+   "64 goes into 100 one time, and 100 − 64 = 36.",
+   "8 goes into 36 four times, and 36 − 32 = 4.",
+   "There are 4 ones left.",
+   "So the number is 144."
+  ],
+  "wrong": {
+   "124": "124 in base 8 is 64 + 16 + 4 = 84.",
+   "154": "154 in base 8 is 64 + 40 + 4 = 108.",
+   "141": "141 in base 8 is 64 + 32 + 1 = 97."
+  },
+  "tip": "Change each option back to decimal to check it quickly."
+ },
+ "number-system-number-bases-5": {
+  "answer": "50",
+  "ask": "People on an island write our 25 as 31. We must find their base and then write 40 in it.",
+  "steps": [
+   "In base b, the number 31 means 3 × b + 1.",
+   "So 3 × b + 1 = 25, which gives 3 × b = 24 and b = 8.",
+   "Now write 40 in base 8.",
+   "40 = 5 × 8 + 0.",
+   "So they write it as 50."
+  ],
+  "wrong": {
+   "46": "46 is 31 plus 15, the gap between 25 and 40. Base rules do not allow adding like that.",
+   "48": "48 has the digit 8, which cannot appear in base 8.",
+   "52": "52 in base 8 is 40 + 2 = 42, not 40."
+  },
+  "tip": "Find the base first from the given pair, then convert the new number.",
+  "words": [
+   [
+    "island",
+    "land with water all around"
+   ]
+  ]
+ },
+ "number-system-number-bases-6": {
+  "answer": "10100",
+  "ask": "A machine adds two binary numbers, 1101 and 111. We must find the total in binary.",
+  "steps": [
+   "Change to decimal. 1101 = 8 + 4 + 0 + 1 = 13.",
+   "111 = 4 + 2 + 1 = 7.",
+   "Add: 13 + 7 = 20.",
+   "Change back to binary. 20 = 16 + 4.",
+   "So it shows 10100."
+  ],
+  "wrong": {
+   "1212": "1212 adds the digits like decimal numbers. Binary has no digit 2.",
+   "10010": "10010 is 16 + 2 = 18, not 20.",
+   "11100": "11100 is 16 + 8 + 4 = 28, not 20."
+  },
+  "tip": "13 and 7 give an even total, so the answer ends in 0. Then check its value."
+ },
+ "number-system-number-bases-7": {
+  "answer": "5",
+  "ask": "A number written as 123 in base x is equal to 38. We must find x.",
+  "steps": [
+   "In base x, 123 means x² + 2x + 3.",
+   "So x² + 2x + 3 = 38.",
+   "Take 3 from both sides: x² + 2x = 35.",
+   "Try x = 5: 25 + 10 = 35. It fits.",
+   "So the base is 5."
+  ],
+  "wrong": {
+   "4": "4 gives 16 + 8 + 3 = 27, which is too small.",
+   "6": "6 gives 36 + 12 + 3 = 51, which is too big.",
+   "7": "7 gives 49 + 14 + 3 = 66, which is too big."
+  },
+  "tip": "The base must be bigger than the biggest digit, here 3. Test the options one by one."
+ },
+ "number-system-number-bases-8": {
+  "answer": "1,016 bytes",
+  "ask": "A file size is written as 3F8 in base 16. We must write the size in decimal.",
+  "steps": [
+   "In base 16 the places are worth 256, 16 and 1.",
+   "F means 15.",
+   "3 × 256 = 768.",
+   "15 × 16 = 240, and the last digit is 8.",
+   "Total: 768 + 240 + 8 = 1,016 bytes."
+  ],
+  "wrong": {
+   "968 bytes": "968 is 1,016 − 48. It takes F as 12, since 768 + 192 + 8 = 968.",
+   "1,008 bytes": "1,008 is 768 + 240. It forgets the last digit 8.",
+   "1,240 bytes": "1,240 is 224 more than the true total. The place values 768, 240 and 8 add to 1,016 only."
+  },
+  "tip": "A to F mean 10 to 15. The answer must end in 6, since 8 + 240 + 768 = 1,016.",
+  "words": [
+   [
+    "byte",
+    "a small unit of computer memory"
+   ]
+  ]
+ },
+ "number-system-number-bases-9": {
+  "answer": "10",
+  "ask": "We want to know how many binary digits we need to write 1,000.",
+  "steps": [
+   "A binary number with n digits can hold values from 2ⁿ⁻¹ up to 2ⁿ − 1.",
+   "2⁹ = 512 and 2¹⁰ = 1,024.",
+   "1,000 is between 512 and 1,023.",
+   "So it needs 10 digits.",
+   "For example, it starts with the 512 place, which is the tenth place from the right."
+  ],
+  "wrong": {
+   "9": "9 digits can go only up to 511, which is too small.",
+   "11": "11 digits would start at 1,024, which is bigger than 1,000.",
+   "8": "8 digits can go only up to 255."
+  },
+  "tip": "Find the next power of 2 above the number. Its power is the number of digits.",
+  "words": [
+   [
+    "digit",
+    "one symbol in a number"
+   ]
+  ]
+ },
+ "number-system-number-bases-10": {
+  "answer": "8",
+  "ask": "In base x, the number 25 doubled gives the number written as 52. We must find x.",
+  "steps": [
+   "In base x, 25 means 2x + 5.",
+   "In base x, 52 means 5x + 2.",
+   "Doubling: 2 × (2x + 5) = 5x + 2.",
+   "So 4x + 10 = 5x + 2, which gives x = 8.",
+   "Check: 25 in base 8 is 21, and 52 in base 8 is 42. So x is 8."
+  ],
+  "wrong": {
+   "7": "7 gives 25 = 19 and 52 = 37, but 19 × 2 = 38.",
+   "9": "9 gives 25 = 23 and 52 = 47, but 23 × 2 = 46.",
+   "10": "10 gives 25 and 52, but 25 × 2 = 50."
+  },
+  "tip": "Turn each written number into “digit × x + digit” and solve the simple equation."
+ },
+ "number-system-digit-puzzles-1": {
+  "answer": "84",
+  "ask": "A two-digit number has digits adding to 12. When the digits are swapped, the number gets smaller by 36. We must find the number.",
+  "steps": [
+   "Swapping two digits changes a number by 9 × (difference of the digits).",
+   "So 9 × (first − second) = 36, and the digits differ by 4.",
+   "The digits add to 12 and differ by 4.",
+   "The bigger one is (12 + 4) ÷ 2 = 8 and the smaller is 4.",
+   "The number gets smaller, so the big digit comes first. The number is 84."
+  ],
+  "wrong": {
+   "93": "93 has digits adding to 12, but 93 − 39 = 54.",
+   "75": "75 has digits adding to 12, but 75 − 57 = 18.",
+   "48": "48 gets bigger when swapped, since it becomes 84."
+  },
+  "tip": "Check each option by swapping and subtracting. Only one gives 36.",
+  "words": [
+   [
+    "reversing",
+    "writing the digits in the opposite order"
+   ]
+  ]
+ },
+ "number-system-digit-puzzles-2": {
+  "answer": "5",
+  "ask": "A two-digit number and its reverse differ by 45. We must find the difference between the two digits.",
+  "steps": [
+   "Let the digits be a and b. The number is 10a + b.",
+   "The reverse is 10b + a.",
+   "Subtract them: (10a + b) − (10b + a) = 9 × (a − b).",
+   "So 9 × (a − b) = 45.",
+   "The difference is 45 ÷ 9 = 5."
+  ],
+  "wrong": {
+   "4": "4 would give a gap of 36, not 45.",
+   "6": "6 would give a gap of 54, not 45.",
+   "9": "9 is the multiplier from the rule, not the digit difference."
+  },
+  "tip": "Gap between a number and its reverse is always 9 times the digit difference.",
+  "words": [
+   [
+    "differ by",
+    "have a gap of"
+   ]
+  ]
+ },
+ "number-system-digit-puzzles-3": {
+  "answer": "7",
+  "ask": "We want two-digit numbers that become 18 bigger when their digits are swapped. We must count them.",
+  "steps": [
+   "Let the number have first digit a and second digit b.",
+   "Swapping adds 9 × (b − a).",
+   "So 9 × (b − a) = 18, which means b = a + 2.",
+   "The first digit a can be 1 to 7, because b cannot be more than 9.",
+   "The numbers are 13, 24, 35, 46, 57, 68 and 79. That is 7."
+  ],
+  "wrong": {
+   "6": "6 misses one number, often 13 or 79.",
+   "8": "8 adds a = 0, but 02 is not a two-digit number.",
+   "9": "9 counts all first digits, but a = 8 or 9 would need b to be 10 or 11."
+  },
+  "tip": "List the first and last number, 13 and 79, and count the steps."
+ },
+ "number-system-digit-puzzles-4": {
+  "answer": "24",
+  "ask": "A two-digit number is 4 times the sum of its digits. Adding 18 swaps the digits. We must find it.",
+  "steps": [
+   "Write the number as 10a + b.",
+   "“4 times the digit sum” means 10a + b = 4a + 4b.",
+   "So 6a = 3b, which gives b = 2a.",
+   "Adding 18 swaps the digits, so 9 × (b − a) = 18, and b − a = 2.",
+   "With b = 2a we get a = 2 and b = 4. The number is 24."
+  ],
+  "wrong": {
+   "36": "36 is 4 × 9, but 36 + 18 = 54, not 63.",
+   "48": "48 is 4 × 12, but 48 + 18 = 66, not 84.",
+   "12": "12 is 4 × 3, but 12 + 18 = 30, not 21."
+  },
+  "tip": "Test options with the “+18” rule. It takes only a few seconds.",
+  "words": [
+   [
+    "sum",
+    "the total after adding"
+   ]
+  ]
+ },
+ "number-system-digit-puzzles-5": {
+  "answer": "593",
+  "ask": "A three-digit number has digit sum 17. The hundreds digit is 2 more than the units digit. The tens digit is 1 more than the sum of the other two.",
+  "steps": [
+   "Let the hundreds digit be h and the units digit u. Then the tens digit is h + u + 1.",
+   "All three add to 17: h + (h + u + 1) + u = 17.",
+   "So 2 × (h + u) + 1 = 17, and h + u = 8.",
+   "The tens digit is 8 + 1 = 9.",
+   "h − u = 2 and h + u = 8, so h = 5 and u = 3.",
+   "The number is 593."
+  ],
+  "wrong": {
+   "395": "395 has the hundreds digit smaller than the units digit, which is the wrong way round.",
+   "674": "674 has digit sum 17 and 6 is 2 more than 4, but the tens digit should be 6 + 4 + 1 = 11, not 7.",
+   "863": "863 has digit sum 17, but 8 is 5 more than 3, not 2."
+  },
+  "tip": "Check each option against “hundreds = units + 2”. Only 593 passes all three clues.",
+  "words": [
+   [
+    "units digit",
+    "the last digit; tens digit = the middle digit"
+   ]
+  ]
+ },
+ "number-system-digit-puzzles-6": {
+  "answer": "₹37",
+  "ask": "A cashier swaps the two digits of a price and charges ₹36 more. The digits add to 10. We must find the right price.",
+  "steps": [
+   "Swapping changes a number by 9 × (difference of digits).",
+   "So 9 × difference = 36, and the difference is 4.",
+   "The digits add to 10 and differ by 4, so they are 7 and 3.",
+   "He charged more, so the true price has the smaller digit first.",
+   "The correct price was ₹37. Check: 73 − 37 = 36."
+  ],
+  "wrong": {
+   "₹73": "₹73 is the wrong price that was charged, not the true one.",
+   "₹46": "₹46 gives 64 − 46 = 18, not 36.",
+   "₹28": "₹28 gives 82 − 28 = 54, not 36."
+  },
+  "tip": "“Charged too much” means the real price is the smaller of the pair.",
+  "words": [
+   [
+    "cashier",
+    "a person who takes money in a shop"
+   ]
+  ]
+ },
+ "number-system-digit-puzzles-7": {
+  "answer": "63",
+  "ask": "A father’s age and his son’s age use the same two digits swapped. The gap is 27 and the total is 99.",
+  "steps": [
+   "Let the digits be a and b, with a bigger.",
+   "Number + reverse = 11 × (a + b), so 11 × (a + b) = 99 and a + b = 9.",
+   "Number − reverse = 9 × (a − b), so 9 × (a − b) = 27 and a − b = 3.",
+   "So a = 6 and b = 3.",
+   "The father is older, so he is 63 and the son is 36."
+  ],
+  "wrong": {
+   "72": "72 would give a son of 27, and 72 − 27 = 45, not 27.",
+   "54": "54 would give a son of 45, so the gap is only 9.",
+   "81": "81 would give a son of 18, so the gap is 63."
+  },
+  "tip": "You can also solve with the ages: (99 + 27) ÷ 2 = 63."
+ },
+ "number-system-digit-puzzles-8": {
+  "answer": "45 km/h",
+  "ask": "Asha passes three milestones, one hour apart, at a steady speed. They show ab, then ba, then a0b. We must find her speed.",
+  "steps": [
+   "Speed is steady, so the distance in each hour is the same.",
+   "The first number is 10a + b, the second is 10b + a, and the third is 100a + b.",
+   "So (10b + a) − (10a + b) = (100a + b) − (10b + a).",
+   "This gives 9b − 9a = 99a − 9b, so 18b = 108a and b = 6a.",
+   "Digits must be 9 or less, so a = 1 and b = 6. The stones are 16, 61 and 106.",
+   "Speed = 61 − 16 = 45 km/h."
+  ],
+  "wrong": {
+   "36 km/h": "36 km/h does not fit, because 36 ÷ 9 = 4 would need digits differing by 4, and then the third stone does not match.",
+   "54 km/h": "54 km/h needs a digit gap of 6, such as 17 and 71, but 71 + 54 = 125, which has no 0 in the middle.",
+   "60 km/h": "60 km/h is not a multiple of 9, but the gap between reversed numbers always is."
+  },
+  "tip": "The speed must be a multiple of 9, because it is the gap between a number and its reverse.",
+  "words": [
+   [
+    "milestone",
+    "a stone on the road that shows distance"
+   ],
+   [
+    "steady",
+    "not changing"
+   ]
+  ]
+ },
+ "number-system-digit-puzzles-9": {
+  "answer": "4",
+  "ask": "We count two-digit numbers that equal 7 times the sum of their digits.",
+  "steps": [
+   "Write the number as 10a + b.",
+   "The rule says 10a + b = 7 × (a + b).",
+   "So 10a + b = 7a + 7b, which gives 3a = 6b and a = 2b.",
+   "b can be 1, 2, 3 or 4, because a must be 9 or less.",
+   "The numbers are 21, 42, 63 and 84. So there are 4."
+  ],
+  "wrong": {
+   "3": "3 misses one number, often 84.",
+   "5": "5 would need b = 5, giving a = 10, which is not a digit.",
+   "7": "7 is the multiplier in the question, not the count."
+  },
+  "tip": "Find the link between the digits first, then count the allowed values."
+ },
+ "number-system-digit-puzzles-10": {
+  "answer": "23",
+  "ask": "A two-digit number divided by its digit sum gives 4 with 3 left. Divided by its digit product, it gives 3 with 5 left.",
+  "steps": [
+   "Use the rule: number = divisor × quotient + remainder. The quickest way is to test the options.",
+   "For 23 the digit sum is 5. Then 5 × 4 + 3 = 23. This fits.",
+   "The digit product is 2 × 3 = 6.",
+   "Then 6 × 3 + 5 = 23. This fits too.",
+   "So the number is 23."
+  ],
+  "wrong": {
+   "35": "35 has digit sum 8, and 8 × 4 + 3 = 35 works. But the product is 15, and 15 × 3 + 5 = 50.",
+   "47": "47 has digit sum 11, and 11 × 4 + 3 = 47. But the product 28 gives 89.",
+   "59": "59 has digit sum 14, and 14 × 4 + 3 = 59. But the product 45 gives 140."
+  },
+  "tip": "Test the second condition first. It throws out wrong options fast.",
+  "words": [
+   [
+    "quotient",
+    "how many times the divisor goes in"
+   ]
+  ]
+ },
+ "number-system-1": {
+  "answer": "7",
+  "ask": "We multiply 7⁹⁵ by 3⁵⁸ and want only the last digit.",
+  "steps": [
+   "Powers of 7 end in 7, 9, 3, 1 and repeat every 4.",
+   "95 = 4 × 23 + 3, so 7⁹⁵ ends in 3.",
+   "Powers of 3 end in 3, 9, 7, 1 and repeat every 4.",
+   "58 = 4 × 14 + 2, so 3⁵⁸ ends in 9.",
+   "3 × 9 = 27, so the last digit is 7."
+  ],
+  "wrong": {
+   "1": "1 would come from 3 × 7 = 21, using the wrong value for the power of 3.",
+   "3": "3 is only the last digit of 7⁹⁵. The other power must be used.",
+   "9": "9 is only the last digit of 3⁵⁸. The other power must be used."
+  },
+  "tip": "Handle each power on its own, then multiply only the last digits."
+ },
+ "number-system-2": {
+  "answer": "2",
+  "ask": "We need the remainder when 2 to the power 100 is divided by 7.",
+  "steps": [
+   "2³ = 8, and 8 leaves 1 when divided by 7.",
+   "Split the power: 100 = 3 × 33 + 1.",
+   "So 2¹⁰⁰ = 8³³ × 2.",
+   "Each 8 acts like 1.",
+   "So the remainder is 1 × 2 = 2."
+  ],
+  "wrong": {
+   "1": "1 would be right for 2⁹⁹. One extra 2 is still left.",
+   "4": "4 is the remainder for 2¹⁰¹, when two extra 2s are left.",
+   "6": "6 is never a remainder of a power of 2 by 7. Only 1, 2 and 4 appear."
+  },
+  "tip": "Find the small power that leaves 1, here 2³, and group by it."
+ },
+ "number-system-3": {
+  "answer": "31",
+  "ask": "We must count the zeros at the end of 125!.",
+  "steps": [
+   "Zeros come from 5s, so we count the 5s.",
+   "125 ÷ 5 = 25.",
+   "125 ÷ 25 = 5 gives extra 5s.",
+   "125 ÷ 125 = 1 gives one more.",
+   "Total = 25 + 5 + 1 = 31."
+  ],
+  "wrong": {
+   "25": "25 counts only one 5 from each multiple of 5.",
+   "28": "28 does not come from the right steps, because 25, 5 and 1 add to 31.",
+   "30": "30 forgets the third 5 inside 125."
+  },
+  "tip": "When n is a power of 5, do not forget its last division.",
+  "words": [
+   [
+    "factorial",
+    "the product of all whole numbers up to n"
+   ]
+  ]
+ },
+ "number-system-4": {
+  "answer": "30",
+  "ask": "We must count all the factors of 720.",
+  "steps": [
+   "Break 720 into primes: 720 = 16 × 45 = 2⁴ × 3² × 5.",
+   "The powers are 4, 2 and 1.",
+   "Add 1 to each: 5, 3 and 2.",
+   "Multiply them: 5 × 3 × 2 = 30.",
+   "So there are 30 factors."
+  ],
+  "wrong": {
+   "24": "24 is 4 × 3 × 2, which forgets to add 1 to the power 4.",
+   "28": "28 does not match the rule, since 5 × 3 × 2 is 30.",
+   "36": "36 is 6 × 3 × 2, which adds 2 to the power 4."
+  },
+  "tip": "Always add 1 to every power, even the power 1."
+ },
+ "number-system-5": {
+  "answer": "5",
+  "ask": "In 47d2, d is a missing digit. The number must divide by 9. We must find d.",
+  "steps": [
+   "A number divides by 9 when its digit sum divides by 9.",
+   "The digit sum is 4 + 7 + d + 2 = 13 + d.",
+   "The next multiple of 9 after 13 is 18.",
+   "So d = 18 − 13 = 5.",
+   "Check: 4,752 = 9 × 528. So d is 5."
+  ],
+  "wrong": {
+   "3": "3 gives a digit sum of 16, which 9 does not divide.",
+   "4": "4 gives 17, which 9 does not divide.",
+   "6": "6 gives 19, which 9 does not divide."
+  },
+  "tip": "Add the known digits, then fill the gap to the next multiple of 9."
+ },
+ "number-system-6": {
+  "answer": "5",
+  "ask": "The number 231 in base x is equal to 66 in decimal. We must find x.",
+  "steps": [
+   "In base x, 231 means 2x² + 3x + 1.",
+   "So 2x² + 3x + 1 = 66.",
+   "Test x = 5: 2 × 25 = 50 and 3 × 5 = 15.",
+   "50 + 15 + 1 = 66. This fits.",
+   "So x is 5."
+  ],
+  "wrong": {
+   "4": "4 gives 32 + 12 + 1 = 45, which is too small.",
+   "6": "6 gives 72 + 18 + 1 = 91, which is too big.",
+   "7": "7 gives 98 + 21 + 1 = 120, which is too big."
+  },
+  "tip": "Put the options into 2x² + 3x + 1. The base must be above 3.",
+  "words": [
+   [
+    "base",
+    "the number of different digits a system uses"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,783 @@
+{
+ "quick-puzzles-venn-1": {
+  "answer": "19",
+  "ask": "28 drink tea, 20 drink coffee and 9 drink both. We must find how many drink only tea.",
+  "steps": [
+   "Picture two circles, tea and coffee, that overlap.",
+   "The overlap holds the 9 who drink both.",
+   "The 28 tea drinkers include these 9.",
+   "Only tea = 28 − 9 = 19."
+  ],
+  "wrong": {
+   "28": "28 is all tea drinkers, including those who also drink coffee.",
+   "11": "11 is 20 − 9, which is only coffee.",
+   "8": "8 does not fit, since it is 28 − 20 and ignores the people who drink both."
+  },
+  "tip": "“Only” means take away the overlap. The office total of 50 is not needed.",
+  "words": [
+   [
+    "both",
+    "tea and coffee"
+   ]
+  ]
+ },
+ "quick-puzzles-venn-2": {
+  "answer": "15",
+  "ask": "Every one of 80 students reads a Hindi paper, an English paper or both. We must find how many read both.",
+  "steps": [
+   "Add the two groups: 45 + 50 = 95.",
+   "There are only 80 students.",
+   "The extra comes from students counted twice.",
+   "95 − 80 = 15.",
+   "So 15 students read both."
+  ],
+  "wrong": {
+   "5": "5 is 50 − 45, only the difference of the two groups.",
+   "30": "30 is 80 − 50, the students who read only the Hindi paper.",
+   "35": "35 is 80 − 45, the students who read only the English paper."
+  },
+  "tip": "Both = A + B − total, when nobody is left out.",
+  "words": [
+   [
+    "paper",
+    "here, a newspaper"
+   ]
+  ]
+ },
+ "quick-puzzles-venn-3": {
+  "answer": "35",
+  "ask": "12 play only chess, 17 play only carrom and 6 play both. We must find how many play at least one game.",
+  "steps": [
+   "The three groups do not share any member.",
+   "“At least one” means everyone in any of these groups.",
+   "Total = 12 + 17 + 6.",
+   "That is 35."
+  ],
+  "wrong": {
+   "29": "29 adds only the two “only” groups and leaves out the 6.",
+   "23": "23 takes away 6 from the 29 as if it were counted twice.",
+   "41": "41 counts the 6 two times."
+  },
+  "tip": "With “only” groups, just add all. Subtract only when the groups already include both.",
+  "words": [
+   [
+    "at least one",
+    "one or more"
+   ]
+  ]
+ },
+ "quick-puzzles-venn-4": {
+  "answer": "One circle inside another, and the third circle apart",
+  "ask": "We must pick the picture for mangoes, fruits and chairs. The choices describe how three circles sit.",
+  "steps": [
+   "Every mango is a fruit. So the mango circle goes inside the fruit circle.",
+   "No chair is a fruit, so the chair circle stays outside the fruit circle.",
+   "No chair is a mango either, which follows from step 2.",
+   "So the answer is one circle inside another, with the third circle apart."
+  ],
+  "wrong": {
+   "Three circles, each one inside the next bigger circle": "Three nested circles would say that every fruit is a chair, or a similar false link.",
+   "Two circles that overlap, and the third circle apart": "Overlapping circles mean only some are shared, but all mangoes are fruits.",
+   "Three circles that do not touch one another at all": "Three separate circles would mean that mangoes are not fruits."
+  },
+  "tip": "All = inside. Some = overlap. None = apart.",
+  "words": [
+   [
+    "apart",
+    "not touching"
+   ]
+  ]
+ },
+ "quick-puzzles-venn-5": {
+  "answer": "164",
+  "ask": "400 students wrote two papers. We must find how many passed in exactly one. The pass mark does not matter.",
+  "steps": [
+   "65% passed maths, 72% English and 48% both.",
+   "Only maths = 65 − 48 = 17%.",
+   "Only English = 72 − 48 = 24%.",
+   "Exactly one = 17 + 24 = 41%.",
+   "41% of 400 = 41 ÷ 100 × 400 = 164.",
+   "So 164 students passed exactly one paper."
+  ],
+  "wrong": {
+   "356": "356 is 89% of 400, which is all who passed at least one paper.",
+   "192": "192 is 48% of 400, the students who passed both.",
+   "44": "44 is 11% of 400, the students who passed neither."
+  },
+  "tip": "Exactly one = A + B − 2 × both, so 65 + 72 − 96 = 41%.",
+  "words": [
+   [
+    "exactly one",
+    "one paper and not the other"
+   ]
+  ]
+ },
+ "quick-puzzles-venn-6": {
+  "answer": "5",
+  "ask": "The passage gives 100 students and three languages. We must find how many know none.",
+  "steps": [
+   "Add the single groups: 60 + 50 + 40 = 150.",
+   "Add the pair groups: 25 + 20 + 22 = 67.",
+   "At least one = singles − pairs + all three.",
+   "That is 150 − 67 + 12 = 95.",
+   "None = 100 − 95 = 5."
+  ],
+  "wrong": {
+   "17": "17 is 100 − 83, which comes from leaving out the 12 who know all three.",
+   "12": "12 is the number who know all three, not none.",
+   "8": "8 does not fit, since it would mean 92 know a language, but the formula gives 95."
+  },
+  "tip": "Remember: add singles, subtract pairs, add the triple, then take from the total.",
+  "words": [
+   [
+    "none",
+    "not any one"
+   ]
+  ]
+ },
+ "quick-puzzles-venn-7": {
+  "answer": "25",
+  "ask": "We use the same passage. We must find how many know only Java.",
+  "steps": [
+   "Java has 60 students.",
+   "Java and Python are 25, including 12 who know all. So only these two = 25 − 12 = 13.",
+   "Java and SQL are 22, so only these two = 22 − 12 = 10.",
+   "Only Java = 60 − 13 − 10 − 12.",
+   "That is 25."
+  ],
+  "wrong": {
+   "13": "13 is the number who know only Java and Python.",
+   "35": "35 is 60 − 25 and forgets to remove those who know Java and SQL only.",
+   "38": "38 is 60 − 22 and forgets those who know Java and Python only."
+  },
+  "tip": "Start from the middle of the three circles and move outwards.",
+  "words": [
+   [
+    "only",
+    "and no other"
+   ]
+  ]
+ },
+ "quick-puzzles-venn-8": {
+  "answer": "31",
+  "ask": "We use the same passage. We must find how many know exactly two languages.",
+  "steps": [
+   "Each pair number also includes the 12 who know all three.",
+   "Java and Python only: 25 − 12 = 13.",
+   "Python and SQL only: 20 − 12 = 8.",
+   "Java and SQL only: 22 − 12 = 10.",
+   "Total = 13 + 8 + 10 = 31."
+  ],
+  "wrong": {
+   "67": "67 is the plain sum of the pairs, with the 12 counted three times.",
+   "43": "43 is 31 + 12, which adds those who know all three.",
+   "55": "55 is 67 − 12 and takes the 12 away only once."
+  },
+  "tip": "Exactly two = sum of pairs − 3 × all three = 67 − 36 = 31.",
+  "words": [
+   [
+    "exactly two",
+    "two and not three"
+   ]
+  ]
+ },
+ "quick-puzzles-venn-9": {
+  "answer": "15",
+  "ask": "40 drivers, 30 with a bike licence and 25 with a car licence. We must find the smallest number with both.",
+  "steps": [
+   "To keep “both” small, spread the licences over as many drivers as possible.",
+   "30 + 25 = 55 licences in total.",
+   "There are only 40 drivers, so at most 40 can have one each.",
+   "The extra licences must be second ones: 55 − 40 = 15.",
+   "So at least 15 drivers have both."
+  ],
+  "wrong": {
+   "25": "25 is the largest possible number with both, not the smallest.",
+   "10": "10 is 40 − 30, the drivers without a bike licence.",
+   "5": "5 is 30 − 25, only the difference of the two groups."
+  },
+  "tip": "Least both = A + B − total. Most both = the smaller group.",
+  "words": [
+   [
+    "licence",
+    "an official permit to drive"
+   ]
+  ]
+ },
+ "quick-puzzles-venn-10": {
+  "answer": "48",
+  "ask": "90 members, 18 play neither game. Only tennis is twice “both” and only badminton is three times “both”. We must find the badminton players.",
+  "steps": [
+   "Members playing at least one = 90 − 18 = 72.",
+   "Let “both” be x. Only tennis = 2x and only badminton = 3x.",
+   "So 2x + 3x + x = 72, that is 6x = 72.",
+   "x = 12.",
+   "Badminton = only badminton + both = 36 + 12 = 48."
+  ],
+  "wrong": {
+   "36": "36 is only badminton and leaves out those who play both.",
+   "24": "24 is only tennis.",
+   "60": "60 does not fit, since it is 5 parts, which is both “only” groups together."
+  },
+  "tip": "Count in parts: 2 + 3 + 1 = 6 parts = 72.",
+  "words": [
+   [
+    "neither",
+    "not this and not that"
+   ]
+  ]
+ },
+ "quick-puzzles-operators-1": {
+  "answer": "11",
+  "ask": "A new sign @ means: three times the first number minus the second. We must find 5 @ 4.",
+  "steps": [
+   "Rule: a @ b = 3a − b.",
+   "Here a = 5 and b = 4.",
+   "3 × 5 = 15.",
+   "15 − 4 = 11."
+  ],
+  "wrong": {
+   "7": "7 is 3 × 4 − 5, which swaps a and b.",
+   "3": "3 is 3 × (5 − 4), which multiplies the difference.",
+   "19": "19 is 15 + 4, which adds instead of subtracting."
+  },
+  "tip": "Put each number in its correct place before you calculate.",
+  "words": [
+   [
+    "operator",
+    "a sign that tells what to do"
+   ]
+  ]
+ },
+ "quick-puzzles-operators-2": {
+  "answer": "32",
+  "ask": "The sign # means a² − b². We must find 9 # 7.",
+  "steps": [
+   "Here a = 9 and b = 7.",
+   "9² = 81.",
+   "7² = 49.",
+   "81 − 49 = 32."
+  ],
+  "wrong": {
+   "4": "4 is (9 − 7)², which subtracts before squaring.",
+   "130": "130 adds the squares instead of subtracting.",
+   "2": "2 is only 9 − 7."
+  },
+  "tip": "a² − b² = (a + b) × (a − b) = 16 × 2 = 32. This is fast.",
+  "words": [
+   [
+    "square",
+    "a number times itself"
+   ]
+  ]
+ },
+ "quick-puzzles-operators-3": {
+  "answer": "8",
+  "ask": "A farm has hens and cows with 20 heads and 56 legs. We must find the number of cows.",
+  "steps": [
+   "Every animal has one head, so there are 20 animals.",
+   "Suppose all 20 are hens. Then legs = 20 × 2 = 40.",
+   "The real number is 56, so 56 − 40 = 16 legs are extra.",
+   "Each cow has 2 more legs than a hen.",
+   "Cows = 16 ÷ 2 = 8."
+  ],
+  "wrong": {
+   "12": "12 is the number of hens.",
+   "14": "14 is 56 ÷ 4, which treats all the legs as cow legs.",
+   "10": "10 would give 40 + 20 = 60 legs, not 56."
+  },
+  "tip": "Cows = half the legs − heads = 28 − 20 = 8.",
+  "words": [
+   [
+    "heads",
+    "here, the number of animals"
+   ]
+  ]
+ },
+ "quick-puzzles-operators-4": {
+  "answer": "5th day",
+  "ask": "A snail is in a 13 m well. It climbs 5 m by day and slips 3 m by night. We must find the day it gets out.",
+  "steps": [
+   "In one full day and night it gains 5 − 3 = 2 m.",
+   "On the last day it climbs out and does not slip.",
+   "So first it must reach 13 − 5 = 8 m.",
+   "That takes 8 ÷ 2 = 4 days and nights.",
+   "On the 5th day it climbs 5 m, reaching 13 m, and is out."
+  ],
+  "wrong": {
+   "7th day": "7th day comes from 13 ÷ 2 and rounding up, which ignores the last climb.",
+   "6th day": "6th day adds one slip too many.",
+   "4th day": "4th day is when it only reaches 11 m during the day."
+  },
+  "tip": "Take away one full day’s climb first, then divide by the net gain.",
+  "words": [
+   [
+    "slips back",
+    "slides down"
+   ]
+  ]
+ },
+ "quick-puzzles-operators-5": {
+  "answer": "25",
+  "ask": "The sign $ means a × b − a + b. We must find (2 $ 3) $ 4.",
+  "steps": [
+   "Solve the bracket first.",
+   "2 $ 3 = 2 × 3 − 2 + 3 = 7.",
+   "Now find 7 $ 4.",
+   "7 × 4 − 7 + 4 = 25.",
+   "So the answer is 25."
+  ],
+  "wrong": {
+   "37": "37 is what you get by working out 2 $ (3 $ 4) in the wrong order: 3 $ 4 is 13 and 2 $ 13 is 37.",
+   "21": "21 does not fit, as it is 28 − 7 with the + 4 left out.",
+   "28": "28 is only 7 × 4 and drops the last two parts."
+  },
+  "tip": "Keep a as the left number and b as the right number.",
+  "words": [
+   [
+    "bracket",
+    "the signs ( ) that show what to do first"
+   ]
+  ]
+ },
+ "quick-puzzles-operators-6": {
+  "answer": "7",
+  "ask": "x * y means 2x + 3y. We know 4 * n = 29 and must find n.",
+  "steps": [
+   "Here x = 4 and y = n.",
+   "2 × 4 + 3n = 29.",
+   "8 + 3n = 29, so 3n = 21.",
+   "n = 21 ÷ 3 = 7."
+  ],
+  "wrong": {
+   "8.5": "8.5 comes from putting n in the first place and 4 in the second, which gives 2n + 12 = 29.",
+   "3.5": "3.5 divides 21 by 6 instead of 3.",
+   "21": "21 is the value of 3n, not of n."
+  },
+  "tip": "Check by putting it back: 8 + 21 = 29.",
+  "words": [
+   [
+    "value",
+    "the number a letter stands for"
+   ]
+  ]
+ },
+ "quick-puzzles-operators-7": {
+  "answer": "17",
+  "ask": "A robot climbs 8 m in one minute and slides 3 m in the next. The wall is 48 m. We must find when it first reaches the top.",
+  "steps": [
+   "In every 2 minutes it gains 8 − 3 = 5 m.",
+   "The last climb reaches the top, so there is no slide after it.",
+   "So first it must be at 48 − 8 = 40 m.",
+   "40 ÷ 5 = 8 pairs of minutes, which is 16 minutes.",
+   "In the next minute it climbs 8 m and reaches 48 m.",
+   "Total = 17 minutes."
+  ],
+  "wrong": {
+   "20": "20 does not fit, since the robot is already at the top after 17 minutes.",
+   "19": "19 is too many, because the robot has already touched the top in the 17th minute.",
+   "16": "16 is when it is only at 40 m."
+  },
+  "tip": "Here one step is one minute, so climb and slide take 2 minutes together.",
+  "words": [
+   [
+    "slides down",
+    "slips back"
+   ]
+  ]
+ },
+ "quick-puzzles-operators-8": {
+  "answer": "₹400",
+  "ask": "Rohan spent half, then ₹50, then half of the rest, and had ₹75 left. We must find the starting money.",
+  "steps": [
+   "Work backwards from the end.",
+   "₹75 is what stayed after spending half on the ticket. So before the ticket he had 75 × 2 = 150.",
+   "Before that he spent ₹50. So before the canteen he had 150 + 50 = 200.",
+   "Before that he spent half at the book shop. So he started with 200 × 2 = 400.",
+   "So he took ₹400."
+  ],
+  "wrong": {
+   "₹350": "₹350 fails the check, because it gives 175, then 125, then only ₹62.50 at the end.",
+   "₹500": "₹500 gives 250, 200, 100 when checked, not 75.",
+   "₹200": "₹200 is the money before the canteen, one step short."
+  },
+  "tip": "Undo each step: halving becomes doubling, spending becomes adding.",
+  "words": [
+   [
+    "what was left",
+    "the money still with him"
+   ]
+  ]
+ },
+ "quick-puzzles-operators-9": {
+  "answer": "23",
+  "ask": "30 questions, 4 marks for right and 1 mark cut for wrong. Sneha did all and scored 85. We must find her right answers. The 25 minutes do not matter.",
+  "steps": [
+   "Suppose all 30 were right. Score = 30 × 4 = 120.",
+   "She got 85, so she is short by 120 − 85 = 35.",
+   "Each wrong answer loses the 4 marks and also 1 more, so 5 marks.",
+   "Wrong answers = 35 ÷ 5 = 7.",
+   "Right answers = 30 − 7 = 23."
+  ],
+  "wrong": {
+   "21": "21 gives 84 − 9 = 75 marks, not 85.",
+   "22": "22 gives 88 − 8 = 80 marks, not 85.",
+   "24": "24 gives 96 − 6 = 90 marks, not 85."
+  },
+  "tip": "Pretend all are right, then fix the gap using 5 marks for each mistake.",
+  "words": [
+   [
+    "loses",
+    "is taken away"
+   ]
+  ]
+ },
+ "quick-puzzles-operators-10": {
+  "answer": "1",
+  "ask": "a @ b means the remainder after dividing a × b by 7. We must find (5 @ 4) @ 6.",
+  "steps": [
+   "Do the bracket first: 5 × 4 = 20.",
+   "20 = 7 × 2 + 6, so the remainder is 6.",
+   "Now do 6 @ 6: 6 × 6 = 36.",
+   "36 = 7 × 5 + 1, so the remainder is 1.",
+   "So the answer is 1."
+  ],
+  "wrong": {
+   "6": "6 is the result of the bracket only.",
+   "5": "5 does not fit, since 36 − 35 leaves 1 and not 5.",
+   "2": "2 is the number of times 7 goes into 20, not a remainder of the last step."
+  },
+  "tip": "Keep only the remainder after each step. Numbers stay small.",
+  "words": [
+   [
+    "remainder",
+    "what is left over after dividing"
+   ]
+  ]
+ },
+ "quick-puzzles-word-patterns-1": {
+  "answer": "MOTION",
+  "ask": "We must find the word that cannot be built from the letters of EXAMINATION.",
+  "steps": [
+   "Count the letters: E1, X1, A2, M1, I2, N2, T1, O1.",
+   "MOTION needs M, O, T, I, O, N.",
+   "That is two O letters, but there is only one.",
+   "So MOTION cannot be made."
+  ],
+  "wrong": {
+   "NATION": "NATION needs two N, one A, one T, one I and one O, all available.",
+   "INMATE": "INMATE needs I, N, M, A, T, E, one of each, all available.",
+   "ANIMATE": "ANIMATE needs two A, and there are two, with N, I, M, T and E."
+  },
+  "tip": "Check rare letters first, those that appear only once.",
+  "words": [
+   [
+    "comes",
+    "appears"
+   ]
+  ]
+ },
+ "quick-puzzles-word-patterns-2": {
+  "answer": "2",
+  "ask": "We arrange the letters of PLANET in A to Z order and count letters that do not move.",
+  "steps": [
+   "The word is P, L, A, N, E, T.",
+   "In A to Z order it becomes A, E, L, N, P, T.",
+   "Compare place by place: P/A, L/E, A/L, N/N, E/P, T/T.",
+   "N is 4th in both and T is 6th in both.",
+   "So 2 letters stay in place."
+  ],
+  "wrong": {
+   "1": "1 misses that both N and T stay.",
+   "3": "3 counts a letter that in fact moved, such as L.",
+   "0": "0 would mean every letter moves, but N does not."
+  },
+  "tip": "Write the two words one under the other.",
+  "words": [
+   [
+    "alphabetical",
+    "in A to Z order"
+   ]
+  ]
+ },
+ "quick-puzzles-word-patterns-3": {
+  "answer": "T",
+  "ask": "Remove the vowels from EDUCATION and find the third letter from the left.",
+  "steps": [
+   "The vowels are A, E, I, O and U.",
+   "The word is E, D, U, C, A, T, I, O, N.",
+   "Taking out E, U, A, I and O leaves D, C, T, N.",
+   "The third letter from the left is T."
+  ],
+  "wrong": {
+   "C": "C is the second letter.",
+   "N": "N is the fourth letter.",
+   "D": "D is the first letter."
+  },
+  "tip": "Cross out vowels first, then count only what is left.",
+  "words": [
+   [
+    "vowels",
+    "the letters A, E, I, O, U"
+   ]
+  ]
+ },
+ "quick-puzzles-word-patterns-4": {
+  "answer": "ROUTE",
+  "ask": "We must find the word that can be made from COMPUTER using each letter once.",
+  "steps": [
+   "COMPUTER has C, O, M, P, U, T, E, R, each only once.",
+   "ROUTE needs R, O, U, T, E.",
+   "All five are there, once each.",
+   "So ROUTE can be made."
+  ],
+  "wrong": {
+   "PROPER": "PROPER needs P twice and R twice.",
+   "CUTTER": "CUTTER needs T twice.",
+   "PROMPT": "PROMPT needs P twice."
+  },
+  "tip": "A word with a double letter cannot be made if the big word has it only once.",
+  "words": [
+   [
+    "only once",
+    "one time"
+   ]
+  ]
+ },
+ "quick-puzzles-word-patterns-5": {
+  "answer": "3",
+  "ask": "In BACKLOG we count letter pairs that have as many letters between them in the word as in the alphabet, in both directions.",
+  "steps": [
+   "Number the letters: B2, A1, C3, K11, L12, O15, G7.",
+   "Two letters fit when the gap of places in the word equals the gap of alphabet places.",
+   "B and A are next to each other in both, so this is one pair.",
+   "K and L are next to each other in both, the second pair.",
+   "C (3rd in the word) and G (7th) have 3 letters between. In the alphabet D, E, F lie between, also 3.",
+   "So there are 3 pairs."
+  ],
+  "wrong": {
+   "2": "2 finds only the neighbour pairs and misses C and G.",
+   "1": "1 misses two of the three pairs.",
+   "4": "4 counts a pair whose gaps do not match."
+  },
+  "tip": "Check neighbours first, then letters further apart, forwards and backwards.",
+  "words": [
+   [
+    "pair",
+    "two together"
+   ]
+  ]
+ },
+ "quick-puzzles-word-patterns-6": {
+  "answer": "P",
+  "ask": "In TRANSPORT we swap letters in twos and keep the ninth. We must find the fifth letter.",
+  "steps": [
+   "The letters are T, R, A, N, S, P, O, R, T.",
+   "Swap 1 and 2: R, T.",
+   "Swap 3 and 4: N, A.",
+   "Swap 5 and 6: P, S.",
+   "Swap 7 and 8: R, O. Keep T.",
+   "The new word is R, T, N, A, P, S, R, O, T, so the fifth letter is P."
+  ],
+  "wrong": {
+   "S": "S was fifth before the swap and is now sixth.",
+   "R": "R is at places 1 and 7, not 5.",
+   "O": "O is at place 8."
+  },
+  "tip": "Only the fifth and sixth letters matter for place five. So the answer is the old sixth letter.",
+  "words": [
+   [
+    "changes places",
+    "swaps"
+   ]
+  ]
+ },
+ "quick-puzzles-word-patterns-7": {
+  "answer": "INTERNAL",
+  "ask": "Five words starting with INTER are put in dictionary order. We must find the third.",
+  "steps": [
+   "All start with INTE, so compare the next letters.",
+   "INTEREST has E after INTER, which comes first.",
+   "INTERN ends at N, and a shorter word comes before a longer word that starts the same way.",
+   "So next are INTERN, INTERNAL, INTERNET.",
+   "INTERVAL has V, which comes last.",
+   "The order is INTEREST, INTERN, INTERNAL, INTERNET, INTERVAL. The third is INTERNAL."
+  ],
+  "wrong": {
+   "INTERN": "INTERN is second, just after INTEREST.",
+   "INTERNET": "INTERNET is fourth, because E comes after A in INTERNAL.",
+   "INTEREST": "INTEREST is first."
+  },
+  "tip": "Find the first letter that is different and compare only that one.",
+  "words": [
+   [
+    "dictionary order",
+    "the order of words in a dictionary"
+   ]
+  ]
+ },
+ "quick-puzzles-word-patterns-8": {
+  "answer": "3",
+  "ask": "In the row of letters we count S followed at once by T but not preceded at once by P.",
+  "steps": [
+   "First find every S followed by T.",
+   "There are five such S T places in the row.",
+   "Now look at the letter just before each S. It is P, R, P, S and Q.",
+   "Remove the two that have P before them.",
+   "5 − 2 = 3."
+  ],
+  "wrong": {
+   "5": "5 counts every S T and ignores the P condition.",
+   "2": "2 is the number that have P before them, which must be thrown out.",
+   "4": "4 removes only one of the P cases."
+  },
+  "tip": "Look for the group “S T” first, then check the letter to its left.",
+  "words": [
+   [
+    "preceded",
+    "had before it"
+   ],
+   [
+    "at once",
+    "right next to it"
+   ]
+  ]
+ },
+ "quick-puzzles-word-patterns-9": {
+  "answer": "2",
+  "ask": "In FRIENDSHIP each vowel goes to the next letter and each consonant to the previous one. We count the vowels in the new word.",
+  "steps": [
+   "The letters are F, R, I, E, N, D, S, H, I, P.",
+   "Consonants move back: F to E, R to Q, N to M, D to C, S to R, H to G, P to O.",
+   "Vowels move forward: I to J, E to F, I to J.",
+   "The new word is E, Q, J, F, M, C, R, G, J, O.",
+   "The vowels are E and O, so there are 2."
+  ],
+  "wrong": {
+   "3": "3 counts one extra letter, but Q, J and F are not vowels.",
+   "1": "1 misses that both E and O appear.",
+   "4": "4 is too many. Only E and O are vowels in the new word. The old vowels I, E and I have changed to J, F and J."
+  },
+  "tip": "A consonant becomes a vowel only if it comes just after a vowel in the alphabet, like F (after E) and P (after O).",
+  "words": [
+   [
+    "consonant",
+    "any letter that is not a vowel"
+   ]
+  ]
+ },
+ "quick-puzzles-word-patterns-10": {
+  "answer": "CREATE",
+  "ask": "Sana has the tiles of CERTIFICATE and uses each once. We must find a word she can make.",
+  "steps": [
+   "Count the tiles: C2, E2, R1, T2, I2, F1, A1.",
+   "CREATE needs C1, R1, E2, A1, T1.",
+   "Every one of these is available.",
+   "So she can make CREATE."
+  ],
+  "wrong": {
+   "TRAFFIC": "TRAFFIC needs two F tiles, but she has only one.",
+   "CARRIER": "CARRIER needs three R tiles, but she has only one.",
+   "ATTRACT": "ATTRACT needs three T tiles, but she has only two."
+  },
+  "tip": "Look for a repeated letter in each choice and check the count of that letter.",
+  "words": [
+   [
+    "tiles",
+    "small flat pieces with letters"
+   ]
+  ]
+ },
+ "quick-puzzles-1": {
+  "answer": "TRUMPET",
+  "ask": "We must find the word that cannot be made from the letters of RECRUITMENT.",
+  "steps": [
+   "The letters are R, E, C, R, U, I, T, M, E, N, T.",
+   "TRUMPET needs a P.",
+   "RECRUITMENT has no P.",
+   "So TRUMPET cannot be formed."
+  ],
+  "wrong": {
+   "MERIT": "MERIT uses M, E, R, I, T, and all are present.",
+   "CEMENT": "CEMENT needs two E, and there are two, with C, M, N and T.",
+   "RECRUIT": "RECRUIT uses two R, and there are two, with E, C, U, I and T."
+  },
+  "tip": "First look for a letter that is not there at all.",
+  "words": [
+   [
+    "formed",
+    "made"
+   ]
+  ],
+  "rules": [
+   "quick-puzzles/word-patterns/count-each-letter"
+  ]
+ },
+ "quick-puzzles-2": {
+  "answer": "5",
+  "ask": "In a class of 30, 18 play cricket, 15 play football and 8 play both. We must find how many play neither.",
+  "steps": [
+   "Add the groups: 18 + 15 = 33.",
+   "The 8 who play both were counted twice, so take them away once: 33 − 8 = 25.",
+   "So 25 play at least one game.",
+   "Neither = 30 − 25 = 5."
+  ],
+  "wrong": {
+   "3": "3 is 33 − 30, the amount over the class size.",
+   "7": "7 is 15 − 8, those who play only football.",
+   "8": "8 is the number who play both."
+  },
+  "tip": "Neither = total − (A + B − both).",
+  "words": [
+   [
+    "neither",
+    "not one and not the other"
+   ]
+  ]
+ },
+ "quick-puzzles-3": {
+  "answer": "14",
+  "ask": "A $ B means A² + B. We must find 3 $ (2 $ 1).",
+  "steps": [
+   "Solve the bracket first: 2 $ 1 = 2² + 1 = 5.",
+   "Now find 3 $ 5.",
+   "3² + 5 = 9 + 5 = 14.",
+   "So the answer is 14."
+  ],
+  "wrong": {
+   "12": "12 comes from working out 2 $ 1 as 2 + 1 = 3 without squaring, and then adding 9 + 3.",
+   "26": "26 is 5² + 1, which puts the bracket result in the first place.",
+   "34": "34 is 5² + 9, which swaps the two sides of the last step."
+  },
+  "tip": "Only the left number is squared.",
+  "words": [
+   [
+    "bracket",
+    "the signs ( )"
+   ]
+  ]
+ },
+ "quick-puzzles-4": {
+  "answer": "7th",
+  "ask": "A monkey climbs 3 m and slips 1 m each minute on a 15 m pole. We must find the minute it reaches the top.",
+  "steps": [
+   "It gains 3 − 1 = 2 m in one full minute.",
+   "In the last minute it reaches the top and does not slip.",
+   "After 6 minutes it is at 6 × 2 = 12 m.",
+   "In the 7th minute it climbs 3 m and reaches 15 m.",
+   "So it is in the 7th minute."
+  ],
+  "wrong": {
+   "6th": "6th is when it only gets up to 13 m before slipping.",
+   "8th": "8th comes from 15 ÷ 2 rounded up, which forgets the last climb.",
+   "15th": "15th would mean a gain of only 1 m a minute."
+  },
+  "tip": "Take away the last climb first: 15 − 3 = 12, then 12 ÷ 2 = 6, plus 1.",
+  "words": [
+   [
+    "pole",
+    "a tall thin post"
+   ]
+  ]
+ }
+}

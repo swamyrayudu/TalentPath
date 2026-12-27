@@ -1,0 +1,194 @@
+[
+ {
+  "kind": "recall",
+  "id": "recall-5",
+  "title": "The phone in the cab",
+  "passage": "Suresh, a cab driver in Chennai, found an expensive phone on the back seat of his car at midnight. The battery was dead, so he charged it at a tea stall and waited for a call. The phone belonged to a doctor who had all her patients’ numbers in it. He drove twelve kilometres to return it and refused a reward. The next week, she sent him five regular passengers from her hospital.",
+  "keyPoints": [
+   "Suresh, a cab driver in Chennai, found an expensive phone in his car at midnight",
+   "The battery was dead, so he charged it at a tea stall and waited for a call",
+   "It belonged to a doctor and had all her patients’ numbers in it",
+   "He drove twelve kilometres to return it and refused a reward",
+   "The next week, she sent him five regular passengers"
+  ]
+ },
+ {
+  "kind": "recall",
+  "id": "recall-6",
+  "title": "Rain on sports day",
+  "passage": "Heavy rain began an hour before the annual sports day at Green Valley School. The ground was full of water, and four hundred parents were already on their way. The sports teacher, Mr Thomas, quickly moved everything into the main hall. The running race became a sack race, and the long jump became a quiz. The parents enjoyed it so much that the school now holds an indoor sports day every July.",
+  "keyPoints": [
+   "Heavy rain began an hour before sports day at Green Valley School",
+   "The ground was full of water, and four hundred parents were on their way",
+   "Mr Thomas, the sports teacher, moved the events into the main hall",
+   "The running race became a sack race, and the long jump became a quiz",
+   "The school now holds an indoor sports day every July"
+  ]
+ },
+ {
+  "kind": "recall",
+  "id": "recall-7",
+  "title": "The first bars of soap",
+  "passage": "Fatima learnt to make soap from online videos during her college holidays. Her first forty bars were too soft, and nobody bought them. She asked her chemistry teacher for help and learnt that soap needs four weeks to dry. Her next batch sold out in two days at the college fair. She now sells two hundred bars a month, and her younger brother helps her to pack the orders.",
+  "keyPoints": [
+   "Fatima learnt to make soap from online videos in her college holidays",
+   "Her first forty bars were too soft, and nobody bought them",
+   "Her chemistry teacher told her that soap needs four weeks to dry",
+   "The next batch sold out in two days at the college fair",
+   "She now sells two hundred bars a month, and her brother packs the orders"
+  ]
+ },
+ {
+  "kind": "recall",
+  "id": "recall-8",
+  "title": "One quiet hour",
+  "passage": "The design team at an office in Kochi was always behind schedule. The team leader, Joseph, noticed that people stopped work every few minutes to answer messages. In March, he started a quiet hour from ten to eleven, when nobody could call or send a message. Some members complained at first. Within six weeks, the team finished a project three days early, and two other teams copied the idea.",
+  "keyPoints": [
+   "The design team at an office in Kochi was always behind schedule",
+   "Joseph, the team leader, saw that messages stopped work every few minutes",
+   "In March, he started a quiet hour from ten to eleven without calls or messages",
+   "Some members complained at first",
+   "Within six weeks, a project was finished three days early",
+   "Two other teams copied the idea"
+  ]
+ },
+ {
+  "kind": "recall",
+  "id": "recall-9",
+  "title": "Sunday at the beach",
+  "passage": "Every Sunday at six in the morning, a group of retired teachers cleans a beach near Visakhapatnam. Only five people came in 2019, when Mrs Lakshmi started the group. They collect bottles, bags and old fishing nets, and sell them to a recycling unit. The money buys school bags for the children of fishing families. Last year, more than three hundred volunteers joined, and the group gave away ninety school bags.",
+  "keyPoints": [
+   "Retired teachers clean a beach near Visakhapatnam every Sunday at six in the morning",
+   "Mrs Lakshmi started the group in 2019 with only five people",
+   "They collect bottles, bags and nets and sell them to a recycling unit",
+   "The money buys school bags for the children of fishing families",
+   "Last year, over three hundred volunteers joined and ninety bags were given away"
+  ]
+ },
+ {
+  "kind": "recall",
+  "id": "recall-10",
+  "title": "A doctor on the train",
+  "passage": "The night train to Bhopal was two hours away from the next station when an old man felt a sharp pain in his chest. The ticket examiner walked through six coaches, asking for a doctor. He found Sana, who had passed her medical exams only a month earlier. She gave the man first aid and kept him calm. An ambulance was waiting at the station, and he recovered within a week.",
+  "keyPoints": [
+   "An old man felt a sharp chest pain on the night train to Bhopal",
+   "The next station was two hours away",
+   "The ticket examiner walked through six coaches to find a doctor",
+   "Sana, who had passed her medical exams a month earlier, gave first aid",
+   "An ambulance was waiting at the station",
+   "The man recovered within a week"
+  ]
+ },
+ {
+  "kind": "recall",
+  "id": "recall-11",
+  "title": "A museum on wheels",
+  "passage": "Children in the hill villages of Uttarakhand could not easily travel to the science museum in the city. In 2022, the museum turned an old bus into a small moving gallery with a telescope and twenty working models. The bus visits three villages every week and spends a full day in each. Teachers say that more girls now choose science in class eleven. The museum plans to add a second bus next year.",
+  "keyPoints": [
+   "Children in the hill villages of Uttarakhand could not easily reach the science museum",
+   "In 2022, the museum turned an old bus into a moving gallery",
+   "It has a telescope and twenty working models",
+   "It visits three villages a week and spends a full day in each",
+   "More girls now choose science in class eleven",
+   "A second bus is planned for next year"
+  ]
+ },
+ {
+  "kind": "recall",
+  "id": "recall-12",
+  "title": "The email that looked real",
+  "passage": "Neha, an accountant, received an email that seemed to come from her director. It asked her to pay ₹80,000 to a new supplier before noon. The company’s name was spelt slightly wrong, so she called the director instead of replying. He had sent no such message. The IT team blocked the sender the same day, and Neha was asked to teach forty colleagues how to recognise fake emails.",
+  "keyPoints": [
+   "Neha, an accountant, got an email that seemed to be from her director",
+   "It asked her to pay ₹80,000 to a new supplier before noon",
+   "The company’s name was spelt slightly wrong, so she called the director",
+   "He had sent no such message",
+   "The IT team blocked the sender the same day",
+   "Neha was asked to teach forty colleagues about fake emails"
+  ]
+ },
+ {
+  "kind": "email",
+  "id": "email-5",
+  "title": "Ask a professor for a recommendation",
+  "prompt": "You are Harini, a final-year student. Write to your professor, Dr Iyer, asking for a letter for your application to a master’s course. Remind him of your work with him and give the deadline. Write at least 100 words.",
+  "phrases": [
+   "letter of recommendation",
+   "final-year project",
+   "last date is 20 January",
+   "attached my resume",
+   "grateful for your support"
+  ],
+  "sample": "Subject: Request for a letter of recommendation\n\nDear Dr Iyer,\n\nI hope you are doing well. I am applying for a master’s course in data science, and I am writing to ask whether you could give me a letter of recommendation.\n\nYou guided my final-year project on crop prices and taught me statistics in the fifth semester, so you know my work better than anyone else.\n\nThe university accepts the letter by email, and the last date is 20 January. To save you time, I have attached my resume, my marks and a short summary of the project. I can also meet you in your office on any day this week if you need more details.\n\nI would be grateful for your support.\n\nYours sincerely,\nHarini"
+ },
+ {
+  "kind": "email",
+  "id": "email-6",
+  "title": "Report a problem in the hostel",
+  "prompt": "You are Manoj, a hostel student. Write to the warden, Mrs Pillai, about the internet on your floor. Explain the problem, say why it is urgent and ask for a solution. Write at least 100 words.",
+  "phrases": [
+   "poor internet connection",
+   "second floor of Block C",
+   "online exams",
+   "as soon as possible",
+   "temporary arrangement"
+  ],
+  "sample": "Subject: Poor internet connection in Block C\n\nDear Mrs Pillai,\n\nI am writing on behalf of the students who live on the second floor of Block C. For the past ten days, we have had a poor internet connection, and between 8 pm and 11 pm it often stops completely.\n\nThis has become a serious problem because our online exams begin on 5 December. Many of us cannot download notes or take the practice tests.\n\nCould you please ask the technician to check the router on our floor as soon as possible? If the repair needs more time, we would be thankful for a temporary arrangement, such as permission to use the computer lab until 11 pm.\n\nThank you for your help.\n\nYours sincerely,\nManoj\nRoom 214"
+ },
+ {
+  "kind": "email",
+  "id": "email-7",
+  "title": "Ask for a new interview date",
+  "prompt": "You are Aisha. You have an interview with Ms Nair of the HR team on Thursday, but a semester exam has been moved to the same morning. Write to her, explain the situation and suggest other days. Write at least 100 words.",
+  "phrases": [
+   "interview on Thursday at 10 am",
+   "final semester exam",
+   "reschedule the interview",
+   "on Friday or Monday",
+   "sorry for any trouble"
+  ],
+  "sample": "Subject: Request to reschedule the interview for junior analyst\n\nDear Ms Nair,\n\nThank you for inviting me to an interview on Thursday at 10 am for the post of junior analyst. I am very interested in this role.\n\nUnfortunately, my university announced a new timetable yesterday, and my final semester exam will now be held on the same morning. Would it be possible to reschedule the interview? I am free at any time on Friday or Monday, and I can come to your office or join by video call.\n\nI have attached a copy of the timetable for your reference. I am sorry for any trouble this may cause, and I look forward to meeting you.\n\nThank you for your understanding.\n\nYours sincerely,\nAisha"
+ },
+ {
+  "kind": "email",
+  "id": "email-8",
+  "title": "Point out a mistake in a bill",
+  "prompt": "You are Devansh from the accounts team. A supplier, Mr Gill, has sent a bill for 60 chairs, but only 50 reached your office. Write to him politely, explain the mistake and say what he should do. Write at least 100 words.",
+  "phrases": [
+   "invoice number 4182",
+   "received only 50 chairs",
+   "delivery note",
+   "corrected invoice",
+   "release the payment"
+  ],
+  "sample": "Subject: Correction needed in invoice number 4182\n\nDear Mr Gill,\n\nThank you for delivering the office chairs last Tuesday. Our staff are happy with the quality.\n\nHowever, I have found a mistake in invoice number 4182. The bill is for 60 chairs, but we received only 50 chairs. The delivery note, which your driver and our store manager both signed, also shows 50. I have attached a copy for you to check.\n\nPlease send us a corrected invoice by Friday. We will release the payment within seven days of receiving it. If the other ten chairs are still on their way, please let me know the delivery date so that I can inform our store.\n\nI look forward to your reply.\n\nRegards,\nDevansh\nAccounts Team"
+ },
+ {
+  "kind": "email",
+  "id": "email-9",
+  "title": "Introduce a new team member",
+  "prompt": "You are Pooja, a project lead. A new developer, Sameer, starts next week. Write to your team to introduce him, tell them about a meeting and ask them to help him settle in. Write at least 100 words.",
+  "phrases": [
+   "joining our team on Monday",
+   "three years of experience",
+   "mobile app",
+   "short introduction meeting",
+   "make him feel welcome"
+  ],
+  "sample": "Subject: Welcoming Sameer to our team\n\nDear team,\n\nI am happy to tell you that Sameer Khan will be joining our team on Monday as a software developer. He has three years of experience in building payment systems, and he will work with Ritika on the mobile app.\n\nWe will have a short introduction meeting at 10.30 am on Monday in the small conference room. Please come ready to say a few words about your current work.\n\nRitika will help him to set up his laptop, and Varun will explain our testing process on Tuesday. Sameer may have many questions in his first two weeks, so please be patient and make him feel welcome.\n\nThank you for your support.\n\nRegards,\nPooja"
+ },
+ {
+  "kind": "email",
+  "id": "email-10",
+  "title": "Ask a shop to sponsor a contest",
+  "prompt": "You are Kiran, the student coordinator of your college festival. Write to Mr Shetty, who owns a computer store, and ask him to sponsor an event. Say what you need and what he will get in return. Write at least 100 words.",
+  "phrases": [
+   "annual technical festival",
+   "sponsor the coding contest",
+   "more than 800 students",
+   "display your banner",
+   "convenient time to meet"
+  ],
+  "sample": "Subject: Invitation to sponsor our coding contest\n\nDear Mr Shetty,\n\nI am the student coordinator of the annual technical festival at City Engineering College, which will be held on 14 and 15 February. I am writing to ask whether your store would like to sponsor the coding contest.\n\nWe expect more than 800 students from twelve colleges. The contest needs ₹25,000 for prizes. In return, we will display your banner on the main stage, print your logo on every certificate and give you a free stall on both days.\n\nI would be glad to explain the details in person. Please let me know a convenient time to meet next week.\n\nThank you for considering our request.\n\nYours sincerely,\nKiran"
+ }
+]

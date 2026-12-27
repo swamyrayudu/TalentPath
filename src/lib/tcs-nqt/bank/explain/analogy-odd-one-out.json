@@ -1,0 +1,802 @@
+{
+ "analogy-odd-one-out-words-1": {
+  "answer": "School",
+  "ask": "A doctor goes with a hospital. We must find what goes with a teacher in the same way.",
+  "steps": [
+   "Make a sentence for the first pair: a doctor works in a hospital.",
+   "Use the same sentence for the second pair: a teacher works in a ?",
+   "A teacher works in a school.",
+   "So the answer is School."
+  ],
+  "wrong": {
+   "Student": "A student is a person whom the teacher teaches, not a place of work.",
+   "Book": "A book is a thing the teacher uses.",
+   "Lesson": "A lesson is what the teacher gives, not where the teacher works."
+  },
+  "tip": "Say the link in a full sentence, then put each choice into it.",
+  "words": [
+   [
+    "analogy",
+    "two pairs with the same kind of link"
+   ]
+  ]
+ },
+ "analogy-odd-one-out-words-2": {
+  "answer": "Cow",
+  "ask": "Puppy goes with dog. We must find what goes with calf.",
+  "steps": [
+   "A puppy is a young dog.",
+   "So the link is young one and grown animal.",
+   "A calf is the young one of a cow.",
+   "So the answer is Cow."
+  ],
+  "wrong": {
+   "Goat": "The young one of a goat is called a kid.",
+   "Horse": "The young one of a horse is called a foal.",
+   "Sheep": "The young one of a sheep is called a lamb."
+  },
+  "tip": "Learn the names of young animals: puppy, kitten, calf, kid, lamb, foal.",
+  "words": [
+   [
+    "calf",
+    "a young cow"
+   ]
+  ]
+ },
+ "analogy-odd-one-out-words-3": {
+  "answer": "Length",
+  "ask": "A thermometer goes with temperature. We must find what a ruler goes with.",
+  "steps": [
+   "A thermometer is a tool that measures temperature.",
+   "So a ruler must go with the thing it measures.",
+   "A ruler, or scale, is used to measure how long something is.",
+   "So the answer is Length."
+  ],
+  "wrong": {
+   "Weight": "Weight is measured with a weighing machine.",
+   "Time": "Time is measured with a clock or a watch.",
+   "Speed": "Speed is measured with a speedometer."
+  },
+  "tip": "In tool pairs, ask what the tool measures or does.",
+  "words": [
+   [
+    "ruler",
+    "a straight stick with marks for measuring"
+   ]
+  ]
+ },
+ "analogy-odd-one-out-words-4": {
+  "answer": "Cut",
+  "ask": "A pen is linked with write. We must find the matching word for knife.",
+  "steps": [
+   "A pen is used to write. The second word is the action done with the tool.",
+   "So we need the action done with a knife.",
+   "A knife is used to cut.",
+   "So the answer is Cut."
+  ],
+  "wrong": {
+   "Kitchen": "A kitchen is a place where a knife is kept or used, not an action.",
+   "Sharp": "Sharp tells how a knife is, not what it does.",
+   "Steel": "Steel is what a knife is made of."
+  },
+  "tip": "Keep the same kind of word. “Write” is a verb, so pick a verb.",
+  "words": [
+   [
+    "verb",
+    "an action word"
+   ]
+  ]
+ },
+ "analogy-odd-one-out-words-5": {
+  "answer": "Gale",
+  "ask": "Drizzle goes with downpour. We must find the partner of breeze.",
+  "steps": [
+   "A drizzle is very light rain.",
+   "A downpour is very heavy rain.",
+   "So the link is weak form and strong form of the same thing.",
+   "A breeze is a light wind. A very strong wind is a gale.",
+   "So the answer is Gale."
+  ],
+  "wrong": {
+   "Air": "Air is what the wind is made of, not a stronger breeze.",
+   "Fan": "A fan is a machine that makes a breeze.",
+   "Calm": "Calm means no wind, which goes to the weaker side."
+  },
+  "tip": "Check the direction: it goes from weak to strong, so the answer must be stronger.",
+  "words": [
+   [
+    "drizzle",
+    "light rain"
+   ],
+   [
+    "downpour",
+    "very heavy rain"
+   ],
+   [
+    "gale",
+    "a very strong wind"
+   ]
+  ]
+ },
+ "analogy-odd-one-out-words-6": {
+  "answer": "Player",
+  "ask": "A page is to a book as what is to a team?",
+  "steps": [
+   "A book is made up of many pages.",
+   "So we need the thing that a team is made up of.",
+   "A team is made up of many players.",
+   "So the answer is Player."
+  ],
+  "wrong": {
+   "Match": "A match is what a team plays, not a part of the team.",
+   "Coach": "A coach trains the team and is usually one person, not the units that make it.",
+   "Captain": "A captain is only one special member, while pages are all ordinary parts."
+  },
+  "tip": "A part that repeats many times (page, player) matches best.",
+  "words": [
+   [
+    "coach",
+    "a person who trains a team"
+   ]
+  ]
+ },
+ "analogy-odd-one-out-words-7": {
+  "answer": "Curd",
+  "ask": "Bread goes with flour. We must find what goes with milk in the same order.",
+  "steps": [
+   "Bread is made from flour. The first word is the product, the second is what it is made of.",
+   "So the missing word is something made from milk.",
+   "Curd is made from milk.",
+   "So the answer is Curd."
+  ],
+  "wrong": {
+   "Cow": "A cow gives milk, but it is not made from milk.",
+   "Dairy": "A dairy is a place where milk is handled, not a product made from milk.",
+   "White": "White is only the colour of milk."
+  },
+  "tip": "Keep the order of the pair. The missing word stands where “bread” stands.",
+  "words": [
+   [
+    "curd",
+    "thick food made from milk, like dahi"
+   ],
+   [
+    "dairy",
+    "a place for milk and milk products"
+   ]
+  ]
+ },
+ "analogy-odd-one-out-words-8": {
+  "answer": "Car : Garage",
+  "ask": "Nidhi’s rule is that the first word is a thing and the second word is the place where it is kept. We must find the pair that obeys this.",
+  "steps": [
+   "Her examples: money is kept in a wallet and clothes in a wardrobe.",
+   "So the order is thing first, keeping place second.",
+   "A car is a thing, and it is kept in a garage.",
+   "So the answer is “Car : Garage”."
+  ],
+  "wrong": {
+   "Garage : Car": "The right words are there, but the place comes first, so the order is reversed.",
+   "Car : Driver": "A driver is a person who drives the car, not a place.",
+   "Car : Road": "A road is where a car moves, not where it is kept."
+  },
+  "tip": "In pair questions, always check the order of the two words.",
+  "words": [
+   [
+    "wardrobe",
+    "a cupboard for clothes"
+   ],
+   [
+    "garage",
+    "a room where a car is kept"
+   ]
+  ]
+ },
+ "analogy-odd-one-out-words-9": {
+  "answer": "Baker : Bread",
+  "ask": "We must find the pair with the same link as Carpenter : Table.",
+  "steps": [
+   "A carpenter makes a table. The first word is the maker, the second is what is made.",
+   "Check each choice with the sentence “the first makes the second”.",
+   "A baker makes bread. This fits.",
+   "So the answer is “Baker : Bread”."
+  ],
+  "wrong": {
+   "Bread : Baker": "The words are right but the order is reversed, because bread does not make a baker.",
+   "Driver : Bus": "A driver drives a bus but does not make it.",
+   "Baker : Oven": "A baker uses an oven but does not make it."
+  },
+  "tip": "Use the exact verb “makes”. “Uses” is a different link.",
+  "words": [
+   [
+    "carpenter",
+    "a person who makes things from wood"
+   ]
+  ]
+ },
+ "analogy-odd-one-out-words-10": {
+  "answer": "Light",
+  "ask": "Drought goes with rain. We must find what darkness goes with.",
+  "steps": [
+   "A drought is a long time without rain.",
+   "So the link is: the first word means the lack of the second.",
+   "Darkness means the lack of light.",
+   "So the answer is Light."
+  ],
+  "wrong": {
+   "Night": "Night is when it is dark, but darkness is not the lack of night.",
+   "Lamp": "A lamp removes darkness, but darkness means a lack of light in general, not only of a lamp.",
+   "Sleep": "Sleep often happens in the dark, which is a different link."
+  },
+  "tip": "Make the sentence “X is the lack of Y” and test each choice.",
+  "words": [
+   [
+    "drought",
+    "a long time with no rain"
+   ],
+   [
+    "lack",
+    "not having something"
+   ]
+  ]
+ },
+ "analogy-odd-one-out-numbers-letters-1": {
+  "answer": "121",
+  "ask": "7 is linked to 49. We must find the number linked to 11 in the same way.",
+  "steps": [
+   "See how 7 becomes 49: 7 × 7 = 49.",
+   "So the rule is to square the number.",
+   "11 × 11 = 121.",
+   "So the answer is 121."
+  ],
+  "wrong": {
+   "111": "111 is close to 11 × 10 = 110, but it is not a square of 11.",
+   "144": "144 is the square of 12, not 11.",
+   "132": "132 is 11 × 12, a different rule, since 7 × 8 = 56 and not 49."
+  },
+  "tip": "Learn squares up to 25. They appear very often.",
+  "words": [
+   [
+    "square",
+    "a number times itself"
+   ]
+  ]
+ },
+ "analogy-odd-one-out-numbers-letters-2": {
+  "answer": "125",
+  "ask": "3 is linked to 27. We must find the partner of 5.",
+  "steps": [
+   "3 × 3 = 9, and 9 × 3 = 27.",
+   "So 27 is the cube of 3.",
+   "Cube of 5 = 5 × 5 × 5 = 125.",
+   "So the answer is 125."
+  ],
+  "wrong": {
+   "25": "25 is only the square of 5.",
+   "75": "75 is 25 × 3, which keeps the 3 from the first pair.",
+   "150": "150 does not come from 5 by cubing. It is 125 and 25 added."
+  },
+  "tip": "Cubes to remember: 1, 8, 27, 64, 125, 216, 343, 512, 729, 1,000.",
+  "words": [
+   [
+    "cube",
+    "a number multiplied three times"
+   ]
+  ]
+ },
+ "analogy-odd-one-out-numbers-letters-3": {
+  "answer": "OQ",
+  "ask": "AC goes with EG. We must find the pair that goes with KM.",
+  "steps": [
+   "Write letter places: A = 1, C = 3, E = 5, G = 7.",
+   "A to E is + 4 and C to G is + 4.",
+   "K = 11, so 11 + 4 = 15, which is O.",
+   "M = 13, so 13 + 4 = 17, which is Q.",
+   "So the answer is OQ."
+  ],
+  "wrong": {
+   "NP": "NP adds only 3 to each letter.",
+   "OP": "OP gets the first letter right but the gap between the two letters must stay 2.",
+   "PR": "PR adds 5 to each letter."
+  },
+  "tip": "Check the first letter, then check that the gap inside the pair stays the same.",
+  "words": [
+   [
+    "position",
+    "the number of a letter in the alphabet"
+   ]
+  ]
+ },
+ "analogy-odd-one-out-numbers-letters-4": {
+  "answer": "53",
+  "ask": "24 is linked to 42. We must find the partner of 35.",
+  "steps": [
+   "Look at the digits of 24 and 42.",
+   "They are the same digits in the opposite order.",
+   "Turn 35 around in the same way.",
+   "We get 53."
+  ],
+  "wrong": {
+   "52": "52 changes the 3 into 2, so the digits are not just swapped.",
+   "55": "55 copies one digit twice instead of swapping.",
+   "45": "45 changes only the first digit."
+  },
+  "tip": "42 is also 24 + 18, and 35 + 18 = 53. Both ways agree.",
+  "words": [
+   [
+    "digit",
+    "one of the figures 0 to 9"
+   ]
+  ]
+ },
+ "analogy-odd-one-out-numbers-letters-5": {
+  "answer": "336",
+  "ask": "3 visits give 24 points and 5 visits give 120 points. We must find the points for 7 visits. The one year limit does not matter.",
+  "steps": [
+   "Compare with cubes: 3 × 3 × 3 = 27, and 24 is 3 less.",
+   "5 × 5 × 5 = 125, and 120 is 5 less.",
+   "So the rule is cube of the visits minus the visits.",
+   "7 × 7 × 7 = 343.",
+   "343 − 7 = 336 points."
+  ],
+  "wrong": {
+   "342": "342 takes away 1 from 343 instead of 7.",
+   "350": "350 adds 7 to 343 instead of taking it away.",
+   "294": "294 is 7 × 7 × 6, which is another rule that does not give 24 for 3."
+  },
+  "tip": "When numbers are near cubes, check how far each one is from its cube.",
+  "words": [
+   [
+    "hidden rule",
+    "a rule that is not told"
+   ]
+  ]
+ },
+ "analogy-odd-one-out-numbers-letters-6": {
+  "answer": "XVT",
+  "ask": "BDF goes with YWU. We must find the partner of CEG.",
+  "steps": [
+   "B = 2 and Y = 25. Their sum is 27.",
+   "D = 4 and W = 23, and F = 6 and U = 21. Each sum is 27.",
+   "So each letter changes to its opposite letter.",
+   "C = 3, so 27 − 3 = 24, which is X.",
+   "E = 5 gives 22, which is V. G = 7 gives 20, which is T.",
+   "So the answer is XVT."
+  ],
+  "wrong": {
+   "XUT": "XUT has U in the middle, but 27 − 5 = 22 is V.",
+   "WVT": "WVT starts with W, which is the opposite of D and not of C.",
+   "XVS": "XVS ends with S, but 27 − 7 = 20 is T."
+  },
+  "tip": "Opposite letter pairs add to 27: C and X, E and V, G and T.",
+  "words": [
+   [
+    "opposite letter",
+    "the letter at the same place from the other end"
+   ]
+  ]
+ },
+ "analogy-odd-one-out-numbers-letters-7": {
+  "answer": "18",
+  "ask": "482 goes with 14. We must find the partner of 765.",
+  "steps": [
+   "Add the digits of 482: 4 + 8 + 2 = 14.",
+   "So the rule is the sum of the digits.",
+   "For 765 it is 7 + 6 + 5 = 18.",
+   "So the answer is 18."
+  ],
+  "wrong": {
+   "17": "17 is an adding slip of one.",
+   "210": "210 is 7 × 6 × 5, but 4 × 8 × 2 is 64 and not 14.",
+   "20": "20 is an adding slip of two."
+  },
+  "tip": "When a big number turns into a small one, add its digits first.",
+  "words": [
+   [
+    "sum of digits",
+    "all the figures added together"
+   ]
+  ]
+ },
+ "analogy-odd-one-out-numbers-letters-8": {
+  "answer": "29",
+  "ask": "A machine turns 23 into 13 and 41 into 17. We must find what 52 becomes. The ₹10 price does not matter.",
+  "steps": [
+   "Try squares of the digits for 23: 2 × 2 + 3 × 3 = 4 + 9 = 13. It works.",
+   "Check 41: 4 × 4 + 1 × 1 = 16 + 1 = 17. It works again.",
+   "Apply it to 52: 5 × 5 = 25 and 2 × 2 = 4.",
+   "25 + 4 = 29.",
+   "So she sees 29."
+  ],
+  "wrong": {
+   "49": "49 is the square of 5 + 2 = 7, but (2 + 3)² is 25 and not 13.",
+   "21": "21 is 25 − 4, which subtracts the squares instead of adding.",
+   "27": "27 is 25 + 2, where the second digit was not squared."
+  },
+  "tip": "Always test your rule on both examples before using it.",
+  "words": [
+   [
+    "machine",
+    "here, a box that changes numbers by a rule"
+   ]
+  ]
+ },
+ "analogy-odd-one-out-numbers-letters-9": {
+  "answer": "143",
+  "ask": "9 goes with 80. We must find the partner of 12.",
+  "steps": [
+   "9 × 9 = 81.",
+   "80 is one less than 81.",
+   "So the rule is square the number and take away 1.",
+   "12 × 12 = 144.",
+   "144 − 1 = 143."
+  ],
+  "wrong": {
+   "145": "145 adds 1 instead of taking it away.",
+   "144": "144 is only the square and forgets to take away 1.",
+   "132": "132 is 12 × 11, but 9 × 8 is 72 and not 80."
+  },
+  "tip": "A number one below or above a square is a common pattern.",
+  "words": [
+   [
+    "square",
+    "a number times itself"
+   ]
+  ]
+ },
+ "analogy-odd-one-out-numbers-letters-10": {
+  "answer": "121",
+  "ask": "F goes with 36. We must find the number for K.",
+  "steps": [
+   "Find the place of F in the alphabet: it is 6th.",
+   "6 × 6 = 36. So the rule is the square of the place.",
+   "K is the 11th letter.",
+   "11 × 11 = 121.",
+   "So the answer is 121."
+  ],
+  "wrong": {
+   "111": "111 is not a square number, so it cannot follow this rule.",
+   "100": "100 is the square of 10, which is the place of J.",
+   "144": "144 is the square of 12, which is the place of L."
+  },
+  "tip": "Remember E = 5, J = 10, O = 15, T = 20, Y = 25 to find places quickly.",
+  "words": [
+   [
+    "alphabet",
+    "the letters A to Z"
+   ]
+  ]
+ },
+ "analogy-odd-one-out-odd-one-1": {
+  "answer": "Carrot",
+  "ask": "Three words belong to one group. We must find the one that does not.",
+  "steps": [
+   "A rose is a flower.",
+   "A lotus and a jasmine are also flowers.",
+   "A carrot is a vegetable that grows under the ground.",
+   "So Carrot is the odd one."
+  ],
+  "wrong": {
+   "Rose": "A rose is a flower like lotus and jasmine.",
+   "Lotus": "A lotus grows in water, but it is still a flower.",
+   "Jasmine": "Jasmine is a small white flower, so it stays in the group."
+  },
+  "tip": "Find what three of them share. The fourth is the answer.",
+  "words": [
+   [
+    "odd one out",
+    "the one that does not fit"
+   ]
+  ]
+ },
+ "analogy-odd-one-out-odd-one-2": {
+  "answer": "45",
+  "ask": "We must find the number that does not fit with the other three.",
+  "steps": [
+   "Check even or odd first.",
+   "16, 28 and 34 end in 6, 8 and 4, so they are even.",
+   "45 ends in 5, so it is odd.",
+   "So 45 is the odd one."
+  ],
+  "wrong": {
+   "16": "16 is a square, but no other number here is one, so that does not make a group of three. It is even like 28 and 34.",
+   "28": "28 is even and fits with 16 and 34.",
+   "34": "34 is even and fits with 16 and 28."
+  },
+  "tip": "Check even or odd first. It takes only a second.",
+  "words": [
+   [
+    "even",
+    "divisible by 2"
+   ]
+  ]
+ },
+ "analogy-odd-one-out-odd-one-3": {
+  "answer": "MP",
+  "ask": "Each choice has two letters. We must find the pair with a different step.",
+  "steps": [
+   "MP: M is 13 and P is 16, so the step is + 3.",
+   "BD: 2 to 4 is + 2.",
+   "HJ: 8 to 10 is + 2.",
+   "RT: 18 to 20 is + 2.",
+   "Only MP has a step of + 3, so MP is different."
+  ],
+  "wrong": {
+   "BD": "From B to D one letter is skipped, like HJ and RT.",
+   "HJ": "From H to J one letter is skipped, like the other two.",
+   "RT": "From R to T one letter is skipped, so it fits the group."
+  },
+  "tip": "Write the gap under each pair and spot the different one.",
+  "words": [
+   [
+    "skip",
+    "leave out"
+   ]
+  ]
+ },
+ "analogy-odd-one-out-odd-one-4": {
+  "answer": "Kilogram",
+  "ask": "Three units measure one thing and one measures another.",
+  "steps": [
+   "A kilometre measures length or distance.",
+   "A centimetre and a millimetre also measure length.",
+   "A kilogram measures weight (mass).",
+   "So Kilogram is the odd one."
+  ],
+  "wrong": {
+   "Kilometre": "A kilometre is a length unit, even though it starts with “kilo” like kilogram.",
+   "Centimetre": "A centimetre is a small unit of length.",
+   "Millimetre": "A millimetre is a very small unit of length."
+  },
+  "tip": "Look at the end of the word. “Metre” is length and “gram” is weight.",
+  "words": [
+   [
+    "unit",
+    "a fixed amount used for measuring"
+   ]
+  ]
+ },
+ "analogy-odd-one-out-odd-one-5": {
+  "answer": "367",
+  "ask": "Three numbers follow one rule with their digits. We must find the one that breaks it.",
+  "steps": [
+   "In 264, the outer digits are 2 and 4. Their sum 6 is the middle digit.",
+   "In 583, 5 + 3 = 8, the middle digit.",
+   "In 792, 7 + 2 = 9, the middle digit.",
+   "In 367, 3 + 7 = 10, but the middle digit is 6.",
+   "So 367 does not follow the rule."
+  ],
+  "wrong": {
+   "264": "264 fits because 2 + 4 gives its middle digit 6.",
+   "583": "583 fits because 5 + 3 gives its middle digit 8.",
+   "792": "792 fits because 7 + 2 gives its middle digit 9."
+  },
+  "tip": "With 3-digit numbers, add the first and last digit and compare with the middle.",
+  "words": [
+   [
+    "digit",
+    "one of the figures 0 to 9"
+   ]
+  ]
+ },
+ "analogy-odd-one-out-odd-one-6": {
+  "answer": "90",
+  "ask": "A courier has flats 49, 90, 100 and 121. Three are the same special kind. He visits the different one first. We must find it.",
+  "steps": [
+   "The time, the town and the building do not matter.",
+   "49 = 7 × 7.",
+   "100 = 10 × 10 and 121 = 11 × 11.",
+   "These three are square numbers. 90 is not, since 9 × 9 = 81 and 10 × 10 = 100.",
+   "So he goes first to flat 90."
+  ],
+  "wrong": {
+   "49": "49 is the square of 7, so it belongs to the group.",
+   "100": "100 is the square of 10, so it belongs to the group.",
+   "121": "121 is the square of 11, so it belongs to the group."
+  },
+  "tip": "When you see 49 or 121, think of squares at once.",
+  "words": [
+   [
+    "courier",
+    "a person who delivers parcels"
+   ]
+  ]
+ },
+ "analogy-odd-one-out-odd-one-7": {
+  "answer": "Kennel : Dog",
+  "ask": "Each choice links an animal and its home. We must find the pair that is different.",
+  "steps": [
+   "Lion : Den is animal then home.",
+   "Bee : Hive is animal then home.",
+   "Bird : Nest is animal then home.",
+   "Kennel : Dog is home then animal. The order is turned round.",
+   "So “Kennel : Dog” is different."
+  ],
+  "wrong": {
+   "Lion : Den": "A lion lives in a den, and the animal comes first.",
+   "Bee : Hive": "A bee lives in a hive, and the animal comes first.",
+   "Bird : Nest": "A bird lives in a nest, and the animal comes first."
+  },
+  "tip": "If all four links look the same, check the order of the words.",
+  "words": [
+   [
+    "kennel",
+    "a small house for a dog"
+   ],
+   [
+    "den",
+    "the home of a wild animal"
+   ]
+  ]
+ },
+ "analogy-odd-one-out-odd-one-8": {
+  "answer": "TWY",
+  "ask": "We must find the letter group with a different pattern of steps.",
+  "steps": [
+   "DGJ: 4, 7, 10. The steps are + 3 and + 3.",
+   "JMP: 10, 13, 16. The steps are + 3 and + 3.",
+   "PSV: 16, 19, 22. The steps are + 3 and + 3.",
+   "TWY: 20, 23, 25. The steps are + 3 and + 2.",
+   "So TWY is different."
+  ],
+  "wrong": {
+   "DGJ": "DGJ moves 3 places each time, like two other groups.",
+   "JMP": "JMP also moves 3 places each time.",
+   "PSV": "PSV also moves 3 places each time."
+  },
+  "tip": "Check both steps in each group, not only the first one.",
+  "words": [
+   [
+    "step",
+    "the jump from one letter to the next"
+   ]
+  ]
+ },
+ "analogy-odd-one-out-odd-one-9": {
+  "answer": "51",
+  "ask": "We must find the number that does not fit: 51, 23, 37 or 67.",
+  "steps": [
+   "A prime number can be divided only by 1 and itself.",
+   "23, 37 and 67 are primes.",
+   "51 looks like a prime, but 5 + 1 = 6, which divides by 3. So 51 divides by 3.",
+   "51 = 3 × 17, so it is not prime.",
+   "So 51 is the odd one."
+  ],
+  "wrong": {
+   "23": "23 has no divisor other than 1 and 23.",
+   "37": "37 has no divisor other than 1 and 37.",
+   "67": "67 has no divisor other than 1 and 67."
+  },
+  "tip": "Test for 3 by adding the digits. Watch out for 51, 57, 87 and 91.",
+  "words": [
+   [
+    "prime number",
+    "a number with exactly two divisors"
+   ]
+  ]
+ },
+ "analogy-odd-one-out-odd-one-10": {
+  "answer": "Moon",
+  "ask": "Ritu’s cards are Mars, Moon, Venus and Jupiter. Three are of one kind. We must find the different card. The pictures do not matter.",
+  "steps": [
+   "Mars goes round the Sun. It is a planet.",
+   "Venus and Jupiter also go round the Sun. They are planets.",
+   "The Moon goes round the Earth. It is the Earth’s natural satellite, not a planet.",
+   "So Moon is the different card."
+  ],
+  "wrong": {
+   "Mars": "Mars is a planet like Venus and Jupiter.",
+   "Venus": "Venus is a planet, even though it shines like a bright star.",
+   "Jupiter": "Jupiter is the biggest planet, but size does not take it out of the group."
+  },
+  "tip": "Ask what each thing goes around.",
+  "words": [
+   [
+    "planet",
+    "a large body that goes round the Sun"
+   ],
+   [
+    "satellite",
+    "a body that goes round a planet"
+   ]
+  ]
+ },
+ "analogy-odd-one-out-1": {
+  "answer": "Sculptor",
+  "ask": "A book goes with its author. We must find who goes with a statue.",
+  "steps": [
+   "An author writes or creates a book.",
+   "So we need the person who creates a statue.",
+   "A person who makes statues is a sculptor.",
+   "So the answer is Sculptor."
+  ],
+  "wrong": {
+   "Painter": "A painter makes paintings, not statues.",
+   "Museum": "A museum is a place where statues are kept, not the maker.",
+   "Marble": "Marble is the stone a statue can be made of, not the maker."
+  },
+  "tip": "The first pair is thing and maker, so choose a person who makes.",
+  "words": [
+   [
+    "sculptor",
+    "an artist who makes statues"
+   ],
+   [
+    "author",
+    "the writer of a book"
+   ]
+  ]
+ },
+ "analogy-odd-one-out-2": {
+  "answer": "90",
+  "ask": "6 is linked to 42. We must find the partner of 9.",
+  "steps": [
+   "6 × 6 = 36, and 36 + 6 = 42.",
+   "So the rule is square the number and add the number. It is the same as 6 × 7.",
+   "9 × 9 = 81.",
+   "81 + 9 = 90.",
+   "So the answer is 90."
+  ],
+  "wrong": {
+   "72": "72 is 9 × 8, which would give 6 × 5 = 30 for the first pair.",
+   "81": "81 is only the square of 9.",
+   "99": "99 is 9 × 11, but 6 × 8 is 48 and not 42."
+  },
+  "tip": "n² + n is the same as n × (n + 1). So multiply 9 by 10.",
+  "words": [
+   [
+    "square",
+    "a number times itself"
+   ]
+  ]
+ },
+ "analogy-odd-one-out-3": {
+  "answer": "144",
+  "ask": "We must find the number that does not fit with the others.",
+  "steps": [
+   "27 = 3 × 3 × 3.",
+   "64 = 4 × 4 × 4.",
+   "125 = 5 × 5 × 5.",
+   "144 = 12 × 12. It is a square but not a cube, because 5³ = 125 and 6³ = 216.",
+   "So 144 is the odd one."
+  ],
+  "wrong": {
+   "27": "27 is the cube of 3, so it belongs.",
+   "64": "64 is the cube of 4. It is also a square, but it still fits the cube group.",
+   "125": "125 is the cube of 5, so it belongs."
+  },
+  "tip": "Three of the four must share one property. Here it is being a cube.",
+  "words": [
+   [
+    "perfect cube",
+    "a number like 8 = 2 × 2 × 2"
+   ]
+  ]
+ },
+ "analogy-odd-one-out-4": {
+  "answer": "Brass",
+  "ask": "We must find which of brass, copper, iron and zinc is different from the rest.",
+  "steps": [
+   "An element is a pure substance made of one kind of atom.",
+   "Copper, iron and zinc are all elements.",
+   "An alloy is a mix of metals. Brass is made by mixing copper and zinc.",
+   "So Brass is the odd one."
+  ],
+  "wrong": {
+   "Copper": "Copper is a single element, even though it is used to make brass.",
+   "Iron": "Iron is an element. Steel is the alloy made from it.",
+   "Zinc": "Zinc is an element, even though it is also part of brass."
+  },
+  "tip": "Common alloys: brass, bronze and steel. They are mixtures, not elements.",
+  "words": [
+   [
+    "alloy",
+    "a mix of two or more metals"
+   ],
+   [
+    "element",
+    "a basic pure substance"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,4563 @@
+[
+ {
+  "topic": "number-theory",
+  "slug": "remainders",
+  "title": "Hard remainders and last digits",
+  "formulas": [
+   {
+    "label": "Factorial sums",
+    "text": "Terms that contain the divisor vanish. Add only the early ones"
+   },
+   {
+    "label": "Last two digits of 7ⁿ",
+    "text": "Cycle of 4: 07, 49, 43, 01"
+   },
+   {
+    "label": "Look for remainder 1 or −1",
+    "text": "Find a small power that leaves 1 or −1, then break the big power into it"
+   },
+   {
+    "label": "Two divisors, two remainders",
+    "text": "Find one number that fits both, then keep adding the LCM"
+   }
+  ],
+  "example": {
+   "question": "What is the remainder when 2¹⁰² is divided by 17?",
+   "steps": [
+    "2⁴ = 16, which leaves −1.",
+    "102 = 4 × 25 + 2, so 2¹⁰² leaves (−1)²⁵ × 2² = −4.",
+    "−4 + 17 = 13."
+   ],
+   "answer": "13",
+   "rules": [
+    "Look for remainder 1 or −1"
+   ]
+  },
+  "questions": [
+   {
+    "question": "What remainder does 1! + 2! + 3! + … + 75! leave when it is divided by 7?",
+    "options": [
+     "6",
+     "5",
+     "2",
+     "0"
+    ],
+    "answer": 1,
+    "why": "From 7! on, every term is a multiple of 7. 1 + 2 + 6 + 24 + 120 + 720 = 873, and 873 − 868 = 5.",
+    "rules": [
+     "Factorial sums"
+    ]
+   },
+   {
+    "question": "What are the last two digits of 7¹⁸³?",
+    "options": [
+     "07",
+     "49",
+     "43",
+     "01"
+    ],
+    "answer": 2,
+    "why": "183 = 4 × 45 + 3, so it is the 3rd value in the cycle 07, 49, 43, 01.",
+    "rules": [
+     "Last two digits of 7ⁿ"
+    ]
+   },
+   {
+    "question": "What is the remainder when 3⁴⁰ is divided by 13?",
+    "options": [
+     "1",
+     "9",
+     "12",
+     "3"
+    ],
+    "answer": 3,
+    "why": "3³ = 27 leaves 1. 40 = 3 × 13 + 1, so one 3 is left and the remainder is 3.",
+    "rules": [
+     "Look for remainder 1 or −1"
+    ]
+   },
+   {
+    "question": "What is the smallest positive number that leaves 2 when divided by 5 and 4 when divided by 7?",
+    "options": [
+     "18",
+     "32",
+     "37",
+     "67"
+    ],
+    "answer": 1,
+    "why": "For 7, try 4, 11, 18, 25, 32. The first one that leaves 2 for 5 is 32.",
+    "rules": [
+     "Two divisors, two remainders"
+    ]
+   },
+   {
+    "question": "What is the remainder when 2⁷⁵ is divided by 33?",
+    "options": [
+     "1",
+     "31",
+     "32",
+     "2"
+    ],
+    "answer": 2,
+    "why": "2⁵ = 32 leaves −1. 2⁷⁵ = (2⁵)¹⁵ leaves (−1)¹⁵ = −1, and −1 + 33 = 32.",
+    "level": "exam",
+    "rules": [
+     "Look for remainder 1 or −1"
+    ]
+   },
+   {
+    "question": "N = 1! + 2! + 3! + … + 20!. What are the last two digits of 7ᴺ?",
+    "options": [
+     "07",
+     "49",
+     "43",
+     "01"
+    ],
+    "answer": 0,
+    "why": "From 4! on, every term is a multiple of 4. 1 + 2 + 6 = 9 leaves 1 when divided by 4, so take the 1st value of the cycle: 07.",
+    "level": "exam",
+    "rules": [
+     "Factorial sums",
+     "Last two digits of 7ⁿ"
+    ]
+   },
+   {
+    "question": "A wedding hall in Nagpur is being set up for a dinner that costs ₹450 a plate. The manager knows only that there are between 200 and 300 guests. If he puts 8 chairs at each table and fills every table, 3 guests have no seat. If he puts 11 chairs at each table and fills every table, 7 guests have no seat. How many guests are there?",
+    "options": [
+     "235",
+     "249",
+     "271",
+     "227"
+    ],
+    "answer": 3,
+    "why": "51 leaves 3 for 8 and 7 for 11. The LCM of 8 and 11 is 88, so the next numbers that fit are 139, 227 and 315. Only 227 is between 200 and 300.",
+    "level": "exam",
+    "rules": [
+     "Two divisors, two remainders"
+    ]
+   },
+   {
+    "question": "A number is made by writing the digit 7 exactly 50 times: 777…7. What is the remainder when it is divided by 37?",
+    "options": [
+     "0",
+     "7",
+     "21",
+     "3"
+    ],
+    "answer": 3,
+    "why": "999 = 37 × 27, so 1,000 leaves 1 and the digits can be taken in groups of three. Each 777 = 37 × 21 leaves 0. 50 sevens are 16 groups and two more 7s, and 77 − 74 = 3.",
+    "level": "exam",
+    "rules": [
+     "Look for remainder 1 or −1"
+    ]
+   },
+   {
+    "question": "What is the remainder when 17²³ + 19²³ is divided by 18?",
+    "options": [
+     "2",
+     "0",
+     "1",
+     "17"
+    ],
+    "answer": 1,
+    "why": "17 leaves −1 and 19 leaves 1. (−1)²³ + 1²³ = −1 + 1 = 0.",
+    "level": "exam",
+    "rules": [
+     "Look for remainder 1 or −1"
+    ]
+   },
+   {
+    "question": "What are the last two digits of 7⁴⁰ + 7⁴¹ + 7⁴²?",
+    "options": [
+     "99",
+     "57",
+     "51",
+     "93"
+    ],
+    "answer": 1,
+    "why": "40 is a multiple of 4, so 7⁴⁰ ends in 01, the 4th value. Then come 07 and 49: 1 + 7 + 49 = 57.",
+    "level": "exam",
+    "rules": [
+     "Last two digits of 7ⁿ"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "number-theory",
+  "slug": "factors-factorials",
+  "title": "Factors and factorials",
+  "formulas": [
+   {
+    "label": "Power of a prime p in n!",
+    "text": "⌊n/p⌋ + ⌊n/p²⌋ + …"
+   },
+   {
+    "label": "Composite number in n!",
+    "text": "Count each prime in n!, make full sets, and take the smallest number of sets"
+   },
+   {
+    "label": "Factors with a condition",
+    "text": "Write the number in primes. The condition limits some powers, then multiply the choices"
+   },
+   {
+    "label": "Product of all factors",
+    "text": "If N has f factors, their product is N to the power f ÷ 2"
+   }
+  ],
+  "example": {
+   "question": "What is the highest power of 18 that divides 40! ?",
+   "steps": [
+    "18 = 2 × 3², so each set needs one 2 and two 3s.",
+    "3s in 40!: 13 + 4 + 1 = 18, which makes 9 sets.",
+    "There are 38 twos, more than enough. So the answer is 9."
+   ],
+   "answer": "9",
+   "rules": [
+    "Power of a prime p in n!",
+    "Composite number in n!"
+   ]
+  },
+  "questions": [
+   {
+    "question": "What is the highest power of 5 that divides 130! ?",
+    "options": [
+     "26",
+     "32",
+     "31",
+     "33"
+    ],
+    "answer": 1,
+    "why": "130 ÷ 5 = 26, 130 ÷ 25 gives 5 and 130 ÷ 125 gives 1. 26 + 5 + 1 = 32.",
+    "rules": [
+     "Power of a prime p in n!"
+    ]
+   },
+   {
+    "question": "How many factors of 360 are multiples of 6?",
+    "options": [
+     "24",
+     "8",
+     "12",
+     "18"
+    ],
+    "answer": 2,
+    "why": "360 = 2³ × 3² × 5. The power of 2 can be 1 to 3, the power of 3 can be 1 or 2, and the power of 5 can be 0 or 1. 3 × 2 × 2 = 12.",
+    "rules": [
+     "Factors with a condition"
+    ]
+   },
+   {
+    "question": "What is the product of all the factors of 36?",
+    "options": [
+     "6⁸",
+     "6⁹",
+     "6¹⁸",
+     "36⁹"
+    ],
+    "answer": 1,
+    "why": "36 has 9 factors: 4 pairs that each multiply to 36, and 6 alone. 36⁴ × 6 = 6⁸ × 6 = 6⁹.",
+    "rules": [
+     "Product of all factors"
+    ]
+   },
+   {
+    "question": "What is the highest power of 4 that divides 20! ?",
+    "options": [
+     "5",
+     "6",
+     "18",
+     "9"
+    ],
+    "answer": 3,
+    "why": "20! has 10 + 5 + 2 + 1 = 18 twos. Each 4 needs two of them, so 18 ÷ 2 = 9.",
+    "rules": [
+     "Composite number in n!"
+    ]
+   },
+   {
+    "question": "The numbers from 51 to 100 are multiplied together: 51 × 52 × 53 × … × 100. How many zeros are there at the end of the product?",
+    "options": [
+     "10",
+     "12",
+     "11",
+     "24"
+    ],
+    "answer": 1,
+    "why": "This product is 100! ÷ 50!. 100! has 20 + 4 = 24 fives and 50! has 10 + 2 = 12, so 12 are left. There are more 2s than that.",
+    "level": "exam",
+    "rules": [
+     "Power of a prime p in n!"
+    ]
+   },
+   {
+    "question": "What is the highest power of 8 that divides 40! ?",
+    "options": [
+     "12",
+     "13",
+     "38",
+     "5"
+    ],
+    "answer": 0,
+    "why": "40! has 20 + 10 + 5 + 2 + 1 = 38 twos. Each 8 needs three of them. 38 ÷ 3 gives 12 full sets, with 2 twos left over.",
+    "level": "exam",
+    "rules": [
+     "Power of a prime p in n!",
+     "Composite number in n!"
+    ]
+   },
+   {
+    "question": "N = 2⁴ × 3³ × 5². How many factors of N are multiples of 10 but not multiples of 4?",
+    "options": [
+     "32",
+     "12",
+     "16",
+     "8"
+    ],
+    "answer": 3,
+    "why": "The power of 2 must be exactly 1 (1 choice), the power of 3 can be 0 to 3 (4 choices) and the power of 5 can be 1 or 2 (2 choices). 1 × 4 × 2 = 8.",
+    "level": "exam",
+    "rules": [
+     "Factors with a condition"
+    ]
+   },
+   {
+    "question": "A hostel in Bhopal has 200 rooms, numbered 1 to 200, and 200 guards. On a safety drill, guard 1 checks every room. Guard 2 checks every 2nd room (2, 4, 6, …), guard 3 checks every 3rd room (3, 6, 9, …), and so on up to guard 200. How many rooms are checked by exactly 3 guards?",
+    "options": [
+     "14",
+     "6",
+     "5",
+     "46"
+    ],
+    "answer": 1,
+    "why": "A room is checked by one guard for each factor of its number. Only squares of primes have exactly 3 factors. Up to 200 these are 4, 9, 25, 49, 121 and 169.",
+    "level": "exam",
+    "rules": [
+     "Factors with a condition"
+    ]
+   },
+   {
+    "question": "N is the smallest whole number greater than 1 for which the product of all its factors is equal to N⁴. What is N?",
+    "options": [
+     "16",
+     "30",
+     "24",
+     "12"
+    ],
+    "answer": 2,
+    "why": "N⁴ means 4 pairs, so N has 8 factors. The smallest number with 8 factors is 24 = 2³ × 3. 30 also has 8, but it is larger.",
+    "level": "exam",
+    "rules": [
+     "Product of all factors"
+    ]
+   },
+   {
+    "question": "Ritu writes a program that goes through n = 1, 2, 3, … up to 200 and works out n! in full. It prints the value of n whenever n! ends in exactly 23 zeros or exactly 24 zeros, and prints nothing for the other values. How many values of n does it print?",
+    "options": [
+     "10",
+     "1",
+     "5",
+     "2"
+    ],
+    "answer": 2,
+    "why": "99! ends in 19 + 3 = 22 zeros and 100! ends in 20 + 4 = 24, so 23 zeros never happen. 24 zeros happen for n = 100, 101, 102, 103 and 104: 5 values.",
+    "level": "exam",
+    "rules": [
+     "Power of a prime p in n!"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "number-theory",
+  "slug": "digits-equations",
+  "title": "Digit counts and whole-number equations",
+  "formulas": [
+   {
+    "label": "1/x + 1/y = 1/n",
+    "text": "Positive ordered solutions = number of factors of n²"
+   },
+   {
+    "label": "Count place by place",
+    "text": "Group the numbers by length, or fix one place and count the choices for the others"
+   },
+   {
+    "label": "Step through the solutions",
+    "text": "In ax + by = c with no common factor, x moves in steps of b and y in steps of a"
+   },
+   {
+    "label": "Difference of two squares",
+    "text": "x² − y² = (x − y)(x + y). Both brackets are odd, or both are even"
+   }
+  ],
+  "example": {
+   "question": "How many pairs of positive whole numbers (x, y) satisfy 3x + 5y = 50?",
+   "steps": [
+    "x must be a multiple of 5. x = 5 gives y = 7.",
+    "x goes up by 5 and y goes down by 3: x = 10 gives y = 4, and x = 15 gives y = 1.",
+    "The next y would be below 0, so there are 3 pairs."
+   ],
+   "answer": "3",
+   "rules": [
+    "Step through the solutions"
+   ]
+  },
+  "questions": [
+   {
+    "question": "How many ordered pairs (x, y) of positive whole numbers satisfy 1/x + 1/y = 1/12?",
+    "options": [
+     "8",
+     "6",
+     "15",
+     "12"
+    ],
+    "answer": 2,
+    "why": "12² = 144 = 2⁴ × 3², which has 5 × 3 = 15 factors. Each factor gives one ordered pair.",
+    "rules": [
+     "1/x + 1/y = 1/n"
+    ]
+   },
+   {
+    "question": "A book has 250 pages, numbered from 1 to 250. How many digits are printed to number them all?",
+    "options": [
+     "750",
+     "642",
+     "639",
+     "732"
+    ],
+    "answer": 1,
+    "why": "9 pages use 1 digit, 90 pages use 2 digits and 151 pages use 3 digits. 9 + 180 + 453 = 642.",
+    "rules": [
+     "Count place by place"
+    ]
+   },
+   {
+    "question": "How many pairs of positive whole numbers (x, y) satisfy 2x + 3y = 24?",
+    "options": [
+     "5",
+     "4",
+     "8",
+     "3"
+    ],
+    "answer": 3,
+    "why": "y must be even. y = 2, 4 and 6 give x = 9, 6 and 3. y = 8 gives x = 0, which is not positive.",
+    "rules": [
+     "Step through the solutions"
+    ]
+   },
+   {
+    "question": "x and y are positive whole numbers and x² − y² = 35. How many such pairs (x, y) are there?",
+    "options": [
+     "1",
+     "4",
+     "2",
+     "3"
+    ],
+    "answer": 2,
+    "why": "35 = 1 × 35 gives x = 18 and y = 17. 35 = 5 × 7 gives x = 6 and y = 1. There are no other ways.",
+    "rules": [
+     "Difference of two squares"
+    ]
+   },
+   {
+    "question": "Meena has a gift card worth ₹230 and must use all of it in one purchase. The stationery shop sells pens at ₹15 each and notebooks at ₹20 each, and a carry bag is free. She wants at least one pen and at least one notebook. In how many ways can she choose the numbers of pens and notebooks?",
+    "options": [
+     "3",
+     "4",
+     "5",
+     "11"
+    ],
+    "answer": 1,
+    "why": "Divide by 5: 3 × pens + 4 × notebooks = 46. Pens can be 2, 6, 10 or 14, with 10, 7, 4 or 1 notebooks. That is 4 ways.",
+    "level": "exam",
+    "rules": [
+     "Step through the solutions"
+    ]
+   },
+   {
+    "question": "How many three-digit numbers have the digit 5 in exactly one place?",
+    "options": [
+     "225",
+     "243",
+     "252",
+     "216"
+    ],
+    "answer": 0,
+    "why": "If only the first digit is 5, the others have 9 × 9 = 81 choices. If only the middle or only the last digit is 5, the first digit cannot be 0 or 5, so each gives 8 × 9 = 72. 81 + 72 + 72 = 225.",
+    "level": "exam",
+    "rules": [
+     "Count place by place"
+    ]
+   },
+   {
+    "question": "A bank in Pune prints its yearly report. The pages are numbered 1, 2, 3 and so on, and the cover has no number. The printer tells the bank that 1,161 digits were used in all to print the page numbers. How many numbered pages does the report have?",
+    "options": [
+     "387",
+     "324",
+     "424",
+     "423"
+    ],
+    "answer": 3,
+    "why": "Pages 1 to 99 use 9 + 180 = 189 digits. The other 1,161 − 189 = 972 digits make 972 ÷ 3 = 324 pages. 99 + 324 = 423.",
+    "level": "exam",
+    "rules": [
+     "Count place by place"
+    ]
+   },
+   {
+    "question": "Two pumps working together fill a tank in exactly 8 hours. Working alone, each pump would take a whole number of hours, and the two pumps are not equally fast. How many different pairs of times are possible, if the order of the pumps does not matter?",
+    "options": [
+     "7",
+     "6",
+     "4",
+     "3"
+    ],
+    "answer": 3,
+    "why": "1/x + 1/y = 1/8, and 8² = 64 has 7 factors, so there are 7 ordered pairs. Leave out the equal pair (16, 16) and halve the rest: 6 ÷ 2 = 3.",
+    "level": "exam",
+    "rules": [
+     "1/x + 1/y = 1/n"
+    ]
+   },
+   {
+    "question": "A two-digit number is added to the number made by reversing its digits, and the total is a perfect square. How many such two-digit numbers are there?",
+    "options": [
+     "9",
+     "4",
+     "8",
+     "10"
+    ],
+    "answer": 2,
+    "why": "The total is 11 × (sum of the digits), so the digits must add up to 11. The first digit can be 2 to 9 (29, 38, …, 92): 8 numbers.",
+    "level": "exam",
+    "rules": [
+     "Step through the solutions"
+    ]
+   },
+   {
+    "question": "Two square floors are covered with the same kind of square tile, without cutting any tile. The larger floor needs exactly 60 tiles more than the smaller one. What is the largest number of tiles that the smaller floor could need?",
+    "options": [
+     "256",
+     "196",
+     "4",
+     "144"
+    ],
+    "answer": 1,
+    "why": "(x − y)(x + y) = 60, and both factors must be even: 2 × 30 or 6 × 10. 2 × 30 gives x = 16 and y = 14, so the smaller floor needs 14² = 196.",
+    "level": "exam",
+    "rules": [
+     "Difference of two squares"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "counting-probability",
+  "slug": "arrangements",
+  "title": "Arrangements with conditions",
+  "formulas": [
+   {
+    "label": "Derangements",
+    "text": "D₂ = 1, D₃ = 2, D₄ = 9, D₅ = 44"
+   },
+   {
+    "label": "Grid paths",
+    "text": "m right and n up: (m+n)C(n)"
+   },
+   {
+    "label": "All minus bad cases",
+    "text": "Count everything, subtract each bad case, then add back what was subtracted twice"
+   },
+   {
+    "label": "Fixed order",
+    "text": "If r of the things must keep one order, divide all arrangements by r!"
+   }
+  ],
+  "example": {
+   "question": "In how many ways can 5 people stand in a line if Anu must not be first and Bela must not be last?",
+   "steps": [
+    "5! = 120 ways in all.",
+    "Anu first: 24. Bela last: 24. Both at once: 6.",
+    "120 − 24 − 24 + 6 = 78."
+   ],
+   "answer": "78",
+   "rules": [
+    "All minus bad cases"
+   ]
+  },
+  "questions": [
+   {
+    "question": "Four friends put their phones in a box. Then each one takes out one phone without looking. In how many ways can it happen that nobody gets their own phone?",
+    "options": [
+     "23",
+     "12",
+     "9",
+     "6"
+    ],
+    "answer": 2,
+    "why": "Nobody gets their own phone, so this is the derangement number D₄ = 9.",
+    "rules": [
+     "Derangements"
+    ]
+   },
+   {
+    "question": "An office is 5 blocks to the right of a bus stop and 2 blocks up. If you walk only right or up along the streets, how many different routes are there?",
+    "options": [
+     "10",
+     "21",
+     "42",
+     "35"
+    ],
+    "answer": 1,
+    "why": "Each route has 7 steps, and 2 of them go up. 7C2 = 21.",
+    "rules": [
+     "Grid paths"
+    ]
+   },
+   {
+    "question": "In how many ways can the letters of ORANGE be arranged so that O comes before A, and A comes before E? They need not be side by side.",
+    "options": [
+     "720",
+     "24",
+     "360",
+     "120"
+    ],
+    "answer": 3,
+    "why": "6! = 720. The letters O, A and E can be in 3! = 6 orders, and only one is allowed: 720 ÷ 6 = 120.",
+    "rules": [
+     "Fixed order"
+    ]
+   },
+   {
+    "question": "Each of the digits 1, 2, 3 and 4 is used once to make a four-digit number. How many of these numbers do not start with 1 and do not end with 4?",
+    "options": [
+     "12",
+     "14",
+     "18",
+     "10"
+    ],
+    "answer": 1,
+    "why": "There are 24 numbers. 6 start with 1, 6 end with 4, and 2 do both. 24 − 6 − 6 + 2 = 14.",
+    "rules": [
+     "All minus bad cases"
+    ]
+   },
+   {
+    "question": "After a fire drill at an office in Chennai, six employees find their ID cards lying in a tray near the lift. Everyone is in a hurry, so each of them picks up one card without looking at it. In how many ways can exactly two of the six people get their own card?",
+    "options": [
+     "15",
+     "360",
+     "135",
+     "9"
+    ],
+    "answer": 2,
+    "why": "Choose the two who get their own card: 6C2 = 15 ways. The other four must all be wrong: D₄ = 9 ways. 15 × 9 = 135.",
+    "level": "exam",
+    "rules": [
+     "Derangements"
+    ]
+   },
+   {
+    "question": "Ravi’s office is 4 blocks east and 4 blocks north of his home. He walks only east or north. This week the crossing that is 2 blocks east and 2 blocks north of his home is closed, so he cannot pass through it. How many routes can he still take?",
+    "options": [
+     "36",
+     "34",
+     "64",
+     "70"
+    ],
+    "answer": 1,
+    "why": "There are 8C4 = 70 routes in all. Through the closed crossing there are 4C2 × 4C2 = 6 × 6 = 36. 70 − 36 = 34.",
+    "level": "exam",
+    "rules": [
+     "Grid paths",
+     "All minus bad cases"
+    ]
+   },
+   {
+    "question": "Five letters are put into five addressed envelopes, one in each. In how many ways can at least three letters be in the right envelope?",
+    "options": [
+     "16",
+     "10",
+     "11",
+     "15"
+    ],
+    "answer": 2,
+    "why": "Exactly 3 right gives 5C3 × 1 = 10 ways, and all 5 right gives 1 way. Exactly 4 right is impossible, because the last letter would be right too. 10 + 1 = 11.",
+    "level": "exam",
+    "rules": [
+     "Derangements"
+    ]
+   },
+   {
+    "question": "In how many arrangements of the letters of SUCCESS are the two Cs not next to each other?",
+    "options": [
+     "420",
+     "120",
+     "180",
+     "300"
+    ],
+    "answer": 3,
+    "why": "All arrangements: 7! ÷ (3! × 2!) = 420. With the two Cs as one block: 6! ÷ 3! = 120. 420 − 120 = 300.",
+    "level": "exam",
+    "rules": [
+     "All minus bad cases"
+    ]
+   },
+   {
+    "question": "An IT team in Hyderabad has seven tasks and does them one at a time. The design must be finished before the coding starts, and the coding before the testing, but other tasks may come in between. The user guide must be written before it is printed. The last two tasks are office work and can be done at any time. In how many orders can the seven tasks be done?",
+    "options": [
+     "840",
+     "420",
+     "2,520",
+     "210"
+    ],
+    "answer": 1,
+    "why": "7! = 5,040. Design, coding and testing have one allowed order out of 6, and the user guide tasks have one out of 2. 5,040 ÷ 6 ÷ 2 = 420.",
+    "level": "exam",
+    "rules": [
+     "Fixed order"
+    ]
+   },
+   {
+    "question": "Two married couples, the Raos and the Shahs, book four seats in a row at a cinema. On the way both couples have a quarrel, and no husband wants to sit next to his own wife. In how many ways can the four people sit?",
+    "options": [
+     "0",
+     "16",
+     "4",
+     "8"
+    ],
+    "answer": 3,
+    "why": "4! = 24 ways in all. The Raos sit together in 12 ways, the Shahs in 12 ways, and both couples in 8 ways. 24 − 12 − 12 + 8 = 8.",
+    "level": "exam",
+    "rules": [
+     "All minus bad cases"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "counting-probability",
+  "slug": "distribution",
+  "title": "Selections and sharing items",
+  "formulas": [
+   {
+    "label": "n identical items, r people",
+    "text": "Each gets ≥ 0: (n+r−1)C(r−1). Each gets ≥ 1: (n−1)C(r−1)"
+   },
+   {
+    "label": "Give the minimum first",
+    "text": "Hand out what each one must get, then share the rest freely"
+   },
+   {
+    "label": "Different items",
+    "text": "Every item chooses its person: r choices for each of the n items, so rⁿ"
+   },
+   {
+    "label": "Take away what is not allowed",
+    "text": "Count all pairs or groups, then subtract the ones that break a rule"
+   }
+  ],
+  "example": {
+   "question": "In how many ways can 12 identical sweets be shared among 3 children if each child gets at least 2?",
+   "steps": [
+    "Give 2 to each child. 6 sweets are gone and 6 are left.",
+    "Share 6 freely among 3 children: 8C2 = 28."
+   ],
+   "answer": "28",
+   "rules": [
+    "Give the minimum first",
+    "n identical items, r people"
+   ]
+  },
+  "questions": [
+   {
+    "question": "In how many ways can 8 identical balloons be given to 4 children so that each child gets at least one?",
+    "options": [
+     "165",
+     "35",
+     "70",
+     "56"
+    ],
+    "answer": 1,
+    "why": "Each child gets at least one, so use (8 − 1)C(4 − 1) = 7C3 = 35.",
+    "rules": [
+     "n identical items, r people"
+    ]
+   },
+   {
+    "question": "In how many ways can 4 different books be given to 3 students, if a student may get none or all of them?",
+    "options": [
+     "64",
+     "12",
+     "15",
+     "81"
+    ],
+    "answer": 3,
+    "why": "Each book can go to any of the 3 students: 3 × 3 × 3 × 3 = 81.",
+    "rules": [
+     "Different items"
+    ]
+   },
+   {
+    "question": "Ten people meet at an office. Three of them are from the same team and do not shake hands with each other. Every other pair shakes hands once. How many handshakes are there?",
+    "options": [
+     "45",
+     "21",
+     "42",
+     "44"
+    ],
+    "answer": 2,
+    "why": "Ten people make 10 × 9 ÷ 2 = 45 pairs. The three team members make 3 pairs that do not shake hands. 45 − 3 = 42.",
+    "rules": [
+     "Take away what is not allowed"
+    ]
+   },
+   {
+    "question": "x, y and z are whole numbers, and each of them can be 0 or more. How many solutions does x + y + z = 7 have?",
+    "options": [
+     "15",
+     "36",
+     "21",
+     "84"
+    ],
+    "answer": 1,
+    "why": "This is like sharing 7 identical things among 3 people, with 0 allowed: 9C2 = 36.",
+    "rules": [
+     "n identical items, r people"
+    ]
+   },
+   {
+    "question": "A manager in Pune has 15 identical gift vouchers of ₹500 each. She must hand out all of them to four teams: Sales, Support, Testing and Design. Sales must get at least 3 vouchers, and each of the other teams must get at least 1. In how many ways can she share the vouchers among the teams?",
+    "options": [
+     "364",
+     "816",
+     "56",
+     "220"
+    ],
+    "answer": 3,
+    "why": "First give 3 + 1 + 1 + 1 = 6 vouchers. The other 9 can be shared freely among 4 teams: 12C3 = 220.",
+    "level": "exam",
+    "rules": [
+     "Give the minimum first",
+     "n identical items, r people"
+    ]
+   },
+   {
+    "question": "In how many ways can 5 different gifts be given to 3 children so that every child gets at least one gift?",
+    "options": [
+     "243",
+     "150",
+     "147",
+     "6"
+    ],
+    "answer": 1,
+    "why": "3⁵ = 243 ways in all. One chosen child gets nothing in 2⁵ = 32 ways: 3 × 32 = 96. The 3 ways in which one child gets everything were subtracted twice, so 243 − 96 + 3 = 150.",
+    "level": "exam",
+    "rules": [
+     "Different items"
+    ]
+   },
+   {
+    "question": "At a college reunion in Jaipur, everyone present has already shaken hands once with everyone else. Then three more friends arrive together. Each of them shakes hands once with every person already there, and the three also shake hands with each other. This adds 33 handshakes. How many people were there before the three friends arrived?",
+    "options": [
+     "11",
+     "10",
+     "13",
+     "9"
+    ],
+    "answer": 1,
+    "why": "Let n people be there first. The three friends make 3 × n handshakes with them and 3 among themselves. 3n + 3 = 33, so n = 10.",
+    "level": "exam",
+    "rules": [
+     "Take away what is not allowed"
+    ]
+   },
+   {
+    "question": "A committee of 4 is chosen from 5 men and 4 women. It must have at least one man and at least one woman. Mr Nair and his wife, who are both in the group of 9, cannot both be on the committee. In how many ways can it be chosen?",
+    "options": [
+     "120",
+     "105",
+     "99",
+     "126"
+    ],
+    "answer": 2,
+    "why": "9C4 = 126. Take away 5 committees with only men and 1 with only women: 120. Take away those with both Nairs, 7C2 = 21: 120 − 21 = 99.",
+    "level": "exam",
+    "rules": [
+     "Take away what is not allowed"
+    ]
+   },
+   {
+    "question": "A sweet shop in Mysuru sells laddu, barfi and pedha. A box holds exactly 6 pieces, in any mix, and pieces of the same sweet are all alike. How many different boxes can be filled?",
+    "options": [
+     "729",
+     "10",
+     "28",
+     "18"
+    ],
+    "answer": 2,
+    "why": "Only the number of each sweet matters: x + y + z = 6, with 0 allowed. That gives 8C2 = 28. 3⁶ = 729 would be right only if the six pieces were different.",
+    "level": "exam",
+    "rules": [
+     "n identical items, r people"
+    ]
+   },
+   {
+    "question": "9 identical laptops are to be placed in 3 different labs. Every lab must get at least one laptop, but no lab has space for more than 5. In how many ways can this be done?",
+    "options": [
+     "28",
+     "25",
+     "55",
+     "19"
+    ],
+    "answer": 3,
+    "why": "With at least one each there are 8C2 = 28 ways. If one lab gets 6 or more, give it 5 extra first: the other 4 can be shared in 3C2 = 3 ways. This can happen in any of the 3 labs, so 28 − 9 = 19.",
+    "level": "exam",
+    "rules": [
+     "Give the minimum first",
+     "n identical items, r people"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "counting-probability",
+  "slug": "probability",
+  "title": "Conditional probability and expected value",
+  "formulas": [
+   {
+    "label": "Conditional",
+    "text": "P(A | B) = P(A and B)/P(B)"
+   },
+   {
+    "label": "Expected value",
+    "text": "Sum of value × probability"
+   },
+   {
+    "label": "Path over all paths",
+    "text": "Multiply along each path and add them. To look back, divide your path by the total"
+   },
+   {
+    "label": "Average number of tries",
+    "text": "If each try works with chance p, you need 1 ÷ p tries on average"
+   }
+  ],
+  "example": {
+   "question": "Machine P makes 60% of the screws in a factory and Q makes the rest. 2% of P’s screws and 3% of Q’s screws are faulty. A faulty screw is found. What is the probability that P made it?",
+   "steps": [
+    "Path P: 60% × 2% = 1.2%.",
+    "Path Q: 40% × 3% = 1.2%.",
+    "1.2 ÷ (1.2 + 1.2) = 1/2."
+   ],
+   "answer": "1/2",
+   "rules": [
+    "Path over all paths"
+   ]
+  },
+  "questions": [
+   {
+    "question": "Two dice are thrown, and the sum is 8. What is the probability that one of them shows 5?",
+    "options": [
+     "1/18",
+     "1/5",
+     "2/5",
+     "11/36"
+    ],
+    "answer": 2,
+    "why": "The sum 8 comes from (2, 6), (3, 5), (4, 4), (5, 3) and (6, 2). Two of these five have a 5.",
+    "rules": [
+     "Conditional"
+    ]
+   },
+   {
+    "question": "1 ticket in every 50 wins ₹1,000, and the other tickets win nothing. A ticket costs ₹30. What is the average result for a buyer?",
+    "options": [
+     "Gain of ₹20",
+     "Loss of ₹10",
+     "Loss of ₹30",
+     "Gain of ₹10"
+    ],
+    "answer": 1,
+    "why": "The average win is 1,000 ÷ 50 = ₹20. After paying ₹30 for the ticket, the result is 20 − 30 = −10.",
+    "rules": [
+     "Expected value"
+    ]
+   },
+   {
+    "question": "A card is drawn from a pack of 52, and you are told that it is red. What is the probability that it is a king?",
+    "options": [
+     "1/26",
+     "1/52",
+     "2/13",
+     "1/13"
+    ],
+    "answer": 3,
+    "why": "There are 26 red cards, and 2 of them are kings. 2/26 = 1/13.",
+    "rules": [
+     "Conditional"
+    ]
+   },
+   {
+    "question": "A fair dice is thrown again and again until it shows a number greater than 4. How many throws are needed on average?",
+    "options": [
+     "2",
+     "3",
+     "6",
+     "4"
+    ],
+    "answer": 1,
+    "why": "Only 5 and 6 work, so the chance is 2/6 = 1/3 on each throw. 1 ÷ 1/3 = 3 throws.",
+    "rules": [
+     "Average number of tries"
+    ]
+   },
+   {
+    "question": "At a company in Noida, 20% of all incoming emails are spam. The mail filter marks 90% of the spam emails as spam, but by mistake it also marks 5% of the good emails as spam. An email has just been marked as spam. What is the probability that it really is spam?",
+    "options": [
+     "9/10",
+     "1/5",
+     "9/11",
+     "2/11"
+    ],
+    "answer": 2,
+    "why": "Take 1,000 emails: 200 are spam and 800 are good. The filter marks 180 of the spam and 40 of the good ones. 180 ÷ 220 = 9/11.",
+    "level": "exam",
+    "rules": [
+     "Path over all paths"
+    ]
+   },
+   {
+    "question": "Bag P has 3 red and 2 blue balls. Bag Q has 2 red and 3 blue balls. One ball is moved from P to Q without looking at it. Then one ball is drawn from Q. What is the probability that it is red?",
+    "options": [
+     "2/5",
+     "13/30",
+     "1/2",
+     "5/12"
+    ],
+    "answer": 1,
+    "why": "Bag Q now has 6 balls. A red ball was moved: 3/5 × 3/6 = 9/30, or a blue one was moved: 2/5 × 2/6 = 4/30. Together 13/30.",
+    "level": "exam",
+    "rules": [
+     "Path over all paths"
+    ]
+   },
+   {
+    "question": "A juice stall in Indore makes a profit of ₹6,000 on a dry day and loses ₹1,500 on a rainy day. The daily rent of ₹800 is already counted in both figures. The chance of rain on any day this month is 40%. What is the average profit per day?",
+    "options": [
+     "₹2,200",
+     "₹4,200",
+     "₹2,250",
+     "₹3,000"
+    ],
+    "answer": 3,
+    "why": "60% of 6,000 = 3,600, and 40% of 1,500 = 600 is lost. 3,600 − 600 = 3,000. The rent is already counted, so do not subtract it again.",
+    "level": "exam",
+    "rules": [
+     "Expected value"
+    ]
+   },
+   {
+    "question": "A box has three coins. One has heads on both sides, one has tails on both sides, and one is a normal coin. You pick a coin without looking and toss it. It lands with a head on top. What is the probability that the other side is also a head?",
+    "options": [
+     "1/2",
+     "1/3",
+     "2/3",
+     "3/4"
+    ],
+    "answer": 2,
+    "why": "Three faces are heads, and each was equally likely to be on top. Two of them belong to the coin with two heads. So the chance is 2/3, not 1/2.",
+    "level": "exam",
+    "rules": [
+     "Conditional",
+     "Path over all paths"
+    ]
+   },
+   {
+    "question": "At a fair, Ravi pays ₹20 to throw two dice once. He gets ₹90 if the sum is 7, ₹60 if both dice show the same number, and nothing in all other cases. What is his average result per game?",
+    "options": [
+     "Gain of ₹25",
+     "Loss of ₹5",
+     "Gain of ₹5",
+     "Loss of ₹10"
+    ],
+    "answer": 2,
+    "why": "A sum of 7 has chance 6/36 and so does a double. The average win is 90 ÷ 6 + 60 ÷ 6 = 15 + 10 = 25. 25 − 20 = 5.",
+    "level": "exam",
+    "rules": [
+     "Expected value"
+    ]
+   },
+   {
+    "question": "A shop in Surat gets a box of 10 bulbs, and 4 of them do not work. The owner takes out 2 bulbs together and tests both. He tells his assistant only this: “At least one of these two does not work.” What is the probability that neither of the two bulbs works?",
+    "options": [
+     "2/15",
+     "1/3",
+     "2/5",
+     "1/5"
+    ],
+    "answer": 3,
+    "why": "There are 10C2 = 45 pairs, and 6C2 = 15 pairs have only good bulbs. So 30 pairs fit what he said. In 4C2 = 6 of them both bulbs are bad: 6/30 = 1/5.",
+    "level": "exam",
+    "rules": [
+     "Conditional"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "advanced-arithmetic",
+  "slug": "work",
+  "title": "Work with people joining and leaving, wages, pipes",
+  "formulas": [
+   {
+    "label": "Alternate days",
+    "text": "Work out one full cycle, then the days left over"
+   },
+   {
+    "label": "Units, stage by stage",
+    "text": "Let the job be the LCM of the days. Subtract the units done in each stage"
+   },
+   {
+    "label": "Pretend nobody left",
+    "text": "Add the work the missing person would have done, then divide by the full rate"
+   },
+   {
+    "label": "Pay follows units",
+    "text": "Share the money in the ratio of the units each person did"
+   }
+  ],
+  "example": {
+   "question": "Three workers can do a job alone in 12, 15 and 20 days. They start together. The third one leaves after 4 days, and the first one leaves 3 days before the end. How long does the job take?",
+   "steps": [
+    "The job is 60 units: they do 5, 4 and 3 units a day. The third one does 4 × 3 = 12 units, so 48 are left for the other two.",
+    "Pretend the first one stayed: 48 + 3 × 5 = 63 units.",
+    "63 ÷ (5 + 4) = 7 days."
+   ],
+   "answer": "7 days",
+   "rules": [
+    "Units, stage by stage",
+    "Pretend nobody left"
+   ]
+  },
+  "questions": [
+   {
+    "question": "Rahul can do a job in 15 days and Sunil can do it in 10 days. They work together for 4 days, and then Sunil leaves. How many more days does Rahul need to finish?",
+    "options": [
+     "9 days",
+     "5 days",
+     "6 days",
+     "4 days"
+    ],
+    "answer": 1,
+    "why": "Let the job be 30 units: Rahul does 2 a day and Sunil 3. In 4 days they do 20 units. The other 10 units take Rahul 10 ÷ 2 = 5 days.",
+    "rules": [
+     "Units, stage by stage"
+    ]
+   },
+   {
+    "question": "Meena can do a job in 12 days and Tara can do it in 6 days. They work on alternate days, and Meena starts. In how many days is the job finished?",
+    "options": [
+     "4 days",
+     "9 days",
+     "8 days",
+     "6 days"
+    ],
+    "answer": 2,
+    "why": "Let the job be 12 units: Meena does 1 a day and Tara 2. Two days give 3 units, so 12 units take 4 rounds, which is 8 days.",
+    "rules": [
+     "Alternate days"
+    ]
+   },
+   {
+    "question": "Hari does twice as much work in a day as Ganesh. Ganesh works for 6 days and Hari for 4 days, and together they finish a job. They are paid ₹7,000. How much should Hari get?",
+    "options": [
+     "₹2,800",
+     "₹4,667",
+     "₹3,000",
+     "₹4,000"
+    ],
+    "answer": 3,
+    "why": "Ganesh does 6 × 1 = 6 units and Hari does 4 × 2 = 8 units. Hari gets 8/14 of 7,000 = 4,000.",
+    "rules": [
+     "Pay follows units"
+    ]
+   },
+   {
+    "question": "Two taps fill a tank in 12 minutes and 20 minutes. A drain empties the full tank in 15 minutes. The tank is empty, and all three are opened together. How long does the tank take to fill?",
+    "options": [
+     "7.5 minutes",
+     "15 minutes",
+     "30 minutes",
+     "12 minutes"
+    ],
+    "answer": 1,
+    "why": "Let the tank be 60 units. The taps add 5 and 3 units a minute, and the drain takes away 4. 60 ÷ (5 + 3 − 4) = 15 minutes.",
+    "rules": [
+     "Units, stage by stage"
+    ]
+   },
+   {
+    "question": "Arjun can paint a school in 20 days and Bharat can paint it in 30 days. Arjun starts on a Monday, alone. Bharat joins him after 4 days, and they paint together for some time. Arjun then leaves 4 days before the painting is finished, and Bharat completes it alone. How many days does the painting take from start to finish?",
+    "options": [
+     "12 days",
+     "14 days",
+     "20 days",
+     "16 days"
+    ],
+    "answer": 3,
+    "why": "Let the job be 60 units: Arjun does 3 a day and Bharat 2. Alone, Arjun does 4 × 3 = 12 units at the start and Bharat 4 × 2 = 8 at the end. The other 40 units take both 8 days, so 4 + 8 + 4 = 16.",
+    "level": "exam",
+    "rules": [
+     "Units, stage by stage"
+    ]
+   },
+   {
+    "question": "Dev can finish a job in 10 days and Eshan in 15 days. They start together. After 3 days Dev leaves, and Farid takes his place. Eshan and Farid finish the job in 5 more days. The three are paid ₹12,000 in all, according to the work done. How much does Farid get?",
+    "options": [
+     "₹3,600",
+     "₹2,000",
+     "₹4,800",
+     "₹4,000"
+    ],
+    "answer": 1,
+    "why": "Let the job be 30 units. Dev does 3 × 3 = 9 units and Eshan 2 × 8 = 16, so Farid does the other 5. 5/30 of 12,000 = 2,000.",
+    "level": "exam",
+    "rules": [
+     "Units, stage by stage",
+     "Pay follows units"
+    ]
+   },
+   {
+    "question": "Two taps can fill a tank in 8 hours and 12 hours, and a drain can empty the full tank in 6 hours. The tank is empty. They are opened one at a time for one hour each: first the faster tap, then the slower tap, then the drain, and so on again. After how many hours is the tank full for the first time?",
+    "options": [
+     "72 hours",
+     "57 hours",
+     "59 hours",
+     "60 hours"
+    ],
+    "answer": 2,
+    "why": "Let the tank be 24 units: +3, +2 and −4, so one round of 3 hours adds 1 unit. After 19 rounds (57 hours) there are 19 units. The two taps then add 5 more in 2 hours, and the tank is full after 59 hours.",
+    "level": "exam",
+    "rules": [
+     "Alternate days"
+    ]
+   },
+   {
+    "question": "A firm in Coimbatore puts 24 workers on a job, planned to take 30 days. After 10 days, 4 workers leave and nobody takes their place. How many days late is the job finished?",
+    "options": [
+     "4 days",
+     "24 days",
+     "5 days",
+     "6 days"
+    ],
+    "answer": 0,
+    "why": "The job needs 24 × 30 = 720 worker-days, and 240 are done in 10 days. The other 480 take 20 workers 24 days. The total is 34 days, which is 4 days late.",
+    "level": "exam",
+    "rules": [
+     "Units, stage by stage"
+    ]
+   },
+   {
+    "question": "Kavya, Latha and Meera can type a report alone in 10, 15 and 30 days. They start together. Kavya leaves 2 days before the work is finished, and Latha leaves 3 days before it is finished. Meera works until the end. They are paid ₹15,000 in all, according to the work done. How much does Latha get?",
+    "options": [
+     "₹5,000",
+     "₹7,500",
+     "₹4,000",
+     "₹3,750"
+    ],
+    "answer": 2,
+    "why": "Let the job be 30 units: 3, 2 and 1 a day. If nobody had left, they would have done 30 + 2 × 3 + 3 × 2 = 42 units, so the job took 42 ÷ 6 = 7 days. Latha worked 4 days and did 8 units: 8/30 of 15,000 = 4,000.",
+    "level": "exam",
+    "rules": [
+     "Pretend nobody left",
+     "Pay follows units"
+    ]
+   },
+   {
+    "question": "Nisha works 50% faster than Om. They work together for 6 days. Then Nisha leaves, and Om finishes the rest in 6 more days. In how many days could Nisha have done the whole job alone?",
+    "options": [
+     "21 days",
+     "14 days",
+     "12 days",
+     "18 days"
+    ],
+    "answer": 1,
+    "why": "Say Nisha does 3 units a day and Om 2. The job is 6 × 3 + 12 × 2 = 42 units. Nisha alone needs 42 ÷ 3 = 14 days.",
+    "level": "exam",
+    "rules": [
+     "Units, stage by stage"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "advanced-arithmetic",
+  "slug": "motion",
+  "title": "Races, circular tracks, chases, trains and boats",
+  "formulas": [
+   {
+    "label": "Circular track, same direction",
+    "text": "First meeting = length ÷ difference of speeds"
+   },
+   {
+    "label": "Head start",
+    "text": "Catch-up time = gap ÷ relative speed"
+   },
+   {
+    "label": "Same time, same ratio",
+    "text": "In equal time, distances follow the speeds. Multiply the ratios to chain them"
+   },
+   {
+    "label": "Compare with the usual time",
+    "text": "Total delay = late start + extra time from going slower"
+   }
+  ],
+  "example": {
+   "question": "In a 500 m race Anu beats Bela by 50 m. In a 300 m race Bela beats Chitra by 60 m. By how much does Anu beat Chitra in a 500 m race?",
+   "steps": [
+    "When Anu runs 500 m, Bela runs 450 m.",
+    "Chitra runs 240/300 = 4/5 of what Bela runs: 450 × 4/5 = 360 m.",
+    "500 − 360 = 140 m."
+   ],
+   "answer": "140 m",
+   "rules": [
+    "Same time, same ratio"
+   ]
+  },
+  "questions": [
+   {
+    "question": "Two cyclists start together on a 1,200 m circular track and ride in the same direction at 9 m/s and 6 m/s. After how many seconds does the faster one first pass the slower one?",
+    "options": [
+     "80 seconds",
+     "200 seconds",
+     "133 seconds",
+     "400 seconds"
+    ],
+    "answer": 3,
+    "why": "The faster one must gain one full lap. 1,200 ÷ (9 − 6) = 400 seconds.",
+    "rules": [
+     "Circular track, same direction"
+    ]
+   },
+   {
+    "question": "A bus leaves Salem at 7:00 am at 40 km/h. A car leaves the same place at 8:30 am and follows the same road at 60 km/h. At what time does the car catch the bus?",
+    "options": [
+     "10:00 am",
+     "11:30 am",
+     "12:00 noon",
+     "10:30 am"
+    ],
+    "answer": 1,
+    "why": "By 8:30 am the bus is 1.5 × 40 = 60 km ahead. The gap closes at 20 km/h, so it takes 3 hours after 8:30 am.",
+    "rules": [
+     "Head start"
+    ]
+   },
+   {
+    "question": "When Ajay runs 5 m, Binu runs 4 m. When Binu runs 6 m, Chirag runs 5 m. How far does Chirag run while Ajay runs 300 m?",
+    "options": [
+     "250 m",
+     "240 m",
+     "200 m",
+     "210 m"
+    ],
+    "answer": 2,
+    "why": "Binu runs 300 × 4/5 = 240 m. Chirag runs 240 × 5/6 = 200 m.",
+    "rules": [
+     "Same time, same ratio"
+    ]
+   },
+   {
+    "question": "A train 150 m long runs at 20 m/s. It passes a cyclist who rides in the same direction at 5 m/s. How long does the train take to pass him completely?",
+    "options": [
+     "7.5 seconds",
+     "6 seconds",
+     "30 seconds",
+     "10 seconds"
+    ],
+    "answer": 3,
+    "why": "The train gains 20 − 5 = 15 metres on him every second. 150 ÷ 15 = 10 seconds.",
+    "rules": [
+     "Head start"
+    ]
+   },
+   {
+    "question": "Rohan and Imran start together on an 800 m circular track and run in the same direction at 6 m/s and 4 m/s. After 100 seconds Rohan sees that he has dropped his key. He turns round and runs back at the same speed, while Imran keeps running as before. How many seconds after the start do the two meet for the first time?",
+    "options": [
+     "20 seconds",
+     "400 seconds",
+     "120 seconds",
+     "180 seconds"
+    ],
+    "answer": 2,
+    "why": "After 100 seconds Rohan is 100 × (6 − 4) = 200 m ahead. Now they run towards each other at 6 + 4 = 10 m/s, so they need 20 more seconds: 100 + 20 = 120.",
+    "level": "exam",
+    "rules": [
+     "Head start",
+     "Circular track, same direction"
+    ]
+   },
+   {
+    "question": "One day Kiran leaves home 15 minutes later than usual and drives at 4/5 of her usual speed. She reaches the office 25 minutes later than usual. How long does her drive usually take?",
+    "options": [
+     "50 minutes",
+     "40 minutes",
+     "100 minutes",
+     "60 minutes"
+    ],
+    "answer": 1,
+    "why": "Driving slowly cost 25 − 15 = 10 minutes. At 4/5 of the speed the time is 5/4 of the usual, which is 1/4 more. So 1/4 of the usual time is 10 minutes, and the usual time is 40 minutes.",
+    "level": "exam",
+    "rules": [
+     "Compare with the usual time"
+    ]
+   },
+   {
+    "question": "In the same time that a boat goes 36 km downstream, it can go only 24 km upstream. It makes both of these trips, and they take 6 hours in all. What is the speed of the stream?",
+    "options": [
+     "10 km/h",
+     "4 km/h",
+     "2 km/h",
+     "12 km/h"
+    ],
+    "answer": 2,
+    "why": "The two trips take equal time, so 3 hours each. Downstream it does 36 ÷ 3 = 12 km/h and upstream 24 ÷ 3 = 8 km/h. The stream is (12 − 8) ÷ 2 = 2 km/h.",
+    "level": "exam",
+    "rules": [
+     "Same time, same ratio"
+    ]
+   },
+   {
+    "question": "A thief steals a motorbike in Nashik at 1:00 pm and rides away at 40 km/h. The owner notices this at 1:30 pm and at once follows on the same road at 50 km/h. On the way, before he reaches the thief, he stops once for 6 minutes to fill petrol worth ₹300. At what time does the owner catch the thief?",
+    "options": [
+     "3:30 pm",
+     "3:54 pm",
+     "4:00 pm",
+     "3:36 pm"
+    ],
+    "answer": 2,
+    "why": "At 1:30 pm the thief is 20 km ahead, and during the 6-minute stop the thief rides 4 km more. The owner must close 24 km at 10 km/h, which is 2 h 24 min of riding. With the 6-minute stop it is 2 h 30 min after 1:30 pm.",
+    "level": "exam",
+    "rules": [
+     "Head start"
+    ]
+   },
+   {
+    "question": "Two trains, 200 m and 160 m long, run on parallel tracks. When they run in opposite directions, they cross each other in 12 seconds. When they run in the same direction, the faster one passes the slower one in 36 seconds. What is the speed of the faster train?",
+    "options": [
+     "108 km/h",
+     "36 km/h",
+     "54 km/h",
+     "72 km/h"
+    ],
+    "answer": 3,
+    "why": "The distance is 200 + 160 = 360 m each time. The sum of the speeds is 360 ÷ 12 = 30 m/s and the difference is 360 ÷ 36 = 10 m/s. The faster one does (30 + 10) ÷ 2 = 20 m/s = 72 km/h.",
+    "level": "exam",
+    "rules": [
+     "Head start"
+    ]
+   },
+   {
+    "question": "Nila runs one lap of a circular track in 60 seconds, and Omar runs one lap in 90 seconds. They start together from the same point and run in opposite directions. How many times do they meet up to the moment when they are together at the starting point again? Count that last meeting, but not the start.",
+    "options": [
+     "6",
+     "5",
+     "1",
+     "3"
+    ],
+    "answer": 1,
+    "why": "They are together at the starting point again after LCM(60, 90) = 180 seconds. In that time Nila runs 3 laps and Omar 2, which is 5 laps together. They meet once for every lap they complete together, so 5 times.",
+    "level": "exam",
+    "rules": [
+     "Circular track, same direction"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "advanced-arithmetic",
+  "slug": "money",
+  "title": "Multi-step profit, partnership and interest",
+  "formulas": [
+   {
+    "label": "CI, consecutive years",
+    "text": "Rate = difference ÷ earlier amount × 100"
+   },
+   {
+    "label": "Working partner first",
+    "text": "Take out the salary or commission, share the rest by money × months, then add it back"
+   },
+   {
+    "label": "Write it from the cost",
+    "text": "Call the cost C, write every price with C, then make one equation"
+   },
+   {
+    "label": "Interest on what is left",
+    "text": "Add one year of interest, subtract the payment, and repeat"
+   }
+  ],
+  "example": {
+   "question": "Ravi puts ₹40,000 into a shop for the whole year, and Sonu puts in ₹60,000 for 8 months. Ravi manages the shop and first gets 10% of the ₹30,000 profit. How much does Ravi get in all?",
+   "steps": [
+    "Ravi takes 10% of 30,000 = 3,000 first. 27,000 is left.",
+    "Shares: 40 × 12 = 480 and 60 × 8 = 480, so the rest is shared equally: 13,500 each.",
+    "3,000 + 13,500 = ₹16,500."
+   ],
+   "answer": "₹16,500",
+   "rules": [
+    "Working partner first"
+   ]
+  },
+  "questions": [
+   {
+    "question": "A sum at compound interest becomes ₹4,840 after 2 years and ₹5,324 after 3 years. What is the yearly rate of interest?",
+    "options": [
+     "9%",
+     "11%",
+     "10%",
+     "12%"
+    ],
+    "answer": 2,
+    "why": "The third year adds 5,324 − 4,840 = 484. 484 is 10% of 4,840.",
+    "rules": [
+     "CI, consecutive years"
+    ]
+   },
+   {
+    "question": "Farhan and Gita invest money in the ratio 3 : 2 for one year. Farhan runs the business, so he first gets a salary of ₹5,000 from the profit of ₹30,000. The rest is shared in the ratio of the investments. How much does Farhan get in all?",
+    "options": [
+     "₹15,000",
+     "₹23,000",
+     "₹18,000",
+     "₹20,000"
+    ],
+    "answer": 3,
+    "why": "After the salary ₹25,000 is left. Farhan gets 3/5 of it, which is ₹15,000. With the salary he gets 15,000 + 5,000 = 20,000.",
+    "rules": [
+     "Working partner first"
+    ]
+   },
+   {
+    "question": "A toy is sold at a 10% profit. If it had been sold for ₹45 more, the profit would have been 25%. What did the toy cost?",
+    "options": [
+     "₹450",
+     "₹300",
+     "₹180",
+     "₹330"
+    ],
+    "answer": 1,
+    "why": "The extra ₹45 is 25% − 10% = 15% of the cost. 45 ÷ 15 × 100 = 300.",
+    "rules": [
+     "Write it from the cost"
+    ]
+   },
+   {
+    "question": "Nidhi borrows ₹10,000 at 10% a year compound interest. She pays back ₹5,000 at the end of the first year. How much does she owe at the end of the second year?",
+    "options": [
+     "₹7,100",
+     "₹6,600",
+     "₹6,000",
+     "₹5,500"
+    ],
+    "answer": 1,
+    "why": "After one year she owes 11,000 − 5,000 = 6,000. After the second year it is 6,000 × 1.1 = 6,600.",
+    "rules": [
+     "Interest on what is left"
+    ]
+   },
+   {
+    "question": "A dealer in Ludhiana marks a room heater 60% above its cost price. In a winter sale he gives a 25% discount on the marked price, and on top of that he hands the buyer ₹80 back in cash. He still makes a profit of 10%. What was the cost price of the heater?",
+    "options": [
+     "₹1,280",
+     "₹400",
+     "₹960",
+     "₹800"
+    ],
+    "answer": 3,
+    "why": "Let the cost be C. After the discount the price is 1.6C × 0.75 = 1.2C. Then 1.2C − 80 = 1.1C, so 0.1C = 80 and C = 800.",
+    "level": "exam",
+    "rules": [
+     "Write it from the cost"
+    ]
+   },
+   {
+    "question": "Amar opens a cafe on 1 January with ₹60,000. Bala joins him exactly 6 months later with ₹90,000. Amar runs the cafe, so he first takes 10% of the yearly profit for this work. The rest is shared according to the money invested and the time. At the end of December Bala gets ₹27,000. What is the total profit for the year?",
+    "options": [
+     "₹63,000",
+     "₹69,300",
+     "₹50,000",
+     "₹70,000"
+    ],
+    "answer": 3,
+    "why": "The shares are 60 × 12 : 90 × 6 = 720 : 540 = 4 : 3. Bala’s 3 parts are 27,000, so all 7 parts are 63,000. This is 90% of the profit, so the profit is 63,000 ÷ 0.9 = 70,000.",
+    "level": "exam",
+    "rules": [
+     "Working partner first"
+    ]
+   },
+   {
+    "question": "Money is kept at compound interest. The interest for the second year alone is ₹660, and the interest for the third year alone is ₹726. What is the sum that was invested?",
+    "options": [
+     "₹6,600",
+     "₹7,260",
+     "₹6,000",
+     "₹5,455"
+    ],
+    "answer": 2,
+    "why": "The interest grows by 66 on 660, so the rate is 10%. The first year’s interest was 660 ÷ 1.1 = 600. That is 10% of the sum, so the sum is 6,000.",
+    "level": "exam",
+    "rules": [
+     "CI, consecutive years"
+    ]
+   },
+   {
+    "question": "Sunita buys a phone that costs ₹21,000 and pays nothing on the day. The shop charges 10% a year compound interest. She clears the whole amount in two equal payments, one at the end of the first year and one at the end of the second year. How much is each payment?",
+    "options": [
+     "₹11,550",
+     "₹12,100",
+     "₹12,705",
+     "₹10,500"
+    ],
+    "answer": 1,
+    "why": "Let each payment be x. After the first year she owes 23,100 − x. With one more year of interest this must equal x: 1.1 × (23,100 − x) = x, so 25,410 = 2.1x and x = 12,100.",
+    "level": "exam",
+    "rules": [
+     "Interest on what is left"
+    ]
+   },
+   {
+    "question": "A tea stall sells 100 cups a day at ₹12 each. Each cup costs the owner ₹8 to make. He raises the price to ₹15, and now he sells 20% fewer cups. What happens to his daily profit?",
+    "options": [
+     "It does not change",
+     "It rises by 40%",
+     "It falls by 20%",
+     "It rises by 75%"
+    ],
+    "answer": 1,
+    "why": "The profit was 100 × (12 − 8) = ₹400 and is now 80 × (15 − 8) = ₹560. The rise is 160 on 400, which is 40%. Only his sales money stays the same, not his profit.",
+    "level": "exam",
+    "rules": [
+     "Write it from the cost"
+    ]
+   },
+   {
+    "question": "A fruit seller in Nagpur buys 200 mangoes for ₹1,500. 20 of them are rotten and must be thrown away. He sells half of the good mangoes at ₹12 each before noon. At what price must he sell each of the other good mangoes to make a profit of 20% on the whole lot?",
+    "options": [
+     "₹10",
+     "₹9",
+     "₹7.20",
+     "₹8"
+    ],
+    "answer": 3,
+    "why": "He needs 1,500 × 1.2 = ₹1,800 in all. 90 mangoes at ₹12 bring ₹1,080. The other 90 must bring 1,800 − 1,080 = ₹720, which is ₹8 each.",
+    "level": "exam",
+    "rules": [
+     "Write it from the cost"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "advanced-arithmetic",
+  "slug": "mixtures-averages",
+  "title": "Mixtures, averages and ages",
+  "formulas": [
+   {
+    "label": "Part left each time",
+    "text": "If 1/5 is taken out, 4/5 of the milk stays. Multiply these parts for every round"
+   },
+   {
+    "label": "Use totals, not averages",
+    "text": "Turn each average into a total, correct the total, then divide by the new count"
+   },
+   {
+    "label": "Age gap stays the same",
+    "text": "The difference between two ages never changes. Compare the ratios with this gap"
+   },
+   {
+    "label": "Cross rule for mixing",
+    "text": "cheaper : dearer = (dearer − mean) : (mean − cheaper). Water counts as 0"
+   }
+  ],
+  "example": {
+   "question": "A 40-litre can is full of milk. 8 litres are taken out and replaced with water. Then 10 litres of the mixture are taken out and replaced with water. How much milk is left?",
+   "steps": [
+    "After the first change 32/40 = 4/5 of the milk stays: 32 litres.",
+    "After the second change 30/40 = 3/4 of that stays.",
+    "32 × 3/4 = 24 litres."
+   ],
+   "answer": "24 litres",
+   "rules": [
+    "Part left each time"
+   ]
+  },
+  "questions": [
+   {
+    "question": "A 50-litre drum is full of juice. 10 litres are taken out and replaced with water. Then this is done once more. How much juice is left in the drum?",
+    "options": [
+     "30 litres",
+     "40 litres",
+     "32 litres",
+     "18 litres"
+    ],
+    "answer": 2,
+    "why": "Each time 40/50 = 4/5 of the juice stays. 50 × 4/5 × 4/5 = 32 litres.",
+    "rules": [
+     "Part left each time"
+    ]
+   },
+   {
+    "question": "The average salary of 8 clerks is ₹25,000. A manager joins them, and the average of all 9 rises by ₹2,000. What is the salary of the manager?",
+    "options": [
+     "₹41,000",
+     "₹43,000",
+     "₹27,000",
+     "₹45,000"
+    ],
+    "answer": 1,
+    "why": "The total was 8 × 25,000 = 2,00,000. Now it is 9 × 27,000 = 2,43,000. The manager gets the difference, 43,000.",
+    "rules": [
+     "Use totals, not averages"
+    ]
+   },
+   {
+    "question": "The ages of Reena and her mother are in the ratio 2 : 5, and the mother is 27 years older. After how many years will the mother be exactly twice as old as Reena?",
+    "options": [
+     "9 years",
+     "18 years",
+     "27 years",
+     "6 years"
+    ],
+    "answer": 0,
+    "why": "3 parts are 27 years, so Reena is 18 and her mother is 45. The mother is twice as old when Reena’s age is equal to the gap of 27, and that is after 27 − 18 = 9 years.",
+    "rules": [
+     "Age gap stays the same"
+    ]
+   },
+   {
+    "question": "Milk costs ₹60 a litre, and water is free. How much water must be mixed with 30 litres of milk so that the mixture costs ₹45 a litre?",
+    "options": [
+     "15 litres",
+     "40 litres",
+     "7.5 litres",
+     "10 litres"
+    ],
+    "answer": 3,
+    "why": "The milk costs 30 × 60 = ₹1,800. At ₹45 a litre that is 1,800 ÷ 45 = 40 litres of mixture, so 10 litres are water.",
+    "rules": [
+     "Cross rule for mixing"
+    ]
+   },
+   {
+    "question": "A can holds 60 litres of milk and water in the ratio 7 : 3. 10 litres of the mixture are taken out, and 10 litres of water are poured in. What is the ratio of milk to water now?",
+    "options": [
+     "8 : 7",
+     "7 : 4",
+     "7 : 5",
+     "2 : 1"
+    ],
+    "answer": 2,
+    "why": "At first there are 42 litres of milk. 50/60 = 5/6 of it stays, which is 35 litres. The can again holds 60 litres, so 25 are water: 35 : 25 = 7 : 5.",
+    "level": "exam",
+    "rules": [
+     "Part left each time"
+    ]
+   },
+   {
+    "question": "A dairy in Erode has an 80-litre can full of pure milk. In the morning a worker takes out 16 litres of milk and fills the can up with water. In the evening he takes out some of the mixture and again fills the can up with water. Now the can has 48 litres of milk in it. How many litres did he take out in the evening?",
+    "options": [
+     "16 litres",
+     "32 litres",
+     "12 litres",
+     "20 litres"
+    ],
+    "answer": 3,
+    "why": "After the morning the can has 64 litres of milk. In the evening 48/64 = 3/4 of it stays, so 1/4 of the mixture was taken out. 1/4 of the full can is 80 ÷ 4 = 20 litres.",
+    "level": "exam",
+    "rules": [
+     "Part left each time"
+    ]
+   },
+   {
+    "question": "The average mark of 25 students was 64. Then the teacher found three mistakes. A score of 84 had been entered as 48. A score of 35 had been entered as 53. And one student from another class, with 58 marks, had been counted by mistake. What is the correct average of the class?",
+    "options": [
+     "62.4",
+     "65",
+     "64.72",
+     "66"
+    ],
+    "answer": 1,
+    "why": "The total was 25 × 64 = 1,600. Correcting the two scores gives +36 − 18: 1,618. Without the extra student it is 1,618 − 58 = 1,560 for 24 students, and 1,560 ÷ 24 = 65.",
+    "level": "exam",
+    "rules": [
+     "Use totals, not averages"
+    ]
+   },
+   {
+    "question": "Kamal tells Lata, “I am now twice as old as you were when I was as old as you are now.” Their ages today add up to 63 years. How old is Kamal now?",
+    "options": [
+     "27 years",
+     "42 years",
+     "36 years",
+     "40 years"
+    ],
+    "answer": 2,
+    "why": "Let the age gap be d. d years ago Kamal was as old as Lata is now (L), and Lata was L − d. So L + d = 2(L − d), which gives L = 3d and Kamal = 4d: 7d = 63, d = 9 and Kamal is 36.",
+    "level": "exam",
+    "rules": [
+     "Age gap stays the same"
+    ]
+   },
+   {
+    "question": "The average age of a family of five is 30 years. The youngest member is 10 years old. What was the average age of the other four on the day the youngest was born?",
+    "options": [
+     "20 years",
+     "28 years",
+     "35 years",
+     "25 years"
+    ],
+    "answer": 3,
+    "why": "The five ages add up to 150, so the other four add up to 140 today. Ten years ago each of the four was 10 years younger: 140 − 40 = 100. 100 ÷ 4 = 25.",
+    "level": "exam",
+    "rules": [
+     "Use totals, not averages",
+     "Age gap stays the same"
+    ]
+   },
+   {
+    "question": "A lab in Vadodara mixes some 30% acid with some 60% acid. Then it adds 5 litres of plain water. The result is 20 litres of 36% acid. How many litres of the 60% acid were used?",
+    "options": [
+     "4 litres",
+     "9 litres",
+     "6 litres",
+     "15 litres"
+    ],
+    "answer": 1,
+    "why": "The acid is 36% of 20 = 7.2 litres, and it all came from 15 litres of mixed acid. That is 7.2 ÷ 15 = 48%. The ratio of 30% acid to 60% acid is (60 − 48) : (48 − 30) = 12 : 18 = 2 : 3, so 9 litres were 60% acid.",
+    "level": "exam",
+    "rules": [
+     "Cross rule for mixing"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "algebra-geometry",
+  "slug": "equations",
+  "title": "Quadratics, inequalities, logs and progressions",
+  "formulas": [
+   {
+    "label": "Compare all the roots",
+    "text": "Solve both equations, then check every x against every y"
+   },
+   {
+    "label": "Between or outside the roots",
+    "text": "x² + bx + c < 0: x lies between the roots. x² + bx + c > 0: x lies outside them"
+   },
+   {
+    "label": "One base for all logs",
+    "text": "log₄ x is half of log₂ x, because 4 = 2²"
+   },
+   {
+    "label": "Two facts, two letters",
+    "text": "Write both facts with the same two letters, then solve them together"
+   }
+  ],
+  "example": {
+   "question": "If log₂ x + log₄ x = 6, what is x?",
+   "steps": [
+    "log₄ x is half of log₂ x. Call log₂ x = t.",
+    "t + t/2 = 6, so t = 4.",
+    "x = 2⁴ = 16."
+   ],
+   "answer": "16",
+   "rules": [
+    "One base for all logs"
+   ]
+  },
+  "questions": [
+   {
+    "question": "x² − 7x + 12 = 0 and y² − 12y + 35 = 0. Which relation between x and y is always true?",
+    "options": [
+     "x > y",
+     "x < y",
+     "x = y",
+     "No fixed relation"
+    ],
+    "answer": 1,
+    "why": "x is 3 or 4, and y is 5 or 7. Every x is smaller than every y.",
+    "rules": [
+     "Compare all the roots"
+    ]
+   },
+   {
+    "question": "How many whole numbers x satisfy x² − 9x + 14 < 0?",
+    "options": [
+     "6",
+     "5",
+     "4",
+     "2"
+    ],
+    "answer": 2,
+    "why": "(x − 2)(x − 7) < 0, so x lies between 2 and 7. x can be 3, 4, 5 or 6: 4 numbers.",
+    "rules": [
+     "Between or outside the roots"
+    ]
+   },
+   {
+    "question": "If log₂ x + log₂ 4 = 7, what is x?",
+    "options": [
+     "124",
+     "28",
+     "64",
+     "32"
+    ],
+    "answer": 3,
+    "why": "log₂ 4 = 2, so log₂ x = 5 and x = 2⁵ = 32.",
+    "rules": [
+     "One base for all logs"
+    ]
+   },
+   {
+    "question": "The 5th term of an AP is 23 and the 9th term is 43. What is the 20th term?",
+    "options": [
+     "103",
+     "98",
+     "93",
+     "100"
+    ],
+    "answer": 1,
+    "why": "Four steps add 43 − 23 = 20, so one step is 5. From the 9th to the 20th term there are 11 steps: 43 + 55 = 98.",
+    "rules": [
+     "Two facts, two letters"
+    ]
+   },
+   {
+    "question": "2x² − 11x + 15 = 0 and y² − 7y + 12 = 0. Which relation between x and y is always true?",
+    "options": [
+     "x < y",
+     "x ≥ y",
+     "x ≤ y",
+     "No fixed relation"
+    ],
+    "answer": 2,
+    "why": "x is 2.5 or 3, and y is 3 or 4. No x is larger than any y, but both can be 3. So x ≤ y, and x < y is not always true.",
+    "level": "exam",
+    "rules": [
+     "Compare all the roots"
+    ]
+   },
+   {
+    "question": "How many integers x satisfy both x² − 4x − 12 ≤ 0 and |x − 1| > 2?",
+    "options": [
+     "9",
+     "4",
+     "5",
+     "3"
+    ],
+    "answer": 1,
+    "why": "(x − 6)(x + 2) ≤ 0 gives x from −2 to 6, both included. |x − 1| > 2 means x is below −1 or above 3. That leaves −2, 4, 5 and 6: 4 integers.",
+    "level": "exam",
+    "rules": [
+     "Between or outside the roots"
+    ]
+   },
+   {
+    "question": "If log₂ 3 = a, what is log₄ 54 in terms of a?",
+    "options": [
+     "2(1 + 3a)",
+     "(3 + a)/2",
+     "1 + 3a/2",
+     "(1 + 3a)/2"
+    ],
+    "answer": 3,
+    "why": "54 = 2 × 3³, so log₂ 54 = 1 + 3a. log₄ is half of log₂, so log₄ 54 = (1 + 3a)/2.",
+    "level": "exam",
+    "rules": [
+     "One base for all logs"
+    ]
+   },
+   {
+    "question": "Tanvi has two job offers. Company P pays ₹3,00,000 in the first year and raises the yearly pay by ₹30,000 every year. Company Q also pays ₹3,00,000 in the first year, but raises the yearly pay by 10% every year. Both jobs are in Gurugram. How much more does Q pay than P in the first three years together?",
+    "options": [
+     "₹33,000",
+     "₹3,000",
+     "₹30,000",
+     "₹6,300"
+    ],
+    "answer": 1,
+    "why": "P pays 3,00,000 + 3,30,000 + 3,60,000 = 9,90,000. Q pays 3,00,000 + 3,30,000 + 3,63,000 = 9,93,000. The difference is 3,000.",
+    "level": "exam",
+    "rules": [
+     "Two facts, two letters"
+    ]
+   },
+   {
+    "question": "One root of x² − 12x + k = 0 is twice the other root. What is k?",
+    "options": [
+     "36",
+     "27",
+     "32",
+     "24"
+    ],
+    "answer": 2,
+    "why": "Let the roots be r and 2r. Their sum is 12, so r = 4 and the roots are 4 and 8. k is their product: 4 × 8 = 32.",
+    "level": "exam",
+    "rules": [
+     "Two facts, two letters"
+    ]
+   },
+   {
+    "question": "A new gym in Thane counts its new members every week. The number of new members rises by the same amount each week. In the first 5 weeks 40 people join in all, and in the first 10 weeks 155 people join in all. The yearly fee is ₹9,000. How many people join in the 10th week alone?",
+    "options": [
+     "31",
+     "26",
+     "32",
+     "29"
+    ],
+    "answer": 3,
+    "why": "The middle of the first 5 weeks is week 3, so a + 2d = 40 ÷ 5 = 8. The first and the last of 10 weeks add up to 155 ÷ 5 = 31, so 2a + 9d = 31. This gives d = 3 and a = 2, and the 10th week has 2 + 27 = 29.",
+    "level": "exam",
+    "rules": [
+     "Two facts, two letters"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "algebra-geometry",
+  "slug": "geometry",
+  "title": "Geometry and mensuration in steps",
+  "formulas": [
+   {
+    "label": "Four walls",
+    "text": "Area = 2 × (l + b) × h. Only the sum l + b and the height matter"
+   },
+   {
+    "label": "Length, area, volume",
+    "text": "All lengths × k: areas × k², volumes × k³"
+   },
+   {
+    "label": "Same volume, new shape",
+    "text": "Melting, pouring and collecting keep the volume. Write both volumes and make them equal"
+   },
+   {
+    "label": "Find the right triangle",
+    "text": "Look for a 90° angle: half a chord, a tangent, a height or a diagonal"
+   }
+  ],
+  "example": {
+   "question": "A tent has the shape of a cone and is 6 m high. A cloth is stretched across it, parallel to the ground, 4 m above the ground. What part of the tent’s volume is above the cloth?",
+   "steps": [
+    "The part above the cloth is a small cone, 6 − 4 = 2 m high.",
+    "Its lengths are 2/6 = 1/3 of the full cone.",
+    "Its volume is 1/3 × 1/3 × 1/3 = 1/27 of the tent."
+   ],
+   "answer": "1/27",
+   "rules": [
+    "Length, area, volume"
+   ]
+  },
+  "questions": [
+   {
+    "question": "A circle has a radius of 13 cm. A chord of the circle is 5 cm away from the centre. How long is the chord?",
+    "options": [
+     "12 cm",
+     "26 cm",
+     "24 cm",
+     "18 cm"
+    ],
+    "answer": 2,
+    "why": "Half of the chord is √(13² − 5²) = √144 = 12 cm. The whole chord is 24 cm.",
+    "rules": [
+     "Find the right triangle"
+    ]
+   },
+   {
+    "question": "The length and the breadth of a room are both halved, and its height is doubled. What happens to the area of its four walls?",
+    "options": [
+     "It doubles",
+     "It becomes half",
+     "It becomes one-quarter",
+     "It stays the same"
+    ],
+    "answer": 3,
+    "why": "l + b becomes half and h becomes double. 1/2 × 2 = 1, so the wall area does not change.",
+    "rules": [
+     "Four walls"
+    ]
+   },
+   {
+    "question": "Two triangles have the same shape. Their areas are 36 cm² and 81 cm². The shortest side of the smaller triangle is 8 cm. How long is the shortest side of the larger one?",
+    "options": [
+     "18 cm",
+     "12 cm",
+     "10 cm",
+     "16 cm"
+    ],
+    "answer": 1,
+    "why": "The areas are in the ratio 36 : 81, so the sides are in the ratio 6 : 9 = 2 : 3. 8 × 3/2 = 12 cm.",
+    "rules": [
+     "Length, area, volume"
+    ]
+   },
+   {
+    "question": "A solid metal cylinder has a radius of 4 cm and a height of 9 cm. It is melted and made into a solid cone with a radius of 6 cm. How high is the cone?",
+    "options": [
+     "4 cm",
+     "18 cm",
+     "36 cm",
+     "12 cm"
+    ],
+    "answer": 3,
+    "why": "π × 4² × 9 = 1/3 × π × 6² × h. That is 144 = 12h, so h = 12 cm.",
+    "rules": [
+     "Same volume, new shape"
+    ]
+   },
+   {
+    "question": "A hall in a school plan is 12 m long, 8 m wide and 5 m high. In the new plan the length goes up by 50%, the breadth goes down by 25% and the height goes down by 10%. How does the area of the four walls change?",
+    "options": [
+     "It rises by 15%",
+     "It rises by 8%",
+     "It rises by 1.25%",
+     "It falls by 10%"
+    ],
+    "answer": 1,
+    "why": "The new length and breadth are 18 m and 6 m, so l + b goes from 20 to 24, which is × 1.2. The height is × 0.9. 1.2 × 0.9 = 1.08, a rise of 8%.",
+    "level": "exam",
+    "rules": [
+     "Four walls"
+    ]
+   },
+   {
+    "question": "A house in Kochi has a flat roof, 22 m long, 10 m wide and 4 m above the ground. One night 7 cm of rain falls. All the rain that falls on the roof flows into an empty, upright tank shaped like a cylinder. The tank is 2.8 m across. How high does the water stand in the tank? (π = 22/7)",
+    "options": [
+     "0.625 m",
+     "5 m",
+     "2.5 m",
+     "1.25 m"
+    ],
+    "answer": 2,
+    "why": "The rain is 22 × 10 × 0.07 = 15.4 m³. The tank is 2.8 m across, so its radius is 1.4 m and its base is 22/7 × 1.4 × 1.4 = 6.16 m². 15.4 ÷ 6.16 = 2.5 m.",
+    "level": "exam",
+    "rules": [
+     "Same volume, new shape"
+    ]
+   },
+   {
+    "question": "Two circles with radii of 9 cm and 4 cm touch each other from outside. A straight line touches both circles, one at point P and the other at point Q, with both circles on the same side of the line. How long is PQ?",
+    "options": [
+     "13 cm",
+     "12 cm",
+     "5 cm",
+     "6 cm"
+    ],
+    "answer": 1,
+    "why": "The centres are 9 + 4 = 13 cm apart. One centre is 9 − 4 = 5 cm farther from the line than the other. So PQ = √(13² − 5²) = 12 cm.",
+    "level": "exam",
+    "rules": [
+     "Find the right triangle"
+    ]
+   },
+   {
+    "question": "A solid wooden cone is 30 cm high. It is cut by a plane parallel to its base. The small cone cut off at the top has 1/27 of the volume of the whole cone. How high above the base was the cut made?",
+    "options": [
+     "10 cm",
+     "15 cm",
+     "27 cm",
+     "20 cm"
+    ],
+    "answer": 3,
+    "why": "1/27 of the volume means 1/3 of every length. The small cone is 30 ÷ 3 = 10 cm high, so the cut is 30 − 10 = 20 cm above the base.",
+    "level": "exam",
+    "rules": [
+     "Length, area, volume"
+    ]
+   },
+   {
+    "question": "A circle is drawn inside a square so that it touches all four sides. Another circle is drawn around the same square, through its four corners. What is the ratio of the area of the larger circle to the area of the smaller one?",
+    "options": [
+     "4 : 1",
+     "√2 : 1",
+     "3 : 2",
+     "2 : 1"
+    ],
+    "answer": 3,
+    "why": "Let the side of the square be 2, so the small circle has radius 1. The radius of the large circle is half the diagonal, which is √2. The areas are in the ratio (√2)² : 1² = 2 : 1.",
+    "level": "exam",
+    "rules": [
+     "Find the right triangle",
+     "Length, area, volume"
+    ]
+   },
+   {
+    "question": "A meeting room is 10 m long, 8 m wide and 4 m high. It has one door with an area of 4 m² and two windows with an area of 5 m² each. The four walls and the ceiling are painted, but not the floor, the door or the windows. The painter charges ₹30 for a square metre. How much is the bill?",
+    "options": [
+     "₹8,700",
+     "₹6,300",
+     "₹6,720",
+     "₹3,900"
+    ],
+    "answer": 1,
+    "why": "The walls are 2 × (10 + 8) × 4 = 144 m² and the ceiling is 80 m². Take away 4 + 5 + 5 = 14 m² for the door and the windows: 224 − 14 = 210 m². 210 × 30 = 6,300.",
+    "level": "exam",
+    "rules": [
+     "Four walls"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "advanced-di",
+  "slug": "tables",
+  "title": "Tables with missing values",
+  "formulas": [
+   {
+    "label": "Missing value",
+    "text": "Row total − known values"
+   },
+   {
+    "label": "Weighted percentage",
+    "text": "Total qualified ÷ total appeared, never the average of percentages"
+   },
+   {
+    "label": "Undo a percentage",
+    "text": "Whole = part ÷ percentage × 100"
+   }
+  ],
+  "example": {
+   "question": "In a table, Plant 1 made 200 bulbs with 4% faulty. Plant 2 made “?” bulbs, 30 of them faulty, which is 10%. What percentage of all the bulbs was faulty?",
+   "steps": [
+    "Plant 1 had 4% of 200 = 8 faulty bulbs.",
+    "Plant 2 made 30 ÷ 10 × 100 = 300 bulbs.",
+    "Together, 38 of 500 bulbs were faulty: 38 ÷ 500 × 100 = 7.6%."
+   ],
+   "answer": "7.6%",
+   "rules": [
+    "Undo a percentage",
+    "Weighted percentage"
+   ]
+  },
+  "questions": [
+   {
+    "question": "How many laptops did Pune repair in June?",
+    "options": [
+     "53",
+     "97",
+     "43",
+     "63"
+    ],
+    "answer": 0,
+    "why": "April and May give 42 + 55 = 97. So June = 150 − 97 = 53.",
+    "table": {
+     "caption": "Laptops repaired by three service centres",
+     "head": [
+      "Centre",
+      "April",
+      "May",
+      "June",
+      "Total"
+     ],
+     "rows": [
+      [
+       "Pune",
+       "42",
+       "55",
+       "?",
+       "150"
+      ],
+      [
+       "Jaipur",
+       "?",
+       "48",
+       "61",
+       "144"
+      ],
+      [
+       "Kochi",
+       "38",
+       "?",
+       "47",
+       "130"
+      ],
+      [
+       "Total",
+       "115",
+       "?",
+       "161",
+       "424"
+      ]
+     ]
+    },
+    "rules": [
+     "Missing value"
+    ]
+   },
+   {
+    "question": "How many laptops did all three centres repair in May?",
+    "options": [
+     "148",
+     "103",
+     "263",
+     "138"
+    ],
+    "answer": 0,
+    "why": "From the last row: 424 − 115 − 161 = 148. If you add only 55 + 48 = 103, you forget the missing Kochi value.",
+    "table": {
+     "caption": "Laptops repaired by three service centres",
+     "head": [
+      "Centre",
+      "April",
+      "May",
+      "June",
+      "Total"
+     ],
+     "rows": [
+      [
+       "Pune",
+       "42",
+       "55",
+       "?",
+       "150"
+      ],
+      [
+       "Jaipur",
+       "?",
+       "48",
+       "61",
+       "144"
+      ],
+      [
+       "Kochi",
+       "38",
+       "?",
+       "47",
+       "130"
+      ],
+      [
+       "Total",
+       "115",
+       "?",
+       "161",
+       "424"
+      ]
+     ]
+    },
+    "rules": [
+     "Missing value"
+    ]
+   },
+   {
+    "question": "How many more laptops did Jaipur repair in June than in April?",
+    "options": [
+     "26",
+     "13",
+     "35",
+     "16"
+    ],
+    "answer": 0,
+    "why": "Jaipur in April = 144 − 48 − 61 = 35. The difference is 61 − 35 = 26.",
+    "table": {
+     "caption": "Laptops repaired by three service centres",
+     "head": [
+      "Centre",
+      "April",
+      "May",
+      "June",
+      "Total"
+     ],
+     "rows": [
+      [
+       "Pune",
+       "42",
+       "55",
+       "?",
+       "150"
+      ],
+      [
+       "Jaipur",
+       "?",
+       "48",
+       "61",
+       "144"
+      ],
+      [
+       "Kochi",
+       "38",
+       "?",
+       "47",
+       "130"
+      ],
+      [
+       "Total",
+       "115",
+       "?",
+       "161",
+       "424"
+      ]
+     ]
+    },
+    "rules": [
+     "Missing value"
+    ]
+   },
+   {
+    "question": "About what percentage of all the April repairs was done by Jaipur?",
+    "options": [
+     "30%",
+     "24%",
+     "37%",
+     "33%"
+    ],
+    "answer": 0,
+    "why": "Jaipur did 144 − 48 − 61 = 35 in April. 35 ÷ 115 × 100 is about 30%. Dividing by 144, the row total, gives the wrong 24%.",
+    "table": {
+     "caption": "Laptops repaired by three service centres",
+     "head": [
+      "Centre",
+      "April",
+      "May",
+      "June",
+      "Total"
+     ],
+     "rows": [
+      [
+       "Pune",
+       "42",
+       "55",
+       "?",
+       "150"
+      ],
+      [
+       "Jaipur",
+       "?",
+       "48",
+       "61",
+       "144"
+      ],
+      [
+       "Kochi",
+       "38",
+       "?",
+       "47",
+       "130"
+      ],
+      [
+       "Total",
+       "115",
+       "?",
+       "161",
+       "424"
+      ]
+     ]
+    },
+    "rules": [
+     "Missing value"
+    ]
+   },
+   {
+    "question": "What percentage of all the people who appeared in the four cities qualified?",
+    "options": [
+     "36%",
+     "38.25%",
+     "45%",
+     "27.6%"
+    ],
+    "answer": 0,
+    "why": "Indore had 126 ÷ 42 × 100 = 300 people. In all, 140 + 126 + 120 + 154 = 540 qualified out of 1,500, which is 36%. The plain average of the percentages, 38.25%, is wrong.",
+    "table": {
+     "caption": "A hiring test in four cities (? = missing entry)",
+     "head": [
+      "City",
+      "Appeared",
+      "Qualified",
+      "Qualified %"
+     ],
+     "rows": [
+      [
+       "Nagpur",
+       "400",
+       "?",
+       "35%"
+      ],
+      [
+       "Indore",
+       "?",
+       "126",
+       "42%"
+      ],
+      [
+       "Mysuru",
+       "250",
+       "120",
+       "?"
+      ],
+      [
+       "Surat",
+       "550",
+       "?",
+       "28%"
+      ]
+     ]
+    },
+    "level": "exam",
+    "rules": [
+     "Weighted percentage",
+     "Undo a percentage"
+    ]
+   },
+   {
+    "question": "After a complaint, one wrong question was cancelled. Because of this, 24 more people in Surat qualified. Results in the other three cities did not change. What is the new qualifying percentage for the four cities together?",
+    "options": [
+     "37.6%",
+     "40.4%",
+     "39.3%",
+     "36.6%"
+    ],
+    "answer": 0,
+    "why": "Before the change, 540 of 1,500 qualified. Now it is 564 of 1,500 = 37.6%. The number who appeared stays the same.",
+    "table": {
+     "caption": "A hiring test in four cities (? = missing entry)",
+     "head": [
+      "City",
+      "Appeared",
+      "Qualified",
+      "Qualified %"
+     ],
+     "rows": [
+      [
+       "Nagpur",
+       "400",
+       "?",
+       "35%"
+      ],
+      [
+       "Indore",
+       "?",
+       "126",
+       "42%"
+      ],
+      [
+       "Mysuru",
+       "250",
+       "120",
+       "?"
+      ],
+      [
+       "Surat",
+       "550",
+       "?",
+       "28%"
+      ]
+     ]
+    },
+    "level": "exam",
+    "rules": [
+     "Weighted percentage"
+    ]
+   },
+   {
+    "question": "A fifth city, Kota, will send 500 people for the same test. What percentage of them must qualify so that the figure for all five cities together is exactly 40%?",
+    "options": [
+     "52%",
+     "44%",
+     "40%",
+     "56%"
+    ],
+    "answer": 0,
+    "why": "40% of 2,000 people is 800. The four cities already have 540, so Kota needs 260 of its 500 people, which is 52%.",
+    "table": {
+     "caption": "A hiring test in four cities (? = missing entry)",
+     "head": [
+      "City",
+      "Appeared",
+      "Qualified",
+      "Qualified %"
+     ],
+     "rows": [
+      [
+       "Nagpur",
+       "400",
+       "?",
+       "35%"
+      ],
+      [
+       "Indore",
+       "?",
+       "126",
+       "42%"
+      ],
+      [
+       "Mysuru",
+       "250",
+       "120",
+       "?"
+      ],
+      [
+       "Surat",
+       "550",
+       "?",
+       "28%"
+      ]
+     ]
+    },
+    "level": "exam",
+    "rules": [
+     "Weighted percentage"
+    ]
+   },
+   {
+    "question": "What is the average monthly pay of all the employees in the company?",
+    "options": [
+     "₹35,280",
+     "₹37,750",
+     "₹33,000",
+     "₹38,520"
+    ],
+    "answer": 0,
+    "why": "Support has 1,008 ÷ 28 = 36 people, so there are 100 employees. Total pay = 840 + 1,008 + 780 + 900 = 3,528 thousand. 3,528 ÷ 100 = 35.28 thousand.",
+    "table": {
+     "caption": "Monthly pay in a company (pay in thousand ₹, ? = missing entry)",
+     "head": [
+      "Department",
+      "Employees",
+      "Average pay",
+      "Total pay"
+     ],
+     "rows": [
+      [
+       "Testing",
+       "24",
+       "35",
+       "?"
+      ],
+      [
+       "Support",
+       "?",
+       "28",
+       "1,008"
+      ],
+      [
+       "Design",
+       "15",
+       "?",
+       "780"
+      ],
+      [
+       "Sales",
+       "25",
+       "36",
+       "?"
+      ]
+     ]
+    },
+    "level": "exam",
+    "rules": [
+     "Weighted percentage",
+     "Missing value"
+    ]
+   },
+   {
+    "question": "Design hires 5 more people at ₹40,000 a month each. Nobody else joins or leaves, and no one’s pay changes. What happens to the average pay in Design?",
+    "options": [
+     "It falls by ₹3,000",
+     "It falls by ₹6,000",
+     "It falls by ₹12,000",
+     "It falls by ₹4,000"
+    ],
+    "answer": 0,
+    "why": "The old average is 780 ÷ 15 = 52 thousand. The new one is (780 + 200) ÷ 20 = 49 thousand. Taking the middle of 52 and 40 gives 46, which is wrong because the groups differ in size.",
+    "table": {
+     "caption": "Monthly pay in a company (pay in thousand ₹, ? = missing entry)",
+     "head": [
+      "Department",
+      "Employees",
+      "Average pay",
+      "Total pay"
+     ],
+     "rows": [
+      [
+       "Testing",
+       "24",
+       "35",
+       "?"
+      ],
+      [
+       "Support",
+       "?",
+       "28",
+       "1,008"
+      ],
+      [
+       "Design",
+       "15",
+       "?",
+       "780"
+      ],
+      [
+       "Sales",
+       "25",
+       "36",
+       "?"
+      ]
+     ]
+    },
+    "level": "exam",
+    "rules": [
+     "Weighted percentage",
+     "Missing value"
+    ]
+   },
+   {
+    "question": "Next month every Sales employee gets a 10% rise and every Support employee gets a 5% rise. The other two departments get nothing. By about what percentage does the total pay of the company go up?",
+    "options": [
+     "4%",
+     "7.5%",
+     "10%",
+     "15%"
+    ],
+    "answer": 0,
+    "why": "10% of 900 = 90 and 5% of 1,008 = 50.4, so the rise is 140.4. The old total is 3,528, and 140.4 ÷ 3,528 is about 4%.",
+    "table": {
+     "caption": "Monthly pay in a company (pay in thousand ₹, ? = missing entry)",
+     "head": [
+      "Department",
+      "Employees",
+      "Average pay",
+      "Total pay"
+     ],
+     "rows": [
+      [
+       "Testing",
+       "24",
+       "35",
+       "?"
+      ],
+      [
+       "Support",
+       "?",
+       "28",
+       "1,008"
+      ],
+      [
+       "Design",
+       "15",
+       "?",
+       "780"
+      ],
+      [
+       "Sales",
+       "25",
+       "36",
+       "?"
+      ]
+     ]
+    },
+    "level": "exam",
+    "rules": [
+     "Weighted percentage"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "advanced-di",
+  "slug": "charts",
+  "title": "Pie, bar and line charts",
+  "formulas": [
+   {
+    "label": "Revenue",
+    "text": "Units × price, row by row"
+   },
+   {
+    "label": "Percent or points",
+    "text": "20% to 25% is 5 points up, but a 25% rise"
+   },
+   {
+    "label": "Share × its own total",
+    "text": "Amount = share of that year × total of that year"
+   }
+  ],
+  "example": {
+   "question": "A pie chart shows the ₹60,000 budget of a college fest: Stage 45%, Food 30%, Prizes 25%. The food cost goes up by ₹12,000 and nothing else changes. What is the new share of food?",
+   "steps": [
+    "Food was 30% of 60,000 = ₹18,000. Now it is ₹30,000.",
+    "The total also grows, to ₹72,000.",
+    "30,000 ÷ 72,000 × 100 is about 41.7%."
+   ],
+   "answer": "About 41.7%",
+   "rules": [
+    "Share × its own total"
+   ]
+  },
+  "questions": [
+   {
+    "question": "Every book costs ₹250 at PageTurn. How much more money did PageTurn collect in February than in January?",
+    "options": [
+     "₹7,500",
+     "₹37,500",
+     "₹30,000",
+     "₹67,500"
+    ],
+    "answer": 0,
+    "why": "It sold 150 − 120 = 30 more books. 30 × 250 = ₹7,500.",
+    "chart": {
+     "kind": "bar",
+     "caption": "Books sold by two online shops",
+     "unit": "",
+     "labels": [
+      "January",
+      "February",
+      "March",
+      "April"
+     ],
+     "series": [
+      {
+       "name": "PageTurn",
+       "values": [
+        120,
+        150,
+        90,
+        140
+       ]
+      },
+      {
+       "name": "BookNest",
+       "values": [
+        100,
+        130,
+        170,
+        120
+       ]
+      }
+     ]
+    },
+    "rules": [
+     "Revenue"
+    ]
+   },
+   {
+    "question": "Every book costs ₹250 at PageTurn and ₹200 at BookNest. How much did the two shops together earn in January?",
+    "options": [
+     "₹50,000",
+     "₹44,000",
+     "₹55,000",
+     "₹49,500"
+    ],
+    "answer": 0,
+    "why": "PageTurn: 120 × 250 = 30,000. BookNest: 100 × 200 = 20,000. Together ₹50,000. The average price, ₹225, does not work, because the shops sold different numbers.",
+    "chart": {
+     "kind": "bar",
+     "caption": "Books sold by two online shops",
+     "unit": "",
+     "labels": [
+      "January",
+      "February",
+      "March",
+      "April"
+     ],
+     "series": [
+      {
+       "name": "PageTurn",
+       "values": [
+        120,
+        150,
+        90,
+        140
+       ]
+      },
+      {
+       "name": "BookNest",
+       "values": [
+        100,
+        130,
+        170,
+        120
+       ]
+      }
+     ]
+    },
+    "rules": [
+     "Revenue"
+    ]
+   },
+   {
+    "question": "By what percentage did PageTurn’s sales fall from February to March?",
+    "options": [
+     "40%",
+     "60%",
+     "66.7%",
+     "30%"
+    ],
+    "answer": 0,
+    "why": "Sales fell from 150 to 90, a drop of 60. 60 ÷ 150 × 100 = 40%. Always divide by the old value.",
+    "chart": {
+     "kind": "bar",
+     "caption": "Books sold by two online shops",
+     "unit": "",
+     "labels": [
+      "January",
+      "February",
+      "March",
+      "April"
+     ],
+     "series": [
+      {
+       "name": "PageTurn",
+       "values": [
+        120,
+        150,
+        90,
+        140
+       ]
+      },
+      {
+       "name": "BookNest",
+       "values": [
+        100,
+        130,
+        170,
+        120
+       ]
+      }
+     ]
+    },
+    "rules": [
+     "Percent or points"
+    ]
+   },
+   {
+    "question": "About what percentage of all the books sold in April was sold by PageTurn?",
+    "options": [
+     "54%",
+     "28%",
+     "46%",
+     "117%"
+    ],
+    "answer": 0,
+    "why": "In April the two shops sold 140 + 120 = 260 books. 140 ÷ 260 × 100 is about 54%.",
+    "chart": {
+     "kind": "bar",
+     "caption": "Books sold by two online shops",
+     "unit": "",
+     "labels": [
+      "January",
+      "February",
+      "March",
+      "April"
+     ],
+     "series": [
+      {
+       "name": "PageTurn",
+       "values": [
+        120,
+        150,
+        90,
+        140
+       ]
+      },
+      {
+       "name": "BookNest",
+       "values": [
+        100,
+        130,
+        170,
+        120
+       ]
+      }
+     ]
+    },
+    "rules": [
+     "Share × its own total"
+    ]
+   },
+   {
+    "question": "Next month the food cost will rise by 20%, and every other cost will stay the same. About what share of the new total will go to food?",
+    "options": [
+     "39.3%",
+     "42.0%",
+     "55.0%",
+     "32.7%"
+    ],
+    "answer": 0,
+    "why": "Take the old total as 100. Food goes from 35 to 42, and the total goes from 100 to 107. 42 ÷ 107 × 100 is about 39.3%. The answer 42% forgets that the total grows too.",
+    "chart": {
+     "kind": "pie",
+     "caption": "Monthly spending of a hostel (total ₹7,20,000)",
+     "unit": "%",
+     "labels": [
+      "Food",
+      "Rent",
+      "Salaries",
+      "Repairs",
+      "Power"
+     ],
+     "series": [
+      {
+       "name": "Share of spending",
+       "values": [
+        35,
+        25,
+        20,
+        12,
+        8
+       ]
+      }
+     ]
+    },
+    "level": "exam",
+    "rules": [
+     "Share × its own total",
+     "Percent or points"
+    ]
+   },
+   {
+    "question": "The warden plans to put solar panels on the roof. They will cut the power cost by 45%, but the panel company will charge ₹9,000 a month. The panels cover 60 square metres. How much will the hostel save each month?",
+    "options": [
+     "₹16,920",
+     "₹25,920",
+     "₹22,680",
+     "₹34,920"
+    ],
+    "answer": 0,
+    "why": "Power costs 8% of 7,20,000 = ₹57,600. 45% of that is ₹25,920. After paying ₹9,000, the hostel saves ₹16,920.",
+    "chart": {
+     "kind": "pie",
+     "caption": "Monthly spending of a hostel (total ₹7,20,000)",
+     "unit": "%",
+     "labels": [
+      "Food",
+      "Rent",
+      "Salaries",
+      "Repairs",
+      "Power"
+     ],
+     "series": [
+      {
+       "name": "Share of spending",
+       "values": [
+        35,
+        25,
+        20,
+        12,
+        8
+       ]
+      }
+     ]
+    },
+    "level": "exam",
+    "rules": [
+     "Share × its own total"
+    ]
+   },
+   {
+    "question": "The repairs money is shared by plumbing, painting and furniture in the ratio 3 : 4 : 5. If painting had its own slice in this pie chart, what would be its angle?",
+    "options": [
+     "14.4°",
+     "43.2°",
+     "120°",
+     "10.8°"
+    ],
+    "answer": 0,
+    "why": "Painting gets 4 of 12 parts, so 12% × 4/12 = 4% of the total. 4% of 360° = 14.4°. The answer 43.2° is for all the repairs.",
+    "chart": {
+     "kind": "pie",
+     "caption": "Monthly spending of a hostel (total ₹7,20,000)",
+     "unit": "%",
+     "labels": [
+      "Food",
+      "Rent",
+      "Salaries",
+      "Repairs",
+      "Power"
+     ],
+     "series": [
+      {
+       "name": "Share of spending",
+       "values": [
+        35,
+        25,
+        20,
+        12,
+        8
+       ]
+      }
+     ]
+    },
+    "level": "exam",
+    "rules": [
+     "Share × its own total"
+    ]
+   },
+   {
+    "question": "By what percentage did Nova’s share rise from 2022 to 2023?",
+    "options": [
+     "20%",
+     "5%",
+     "16.7%",
+     "25%"
+    ],
+    "answer": 0,
+    "why": "The share went from 25% to 30%. That is 5 points, and 5 ÷ 25 × 100 = 20%.",
+    "chart": {
+     "kind": "line",
+     "caption": "Share of all phones sold in a state, for two brands",
+     "unit": "%",
+     "labels": [
+      "2021",
+      "2022",
+      "2023",
+      "2024"
+     ],
+     "series": [
+      {
+       "name": "Nova",
+       "values": [
+        20,
+        25,
+        30,
+        27
+       ]
+      },
+      {
+       "name": "Zento",
+       "values": [
+        32,
+        28,
+        24,
+        36
+       ]
+      }
+     ]
+    },
+    "level": "exam",
+    "rules": [
+     "Percent or points"
+    ]
+   },
+   {
+    "question": "In 2023, 40 lakh phones of all brands were sold in the state. In 2024 the number was 50 lakh. What happened to the number of Nova phones sold from 2023 to 2024?",
+    "options": [
+     "It rose by 12.5%",
+     "It fell by 10%",
+     "It fell by 3%",
+     "It rose by 25%"
+    ],
+    "answer": 0,
+    "why": "30% of 40 lakh = 12 lakh, and 27% of 50 lakh = 13.5 lakh. The rise is 1.5 ÷ 12 × 100 = 12.5%, even though the share fell.",
+    "chart": {
+     "kind": "line",
+     "caption": "Share of all phones sold in a state, for two brands",
+     "unit": "%",
+     "labels": [
+      "2021",
+      "2022",
+      "2023",
+      "2024"
+     ],
+     "series": [
+      {
+       "name": "Nova",
+       "values": [
+        20,
+        25,
+        30,
+        27
+       ]
+      },
+      {
+       "name": "Zento",
+       "values": [
+        32,
+        28,
+        24,
+        36
+       ]
+      }
+     ]
+    },
+    "level": "exam",
+    "rules": [
+     "Share × its own total",
+     "Percent or points"
+    ]
+   },
+   {
+    "question": "In 2024 a Nova phone cost ₹15,000 on average and a Zento phone ₹12,000. Nova’s revenue in 2024 was what percentage of Zento’s revenue?",
+    "options": [
+     "93.75%",
+     "75%",
+     "125%",
+     "106.7%"
+    ],
+    "answer": 0,
+    "why": "The total number of phones is the same for both, so compare 27 × 15 = 405 with 36 × 12 = 432. 405 ÷ 432 × 100 = 93.75%.",
+    "chart": {
+     "kind": "line",
+     "caption": "Share of all phones sold in a state, for two brands",
+     "unit": "%",
+     "labels": [
+      "2021",
+      "2022",
+      "2023",
+      "2024"
+     ],
+     "series": [
+      {
+       "name": "Nova",
+       "values": [
+        20,
+        25,
+        30,
+        27
+       ]
+      },
+      {
+       "name": "Zento",
+       "values": [
+        32,
+        28,
+        24,
+        36
+       ]
+      }
+     ]
+    },
+    "level": "exam",
+    "rules": [
+     "Revenue",
+     "Share × its own total"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "advanced-di",
+  "slug": "caselets",
+  "title": "Data hidden in a paragraph",
+  "formulas": [
+   {
+    "label": "Table before questions",
+    "text": "Read once, draw a small table, fill it, then answer"
+   },
+   {
+    "label": "One letter for the base",
+    "text": "Call the group that others are compared with n"
+   },
+   {
+    "label": "Percent of what is left",
+    "text": "After one part is taken away, work on the remainder"
+   }
+  ],
+  "example": {
+   "question": "A trainer has 200 students. 30% take Java, and half of the remaining students take Python. The others take Testing. The fee is ₹4,000 for Testing. How much do the Testing students pay in all?",
+   "steps": [
+    "Java: 30% of 200 = 60, so 140 students are left.",
+    "Half of 140 = 70 take Python, and the other 70 take Testing.",
+    "70 × 4,000 = ₹2,80,000."
+   ],
+   "answer": "₹2,80,000",
+   "rules": [
+    "Percent of what is left",
+    "Table before questions"
+   ]
+  },
+  "questions": [
+   {
+    "question": "How many plates of biryani were sold on Monday?",
+    "options": [
+     "84",
+     "156",
+     "60",
+     "96"
+    ],
+    "answer": 0,
+    "why": "100 − 40 − 25 = 35, so biryani was 35% of 240 = 84 plates.",
+    "passage": "An office canteen sold 240 plates on Monday. Of these, 40% were thalis, 25% were dosas and the rest were biryanis. A thali costs ₹80, a dosa costs ₹50 and a biryani costs ₹120.",
+    "rules": [
+     "Table before questions"
+    ]
+   },
+   {
+    "question": "How much money did the canteen collect on Monday?",
+    "options": [
+     "₹20,760",
+     "₹20,000",
+     "₹17,760",
+     "₹10,680"
+    ],
+    "answer": 0,
+    "why": "96 × 80 = 7,680, 60 × 50 = 3,000 and 84 × 120 = 10,080. The total is ₹20,760.",
+    "passage": "An office canteen sold 240 plates on Monday. Of these, 40% were thalis, 25% were dosas and the rest were biryanis. A thali costs ₹80, a dosa costs ₹50 and a biryani costs ₹120.",
+    "rules": [
+     "Table before questions"
+    ]
+   },
+   {
+    "question": "About what percentage of Monday’s money came from biryani?",
+    "options": [
+     "49%",
+     "35%",
+     "37%",
+     "14%"
+    ],
+    "answer": 0,
+    "why": "Biryani brought ₹10,080 of ₹20,760, which is about 49%. The answer 35% is the share of plates, not of money.",
+    "passage": "An office canteen sold 240 plates on Monday. Of these, 40% were thalis, 25% were dosas and the rest were biryanis. A thali costs ₹80, a dosa costs ₹50 and a biryani costs ₹120.",
+    "rules": [
+     "Table before questions"
+    ]
+   },
+   {
+    "question": "On Tuesday the canteen again sold 240 plates, but 12 people who had taken a thali on Monday took a biryani. Everything else was the same. How much more did the canteen collect on Tuesday?",
+    "options": [
+     "₹480",
+     "₹1,440",
+     "₹960",
+     "₹840"
+    ],
+    "answer": 0,
+    "why": "Each of these 12 people pays 120 − 80 = ₹40 more. 12 × 40 = ₹480.",
+    "passage": "An office canteen sold 240 plates on Monday. Of these, 40% were thalis, 25% were dosas and the rest were biryanis. A thali costs ₹80, a dosa costs ₹50 and a biryani costs ₹120.",
+    "rules": [
+     "Table before questions"
+    ]
+   },
+   {
+    "question": "How many people work in the Chennai office?",
+    "options": [
+     "300",
+     "240",
+     "160",
+     "400"
+    ],
+    "answer": 0,
+    "why": "Let Noida have n people. Then 1.25n + n + (n − 80) = 700, so 3.25n = 780 and n = 240. Chennai has 1.25 × 240 = 300.",
+    "passage": "A software company has 700 employees in three offices. The Chennai office has 25% more people than the Noida office. The Kolkata office has 80 people fewer than the Noida office. Women make up 40% of the staff in Chennai and 35% of the staff in Noida. In the whole company there are 284 women.",
+    "level": "exam",
+    "rules": [
+     "One letter for the base"
+    ]
+   },
+   {
+    "question": "What percentage of the people in the Kolkata office are women?",
+    "options": [
+     "50%",
+     "40.6%",
+     "28.2%",
+     "37.5%"
+    ],
+    "answer": 0,
+    "why": "Chennai has 40% of 300 = 120 women and Noida has 35% of 240 = 84. So Kolkata has 284 − 204 = 80 women among its 160 people, which is 50%.",
+    "passage": "A software company has 700 employees in three offices. The Chennai office has 25% more people than the Noida office. The Kolkata office has 80 people fewer than the Noida office. Women make up 40% of the staff in Chennai and 35% of the staff in Noida. In the whole company there are 284 women.",
+    "level": "exam",
+    "rules": [
+     "One letter for the base",
+     "Table before questions"
+    ]
+   },
+   {
+    "question": "Next month 20 people will move from the Noida office to the Kolkata office. Eight of them are women. Nobody else will join, leave or move. How many men will then work in the Kolkata office?",
+    "options": [
+     "92",
+     "88",
+     "100",
+     "72"
+    ],
+    "answer": 0,
+    "why": "Kolkata has 160 − 80 = 80 men now. Of the 20 people who move, 20 − 8 = 12 are men. 80 + 12 = 92.",
+    "passage": "A software company has 700 employees in three offices. The Chennai office has 25% more people than the Noida office. The Kolkata office has 80 people fewer than the Noida office. Women make up 40% of the staff in Chennai and 35% of the staff in Noida. In the whole company there are 284 women.",
+    "level": "exam",
+    "rules": [
+     "Table before questions"
+    ]
+   },
+   {
+    "question": "How much money does the dairy collect in a day from all three products?",
+    "options": [
+     "₹78,600",
+     "₹78,800",
+     "₹2,41,800",
+     "₹57,600"
+    ],
+    "answer": 0,
+    "why": "Milk: 300 litres × 56 = 16,800. Of the 900 litres left, 300 make 300 kg of curd: 300 × 70 = 21,000. The other 600 make 120 kg of paneer: 120 × 340 = 40,800. The total is ₹78,600.",
+    "passage": "A dairy buys 1,200 litres of milk every day at ₹40 a litre. It sells one-fourth of this as milk at ₹56 a litre. One-third of what is left is made into curd, and all the rest is made into paneer. One litre of milk gives 1 kg of curd, but 5 litres of milk are needed for 1 kg of paneer. Curd sells at ₹70 a kg and paneer at ₹340 a kg.",
+    "level": "exam",
+    "rules": [
+     "Percent of what is left",
+     "Table before questions"
+    ]
+   },
+   {
+    "question": "For which product does one litre of milk bring in the most money?",
+    "options": [
+     "Curd",
+     "Paneer",
+     "Milk",
+     "Curd and paneer equally"
+    ],
+    "answer": 0,
+    "why": "One litre gives ₹56 as milk, ₹70 as curd and 340 ÷ 5 = ₹68 as paneer. The price of ₹340 is for 5 litres.",
+    "passage": "A dairy buys 1,200 litres of milk every day at ₹40 a litre. It sells one-fourth of this as milk at ₹56 a litre. One-third of what is left is made into curd, and all the rest is made into paneer. One litre of milk gives 1 kg of curd, but 5 litres of milk are needed for 1 kg of paneer. Curd sells at ₹70 a kg and paneer at ₹340 a kg.",
+    "level": "exam",
+    "rules": [
+     "Table before questions"
+    ]
+   },
+   {
+    "question": "One Sunday, 150 litres of the milk meant for paneer is made into curd. Everything is sold as usual. How does the money collected that day change?",
+    "options": [
+     "It goes up by ₹300",
+     "It goes down by ₹300",
+     "It goes up by ₹10,500",
+     "It goes down by ₹40,500"
+    ],
+    "answer": 0,
+    "why": "The dairy loses 150 ÷ 5 = 30 kg of paneer, which is ₹10,200. It gains 150 kg of curd, which is ₹10,500. The change is +₹300.",
+    "passage": "A dairy buys 1,200 litres of milk every day at ₹40 a litre. It sells one-fourth of this as milk at ₹56 a litre. One-third of what is left is made into curd, and all the rest is made into paneer. One litre of milk gives 1 kg of curd, but 5 litres of milk are needed for 1 kg of paneer. Curd sells at ₹70 a kg and paneer at ₹340 a kg.",
+    "level": "exam",
+    "rules": [
+     "Table before questions"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "complex-arrangements",
+  "slug": "seats",
+  "title": "Seats with a second property",
+  "formulas": [
+   {
+    "label": "Two cases",
+    "text": "Write both side by side and drop the one that breaks"
+   },
+   {
+    "label": "Right in a circle",
+    "text": "Facing the centre, right = anticlockwise. Facing outwards, right = clockwise"
+   },
+   {
+    "label": "Seat first, property later",
+    "text": "Place people whose seats are fixed, then hang the second property on the seats"
+   }
+  ],
+  "example": {
+   "question": "Five people sit in a row facing north. Mina is in the middle. The nurse is at the left end. Tarun is immediately to the right of Mina. Uma is next to Tarun. Vijay is next to Mina. The fifth person is Wasim. Who is the nurse?",
+   "steps": [
+    "Mina is in seat 3 and Tarun is in seat 4.",
+    "Uma is next to Tarun, so she is in seat 5.",
+    "Vijay is next to Mina, and seat 4 is taken, so he is in seat 2.",
+    "Only seat 1 is left for Wasim, and seat 1 is the nurse."
+   ],
+   "answer": "Wasim",
+   "rules": [
+    "Seat first, property later",
+    "Two cases"
+   ]
+  },
+  "questions": [
+   {
+    "question": "Who sits at the left end of the row?",
+    "options": [
+     "Neha",
+     "Divya",
+     "Imran",
+     "Sahil"
+    ],
+    "answer": 0,
+    "why": "The right end is from Delhi, so it cannot be Neha, who is from Kochi. From the left: Neha (Kochi), Rohan (Pune), Divya (Agra), Imran (Surat), Kavya (Patna), Sahil (Delhi).",
+    "passage": "Six trainees, Divya, Imran, Kavya, Neha, Rohan and Sahil, sit in a row of six chairs, all facing north. Each comes from a different city: Agra, Delhi, Kochi, Patna, Pune and Surat. Rohan sits second from the left end. Kavya sits third to the right of Rohan. Divya sits between Rohan and Imran, next to both of them. The trainee from Delhi sits at the right end. The trainee from Pune sits second to the left of Imran. Neha is from Kochi. Kavya is not from Agra or Surat. The trainee from Agra sits somewhere to the left of the trainee from Surat.",
+    "rules": [
+     "Seat first, property later"
+    ]
+   },
+   {
+    "question": "Which city does Kavya come from?",
+    "options": [
+     "Patna",
+     "Surat",
+     "Delhi",
+     "Agra"
+    ],
+    "answer": 0,
+    "why": "From the left: Neha (Kochi), Rohan (Pune), Divya (Agra), Imran (Surat), Kavya (Patna), Sahil (Delhi).",
+    "passage": "Six trainees, Divya, Imran, Kavya, Neha, Rohan and Sahil, sit in a row of six chairs, all facing north. Each comes from a different city: Agra, Delhi, Kochi, Patna, Pune and Surat. Rohan sits second from the left end. Kavya sits third to the right of Rohan. Divya sits between Rohan and Imran, next to both of them. The trainee from Delhi sits at the right end. The trainee from Pune sits second to the left of Imran. Neha is from Kochi. Kavya is not from Agra or Surat. The trainee from Agra sits somewhere to the left of the trainee from Surat.",
+    "rules": [
+     "Seat first, property later"
+    ]
+   },
+   {
+    "question": "Who sits exactly between the trainee from Agra and the trainee from Patna?",
+    "options": [
+     "Imran",
+     "Rohan",
+     "Kavya",
+     "Divya"
+    ],
+    "answer": 0,
+    "why": "Agra is in seat 3 and Patna is in seat 5, so the person between them is in seat 4: Imran. From the left: Neha (Kochi), Rohan (Pune), Divya (Agra), Imran (Surat), Kavya (Patna), Sahil (Delhi).",
+    "passage": "Six trainees, Divya, Imran, Kavya, Neha, Rohan and Sahil, sit in a row of six chairs, all facing north. Each comes from a different city: Agra, Delhi, Kochi, Patna, Pune and Surat. Rohan sits second from the left end. Kavya sits third to the right of Rohan. Divya sits between Rohan and Imran, next to both of them. The trainee from Delhi sits at the right end. The trainee from Pune sits second to the left of Imran. Neha is from Kochi. Kavya is not from Agra or Surat. The trainee from Agra sits somewhere to the left of the trainee from Surat.",
+    "rules": [
+     "Seat first, property later"
+    ]
+   },
+   {
+    "question": "How many trainees sit between Rohan and the trainee from Delhi?",
+    "options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "answer": 0,
+    "why": "Rohan is in seat 2 and Delhi is in seat 6. Divya, Imran and Kavya sit between them.",
+    "passage": "Six trainees, Divya, Imran, Kavya, Neha, Rohan and Sahil, sit in a row of six chairs, all facing north. Each comes from a different city: Agra, Delhi, Kochi, Patna, Pune and Surat. Rohan sits second from the left end. Kavya sits third to the right of Rohan. Divya sits between Rohan and Imran, next to both of them. The trainee from Delhi sits at the right end. The trainee from Pune sits second to the left of Imran. Neha is from Kochi. Kavya is not from Agra or Surat. The trainee from Agra sits somewhere to the left of the trainee from Surat.",
+    "rules": [
+     "Seat first, property later"
+    ]
+   },
+   {
+    "question": "Who plays tennis?",
+    "options": [
+     "Komal",
+     "Isha",
+     "Jatin",
+     "Gauri"
+    ],
+    "answer": 0,
+    "why": "Isha plays hockey, so she cannot be in the tennis seat. That leaves Komal. Going clockwise: Farhan (chess), Isha (hockey), Komal (tennis), Harish (cricket), Gauri (kabaddi), Jatin (badminton).",
+    "passage": "Six friends, Farhan, Gauri, Harish, Isha, Jatin and Komal, sit at equal gaps around a round table, all facing the centre. Each plays a different game: badminton, chess, cricket, hockey, kabaddi and tennis. Harish sits opposite Farhan. Gauri sits immediately to the left of Harish. Jatin sits next to both Gauri and Farhan. The tennis player sits second to the left of Farhan. The chess player sits opposite the cricket player. The kabaddi player sits immediately to the right of the badminton player. Isha plays hockey. Harish does not play chess.",
+    "level": "exam",
+    "rules": [
+     "Right in a circle",
+     "Seat first, property later"
+    ]
+   },
+   {
+    "question": "Who sits immediately to the right of the hockey player?",
+    "options": [
+     "Farhan",
+     "Komal",
+     "Harish",
+     "Gauri"
+    ],
+    "answer": 0,
+    "why": "Isha plays hockey. Facing the centre, her right is the next seat anticlockwise, where Farhan sits. Komal is on her left. Going clockwise: Farhan (chess), Isha (hockey), Komal (tennis), Harish (cricket), Gauri (kabaddi), Jatin (badminton).",
+    "passage": "Six friends, Farhan, Gauri, Harish, Isha, Jatin and Komal, sit at equal gaps around a round table, all facing the centre. Each plays a different game: badminton, chess, cricket, hockey, kabaddi and tennis. Harish sits opposite Farhan. Gauri sits immediately to the left of Harish. Jatin sits next to both Gauri and Farhan. The tennis player sits second to the left of Farhan. The chess player sits opposite the cricket player. The kabaddi player sits immediately to the right of the badminton player. Isha plays hockey. Harish does not play chess.",
+    "level": "exam",
+    "rules": [
+     "Right in a circle"
+    ]
+   },
+   {
+    "question": "Which game does the person sitting opposite Isha play?",
+    "options": [
+     "Kabaddi",
+     "Badminton",
+     "Cricket",
+     "Tennis"
+    ],
+    "answer": 0,
+    "why": "Gauri sits opposite Isha, and she plays kabaddi. Going clockwise: Farhan (chess), Isha (hockey), Komal (tennis), Harish (cricket), Gauri (kabaddi), Jatin (badminton).",
+    "passage": "Six friends, Farhan, Gauri, Harish, Isha, Jatin and Komal, sit at equal gaps around a round table, all facing the centre. Each plays a different game: badminton, chess, cricket, hockey, kabaddi and tennis. Harish sits opposite Farhan. Gauri sits immediately to the left of Harish. Jatin sits next to both Gauri and Farhan. The tennis player sits second to the left of Farhan. The chess player sits opposite the cricket player. The kabaddi player sits immediately to the right of the badminton player. Isha plays hockey. Harish does not play chess.",
+    "level": "exam",
+    "rules": [
+     "Two cases",
+     "Seat first, property later"
+    ]
+   },
+   {
+    "question": "Who sits immediately to the right of Sameer?",
+    "options": [
+     "Nisha",
+     "Omkar",
+     "Lata",
+     "Pooja"
+    ],
+    "answer": 0,
+    "why": "Sameer faces outwards, so his right is the next seat clockwise, where Nisha sits. Going clockwise: Lata (in), Omkar (in), Sameer (out), Nisha (in), Pooja (out), Ritu (out), Mohan (in), Qasim (out).",
+    "passage": "Eight people, Lata, Mohan, Nisha, Omkar, Pooja, Qasim, Ritu and Sameer, sit at equal gaps around a round table. Four of them face the centre and four face outwards. Lata faces the centre, and Pooja sits opposite her. Mohan, who also faces the centre, sits second to the right of Lata. Ritu sits immediately to the right of Mohan. Nisha sits immediately to the left of Pooja. Qasim faces outwards, and Sameer sits third to the right of Qasim. Omkar faces the centre. Ritu and Sameer face the same way, but Nisha faces the other way.",
+    "level": "exam",
+    "rules": [
+     "Right in a circle"
+    ]
+   },
+   {
+    "question": "Which four people face outwards?",
+    "options": [
+     "Pooja, Qasim, Ritu and Sameer",
+     "Nisha, Pooja, Qasim and Ritu",
+     "Nisha, Pooja, Qasim and Sameer",
+     "Mohan, Pooja, Qasim and Sameer"
+    ],
+    "answer": 0,
+    "why": "Nisha is on the left of Pooja only if Pooja faces outwards. Lata, Mohan and Omkar face the centre, so only one more person can. That is Nisha, because Ritu and Sameer face the same way.",
+    "passage": "Eight people, Lata, Mohan, Nisha, Omkar, Pooja, Qasim, Ritu and Sameer, sit at equal gaps around a round table. Four of them face the centre and four face outwards. Lata faces the centre, and Pooja sits opposite her. Mohan, who also faces the centre, sits second to the right of Lata. Ritu sits immediately to the right of Mohan. Nisha sits immediately to the left of Pooja. Qasim faces outwards, and Sameer sits third to the right of Qasim. Omkar faces the centre. Ritu and Sameer face the same way, but Nisha faces the other way.",
+    "level": "exam",
+    "rules": [
+     "Right in a circle",
+     "Two cases"
+    ]
+   },
+   {
+    "question": "Omkar now turns his chair around and faces outwards. Nobody changes seats. Who is then second to the left of Omkar?",
+    "options": [
+     "Qasim",
+     "Nisha",
+     "Lata",
+     "Mohan"
+    ],
+    "answer": 0,
+    "why": "When Omkar faces outwards, his left is anticlockwise. The first seat is Lata and the second is Qasim. Going clockwise: Lata (in), Omkar (in), Sameer (out), Nisha (in), Pooja (out), Ritu (out), Mohan (in), Qasim (out).",
+    "passage": "Eight people, Lata, Mohan, Nisha, Omkar, Pooja, Qasim, Ritu and Sameer, sit at equal gaps around a round table. Four of them face the centre and four face outwards. Lata faces the centre, and Pooja sits opposite her. Mohan, who also faces the centre, sits second to the right of Lata. Ritu sits immediately to the right of Mohan. Nisha sits immediately to the left of Pooja. Qasim faces outwards, and Sameer sits third to the right of Qasim. Omkar faces the centre. Ritu and Sameer face the same way, but Nisha faces the other way.",
+    "level": "exam",
+    "rules": [
+     "Right in a circle"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "complex-arrangements",
+  "slug": "schedules",
+  "title": "Schedules and matching grids",
+  "formulas": [
+   {
+    "label": "Grid method",
+    "text": "One row per person, one column per property"
+   },
+   {
+    "label": "Glue the pairs",
+    "text": "People on days in a row move as one block"
+   },
+   {
+    "label": "Last one left",
+    "text": "When all but one are used, the last one is fixed"
+   }
+  ],
+  "example": {
+   "question": "Four people have interviews from Monday to Thursday, one a day. Lakshmi’s is on Tuesday. Omar’s is on the day just before Peter’s. Who has the interview on Monday, if the fourth person is Reena?",
+   "steps": [
+    "The block Omar-Peter needs two free days in a row.",
+    "Tuesday is taken, so the block goes on Wednesday and Thursday.",
+    "Monday is the last free day, so it is Reena’s."
+   ],
+   "answer": "Reena",
+   "rules": [
+    "Glue the pairs",
+    "Last one left"
+   ]
+  },
+  "questions": [
+   {
+    "question": "Who trains on Monday?",
+    "options": [
+     "Uday",
+     "Yash",
+     "Esha",
+     "Tanvi"
+    ],
+    "answer": 0,
+    "why": "Zoya is on Tuesday, and Uday is before her. Mon Uday (Excel), Tue Zoya (Python), Wed Vikram (Cloud), Thu Esha (Email), Fri Yash (Testing), Sat Tanvi (Security).",
+    "passage": "Six trainers, Esha, Tanvi, Uday, Vikram, Yash and Zoya, each take one session from Monday to Saturday, one session a day. Each session is on a different topic: Cloud, Email, Excel, Python, Security and Testing. Vikram trains on Wednesday, and Zoya trains on the day just before him. The Testing session is on Friday. Uday teaches Excel, on some day before Zoya. Esha teaches Email, but not on Saturday. Tanvi trains on the day just after Yash. Neither Zoya nor Tanvi teaches Cloud. The Python session comes before the Security session.",
+    "rules": [
+     "Grid method"
+    ]
+   },
+   {
+    "question": "Which topic is taught on Wednesday?",
+    "options": [
+     "Cloud",
+     "Python",
+     "Security",
+     "Email"
+    ],
+    "answer": 0,
+    "why": "Neither Zoya nor Tanvi teaches Cloud, so only Vikram is left for it, and he trains on Wednesday. Mon Uday (Excel), Tue Zoya (Python), Wed Vikram (Cloud), Thu Esha (Email), Fri Yash (Testing), Sat Tanvi (Security).",
+    "passage": "Six trainers, Esha, Tanvi, Uday, Vikram, Yash and Zoya, each take one session from Monday to Saturday, one session a day. Each session is on a different topic: Cloud, Email, Excel, Python, Security and Testing. Vikram trains on Wednesday, and Zoya trains on the day just before him. The Testing session is on Friday. Uday teaches Excel, on some day before Zoya. Esha teaches Email, but not on Saturday. Tanvi trains on the day just after Yash. Neither Zoya nor Tanvi teaches Cloud. The Python session comes before the Security session.",
+    "rules": [
+     "Last one left",
+     "Grid method"
+    ]
+   },
+   {
+    "question": "Which topic does Tanvi teach?",
+    "options": [
+     "Security",
+     "Python",
+     "Testing",
+     "Cloud"
+    ],
+    "answer": 0,
+    "why": "Yash and Tanvi are together at the end of the week. Mon Uday (Excel), Tue Zoya (Python), Wed Vikram (Cloud), Thu Esha (Email), Fri Yash (Testing), Sat Tanvi (Security).",
+    "passage": "Six trainers, Esha, Tanvi, Uday, Vikram, Yash and Zoya, each take one session from Monday to Saturday, one session a day. Each session is on a different topic: Cloud, Email, Excel, Python, Security and Testing. Vikram trains on Wednesday, and Zoya trains on the day just before him. The Testing session is on Friday. Uday teaches Excel, on some day before Zoya. Esha teaches Email, but not on Saturday. Tanvi trains on the day just after Yash. Neither Zoya nor Tanvi teaches Cloud. The Python session comes before the Security session.",
+    "rules": [
+     "Glue the pairs",
+     "Last one left"
+    ]
+   },
+   {
+    "question": "How many sessions are held after the Python session and before the Email session?",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "0"
+    ],
+    "answer": 0,
+    "why": "Python is on Tuesday and Email is on Thursday. Only the Wednesday session is between them.",
+    "passage": "Six trainers, Esha, Tanvi, Uday, Vikram, Yash and Zoya, each take one session from Monday to Saturday, one session a day. Each session is on a different topic: Cloud, Email, Excel, Python, Security and Testing. Vikram trains on Wednesday, and Zoya trains on the day just before him. The Testing session is on Friday. Uday teaches Excel, on some day before Zoya. Esha teaches Email, but not on Saturday. Tanvi trains on the day just after Yash. Neither Zoya nor Tanvi teaches Cloud. The Python session comes before the Security session.",
+    "rules": [
+     "Grid method"
+    ]
+   },
+   {
+    "question": "In which month does Jai travel?",
+    "options": [
+     "May",
+     "June",
+     "March",
+     "January"
+    ],
+    "answer": 0,
+    "why": "Hema is in April and Faiz is in February. The block Jai-Leela, with Manoj after it, fits only in May, June and July. Jan Gita (Goa), Feb Faiz (Ooty), Mar Kiran (Manali), Apr Hema (Puri), May Jai (Shimla), Jun Leela (Coorg), Jul Manoj (Munnar).",
+    "passage": "Seven employees, Faiz, Gita, Hema, Jai, Kiran, Leela and Manoj, each go on one trip, one person a month, from January to July. Each goes to a different place: Coorg, Goa, Manali, Munnar, Ooty, Puri and Shimla. Hema travels in April. Exactly one person travels after Faiz and before Hema. Leela goes to Coorg in the month just after Jai’s trip. Manoj travels after Leela. Kiran goes to Manali. The Ooty trip is in the month just before the Manali trip. The January trip is to Goa. The Puri trip is before the Shimla trip. Manoj does not go to Shimla.",
+    "level": "exam",
+    "rules": [
+     "Glue the pairs"
+    ]
+   },
+   {
+    "question": "Which place is visited in April?",
+    "options": [
+     "Puri",
+     "Shimla",
+     "Munnar",
+     "Ooty"
+    ],
+    "answer": 0,
+    "why": "Puri, Shimla and Munnar are left for April, May and July. Puri is before Shimla, and Manoj in July does not go to Shimla. Jan Gita (Goa), Feb Faiz (Ooty), Mar Kiran (Manali), Apr Hema (Puri), May Jai (Shimla), Jun Leela (Coorg), Jul Manoj (Munnar).",
+    "passage": "Seven employees, Faiz, Gita, Hema, Jai, Kiran, Leela and Manoj, each go on one trip, one person a month, from January to July. Each goes to a different place: Coorg, Goa, Manali, Munnar, Ooty, Puri and Shimla. Hema travels in April. Exactly one person travels after Faiz and before Hema. Leela goes to Coorg in the month just after Jai’s trip. Manoj travels after Leela. Kiran goes to Manali. The Ooty trip is in the month just before the Manali trip. The January trip is to Goa. The Puri trip is before the Shimla trip. Manoj does not go to Shimla.",
+    "level": "exam",
+    "rules": [
+     "Last one left",
+     "Grid method"
+    ]
+   },
+   {
+    "question": "How many people travel after the person who goes to Ooty and before the person who goes to Munnar?",
+    "options": [
+     "4",
+     "5",
+     "3",
+     "2"
+    ],
+    "answer": 0,
+    "why": "Ooty is in February and Munnar is in July. The trips in March, April, May and June are between them. Jan Gita (Goa), Feb Faiz (Ooty), Mar Kiran (Manali), Apr Hema (Puri), May Jai (Shimla), Jun Leela (Coorg), Jul Manoj (Munnar).",
+    "passage": "Seven employees, Faiz, Gita, Hema, Jai, Kiran, Leela and Manoj, each go on one trip, one person a month, from January to July. Each goes to a different place: Coorg, Goa, Manali, Munnar, Ooty, Puri and Shimla. Hema travels in April. Exactly one person travels after Faiz and before Hema. Leela goes to Coorg in the month just after Jai’s trip. Manoj travels after Leela. Kiran goes to Manali. The Ooty trip is in the month just before the Manali trip. The January trip is to Goa. The Puri trip is before the Shimla trip. Manoj does not go to Shimla.",
+    "level": "exam",
+    "rules": [
+     "Grid method"
+    ]
+   },
+   {
+    "question": "Who works in the Test team with Tara?",
+    "options": [
+     "Vivek",
+     "Rekha",
+     "Preeti",
+     "Anil"
+    ],
+    "answer": 0,
+    "why": "Anil and Preeti need two free places in one team, so they are in Web. Rekha is not in Test, so only Vivek is left. Web: Anil (tea), Preeti (juice). Data: Sunil (coffee), Rekha (milk). Test: Tara (lassi), Vivek (soda).",
+    "passage": "Six colleagues, Anil, Preeti, Rekha, Sunil, Tara and Vivek, work in three teams: Web, Data and Test. There are two people in each team. Each person likes a different drink: coffee, juice, lassi, milk, soda and tea. Anil and Preeti are in the same team. Sunil works in Data and likes coffee. Tara works in Test, but Rekha does not. The people who like tea and juice are in the same team. The person who likes milk is not in Test. Vivek likes either soda or milk. Anil does not like juice.",
+    "level": "exam",
+    "rules": [
+     "Last one left",
+     "Grid method"
+    ]
+   },
+   {
+    "question": "What does Rekha like to drink?",
+    "options": [
+     "Milk",
+     "Lassi",
+     "Tea",
+     "Soda"
+    ],
+    "answer": 0,
+    "why": "Tea and juice go to Anil and Preeti. The milk drinker is not in Test, so it is Rekha. Web: Anil (tea), Preeti (juice). Data: Sunil (coffee), Rekha (milk). Test: Tara (lassi), Vivek (soda).",
+    "passage": "Six colleagues, Anil, Preeti, Rekha, Sunil, Tara and Vivek, work in three teams: Web, Data and Test. There are two people in each team. Each person likes a different drink: coffee, juice, lassi, milk, soda and tea. Anil and Preeti are in the same team. Sunil works in Data and likes coffee. Tara works in Test, but Rekha does not. The people who like tea and juice are in the same team. The person who likes milk is not in Test. Vivek likes either soda or milk. Anil does not like juice.",
+    "level": "exam",
+    "rules": [
+     "Grid method",
+     "Last one left"
+    ]
+   },
+   {
+    "question": "Next month Anil and Sunil will exchange teams, and nobody else will move. Which two drinks will then be liked by the people in the Data team?",
+    "options": [
+     "Tea and milk",
+     "Coffee and milk",
+     "Tea and juice",
+     "Coffee and juice"
+    ],
+    "answer": 0,
+    "why": "After the exchange, Data has Anil, who likes tea, and Rekha, who likes milk. Web: Anil (tea), Preeti (juice). Data: Sunil (coffee), Rekha (milk). Test: Tara (lassi), Vivek (soda).",
+    "passage": "Six colleagues, Anil, Preeti, Rekha, Sunil, Tara and Vivek, work in three teams: Web, Data and Test. There are two people in each team. Each person likes a different drink: coffee, juice, lassi, milk, soda and tea. Anil and Preeti are in the same team. Sunil works in Data and likes coffee. Tara works in Test, but Rekha does not. The people who like tea and juice are in the same team. The person who likes milk is not in Test. Vivek likes either soda or milk. Anil does not like juice.",
+    "level": "exam",
+    "rules": [
+     "Grid method"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "complex-arrangements",
+  "slug": "floors-teams",
+  "title": "Floors, boxes and team selection",
+  "formulas": [
+   {
+    "label": "Order of clues",
+    "text": "Exact position, then relative position, then “not”"
+   },
+   {
+    "label": "Between means one more",
+    "text": "n people between two floors: the floor numbers differ by n + 1"
+   },
+   {
+    "label": "If-then rules",
+    "text": "“If P, then Q” also means “no Q, so no P”"
+   }
+  ],
+  "example": {
+   "question": "A team of three is chosen from Asif, Bhavna, Chirag, Dolly and Eshan. If Asif is chosen, Bhavna must be chosen. Bhavna and Chirag cannot both be chosen. Dolly must be chosen. If Asif is in the team, who are the three?",
+   "steps": [
+    "Asif is in, so Bhavna is in.",
+    "Dolly must be in, so the three places are full.",
+    "Chirag is out, so no rule is broken."
+   ],
+   "answer": "Asif, Bhavna and Dolly",
+   "rules": [
+    "If-then rules"
+   ]
+  },
+  "questions": [
+   {
+    "question": "Who lives on the top floor?",
+    "options": [
+     "Deepa",
+     "Arjun",
+     "Bina",
+     "Chetan"
+    ],
+    "answer": 0,
+    "why": "Fatima is on 4, Arjun on 5 and Elan on 1. Chetan is just above Bina, so they are on 3 and 2. Floor 6 is left for Deepa.",
+    "passage": "Arjun, Bina, Chetan, Deepa, Elan and Fatima live in a building with six floors, one person on each floor. The lowest floor is number 1 and the top floor is number 6. Each has a different job: artist, banker, chef, doctor, lawyer and pilot. Fatima lives on floor 4. Arjun lives on the floor just above Fatima. Exactly two people live between Fatima and Elan. The pilot lives on the top floor. Chetan is the banker, and he lives just above Bina. The lawyer lives just above the artist. The doctor lives on an even-numbered floor. Elan is not the chef.",
+    "rules": [
+     "Order of clues",
+     "Between means one more"
+    ]
+   },
+   {
+    "question": "On which floor does the lawyer live?",
+    "options": [
+     "Floor 2",
+     "Floor 5",
+     "Floor 1",
+     "Floor 4"
+    ],
+    "answer": 0,
+    "why": "The lawyer is just above the artist: floors 5 and 4, or floors 2 and 1. The first case would make Elan on floor 1 the chef, which is not allowed. From the top: Deepa (pilot), Arjun (chef), Fatima (doctor), Chetan (banker), Bina (lawyer), Elan (artist).",
+    "passage": "Arjun, Bina, Chetan, Deepa, Elan and Fatima live in a building with six floors, one person on each floor. The lowest floor is number 1 and the top floor is number 6. Each has a different job: artist, banker, chef, doctor, lawyer and pilot. Fatima lives on floor 4. Arjun lives on the floor just above Fatima. Exactly two people live between Fatima and Elan. The pilot lives on the top floor. Chetan is the banker, and he lives just above Bina. The lawyer lives just above the artist. The doctor lives on an even-numbered floor. Elan is not the chef.",
+    "rules": [
+     "Order of clues"
+    ]
+   },
+   {
+    "question": "What is Arjun’s job?",
+    "options": [
+     "Chef",
+     "Doctor",
+     "Lawyer",
+     "Artist"
+    ],
+    "answer": 0,
+    "why": "Arjun is on floor 5. The other jobs already have a floor, so chef is left for him. From the top: Deepa (pilot), Arjun (chef), Fatima (doctor), Chetan (banker), Bina (lawyer), Elan (artist).",
+    "passage": "Arjun, Bina, Chetan, Deepa, Elan and Fatima live in a building with six floors, one person on each floor. The lowest floor is number 1 and the top floor is number 6. Each has a different job: artist, banker, chef, doctor, lawyer and pilot. Fatima lives on floor 4. Arjun lives on the floor just above Fatima. Exactly two people live between Fatima and Elan. The pilot lives on the top floor. Chetan is the banker, and he lives just above Bina. The lawyer lives just above the artist. The doctor lives on an even-numbered floor. Elan is not the chef.",
+    "rules": [
+     "Order of clues"
+    ]
+   },
+   {
+    "question": "How many people live between the doctor and the artist?",
+    "options": [
+     "2",
+     "3",
+     "1",
+     "4"
+    ],
+    "answer": 0,
+    "why": "The doctor is on floor 4 and the artist is on floor 1. The people on floors 3 and 2 are between them.",
+    "passage": "Arjun, Bina, Chetan, Deepa, Elan and Fatima live in a building with six floors, one person on each floor. The lowest floor is number 1 and the top floor is number 6. Each has a different job: artist, banker, chef, doctor, lawyer and pilot. Fatima lives on floor 4. Arjun lives on the floor just above Fatima. Exactly two people live between Fatima and Elan. The pilot lives on the top floor. Chetan is the banker, and he lives just above Bina. The lawyer lives just above the artist. The doctor lives on an even-numbered floor. Elan is not the chef.",
+    "rules": [
+     "Between means one more"
+    ]
+   },
+   {
+    "question": "What is kept in the yellow box?",
+    "options": [
+     "Stamps",
+     "Cards",
+     "Pens",
+     "Bulbs"
+    ],
+    "answer": 0,
+    "why": "The pens are not in the pink box, so pens and bulbs go in the black and red boxes. The stamps are then in yellow and the cards in pink. From the top: green (keys), white (coins), red (bulbs), black (pens), yellow (stamps), pink (cards), blue (wires).",
+    "passage": "Seven boxes are kept one above another. Their colours are black, blue, green, pink, red, white and yellow. Each holds a different item: bulbs, cards, coins, keys, pens, stamps and wires. The black box is exactly in the middle. Two boxes are between the black box and the green box. The white box is just below the green box. The coins are in the box just above the red box. The yellow box is just above the pink box. The wires are in the blue box. The keys and the wires are in the top box and the bottom box, in some order. The stamps are just above the cards. The pens are just below the bulbs. The pens are not in the pink box.",
+    "level": "exam",
+    "rules": [
+     "Order of clues"
+    ]
+   },
+   {
+    "question": "What is the colour of the box that holds the coins?",
+    "options": [
+     "White",
+     "Black",
+     "Green",
+     "Red"
+    ],
+    "answer": 0,
+    "why": "The red box is just below the coins. From the top: green (keys), white (coins), red (bulbs), black (pens), yellow (stamps), pink (cards), blue (wires).",
+    "passage": "Seven boxes are kept one above another. Their colours are black, blue, green, pink, red, white and yellow. Each holds a different item: bulbs, cards, coins, keys, pens, stamps and wires. The black box is exactly in the middle. Two boxes are between the black box and the green box. The white box is just below the green box. The coins are in the box just above the red box. The yellow box is just above the pink box. The wires are in the blue box. The keys and the wires are in the top box and the bottom box, in some order. The stamps are just above the cards. The pens are just below the bulbs. The pens are not in the pink box.",
+    "level": "exam",
+    "rules": [
+     "Order of clues",
+     "Between means one more"
+    ]
+   },
+   {
+    "question": "How many boxes are between the box with the bulbs and the box with the wires?",
+    "options": [
+     "3",
+     "4",
+     "2",
+     "5"
+    ],
+    "answer": 0,
+    "why": "The bulbs are in the third box from the top and the wires are in the seventh. The black, yellow and pink boxes are between them. From the top: green (keys), white (coins), red (bulbs), black (pens), yellow (stamps), pink (cards), blue (wires).",
+    "passage": "Seven boxes are kept one above another. Their colours are black, blue, green, pink, red, white and yellow. Each holds a different item: bulbs, cards, coins, keys, pens, stamps and wires. The black box is exactly in the middle. Two boxes are between the black box and the green box. The white box is just below the green box. The coins are in the box just above the red box. The yellow box is just above the pink box. The wires are in the blue box. The keys and the wires are in the top box and the bottom box, in some order. The stamps are just above the cards. The pens are just below the bulbs. The pens are not in the pink box.",
+    "level": "exam",
+    "rules": [
+     "Between means one more"
+    ]
+   },
+   {
+    "question": "Which of these teams follows all the rules?",
+    "options": [
+     "Gopal, Hina, Kabir and Leena",
+     "Farah, Hina, Kabir and Mohit",
+     "Gopal, Jaya, Kabir and Mohit",
+     "Gopal, Kabir, Leena and Mohit"
+    ],
+    "answer": 0,
+    "why": "Farah without Gopal is not allowed. Gopal with Jaya is not allowed. Leena with Mohit is not allowed. Only Gopal, Hina, Kabir and Leena break no rule.",
+    "passage": "A manager must choose a team of exactly four people from Farah, Gopal, Hina, Ishan, Jaya, Kabir, Leena and Mohit. These rules must be followed. If Farah is chosen, Gopal must also be chosen. Hina and Ishan cannot both be chosen. If Jaya is chosen, Kabir must also be chosen. Exactly one of Leena and Mohit must be chosen. Gopal and Jaya cannot both be chosen.",
+    "level": "exam",
+    "rules": [
+     "If-then rules"
+    ]
+   },
+   {
+    "question": "Suppose Jaya is chosen. How many different teams are possible?",
+    "options": [
+     "4",
+     "2",
+     "6",
+     "8"
+    ],
+    "answer": 0,
+    "why": "Jaya brings Kabir. Gopal is out, so Farah is out too. The last two places go to one of Hina and Ishan and one of Leena and Mohit: 2 × 2 = 4.",
+    "passage": "A manager must choose a team of exactly four people from Farah, Gopal, Hina, Ishan, Jaya, Kabir, Leena and Mohit. These rules must be followed. If Farah is chosen, Gopal must also be chosen. Hina and Ishan cannot both be chosen. If Jaya is chosen, Kabir must also be chosen. Exactly one of Leena and Mohit must be chosen. Gopal and Jaya cannot both be chosen.",
+    "level": "exam",
+    "rules": [
+     "If-then rules"
+    ]
+   },
+   {
+    "question": "Suppose Farah is chosen. Which of these people cannot be in the team?",
+    "options": [
+     "Jaya",
+     "Kabir",
+     "Hina",
+     "Mohit"
+    ],
+    "answer": 0,
+    "why": "Farah brings Gopal, and Gopal and Jaya cannot be together. Each of the other three is in some allowed team with Farah.",
+    "passage": "A manager must choose a team of exactly four people from Farah, Gopal, Hina, Ishan, Jaya, Kabir, Leena and Mohit. These rules must be followed. If Farah is chosen, Gopal must also be chosen. Hina and Ishan cannot both be chosen. If Jaya is chosen, Kabir must also be chosen. Exactly one of Leena and Mohit must be chosen. Gopal and Jaya cannot both be chosen.",
+    "level": "exam",
+    "rules": [
+     "If-then rules"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "cryptarithm-logic",
+  "slug": "letter-sums",
+  "title": "Letter sums and binary",
+  "formulas": [
+   {
+    "label": "Two-digit letters",
+    "text": "AB + BA = 11 × (A + B)"
+   },
+   {
+    "label": "Leading carry",
+    "text": "The extra leading digit in a two-number sum is always 1"
+   },
+   {
+    "label": "Binary",
+    "text": "1 + 1 = 10, 1 + 1 + 1 = 11"
+   },
+   {
+    "label": "Repeated letters",
+    "text": "If E + L ends in E, then L is 0, or 9 with a carry. QQQ = 111 × Q"
+   }
+  ],
+  "example": {
+   "question": "K + K + K = JK. J and K are different digits, JK is a two-digit number, and J is not 0. What is the number JK?",
+   "steps": [
+    "In the units column, 3K ends in K, so 2K ends in 0.",
+    "K is 0 or 5. With K = 0 the sum is 0, so K = 5.",
+    "5 + 5 + 5 = 15."
+   ],
+   "answer": "15",
+   "rules": [
+    "Repeated letters"
+   ]
+  },
+  "questions": [
+   {
+    "question": "XY is a two-digit number, and YX is the number with its digits in reverse order. XY + YX = 99 and X − Y = 5. What is the number XY?",
+    "options": [
+     "72",
+     "27",
+     "63",
+     "83"
+    ],
+    "answer": 0,
+    "why": "11 × (X + Y) = 99, so X + Y = 9. With X − Y = 5, X = 7 and Y = 2.",
+    "rules": [
+     "Two-digit letters"
+    ]
+   },
+   {
+    "question": "What is 1110 + 111 in binary?",
+    "options": [
+     "10101",
+     "10011",
+     "10111",
+     "1221"
+    ],
+    "answer": 0,
+    "why": "1110 is 14 and 111 is 7. 14 + 7 = 21 = 16 + 4 + 1, which is 10101. The digit 2 is never used in binary.",
+    "rules": [
+     "Binary"
+    ]
+   },
+   {
+    "question": "Each letter stands for one digit, different letters stand for different digits, and no number starts with 0.\nXX + YY = ZXZ\nWhat digit does X stand for?",
+    "options": [
+     "2",
+     "1",
+     "9",
+     "3"
+    ],
+    "answer": 0,
+    "why": "The extra first digit Z is 1. So X + Y ends in 1, which means X + Y = 11. Then 11 × 11 = 121, so X = 2. Check: 22 + 99 = 121.",
+    "rules": [
+     "Leading carry",
+     "Two-digit letters",
+     "Repeated letters"
+    ]
+   },
+   {
+    "question": "K and L are digits. The two-digit numbers 4K and K9 add up to the three-digit number 11L. (Here 4K means 40 + K, not 4 × K.) What is L?",
+    "options": [
+     "5",
+     "6",
+     "4",
+     "7"
+    ],
+    "answer": 0,
+    "why": "40 + K + 10K + 9 = 110 + L, so 11K = 61 + L. The only multiple of 11 from 61 to 70 is 66, so K = 6 and L = 5. Check: 46 + 69 = 115.",
+    "rules": [
+     "Two-digit letters"
+    ]
+   },
+   {
+    "question": "Each letter stands for one digit, different letters stand for different digits, and no number starts with 0.\nAM + PM = ALL\nWhat digit does P stand for?",
+    "options": [
+     "8",
+     "9",
+     "5",
+     "7"
+    ],
+    "answer": 0,
+    "why": "The extra first digit is 1, so A = 1. Then 1 + P with a carry is 10 or 11, and L cannot be 1, so L = 0. M + M ends in 0, so M = 5 and it carries 1. So P = 8. Check: 15 + 85 = 100.",
+    "level": "exam",
+    "rules": [
+     "Leading carry"
+    ]
+   },
+   {
+    "question": "Each letter stands for one digit, different letters stand for different digits, and no number starts with 0.\nALL + TEA = TREE\nWhat digit does E stand for?",
+    "options": [
+     "7",
+     "8",
+     "9",
+     "0"
+    ],
+    "answer": 0,
+    "why": "T = 1, so A + 1 must carry and R = 0. In the tens column, L + E ends in E, so L = 9 with a carry. Then A = 8, and 9 + 8 = 17 gives E = 7. Check: 899 + 178 = 1077.",
+    "level": "exam",
+    "rules": [
+     "Leading carry",
+     "Repeated letters"
+    ]
+   },
+   {
+    "question": "An old machine in a workshop shows all its counts in binary. One day it made 1101 parts before lunch and 1011 parts after lunch. The checker rejected 110 of these parts, and this number is also in binary. How many good parts were made that day, in binary?",
+    "options": [
+     "10010",
+     "11000",
+     "11110",
+     "10100"
+    ],
+    "answer": 0,
+    "why": "1101 is 13, 1011 is 11 and 110 is 6. 13 + 11 − 6 = 18 = 16 + 2, which is 10010.",
+    "level": "exam",
+    "rules": [
+     "Binary"
+    ]
+   },
+   {
+    "question": "In this binary sum, X and Y each stand for 0 or 1.\n1X01 + 11Y = 10100\nWhat are X and Y?",
+    "options": [
+     "X = 1 and Y = 1",
+     "X = 1 and Y = 0",
+     "X = 0 and Y = 1",
+     "X = 0 and Y = 0"
+    ],
+    "answer": 0,
+    "why": "10100 is 20. 1X01 is 9 or 13, and 11Y is 6 or 7. Only 13 + 7 = 20, so X = 1 and Y = 1. In the units column, 1 + Y must also end in 0.",
+    "level": "exam",
+    "rules": [
+     "Binary"
+    ]
+   },
+   {
+    "question": "PQ is a two-digit number, and QQQ is a three-digit number with all its digits the same. P and Q are different digits.\nPQ × 6 = QQQ\nWhat is P + Q?",
+    "options": [
+     "11",
+     "10",
+     "13",
+     "9"
+    ],
+    "answer": 0,
+    "why": "QQQ = 111 × Q. So 60P + 6Q = 111Q, which gives 60P = 105Q, or 4P = 7Q. The only digits that fit are P = 7 and Q = 4. Check: 74 × 6 = 444.",
+    "level": "exam",
+    "rules": [
+     "Repeated letters"
+    ]
+   },
+   {
+    "question": "Each letter stands for one digit, different letters stand for different digits, and no number starts with 0.\nPQ + PQ + PQ = RPQ\nWhat is P + Q + R?",
+    "options": [
+     "6",
+     "5",
+     "7",
+     "15"
+    ],
+    "answer": 0,
+    "why": "Take one PQ away from both sides: PQ + PQ = R00. So PQ is half of 100 × R, and only R = 1 gives a two-digit number, 50. Then P + Q + R = 5 + 0 + 1 = 6. Check: 50 × 3 = 150.",
+    "level": "exam",
+    "rules": [
+     "Repeated letters"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "cryptarithm-logic",
+  "slug": "pseudocode",
+  "title": "Tracing pseudocode",
+  "formulas": [
+   {
+    "label": "Trace table",
+    "text": "One column per variable, one row per round"
+   },
+   {
+    "label": "Count the rounds",
+    "text": "“for i = 1 to 5” runs 5 times, and 5 is included"
+   },
+   {
+    "label": "Positions from 0",
+    "text": "If a list starts at position 0, A[2] is the third item"
+   },
+   {
+    "label": "Recursion",
+    "text": "Write the calls down to the stopping case, then come back up"
+   }
+  ],
+  "example": {
+   "question": "What does this code print? (“mod” gives the remainder of a division.)\n\na = 84\nb = 36\nwhile b > 0\n    r = a mod b\n    a = b\n    b = r\nprint a",
+   "steps": [
+    "Start: a = 84, b = 36.",
+    "Round 1: r = 84 mod 36 = 12, so a = 36 and b = 12.",
+    "Round 2: r = 36 mod 12 = 0, so a = 12 and b = 0. The loop ends.",
+    "It prints 12, the HCF of 84 and 36."
+   ],
+   "answer": "12",
+   "rules": [
+    "Trace table"
+   ]
+  },
+  "questions": [
+   {
+    "question": "What does this code print?\n\ntotal = 0\nfor i = 1 to 10 step 3\n    total = total + i\nprint total",
+    "options": [
+     "22",
+     "12",
+     "55",
+     "18"
+    ],
+    "answer": 0,
+    "why": "i takes the values 1, 4, 7 and 10. The last value, 10, is included. 1 + 4 + 7 + 10 = 22.",
+    "rules": [
+     "Count the rounds"
+    ]
+   },
+   {
+    "question": "What does this code print? (“div” gives only the whole-number part of a division: 7 div 2 = 3.)\n\nx = 100\ncount = 0\nwhile x > 5\n    x = x div 2\n    count = count + 1\nprint count",
+    "options": [
+     "5",
+     "4",
+     "6",
+     "3"
+    ],
+    "answer": 0,
+    "why": "x goes 100, 50, 25, 12, 6, 3. That is 5 rounds. When x is 6 the loop still runs, because 6 > 5.",
+    "rules": [
+     "Trace table"
+    ]
+   },
+   {
+    "question": "What does this code print?\n\na = 8\nb = 5\nif a > b\n    a = a − b\nelse\n    b = b − a\nif a > b\n    print a + 1\nelse\n    print a × b",
+    "options": [
+     "15",
+     "40",
+     "9",
+     "4"
+    ],
+    "answer": 0,
+    "why": "8 > 5, so a becomes 3. Now a > b is false (3 is less than 5), so it prints a × b = 3 × 5 = 15.",
+    "rules": [
+     "Trace table"
+    ]
+   },
+   {
+    "question": "Positions in the list A start at 0. What does this code print?\n\nA = [5, 7, 3, 9, 4]\nprint A[1] + A[A[2]]",
+    "options": [
+     "16",
+     "10",
+     "12",
+     "14"
+    ],
+    "answer": 0,
+    "why": "A[1] is 7. A[2] is 3, so A[A[2]] is A[3], which is 9. 7 + 9 = 16.",
+    "rules": [
+     "Positions from 0"
+    ]
+   },
+   {
+    "question": "What does this code print?\n\ncount = 0\nfor i = 1 to 5\n    for j = i to 5\n        if i + j is even\n            count = count + 1\nprint count",
+    "options": [
+     "9",
+     "15",
+     "13",
+     "4"
+    ],
+    "answer": 0,
+    "why": "j starts at i, not at 1. For i = 1, j can be 1, 3 or 5. For i = 2: 2 or 4. For i = 3: 3 or 5. For i = 4: 4. For i = 5: 5. That is 3 + 2 + 2 + 1 + 1 = 9.",
+    "level": "exam",
+    "rules": [
+     "Count the rounds",
+     "Trace table"
+    ]
+   },
+   {
+    "question": "What does this code print?\n\nfunction f(n)\n    if n < 3\n        return n\n    return f(n − 1) + 2 × f(n − 3)\nprint f(6)",
+    "options": [
+     "12",
+     "14",
+     "8",
+     "10"
+    ],
+    "answer": 0,
+    "why": "f(0) = 0, f(1) = 1 and f(2) = 2. Then f(3) = 2 + 0 = 2, f(4) = 2 + 2 = 4, f(5) = 4 + 4 = 8 and f(6) = 8 + 2 × f(3) = 12.",
+    "level": "exam",
+    "rules": [
+     "Recursion"
+    ]
+   },
+   {
+    "question": "All the numbers are printed on one line. What does this code print?\n\nfunction show(n)\n    if n > 0\n        print n\n        show(n − 1)\n        print n\nshow(3)",
+    "options": [
+     "3 2 1 1 2 3",
+     "3 2 1 3 2 1",
+     "3 3 2 2 1 1",
+     "1 2 3 3 2 1"
+    ],
+    "answer": 0,
+    "why": "On the way down it prints 3, 2, 1. show(0) prints nothing. The second “print n” runs only after the inner call ends, so on the way back it prints 1, 2, 3.",
+    "level": "exam",
+    "rules": [
+     "Recursion"
+    ]
+   },
+   {
+    "question": "Positions in the list A start at 0. “swap” exchanges two items. What does this code print?\n\nA = [2, 5, 1, 8, 3]\nfor i = 0 to 3\n    if A[i] > A[i + 1]\n        swap A[i] and A[i + 1]\nprint A",
+    "options": [
+     "[2, 1, 5, 3, 8]",
+     "[1, 2, 3, 5, 8]",
+     "[2, 1, 5, 8, 3]",
+     "[2, 5, 1, 3, 8]"
+    ],
+    "answer": 0,
+    "why": "2 and 5 stay. 5 and 1 are swapped: 2, 1, 5, 8, 3. 5 and 8 stay. 8 and 3 are swapped: 2, 1, 5, 3, 8. One pass does not sort the whole list.",
+    "level": "exam",
+    "rules": [
+     "Positions from 0",
+     "Trace table"
+    ]
+   },
+   {
+    "question": "What does this code print?\n\ns = 0\nfor i = 1 to 20\n    if i is divisible by 3\n        skip to the next round\n    if s > 30\n        stop the loop\n    s = s + i\nprint s",
+    "options": [
+     "37",
+     "36",
+     "27",
+     "48"
+    ],
+    "answer": 0,
+    "why": "Leaving out multiples of 3, s becomes 1, 3, 7, 12, 19, 27. At i = 10, s is 27, which is not above 30, so 10 is added: 37. At i = 11 the loop stops before adding.",
+    "level": "exam",
+    "rules": [
+     "Trace table",
+     "Count the rounds"
+    ]
+   },
+   {
+    "question": "What does this code print? (“mod” gives the remainder of a division, and “div” gives only the whole-number part.)\n\nn = 83672\np = 0\nwhile n > 0\n    d = n mod 10\n    if d is even\n        p = p + d\n    else if d > 5\n        p = p − 1\n    n = n div 10\nprint p",
+    "options": [
+     "15",
+     "16",
+     "14",
+     "26"
+    ],
+    "answer": 0,
+    "why": "d takes the digits from the right: 2, 7, 6, 3, 8. Even digits are added: 2 + 6 + 8 = 16. The 7 is odd and above 5, so 1 is taken away. The 3 does nothing. 16 − 1 = 15.",
+    "level": "exam",
+    "rules": [
+     "Trace table"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "cryptarithm-logic",
+  "slug": "truth-games",
+  "title": "Truth-tellers, weighing and games",
+  "formulas": [
+   {
+    "label": "Assume and test",
+    "text": "Assume one case, follow it, and drop it if two facts clash"
+   },
+   {
+    "label": "Weighing coins",
+    "text": "n weighings can find one heavy coin among up to 3ⁿ"
+   },
+   {
+    "label": "Leave a safe number",
+    "text": "Taking 1 to k and the last one wins: leave a multiple of k + 1"
+   },
+   {
+    "label": "Different counts",
+    "text": "Take 1 from the first, 2 from the second, and so on. The error names the source"
+   }
+  ],
+  "example": {
+   "question": "Each person in a town always tells the truth or always lies. Jai says, “One of the two of us, Kiran and I, tells the truth, and the other lies.” What is Kiran?",
+   "steps": [
+    "If Jai tells the truth, the two are different, so Kiran lies.",
+    "If Jai lies, the two are the same, so Kiran lies too.",
+    "In both cases Kiran is a liar."
+   ],
+   "answer": "A liar",
+   "rules": [
+    "Assume and test"
+   ]
+  },
+  "questions": [
+   {
+    "question": "26 gold coins look the same, but one is heavier than the others. You have a balance with two pans and no weights. What is the smallest number of weighings that will always find the heavy coin?",
+    "options": [
+     "3",
+     "5",
+     "4",
+     "13"
+    ],
+    "answer": 0,
+    "why": "Each weighing can cut the coins to a third. 3 × 3 = 9 is too few and 3 × 3 × 3 = 27 is enough for 26. Cutting into halves would need 5.",
+    "rules": [
+     "Weighing coins"
+    ]
+   },
+   {
+    "question": "A key is in one of four lockers. Each locker has a note, and only one note is true.\nLocker 1: The key is in locker 4.\nLocker 2: The key is not in this locker.\nLocker 3: The key is in locker 1.\nLocker 4: The key is not in this locker.\nWhere is the key?",
+    "options": [
+     "Locker 2",
+     "Locker 1",
+     "Locker 4",
+     "Locker 3"
+    ],
+    "answer": 0,
+    "why": "Notes 1 and 4 say opposite things, so one of them is the true note. Then note 2 is false, and the key is in locker 2.",
+    "rules": [
+     "Assume and test"
+    ]
+   },
+   {
+    "question": "In a village, each person either always tells the truth or always lies. Meena says about herself and her friend Raj, “At least one of us is a liar.” What is correct?",
+    "options": [
+     "Meena tells the truth and Raj lies",
+     "Meena lies and Raj tells the truth",
+     "Both tell the truth",
+     "Both lie"
+    ],
+    "answer": 0,
+    "why": "If Meena were a liar, “at least one of us is a liar” would be true, and a liar cannot say that. So Meena tells the truth, and the liar must be Raj.",
+    "rules": [
+     "Assume and test"
+    ]
+   },
+   {
+    "question": "There are 22 sticks on a table. Two players take turns, and each must take 1, 2 or 3 sticks. The player who takes the last stick wins. How many sticks should the first player take at the start to be sure of winning?",
+    "options": [
+     "2",
+     "1",
+     "3",
+     "No first move is safe"
+    ],
+    "answer": 0,
+    "why": "Leave a multiple of 4. 22 − 2 = 20. After that, always complete the other player’s number to 4.",
+    "rules": [
+     "Leave a safe number"
+    ]
+   },
+   {
+    "question": "A jeweller in Surat has 80 sealed packets that look the same. One packet is a little heavier than the others. Each weighing on her balance takes 2 minutes, and she needs 1 minute between two weighings to clear the pans. The packets came in 8 boxes of 10. What is the shortest time that is always enough to find the heavy packet?",
+    "options": [
+     "11 minutes",
+     "12 minutes",
+     "8 minutes",
+     "20 minutes"
+    ],
+    "answer": 0,
+    "why": "3 × 3 × 3 × 3 = 81, so 4 weighings are enough for 80 packets, and 3 are too few. 4 weighings take 8 minutes, and there are 3 gaps between them: 8 + 3 = 11.",
+    "level": "exam",
+    "rules": [
+     "Weighing coins"
+    ]
+   },
+   {
+    "question": "Dev lies on Tuesdays, Wednesdays and Thursdays. Ira lies on Thursdays and Fridays. On all other days they tell the truth. One day Dev says, “I lied yesterday.” On the same day Ira says, “I will lie tomorrow.” What day is it?",
+    "options": [
+     "Friday",
+     "Tuesday",
+     "Wednesday",
+     "Thursday"
+    ],
+    "answer": 0,
+    "why": "Dev can say this only on Friday (true) or on Tuesday (a lie). Ira can say hers only on Wednesday (true) or on Friday (a lie). Only Friday fits both.",
+    "level": "exam",
+    "rules": [
+     "Assume and test"
+    ]
+   },
+   {
+    "question": "One of four interns broke the office printer. Exactly one of these four statements is false.\nAditi: It was Bhuvan or Charu.\nBhuvan: It was not me, and it was not Dinesh.\nCharu: It was Aditi or Dinesh.\nDinesh: It was not Aditi.\nWho broke the printer?",
+    "options": [
+     "Charu",
+     "Aditi",
+     "Dinesh",
+     "Bhuvan"
+    ],
+    "answer": 0,
+    "why": "Aditi and Charu name opposite pairs, so one of these two statements is the false one. So Bhuvan and Dinesh are truthful. It was not Bhuvan, Dinesh or Aditi, so it was Charu.",
+    "level": "exam",
+    "rules": [
+     "Assume and test"
+    ]
+   },
+   {
+    "question": "Two friends play with 30 stones. They take turns, and each must take 1, 2, 3 or 4 stones. This time, the player who takes the last stone loses. How many stones should the first player take at the start to be sure of winning?",
+    "options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "answer": 0,
+    "why": "Here you want to leave 1 stone at the end. So leave a multiple of 5, plus 1: 26, 21, 16, 11, 6, 1. 30 − 26 = 4.",
+    "level": "exam",
+    "rules": [
+     "Leave a safe number"
+    ]
+   },
+   {
+    "question": "Ten machines, numbered 1 to 10, make steel bolts of 20 g each. One day, one machine makes every bolt 2 g too light. On a digital scale, an engineer puts 1 bolt from machine 1, 2 bolts from machine 2, 3 bolts from machine 3 and so on. The 55 bolts weigh 1,086 g in all. Which machine is faulty?",
+    "options": [
+     "Machine 7",
+     "Machine 6",
+     "Machine 8",
+     "Machine 4"
+    ],
+    "answer": 0,
+    "why": "55 good bolts would weigh 55 × 20 = 1,100 g. The total is 14 g too light. Each bad bolt is 2 g too light, so there are 7 bad bolts, and they come from machine 7.",
+    "level": "exam",
+    "rules": [
+     "Different counts"
+    ]
+   },
+   {
+    "question": "Six people stand in a line. Each one always tells the truth or always lies. The first says, “Exactly one of us is a liar.” The second says, “Exactly two of us are liars.” It goes on like this, up to the sixth, who says, “Exactly six of us are liars.” Who tells the truth?",
+    "options": [
+     "Only the fifth",
+     "Only the first",
+     "Only the sixth",
+     "Nobody"
+    ],
+    "answer": 0,
+    "why": "The six statements clash, so at most one is true. If all six lied, the sixth would be right, which is not possible. So exactly one is true and five people lie, as the fifth person says.",
+    "level": "exam",
+    "rules": [
+     "Assume and test"
+    ]
+   }
+  ]
+ }
+]

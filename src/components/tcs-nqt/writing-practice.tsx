@@ -9,7 +9,9 @@ import { LoginNote, useLogin } from '@/components/tcs-nqt/login';
 import { useSheetProgress } from '@/components/dsa/use-sheet-progress';
 import type { WritingTask } from '@/lib/tcs-nqt/types';
 
+/** As PrepInsta reports them for 2026. TCS does not publish these. */
 const READ_SECONDS = 30;
+const WRITE_SECONDS = 90;
 
 const wordCount = (text: string) => text.trim().split(/\s+/).filter(Boolean).length;
 
@@ -22,15 +24,21 @@ function RecallTask({ task, onDone }: { task: Recall; onDone: () => void }) {
   const [text, setText] = useState('');
   const [kept, setKept] = useState<Record<number, boolean>>({});
 
+  // The clock stops at 0:00 while writing: slower learners may finish their text.
   useEffect(() => {
-    if (stage !== 'read') return;
+    if (stage !== 'read' && stage !== 'write') return;
     if (left === 0) {
-      setStage('write');
+      if (stage === 'read') write();
       return;
     }
     const id = setTimeout(() => setLeft(left - 1), 1000);
     return () => clearTimeout(id);
   }, [stage, left]);
+
+  const write = () => {
+    setStage('write');
+    setLeft(WRITE_SECONDS);
+  };
 
   const restart = () => {
     setStage('ready');
@@ -43,15 +51,18 @@ function RecallTask({ task, onDone }: { task: Recall; onDone: () => void }) {
     <section className="rounded-2xl border bg-card p-5">
       <div className="flex items-center justify-between gap-3">
         <h3 className="text-sm font-semibold tracking-tight">{task.title}</h3>
-        {stage === 'read' && (
-          <span className="text-sm font-medium tabular-nums">{left}s left</span>
+        {(stage === 'read' || stage === 'write') && (
+          <span className="text-sm font-medium tabular-nums">
+            {left > 0 ? `${left}s left to ${stage}` : 'Time is up. Finish your sentence.'}
+          </span>
         )}
       </div>
 
       {stage === 'ready' && (
         <div className="mt-3">
           <p className="text-sm text-muted-foreground">
-            You get {READ_SECONDS} seconds to read. Then the passage disappears and you write it from memory.
+            You get {READ_SECONDS} seconds to read. Then the passage disappears and you have {WRITE_SECONDS} seconds to
+            write it from memory.
           </p>
           <Button size="sm" className="mt-4" onClick={() => setStage('read')}>
             Show the passage
@@ -62,7 +73,7 @@ function RecallTask({ task, onDone }: { task: Recall; onDone: () => void }) {
       {stage === 'read' && (
         <>
           <p className="mt-3 rounded-xl bg-muted/50 p-4 text-sm leading-relaxed">{task.passage}</p>
-          <Button variant="outline" size="sm" className="mt-4" onClick={() => setStage('write')}>
+          <Button variant="outline" size="sm" className="mt-4" onClick={write}>
             I’m ready to write
           </Button>
         </>

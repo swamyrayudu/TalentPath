@@ -1,0 +1,813 @@
+{
+ "data-sufficiency-numbers-1": {
+  "answer": "Statement I alone",
+  "ask": "We must find one whole number n. We check which statement gives exactly one value.",
+  "steps": [
+   "In data sufficiency we do not only solve. We ask whether the facts leave just one answer.",
+   "Statement I alone: the numbers between 24 and 30 are 25, 26, 27, 28 and 29. The only prime among them is 29. So I alone is enough.",
+   "Statement II alone: the odd numbers there are 25, 27 and 29. That is three answers, so II alone is not enough.",
+   "Both together are not needed, because I already works by itself.",
+   "So the answer is “Statement I alone”."
+  ],
+  "wrong": {
+   "Statement II alone": "II leaves 25, 27 and 29, so it cannot fix n.",
+   "Both together, not either alone": "Joining them is only for the case where both fail alone, and I does not fail.",
+   "Not sufficient even together": "The facts are enough, since 29 is the only prime in the range."
+  },
+  "tip": "Test each statement by itself first. If you can list two possible values, it is not enough.",
+  "words": [
+   [
+    "prime number",
+    "a number that only 1 and itself can divide"
+   ],
+   [
+    "sufficient",
+    "enough"
+   ]
+  ]
+ },
+ "data-sufficiency-numbers-2": {
+  "answer": "Either statement alone",
+  "ask": "We must find x. We check each statement by itself.",
+  "steps": [
+   "Statement I says x³ = 64. A cube means the number multiplied three times.",
+   "4 × 4 × 4 = 64, so x = 4. Could x be −4? No, because the cube of −4 is −64. So I alone gives one value.",
+   "Statement II says 5x − 7 = 13. Add 7 to both sides to get 5x = 20.",
+   "So x = 20 ÷ 5 = 4. II alone also gives one value.",
+   "So the answer is “Either statement alone”."
+  ],
+  "wrong": {
+   "Statement I alone": "Choosing only I forgets to notice that II is a simple equation with one answer.",
+   "Statement II alone": "Choosing only II may come from thinking a cube can have two roots, like a square. It has only one real root.",
+   "Both together, not either alone": "There is no need to join them, since each one already gives x = 4."
+  },
+  "tip": "A square can give two values (plus and minus). A cube keeps the sign, so it gives only one.",
+  "words": [
+   [
+    "cube",
+    "a number times itself three times"
+   ]
+  ]
+ },
+ "data-sufficiency-numbers-3": {
+  "answer": "Both together, not either alone",
+  "ask": "We must find the sum p + q. We check the statements one by one.",
+  "steps": [
+   "Statement I alone: p − q = 6. This fits 10 and 4, or 8 and 2, and many more pairs. Their sums differ, so I is not enough.",
+   "Statement II alone: p = 10. It tells nothing about q. So II is not enough.",
+   "Now join them. Put p = 10 into p − q = 6.",
+   "10 − q = 6, so q = 4.",
+   "p + q = 10 + 4 = 14. One single answer, so we need both together, not either alone."
+  ],
+  "wrong": {
+   "Statement I alone": "The difference alone allows many sums, such as 14 and 10.",
+   "Statement II alone": "Knowing p without q cannot give a sum.",
+   "Not sufficient even together": "The two together do fix both numbers, so the facts are enough."
+  },
+  "tip": "Two unknowns usually need two different facts."
+ },
+ "data-sufficiency-numbers-4": {
+  "answer": "Statement II alone",
+  "ask": "We must answer yes or no: is n divisible by 10? A number is divisible by 10 only when its last digit is 0.",
+  "steps": [
+   "In a yes or no question, a statement is enough if it gives a sure “yes” or a sure “no”.",
+   "Statement I alone: n is divisible by 5. If n = 15 the answer is no. If n = 20 the answer is yes. So I is not enough.",
+   "Statement II alone: the last digit of n is 5. Then the last digit is not 0.",
+   "So n is surely not divisible by 10. The answer is a sure “no”.",
+   "So the answer is “Statement II alone”."
+  ],
+  "wrong": {
+   "Statement I alone": "Divisible by 5 allows both 15 and 20, which give different answers.",
+   "Both together, not either alone": "II already settles the question, so I is not needed.",
+   "Either statement alone": "I fails because it gives yes for some numbers and no for others."
+  },
+  "tip": "A sure “no” is just as good as a sure “yes”. Many students lose marks here.",
+  "words": [
+   [
+    "divisible",
+    "can be divided with nothing left over"
+   ]
+  ]
+ },
+ "data-sufficiency-numbers-5": {
+  "answer": "Statement I alone",
+  "ask": "x and y are positive whole numbers (1, 2, 3 and so on). We must find x.",
+  "steps": [
+   "Statement I: 5x + 7y = 31. Because x and y must be positive and whole, we can simply try values of y.",
+   "y = 1 gives 5x = 24, y = 2 gives 5x = 17, and y = 4 gives 5x = 3. None of these makes x whole.",
+   "y = 3 gives 5x = 31 − 21 = 10, so x = 2.",
+   "y = 5 or more makes 7y bigger than 31. So x = 2 is the only answer and I is enough.",
+   "Statement II: x + y = 5. Here x can be 1, 2, 3 or 4. So II is not enough.",
+   "So the answer is “Statement I alone”."
+  ],
+  "wrong": {
+   "Statement II alone": "The sum being 5 allows four different values of x.",
+   "Both together, not either alone": "Together they also give x = 2, but we must not join them when I already works alone.",
+   "Not sufficient even together": "The information is enough, because only one whole number pair fits I."
+  },
+  "tip": "Do not say “one equation, two unknowns, not enough” too fast. Words like positive and whole can leave only one pair.",
+  "words": [
+   [
+    "positive",
+    "greater than zero"
+   ]
+  ]
+ },
+ "data-sufficiency-numbers-6": {
+  "answer": "Both together, not either alone",
+  "ask": "We must decide whether x is greater than y. It is a yes or no question.",
+  "steps": [
+   "Statement I alone: x² is bigger than y². Take x = 3 and y = 1. Here x is greater, so yes.",
+   "Now take x = −3 and y = 1. The squares are 9 and 1, but x is smaller, so no. I is not enough.",
+   "Statement II alone: x is greater than 0. It says nothing about y, so II is not enough.",
+   "Together: x is positive and x² is bigger than y². So x is bigger than the size of y without its sign.",
+   "That means x is greater than y, whether y is positive or negative. We get a sure yes.",
+   "So the answer is “Both together, not either alone”."
+  ],
+  "wrong": {
+   "Statement I alone": "The squares hide the minus sign, so a negative x can break it.",
+   "Either statement alone": "Neither one works by itself, as the examples show.",
+   "Not sufficient even together": "The two together do give a sure yes."
+  },
+  "tip": "Whenever you see a square, try a negative number.",
+  "words": [
+   [
+    "square",
+    "a number times itself"
+   ]
+  ]
+ },
+ "data-sufficiency-numbers-7": {
+  "answer": "Not sufficient even together",
+  "ask": "n is a whole number from 1 to 40. We must find it from facts about remainders.",
+  "steps": [
+   "Statement I: remainder 3 on dividing by 5 gives 3, 8, 13, 18, 23, 28, 33, 38. Many values, so not enough.",
+   "Statement II: remainder 1 on dividing by 4 gives 1, 5, 9, 13, 17, 21, 25, 29, 33, 37. Again not enough.",
+   "Now join them and look for numbers in both lists.",
+   "The common numbers are 13 and 33.",
+   "Two values still remain, so n is not fixed. The answer is “Not sufficient even together”."
+  ],
+  "wrong": {
+   "Statement I alone": "The first list alone has eight numbers.",
+   "Statement II alone": "The second list alone has ten numbers.",
+   "Both together, not either alone": "Joining them is tempting, but it still leaves both 13 and 33."
+  },
+  "tip": "After finding one common number, add the smallest number that both divisors divide exactly (here 20) to see if another one fits in the range.",
+  "words": [
+   [
+    "remainder",
+    "what is left over after division"
+   ]
+  ]
+ },
+ "data-sufficiency-numbers-8": {
+  "answer": "Statement II alone",
+  "ask": "a and b are whole numbers. We must say yes or no: is a × b even?",
+  "steps": [
+   "A product is even when at least one of the two numbers is even.",
+   "Statement I alone: a is odd. If b is 2 the product is even. If b is 3 the product is odd. So I is not enough.",
+   "Statement II alone: a + b is odd. A sum is odd only when one number is odd and the other is even.",
+   "So one of them is surely even, and the product is surely even. II gives a sure yes.",
+   "So the answer is “Statement II alone”."
+  ],
+  "wrong": {
+   "Statement I alone": "An odd a tells nothing about b, and b decides the answer.",
+   "Both together, not either alone": "II does not need any help from I.",
+   "Either statement alone": "I fails, because the product can be even or odd."
+  },
+  "tip": "Remember: odd + even = odd, and even × any whole number = even.",
+  "words": [
+   [
+    "even",
+    "divisible by 2"
+   ],
+   [
+    "odd",
+    "not divisible by 2"
+   ]
+  ]
+ },
+ "data-sufficiency-numbers-9": {
+  "answer": "Either statement alone",
+  "ask": "x and y are not zero. We must find only the value of x ÷ y, not x and y separately.",
+  "steps": [
+   "Statement I: (x + y) ÷ y = 4. Split the division into x ÷ y + y ÷ y.",
+   "y ÷ y = 1, so x ÷ y + 1 = 4.",
+   "That gives x ÷ y = 3. So I alone is enough.",
+   "Statement II: 2x = 6y. Divide both sides by 2 to get x = 3y.",
+   "So x ÷ y = 3. II alone is also enough.",
+   "The answer is “Either statement alone”."
+  ],
+  "wrong": {
+   "Statement I alone": "Choosing only I misses that II also gives the ratio at once.",
+   "Both together, not either alone": "There is nothing to combine, since each statement already gives 3.",
+   "Not sufficient even together": "We cannot find x and y themselves, but the question asks only for their ratio."
+  },
+  "tip": "Read what is asked. A ratio often needs much less information than the actual numbers.",
+  "words": [
+   [
+    "ratio",
+    "how many times one number is of another"
+   ]
+  ]
+ },
+ "data-sufficiency-numbers-10": {
+  "answer": "Not sufficient even together",
+  "ask": "We must find the present two-digit code. The old code 42 is not useful, because it was changed.",
+  "steps": [
+   "Statement I alone: the two-digit squares are 16, 25, 36, 49, 64 and 81. Six choices, so not enough.",
+   "Statement II alone: digits adding to 9 give 18, 27, 36, 45, 54, 63, 72, 81 and 90. Again many choices.",
+   "Join them. Which squares have digits adding to 9?",
+   "36 works (3 + 6 = 9) and 81 works (8 + 1 = 9).",
+   "Two codes remain, so we cannot know the code. The answer is “Not sufficient even together”."
+  ],
+  "wrong": {
+   "Statement II alone": "A digit sum of 9 alone fits nine different codes.",
+   "Both together, not either alone": "Students often stop after finding 36 and forget to check 81.",
+   "Either statement alone": "Neither statement alone gives one code."
+  },
+  "tip": "Always check the whole list before saying the answer is fixed.",
+  "words": [
+   [
+    "perfect square",
+    "a number like 25 = 5 × 5"
+   ]
+  ]
+ },
+ "data-sufficiency-arithmetic-1": {
+  "answer": "Statement I alone",
+  "ask": "We must find Rekha’s age today. We test each statement.",
+  "steps": [
+   "Statement I alone: five years ago she was 19.",
+   "So today she is 19 + 5 = 24. That is one clear answer, so I is enough.",
+   "Statement II alone: she is 3 years older than Mohit.",
+   "We do not know Mohit’s age, so we cannot get a number. II is not enough.",
+   "So the answer is “Statement I alone”."
+  ],
+  "wrong": {
+   "Statement II alone": "A difference in age gives no real age without the other person’s age.",
+   "Both together, not either alone": "Joining them is not needed, because I already answers the question.",
+   "Not sufficient even together": "The facts are enough, since I directly gives 24."
+  },
+  "tip": "A difference like “3 years older” is useless until one of the two ages is given.",
+  "words": [
+   [
+    "present age",
+    "age today"
+   ]
+  ]
+ },
+ "data-sufficiency-arithmetic-2": {
+  "answer": "Both together, not either alone",
+  "ask": "We must find the price of one pen.",
+  "steps": [
+   "Statement I alone: 3 pens and 2 notebooks cost ₹110. Two unknown prices and only one fact. Not enough.",
+   "Statement II alone: a notebook costs ₹25. It says nothing about pens. Not enough.",
+   "Together: 2 notebooks cost 2 × 25 = 50.",
+   "So 3 pens cost 110 − 50 = 60.",
+   "One pen costs 60 ÷ 3 = ₹20. So we need both together, not either alone."
+  ],
+  "wrong": {
+   "Statement I alone": "One total for two items cannot separate the two prices.",
+   "Statement II alone": "The notebook price has no link with the pen price by itself.",
+   "Either statement alone": "Each one fails alone, so “either” cannot be true."
+  },
+  "tip": "In the exam you do not need to find ₹20. It is enough to see that two facts fix two unknowns."
+ },
+ "data-sufficiency-arithmetic-3": {
+  "answer": "Either statement alone",
+  "ask": "We must find the average speed of a bus from Nashik to Pune. Speed means distance divided by time.",
+  "steps": [
+   "Statement I alone: 7 km in every 10 minutes.",
+   "One hour has six blocks of 10 minutes, so the speed is 7 × 6 = 42 km per hour. Because this holds in every 10 minutes, I is enough.",
+   "Statement II alone: the whole 210 km takes 5 hours.",
+   "The speed is 210 ÷ 5 = 42 km per hour. II is also enough.",
+   "So the answer is “Either statement alone”."
+  ],
+  "wrong": {
+   "Statement I alone": "Choosing only I forgets that total distance and total time give the average at once.",
+   "Statement II alone": "Choosing only II misses the word “every”, which makes I a steady rate for the whole trip.",
+   "Both together, not either alone": "There is nothing to combine, as each gives 42 by itself."
+  },
+  "tip": "Average speed needs a rate, or the total distance with the total time.",
+  "words": [
+   [
+    "average speed",
+    "total distance divided by total time"
+   ]
+  ]
+ },
+ "data-sufficiency-arithmetic-4": {
+  "answer": "Statement II alone",
+  "ask": "We must find how many days Tina needs to do a work alone.",
+  "steps": [
+   "Statement I alone: she works faster than Usha. There is no number, and we know nothing about Usha’s days. Not enough.",
+   "Statement II alone: she does one-fourth of the work in 5 days.",
+   "Her speed is steady, so the full work is four such parts.",
+   "Days needed = 5 × 4 = 20. II is enough.",
+   "So the answer is “Statement II alone”."
+  ],
+  "wrong": {
+   "Statement I alone": "“Faster” only compares two people and gives no number of days.",
+   "Both together, not either alone": "II already gives 20 days, so I adds nothing.",
+   "Not sufficient even together": "The information is enough, because one part of the work with its time fixes the whole."
+  },
+  "tip": "A part of the work and the time for it is always enough when the speed is steady.",
+  "words": [
+   [
+    "steady",
+    "the same all the time"
+   ]
+  ]
+ },
+ "data-sufficiency-arithmetic-5": {
+  "answer": "Statement II alone",
+  "ask": "We must find the ratio of Amit’s age to Binod’s age. We do not need the ages themselves.",
+  "steps": [
+   "Statement I alone: Amit is 6 years older. If the ages are 12 and 6, the ratio is 2 : 1.",
+   "If the ages are 30 and 24, the ratio is 5 : 4. Different answers, so I is not enough.",
+   "Statement II alone: 5 × Amit’s age = 7 × Binod’s age.",
+   "So Amit’s age ÷ Binod’s age = 7 ÷ 5, that is 7 : 5. II is enough.",
+   "So the answer is “Statement II alone”."
+  ],
+  "wrong": {
+   "Both together, not either alone": "II gives the ratio without any help from I.",
+   "Either statement alone": "A difference of 6 years does not fix a ratio.",
+   "Not sufficient even together": "The ratio is clearly fixed by II."
+  },
+  "tip": "A multiplying fact gives a ratio. An adding fact does not.",
+  "words": [
+   [
+    "ratio",
+    "how two amounts compare by division"
+   ]
+  ]
+ },
+ "data-sufficiency-arithmetic-6": {
+  "answer": "Statement I alone",
+  "ask": "A chair was sold at a profit. We must find the profit percent, which is profit compared with the cost price.",
+  "steps": [
+   "Statement I alone: selling price = 6/5 of the cost price.",
+   "So the profit is one-fifth of the cost price (six fifths minus five fifths).",
+   "One-fifth = 100 ÷ 5 = 20%. So I is enough.",
+   "Statement II alone: the profit is ₹150. If the cost was ₹300 it is 50%. If the cost was ₹1,500 it is 10%. Not enough.",
+   "So the answer is “Statement I alone”."
+  ],
+  "wrong": {
+   "Statement II alone": "A rupee amount cannot become a percent without the cost price.",
+   "Both together, not either alone": "Joining gives the cost price too, but the question asks only for the percent, and I gives it.",
+   "Not sufficient even together": "The percent is fixed by I, so the facts are enough."
+  },
+  "tip": "A fraction link between selling price and cost price is enough for any percent question.",
+  "words": [
+   [
+    "cost price",
+    "the money paid to buy the thing"
+   ]
+  ]
+ },
+ "data-sufficiency-arithmetic-7": {
+  "answer": "Both together, not either alone",
+  "ask": "Two trains cross each other from opposite sides. We must find the time taken. The number of coaches and the city names do not matter.",
+  "steps": [
+   "Crossing completely means the trains cover the sum of their lengths.",
+   "Moving towards each other, their speeds add up. So time = total length ÷ total speed.",
+   "Statement I alone gives the lengths, 120 m and 150 m, but no speed. Not enough.",
+   "Statement II alone gives the total speed, 54 km per hour, but no length. Not enough.",
+   "Together: the total length is 270 m. The speed is 54 × 5 ÷ 18 = 15 m per second.",
+   "Time = 270 ÷ 15 = 18 seconds. So we need both together, not either alone."
+  ],
+  "wrong": {
+   "Statement I alone": "Lengths without speed cannot give a time.",
+   "Statement II alone": "Speed without length cannot give a time.",
+   "Not sufficient even together": "The two facts give exactly 18 seconds, so they are enough."
+  },
+  "tip": "We need only the sum of the speeds, not each speed.",
+  "words": [
+   [
+    "parallel",
+    "side by side, never meeting"
+   ]
+  ]
+ },
+ "data-sufficiency-arithmetic-8": {
+  "answer": "Not sufficient even together",
+  "ask": "We must find Sunita’s monthly salary in rupees.",
+  "steps": [
+   "Statement I alone: she saves 20% and spends the rest. A percent alone gives no rupee amount. Not enough.",
+   "Statement II alone: spending is 4 times saving. This gives only a ratio. Not enough.",
+   "Join them. From II, saving is 1 part and spending is 4 parts, so 5 parts in all.",
+   "Saving is 1 ÷ 5 = 20% of the salary. That is exactly what I already said.",
+   "So the two statements are the same fact and there is still no rupee figure. The answer is “Not sufficient even together”."
+  ],
+  "wrong": {
+   "Statement I alone": "20% of an unknown salary is still unknown.",
+   "Statement II alone": "A ratio of spending to saving gives no amount.",
+   "Both together, not either alone": "Two statements do not help when the second only repeats the first."
+  },
+  "tip": "To find an amount, at least one real amount must be given.",
+  "words": [
+   [
+    "salary",
+    "the pay for a job, usually every month"
+   ]
+  ]
+ },
+ "data-sufficiency-arithmetic-9": {
+  "answer": "Either statement alone",
+  "ask": "A bag had a 25% discount on its marked price. We must find the marked price. The 40 bags sold do not matter.",
+  "steps": [
+   "A 25% discount means the customer pays 75% of the marked price.",
+   "Statement I alone: ₹900 was paid. So 75% of the price is 900.",
+   "Price = 900 ÷ 75 × 100 = 1,200. I is enough.",
+   "Statement II alone: the discount was ₹300. So 25% of the price is 300.",
+   "Price = 300 × 4 = 1,200. II is also enough.",
+   "So the answer is “Either statement alone”."
+  ],
+  "wrong": {
+   "Statement I alone": "Choosing only I misses that the discount amount also gives the price.",
+   "Statement II alone": "Choosing only II misses that the paid amount is 75% of the price.",
+   "Not sufficient even together": "The known 25% with either amount fixes the marked price."
+  },
+  "tip": "When the percent is already in the question, any one rupee amount linked to it is enough.",
+  "words": [
+   [
+    "marked price",
+    "the price printed on the item before discount"
+   ],
+   [
+    "discount",
+    "money taken off the price"
+   ]
+  ]
+ },
+ "data-sufficiency-arithmetic-10": {
+  "answer": "Both together, not either alone",
+  "ask": "We must find Mr Nair’s age today.",
+  "steps": [
+   "Statement I alone: ten years ago he was three times as old as his daughter. There are two unknown ages and one fact. Not enough.",
+   "Statement II alone: the two ages add to 60 now. Many pairs fit. Not enough.",
+   "Together: let the daughter’s age be d. Then Nair’s age is 60 − d.",
+   "Ten years ago: 60 − d − 10 = 3 × (d − 10), so 50 − d = 3d − 30.",
+   "So 4d = 80 and d = 20. Nair is 60 − 20 = 40.",
+   "We need both together, not either alone."
+  ],
+  "wrong": {
+   "Statement II alone": "A sum of 60 alone allows 45 and 15, 40 and 20 and many more.",
+   "Either statement alone": "Each one alone leaves two unknowns.",
+   "Not sufficient even together": "The two different facts give one answer, 40."
+  },
+  "tip": "Two different facts about two unknown ages are normally enough. No need to solve in the exam.",
+  "words": [
+   [
+    "sum",
+    "the total after adding"
+   ]
+  ]
+ },
+ "data-sufficiency-reasoning-1": {
+  "answer": "Both together, not either alone",
+  "ask": "Three people have different heights. We must find the shortest.",
+  "steps": [
+   "Statement I alone: Lalit is taller than Kiran. We do not know where Manav stands. Manav could be the shortest. Not enough.",
+   "Statement II alone: Manav is taller than Kiran. Now Lalit could be the shortest. Not enough.",
+   "Join them. Lalit is above Kiran and Manav is above Kiran.",
+   "So Kiran is below both, which makes Kiran the shortest.",
+   "The order of Lalit and Manav stays unknown, but we do not need it. So we need both together, not either alone."
+  ],
+  "wrong": {
+   "Statement I alone": "One comparison leaves Manav free to be anywhere.",
+   "Statement II alone": "One comparison leaves Lalit free to be anywhere.",
+   "Not sufficient even together": "Together they do fix the shortest person."
+  },
+  "tip": "You need only the thing asked, not the full order."
+ },
+ "data-sufficiency-reasoning-2": {
+  "answer": "Statement II alone",
+  "ask": "We must find the total number of students in a class. No two have equal marks.",
+  "steps": [
+   "Statement I alone: 12 students have more marks than Sonu. So Sonu is 13th from the top. We do not know how many are below. Not enough.",
+   "Statement II alone: Sonu is 13th from the top and 28th from the bottom.",
+   "Total = rank from top + rank from bottom − 1.",
+   "We subtract 1 because Sonu was counted twice.",
+   "Total = 13 + 28 − 1 = 40. So the answer is “Statement II alone”."
+  ],
+  "wrong": {
+   "Statement I alone": "It tells only how many are above Sonu.",
+   "Both together, not either alone": "II already gives both ranks, so I is not needed.",
+   "Either statement alone": "I fails alone, so “either” is not true."
+  },
+  "tip": "To find a total you need both ends: top rank and bottom rank of the same person.",
+  "words": [
+   [
+    "rank",
+    "position in an order"
+   ]
+  ]
+ },
+ "data-sufficiency-reasoning-3": {
+  "answer": "Either statement alone",
+  "ask": "Geeta is a woman. We must find how she is related to Hari.",
+  "steps": [
+   "Statement I alone: Hari’s father is Geeta’s brother.",
+   "So Geeta is the sister of Hari’s father. That makes her Hari’s aunt. I is enough.",
+   "Statement II alone: Geeta’s parents have only two children, Geeta and Hari’s father.",
+   "So Hari’s father and Geeta are brother and sister. Again she is Hari’s aunt. II is enough.",
+   "So the answer is “Either statement alone”."
+  ],
+  "wrong": {
+   "Statement II alone": "Choosing only II misses that I directly says they are brother and sister.",
+   "Both together, not either alone": "Nothing needs to be added, because each gives the aunt relation.",
+   "Not sufficient even together": "The relation is fixed, since we already know Geeta is a woman."
+  },
+  "tip": "Check what the question already gives. Here the word “woman” is what makes each statement enough.",
+  "words": [
+   [
+    "aunt",
+    "the sister of your father or mother"
+   ]
+  ]
+ },
+ "data-sufficiency-reasoning-4": {
+  "answer": "Statement I alone",
+  "ask": "We must find the direction of Ritu’s house as seen from the school.",
+  "steps": [
+   "Statement I alone: the school is south-west of the house.",
+   "Directions reverse when we look from the other end. South becomes north and west becomes east.",
+   "So the house is north-east of the school. I is enough.",
+   "Statement II alone: the distance is 3 km. The house could be on any side of the school. Not enough.",
+   "So the answer is “Statement I alone”."
+  ],
+  "wrong": {
+   "Statement II alone": "A distance says how far, not which way.",
+   "Both together, not either alone": "The distance is not needed, as I already gives the direction.",
+   "Either statement alone": "II fails alone, because 3 km can be in any direction."
+  },
+  "tip": "To reverse a direction, change both words: south-west becomes north-east.",
+  "words": [
+   [
+    "straight line",
+    "the shortest path without turns"
+   ]
+  ]
+ },
+ "data-sufficiency-reasoning-5": {
+  "answer": "Statement I alone",
+  "ask": "Five people sit in a row facing north. We must find who is in the middle, the third chair.",
+  "steps": [
+   "Statement I alone: Q is between P and R and next to both. So they sit as P, Q, R or as R, Q, P.",
+   "S and T are at the two ends. So the block of three fills chairs 2, 3 and 4.",
+   "In both orders Q is in chair 3. So I is enough, even though P and R are not fixed.",
+   "Statement II alone: S is at the left end and T at the right end. P, Q and R fill the middle three chairs in any order.",
+   "So II is not enough. The answer is “Statement I alone”, with Q in the middle."
+  ],
+  "wrong": {
+   "Statement II alone": "With only the ends known, any of P, Q or R could be in the middle.",
+   "Either statement alone": "II fails alone, so “either” is not true.",
+   "Not sufficient even together": "I alone already puts Q in chair 3 in every case."
+  },
+  "tip": "A statement is enough if the asked person is fixed, even when others can swap."
+ },
+ "data-sufficiency-reasoning-6": {
+  "answer": "Both together, not either alone",
+  "ask": "A viva (spoken test) was on one day of last week. We must find that day.",
+  "steps": [
+   "Statement I alone: after Monday but before Thursday. That leaves Tuesday and Wednesday. Not enough.",
+   "Statement II alone: after Tuesday but before Saturday. That leaves Wednesday, Thursday and Friday. Not enough.",
+   "Both memories are about the same day, so we take the days common to both lists.",
+   "Only Wednesday is in both.",
+   "So we need both together, not either alone."
+  ],
+  "wrong": {
+   "Statement I alone": "It leaves two possible days.",
+   "Either statement alone": "Neither memory alone points to one day.",
+   "Not sufficient even together": "The overlap of the two lists has exactly one day, so they are enough."
+  },
+  "tip": "Write both lists and circle what is common. “After” and “before” do not include the named days.",
+  "words": [
+   [
+    "viva",
+    "an exam where you answer by speaking"
+   ]
+  ]
+ },
+ "data-sufficiency-reasoning-7": {
+  "answer": "Either statement alone",
+  "ask": "Mr Rao has sons and daughters. We must find the number of daughters.",
+  "steps": [
+   "Statement I alone: each son has three sisters.",
+   "A son’s sisters are all the daughters in the family. So there are 3 daughters. I is enough.",
+   "Statement II alone: each daughter has two sisters and one brother.",
+   "A girl does not count herself as her own sister. So the daughters are 2 + 1 = 3. II is enough.",
+   "So the answer is “Either statement alone”."
+  ],
+  "wrong": {
+   "Statement I alone": "Choosing only I forgets to add the girl herself in II.",
+   "Statement II alone": "Choosing only II misses that a brother sees every daughter as a sister.",
+   "Not sufficient even together": "Each statement already gives 3."
+  },
+  "tip": "A boy counts all the sisters. A girl counts all the sisters except herself.",
+  "words": [
+   [
+    "at least one",
+    "one or more"
+   ]
+  ]
+ },
+ "data-sufficiency-reasoning-8": {
+  "answer": "Both together, not either alone",
+  "ask": "Meera walks, turns once and walks again. We must find her straight distance from the start. The 2 kg bag does not matter.",
+  "steps": [
+   "The distance depends on both walk lengths and the angle of the turn.",
+   "Statement I alone gives 6 km and 8 km, but not the angle. A sharp turn and a small turn end at different places. Not enough.",
+   "Statement II alone gives a 90° turn, but no lengths. Not enough.",
+   "Together we have a right triangle with sides 6 and 8.",
+   "Distance² = 6² + 8² = 100, so the distance is 10 km.",
+   "So we need both together, not either alone."
+  ],
+  "wrong": {
+   "Statement I alone": "Without the angle the distance can be anything from 2 km to 14 km.",
+   "Statement II alone": "A right turn with unknown lengths gives no number.",
+   "Not sufficient even together": "The two together give exactly 10 km."
+  },
+  "tip": "Remember the 6, 8, 10 triangle. It appears very often.",
+  "words": [
+   [
+    "90°",
+    "a right angle, like the corner of a book"
+   ]
+  ]
+ },
+ "data-sufficiency-reasoning-9": {
+  "answer": "Not sufficient even together",
+  "ask": "Five people have different heights. We must say yes or no: is Om taller than Pia?",
+  "steps": [
+   "Statement I alone: Om is second tallest. Pia may be the tallest (no) or lower (yes). Not enough.",
+   "Statement II alone: Pia is not the shortest. Om’s place is unknown. Not enough.",
+   "Together: Om is second. Pia can be first, third or fourth.",
+   "If Pia is first, the answer is no. If Pia is third, the answer is yes.",
+   "Two different answers remain, so the facts are “Not sufficient even together”."
+  ],
+  "wrong": {
+   "Statement I alone": "Only one person can be above Om, but that one could be Pia.",
+   "Statement II alone": "Knowing Pia is not last tells nothing about Om.",
+   "Both together, not either alone": "Joining still allows Pia to be above or below Om."
+  },
+  "tip": "Try to make one “yes” picture and one “no” picture. If both fit, the facts are not enough."
+ },
+ "data-sufficiency-reasoning-10": {
+  "answer": "Statement II alone",
+  "ask": "We must say yes or no: is Dev the father of Esha?",
+  "steps": [
+   "Statement I alone: they live in one house and Dev is 28 years older. He could be her father, her uncle or someone else. Not enough.",
+   "Statement II alone: Esha’s father is Dev’s younger brother.",
+   "So Dev is the elder brother of Esha’s father. He is her uncle.",
+   "So he is surely not her father. A sure “no” answers the question.",
+   "So the answer is “Statement II alone”."
+  ],
+  "wrong": {
+   "Statement I alone": "A big age gap and a shared home do not prove a father relation.",
+   "Both together, not either alone": "II settles it alone, so I is not needed.",
+   "Either statement alone": "I fails, because more than one relation fits it."
+  },
+  "tip": "“No, he is not” is a complete answer. The statement is then enough.",
+  "words": [
+   [
+    "younger",
+    "born later"
+   ]
+  ]
+ },
+ "data-sufficiency-1": {
+  "answer": "Statement I alone",
+  "ask": "We must find the value of x. We check which statement gives only one value.",
+  "steps": [
+   "Statement I alone: 2x + 3 = 11.",
+   "Take 3 from both sides to get 2x = 8, so x = 4. One value, so I is enough.",
+   "Statement II alone: x² = 16.",
+   "Both 4 × 4 and (−4) × (−4) give 16. So x can be 4 or −4. II is not enough.",
+   "So the answer is “Statement I alone”."
+  ],
+  "wrong": {
+   "Statement II alone": "A square hides the sign, so there are two values.",
+   "Both together, not either alone": "I already gives x = 4 without help.",
+   "Either statement alone": "II fails alone because it allows −4 also."
+  },
+  "tip": "A straight equation in one unknown gives one answer. A square usually gives two.",
+  "words": [
+   [
+    "value",
+    "the number that x stands for"
+   ]
+  ]
+ },
+ "data-sufficiency-2": {
+  "answer": "Statement II alone",
+  "ask": "We must say yes or no: is the whole number n even?",
+  "steps": [
+   "Statement I alone: n is divisible by 3. If n is 3, it is odd. If n is 6, it is even. Not enough.",
+   "Statement II alone: n + 1 is odd.",
+   "Numbers go odd, even, odd, even. If the next number after n is odd, then n is even.",
+   "So II gives a sure “yes”. II is enough.",
+   "So the answer is “Statement II alone”."
+  ],
+  "wrong": {
+   "Statement I alone": "Multiples of 3 can be odd or even.",
+   "Both together, not either alone": "II needs no help from I.",
+   "Either statement alone": "I fails alone, since 3 and 6 give different answers."
+  },
+  "tip": "Test with two small numbers. If they give different answers, the statement is not enough.",
+  "words": [
+   [
+    "even",
+    "divisible by 2"
+   ]
+  ]
+ },
+ "data-sufficiency-3": {
+  "answer": "Both together, not either alone",
+  "ask": "We must find the speed of a train. Speed = distance ÷ time.",
+  "steps": [
+   "When a train crosses a pole, it covers a distance equal to its own length.",
+   "Statement I alone gives the time, 10 seconds, but not the length. Not enough.",
+   "Statement II alone gives the length, 200 m, but not the time. Not enough.",
+   "Together: speed = 200 ÷ 10 = 20 m per second.",
+   "So we need both together, not either alone."
+  ],
+  "wrong": {
+   "Statement I alone": "Time alone cannot give a speed.",
+   "Statement II alone": "Length alone cannot give a speed.",
+   "Either statement alone": "Each one is missing half of the formula."
+  },
+  "tip": "Speed problems need two of distance, time and speed.",
+  "words": [
+   [
+    "pole",
+    "a tall thin post"
+   ]
+  ]
+ },
+ "data-sufficiency-4": {
+  "answer": "Either statement alone",
+  "ask": "We must find the tallest of A, B and C.",
+  "steps": [
+   "Statement I alone: A is taller than both B and C.",
+   "So A is the tallest. I is enough.",
+   "Statement II alone: C is shorter than B, and B is shorter than A.",
+   "So the order from tall to short is A, B, C. Again A is the tallest. II is enough.",
+   "So the answer is “Either statement alone”."
+  ],
+  "wrong": {
+   "Statement I alone": "Choosing only I misses that II gives the full order.",
+   "Statement II alone": "Choosing only II misses that I names the tallest directly.",
+   "Both together, not either alone": "Nothing needs to be joined, because each gives A."
+  },
+  "tip": "Check each statement fresh. It is fine if both give the same answer alone."
+ },
+ "data-sufficiency-5": {
+  "answer": "Not sufficient even together",
+  "ask": "We must find a two-digit number from facts about its digits.",
+  "steps": [
+   "Statement I alone: digits add to 9. Examples are 18, 27, 36 and 45. Many numbers, so not enough.",
+   "Statement II alone: digits differ by 3. Examples are 14, 25, 36 and 47. Again many.",
+   "Together: we need two digits with sum 9 and difference 3.",
+   "The digits are 6 and 3.",
+   "But the order is not told, so the number can be 63 or 36. The answer is “Not sufficient even together”."
+  ],
+  "wrong": {
+   "Statement I alone": "A digit sum of 9 fits many numbers.",
+   "Statement II alone": "A digit difference of 3 fits many numbers.",
+   "Both together, not either alone": "Finding the digits 6 and 3 is not enough, since they can be written two ways."
+  },
+  "tip": "Digits are not the number. Always check if they can be swapped.",
+  "words": [
+   [
+    "differ",
+    "are not equal, by some amount"
+   ]
+  ]
+ },
+ "data-sufficiency-6": {
+  "answer": "Both together, not either alone",
+  "ask": "We must say yes or no: is M the brother of N?",
+  "steps": [
+   "A brother means two things: M is male, and M and N are siblings.",
+   "Statement I alone: they have the same parents. M could be a sister. Not enough.",
+   "Statement II alone: M is male. We do not know if they are related. Not enough.",
+   "Together: M is male and shares parents with N.",
+   "So M is the brother of N. We need both together, not either alone."
+  ],
+  "wrong": {
+   "Statement I alone": "Same parents does not tell whether M is a boy or a girl.",
+   "Statement II alone": "Being male does not make M related to N.",
+   "Either statement alone": "Each statement gives only half of what “brother” means."
+  },
+  "tip": "Break the asked word into its parts and check that each part is given.",
+  "words": [
+   [
+    "sibling",
+    "a brother or a sister"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,1129 @@
+{
+ "critical-reasoning-assumptions-1": {
+  "answer": "Only I is implicit",
+  "ask": "An exam centre notice says to carry the Aadhaar card or you cannot enter. We must find which hidden belief (assumption) the writer has.",
+  "steps": [
+   "An assumption is something the writer takes as true without saying it. Test it: if it were false, would the notice still make sense?",
+   "Assumption I: candidates will read the notice. If nobody reads it, putting it up is useless. So I is needed.",
+   "Assumption II: every candidate would bring the card even without a notice.",
+   "If that were true, there would be no reason to write the notice at all. So II is not assumed.",
+   "So only I is implicit."
+  ],
+  "wrong": {
+   "Only II is implicit": "II goes against the very reason for putting up a notice.",
+   "Both are implicit": "Taking both forgets that II would make the notice unnecessary.",
+   "Neither is implicit": "Saying neither misses that every notice expects readers."
+  },
+  "tip": "In notices, “people will read it” is assumed. “People would do it anyway” is never assumed.",
+  "words": [
+   [
+    "implicit",
+    "hidden inside, not said openly"
+   ],
+   [
+    "assumption",
+    "something taken as true without saying"
+   ]
+  ]
+ },
+ "critical-reasoning-assumptions-2": {
+  "answer": "Only II is implicit",
+  "ask": "An advertisement offers an evening class to speak English with confidence in three months. We must find the hidden belief behind it.",
+  "steps": [
+   "Assumption I: English cannot be learnt without a class.",
+   "The advertiser only needs the class to help. It does not need the class to be the only way. So I is too strong.",
+   "Assumption II: some people want to speak English with confidence.",
+   "If nobody wanted this, no one would join and the advertisement would be a waste. So II is needed.",
+   "So only II is implicit."
+  ],
+  "wrong": {
+   "Only I is implicit": "I says there is no other way, which the advertisement never needs.",
+   "Both are implicit": "Both includes I, and I goes much further than the advertisement.",
+   "Neither is implicit": "Neither forgets that an advertisement needs people who want what it sells."
+  },
+  "tip": "Be careful with words like “cannot without” or “only”. They are usually too strong to be assumed.",
+  "words": [
+   [
+    "advertisement",
+    "a public message to sell something"
+   ],
+   [
+    "confidence",
+    "a feeling of being sure of yourself"
+   ]
+  ]
+ },
+ "critical-reasoning-assumptions-3": {
+  "answer": "Both are implicit",
+  "ask": "Suresh tells his cousin to book the Diwali train ticket early, or there may be no seat. We must find what Suresh takes for granted.",
+  "steps": [
+   "Assumption I: many people want train seats around Diwali.",
+   "If very few wanted seats, there would be no danger of missing one, and no need to hurry. So I is needed.",
+   "Assumption II: the cousin may travel by train around Diwali.",
+   "If the cousin had no such plan, the advice would be pointless. So II is needed.",
+   "So both are implicit."
+  ],
+  "wrong": {
+   "Only I is implicit": "Taking only I forgets that advice is given to someone who can use it.",
+   "Only II is implicit": "Taking only II forgets why early booking matters, which is the rush for seats.",
+   "Neither is implicit": "Neither does not fit, because without these two beliefs the advice falls apart."
+  },
+  "tip": "Deny each assumption. If the advice then sounds silly, the assumption is there.",
+  "words": [
+   [
+    "implicit",
+    "hidden inside, not said openly"
+   ]
+  ]
+ },
+ "critical-reasoning-assumptions-4": {
+  "answer": "Only I is implicit",
+  "ask": "The college will keep the library open till 10 pm during exams. We must find what the college takes for granted.",
+  "steps": [
+   "Assumption I: some students will use the library late in the evening.",
+   "If no one came, keeping it open would be useless. So I is needed.",
+   "Assumption II: the library is the only place where students can study.",
+   "Students can study at home too, and the longer hours would still help those who come. So II is not needed.",
+   "So only I is implicit."
+  ],
+  "wrong": {
+   "Only II is implicit": "II uses the strong word “only”, which the decision does not need.",
+   "Both are implicit": "Both includes II, and II goes too far.",
+   "Neither is implicit": "Neither forgets that a new service expects some users."
+  },
+  "tip": "A decision to offer something assumes that someone will use it, not that they have no other choice.",
+  "words": [
+   [
+    "decided",
+    "made up their mind"
+   ]
+  ]
+ },
+ "critical-reasoning-assumptions-5": {
+  "answer": "Only II is implicit",
+  "ask": "A company will pay ₹10,000 for clearing a cloud certification, and says only 40 of 900 engineers took the exam last year. We must find the hidden belief.",
+  "steps": [
+   "The company offers money to get more engineers to take the exam.",
+   "Assumption II: money will encourage more engineers. If money had no effect, the offer would be a waste. So II is needed.",
+   "Assumption I: few took it because it was too difficult.",
+   "The mail gives no reason at all. The reason could be lack of time or lack of interest. The offer makes sense even then.",
+   "So only II is implicit."
+  ],
+  "wrong": {
+   "Only I is implicit": "I guesses a reason that the mail never gives.",
+   "Both are implicit": "Both includes I, which is not needed for the offer to work.",
+   "Neither is implicit": "Neither misses that a reward is offered only if it is expected to work."
+  },
+  "tip": "A reward plan always assumes the reward will push people. It does not assume why they did not act before.",
+  "words": [
+   [
+    "certification",
+    "a certificate earned by passing a test"
+   ],
+   [
+    "encourage",
+    "make someone more willing"
+   ]
+  ]
+ },
+ "critical-reasoning-assumptions-6": {
+  "answer": "LED bulbs use less electricity than the old bulbs",
+  "ask": "A manager changed old bulbs to LED bulbs of the same brightness to cut the electricity bill. We must find what the manager must believe.",
+  "steps": [
+   "The aim is a smaller bill. The bill depends on how much electricity is used.",
+   "Ask of each choice: if it were false, would the plan fail?",
+   "If LED bulbs used as much electricity as the old ones, the bill would not fall. The plan would fail.",
+   "So the manager must be assuming that LED bulbs use less electricity than the old bulbs."
+  ],
+  "wrong": {
+   "LED bulbs cost less in the shop than the old bulbs": "The shop price of a bulb does not decide the monthly electricity bill.",
+   "Most of the old bulbs had already stopped working": "The plan can work even if every old bulb was still working.",
+   "Nothing except the bulbs uses electricity there": "Fans and computers may also use power. Cutting the power used by bulbs still lowers the bill."
+  },
+  "tip": "Find the link between the action and the goal. That link is the assumption.",
+  "words": [
+   [
+    "LED",
+    "a kind of bulb that uses little power"
+   ],
+   [
+    "assuming",
+    "taking as true"
+   ]
+  ]
+ },
+ "critical-reasoning-assumptions-7": {
+  "answer": "Neither is implicit",
+  "ask": "A minister says the city needs a second airport because the present one, built for 1.2 crore passengers, handled 2 crore last year. We must check two assumptions.",
+  "steps": [
+   "The reason given is simple: the present airport is already overfull.",
+   "Assumption I: the old airport will close when the new one opens. A “second” airport means two will work, and nothing needs closing. So I is not assumed.",
+   "Assumption II: passengers will double next year.",
+   "The need exists today, even if the number stays the same. So II is not needed.",
+   "So neither is implicit."
+  ],
+  "wrong": {
+   "Only I is implicit": "Closing the old airport would go against the idea of having a second one.",
+   "Only II is implicit": "Doubling is a big exact claim that the minister never needs.",
+   "Both are implicit": "Taking both adds two ideas that the argument can easily live without."
+  },
+  "tip": "Exact predictions such as “will double” are almost never assumed.",
+  "words": [
+   [
+    "handled",
+    "dealt with, served"
+   ],
+   [
+    "crore",
+    "one hundred lakh"
+   ]
+  ]
+ },
+ "critical-reasoning-assumptions-8": {
+  "answer": "Both are implicit",
+  "ask": "Neha tells a colleague who drives to leave home before 8 am to avoid the worst traffic. We must find what she takes for granted.",
+  "steps": [
+   "Assumption I: traffic is lighter before 8 am than after it.",
+   "If it were just as heavy before 8, leaving early would not help. So I is needed.",
+   "Assumption II: the colleague is able to leave before 8 am.",
+   "Advice is given only if the person can follow it. If he could not leave so early, the advice would be useless. So II is needed.",
+   "So both are implicit."
+  ],
+  "wrong": {
+   "Only I is implicit": "Taking only I forgets that good advice must be possible to follow.",
+   "Only II is implicit": "Taking only II forgets the reason for leaving early, which is lighter traffic.",
+   "Neither is implicit": "Neither does not fit, because denying either one breaks the advice."
+  },
+  "tip": "Advice assumes two things: it will work, and the listener can do it.",
+  "words": [
+   [
+    "colleague",
+    "a person you work with"
+   ]
+  ]
+ },
+ "critical-reasoning-assumptions-9": {
+  "answer": "The new packet is a reason for the fall in sales",
+  "ask": "A tea company’s sales fell after the packet changed from green to white, so it is going back to green. We must find what it believes.",
+  "steps": [
+   "The company expects that going back to green will lift sales.",
+   "That can happen only if the white packet had something to do with the fall.",
+   "If the fall had some other reason, such as a cheaper rival, changing the colour back would not help.",
+   "So the company is assuming that the new packet is a reason for the fall in sales."
+  ],
+  "wrong": {
+   "Buyers do not like the taste of the tea any more": "If buyers disliked the taste, a green packet would not solve it, so this goes against the plan.",
+   "The white packet costs more to make than the green": "The plan is about getting sales back, not about the cost of printing packets.",
+   "No other tea company sells its tea in green packets": "The plan can work even if other companies also use green packets."
+  },
+  "tip": "“We will undo the change” assumes “the change caused the problem”.",
+  "words": [
+   [
+    "assuming",
+    "taking as true"
+   ],
+   [
+    "expect",
+    "think that something will happen"
+   ]
+  ]
+ },
+ "critical-reasoning-assumptions-10": {
+  "answer": "Only II is implicit",
+  "ask": "A bank warns by SMS: never share your OTP, even with a caller who says he is from the bank. We must find the hidden belief.",
+  "steps": [
+   "Assumption II: some callers may pretend to be bank staff to get the OTP.",
+   "If no one ever pretended, this warning would not be needed. So II is needed.",
+   "Assumption I: all calls that claim to be from the bank are false.",
+   "The bank may really call you. The warning only says never give the OTP. So I is too strong.",
+   "So only II is implicit."
+  ],
+  "wrong": {
+   "Only I is implicit": "I says every such call is fake, which the bank itself would not claim.",
+   "Both are implicit": "Both includes I, and the word “all” goes too far.",
+   "Neither is implicit": "Neither misses that a warning is sent only when there is a danger."
+  },
+  "tip": "Warnings assume that a risk exists, not that it happens every time.",
+  "words": [
+   [
+    "OTP",
+    "a one time password sent to your phone"
+   ],
+   [
+    "pretend",
+    "act as if something is true when it is not"
+   ]
+  ]
+ },
+ "critical-reasoning-conclusions-1": {
+  "answer": "It did not rain",
+  "ask": "If it rains, the match is cancelled. The match was not cancelled. We must find what is surely true.",
+  "steps": [
+   "The rule is: rain leads to cancelling.",
+   "Suppose it had rained. Then the match would have been cancelled.",
+   "But the match was not cancelled.",
+   "So it could not have rained. This is called turning the rule round with “not” on both sides.",
+   "So it did not rain."
+  ],
+  "wrong": {
+   "It rained only a little": "The rule does not split rain into little or much. Any rain cancels the match.",
+   "The match was held indoors": "Nothing is said about indoor play.",
+   "The next match will be cancelled": "The statement gives no information about any later match."
+  },
+  "tip": "From “If P then Q” you may say only “If not Q then not P”.",
+  "words": [
+   [
+    "cancelled",
+    "stopped, not held"
+   ]
+  ]
+ },
+ "critical-reasoning-conclusions-2": {
+  "answer": "Zoya’s Cafe closes by 9 pm",
+  "ask": "All shops in a mall close by 9 pm, and Zoya’s Cafe is a shop there. We must find what is surely true.",
+  "steps": [
+   "A rule for all shops also applies to each shop.",
+   "Zoya’s Cafe is one of these shops.",
+   "So it closes by 9 pm.",
+   "“By 9 pm” means at 9 pm or earlier. We do not know the exact time.",
+   "So the sure answer is that Zoya’s Cafe closes by 9 pm."
+  ],
+  "wrong": {
+   "Zoya’s Cafe closes at exactly 9 pm": "The word “exactly” is too sharp, because the cafe may close at 8 pm.",
+   "Shops outside the mall close after 9 pm": "The statement talks only about shops inside the mall.",
+   "Zoya’s Cafe is the last shop to close": "Nothing compares the closing time of one shop with another."
+  },
+  "tip": "“By” a time means “not later than” that time. Do not read it as “at”.",
+  "words": [
+   [
+    "must be true",
+    "true in every possible case"
+   ]
+  ]
+ },
+ "critical-reasoning-conclusions-3": {
+  "answer": "Only II follows",
+  "ask": "In a canteen, tea costs less than coffee and coffee costs less than juice. We must test two conclusions.",
+  "steps": [
+   "Put the prices in order from low to high: tea, coffee, juice.",
+   "Conclusion II says juice costs more than tea. Juice is above coffee and coffee is above tea, so II is true.",
+   "Conclusion I says tea is the cheapest item in the canteen.",
+   "The statement talks about three items only. The canteen may sell water or biscuits at a lower price. So I is not certain.",
+   "So only II follows."
+  ],
+  "wrong": {
+   "Only I follows": "Taking only I forgets that other items may exist.",
+   "Both follow": "Both includes I, which speaks about items never mentioned.",
+   "Neither follows": "Neither misses that II follows from the chain of prices."
+  },
+  "tip": "Words like “cheapest in the canteen” go beyond a comparison of a few items.",
+  "words": [
+   [
+    "follows",
+    "must be true from the statement"
+   ]
+  ]
+ },
+ "critical-reasoning-conclusions-4": {
+  "answer": "Kabir has a pass",
+  "ask": "No employee may enter the server room without a pass. Kabir is an employee in that room and has broken no rule. What is surely true?",
+  "steps": [
+   "The rule says: an employee in the room must have a pass.",
+   "Kabir is an employee and he is in the room.",
+   "If he had no pass, he would be breaking the rule.",
+   "But he has broken no rule.",
+   "So Kabir has a pass."
+  ],
+  "wrong": {
+   "Kabir works in the server team": "A pass may be given to people from any team, so his team is unknown.",
+   "Kabir is alone in the room": "The statement says nothing about who else is in the room.",
+   "Only Kabir has a pass today": "Nothing tells us how many people hold a pass today."
+  },
+  "tip": "When the question says “no rule was broken”, apply the rule directly to the person.",
+  "words": [
+   [
+    "server room",
+    "the room with a company’s main computers"
+   ],
+   [
+    "pass",
+    "a card that permits entry"
+   ]
+  ]
+ },
+ "critical-reasoning-conclusions-5": {
+  "answer": "At least one trainee passed both tests",
+  "ask": "60 trainees took a typing test and an English test. More than half passed each one. What must be true?",
+  "steps": [
+   "Half of 60 is 30. More than half means at least 31.",
+   "So at least 31 passed typing and at least 31 passed English.",
+   "Add them: 31 + 31 = 62.",
+   "But there are only 60 trainees. So at least 62 − 60 = 2 people are counted twice.",
+   "So at least one trainee passed both tests."
+  ],
+  "wrong": {
+   "At least one trainee failed both tests": "Every trainee might have passed at least one test, so nobody is forced to fail both.",
+   "The same trainees passed both the tests": "The two groups must overlap, but they need not be the same people.",
+   "More than half of them passed both tests": "The overlap can be as small as 2 people, which is far below half."
+  },
+  "tip": "If two groups together are more than the total, they must share members.",
+  "words": [
+   [
+    "trainee",
+    "a person who is being trained"
+   ]
+  ]
+ },
+ "critical-reasoning-conclusions-6": {
+  "answer": "Some metro users in the survey did not say that it saves time",
+  "ask": "In a survey of 500 commuters, 70% of the metro users said the metro saves them time. We must find what can be concluded.",
+  "steps": [
+   "Look at what the 70% is taken from. It is 70% of the metro users, not of all 500 people.",
+   "100% − 70% = 30% of metro users did not say that it saves time.",
+   "So there are some metro users who did not say it.",
+   "So the answer is that some metro users in the survey did not say that it saves time."
+  ],
+  "wrong": {
+   "Of the 500 commuters in the survey, 70% of them use the metro": "The 70% is a share of users who praised it, not the share of people who use the metro.",
+   "Most people in Hyderabad live far away from a metro station": "Non-users in one survey cannot tell us about most people in the city.",
+   "Fares are not a problem for any commuter in the whole survey": "“Main reason is distance” does not mean that fare troubles no one."
+  },
+  "tip": "Always ask “percent of what?” before you choose.",
+  "words": [
+   [
+    "commuter",
+    "a person who travels daily to work or study"
+   ],
+   [
+    "survey",
+    "questions asked to many people"
+   ]
+  ]
+ },
+ "critical-reasoning-conclusions-7": {
+  "answer": "Low attendance will not keep Rohit out of the exam",
+  "ask": "Only students with at least 75% attendance may sit for the exam. Rohit has 80% but has not paid the fee. What is surely true?",
+  "steps": [
+   "The attendance rule says: below 75% means no exam.",
+   "Rohit has 80%, which is above 75%. So attendance will not stop him.",
+   "“Only” gives a condition that is needed. It does not promise that meeting it is enough.",
+   "The fee is unpaid, but no rule about the fee is given.",
+   "So we can say only that low attendance will not keep Rohit out."
+  ],
+  "wrong": {
+   "Rohit will certainly be allowed to sit for the exam": "Good attendance alone does not promise a seat, since other conditions such as the fee may apply.",
+   "Rohit will not be allowed to sit for the final exam": "No statement says that an unpaid fee blocks the exam, and he may still pay.",
+   "All the students with 75% attendance will sit for it": "Students with 75% meet one condition, but they may fail some other one."
+  },
+  "tip": "“Only if” tells what is needed, not what is enough.",
+  "words": [
+   [
+    "attendance",
+    "how often you are present"
+   ],
+   [
+    "at least",
+    "that much or more"
+   ]
+  ]
+ },
+ "critical-reasoning-conclusions-8": {
+  "answer": "Only I follows",
+  "ask": "In June, Chennai sold the most phones but Kochi earned the most money from phones. We must test two conclusions.",
+  "steps": [
+   "Money earned = number of phones × average price of a phone.",
+   "Chennai sold the most, so Kochi sold fewer phones than Chennai, or at most as many.",
+   "Yet Kochi earned more money. So each phone in Kochi must cost more on average. I is true.",
+   "Conclusion II compares the number of phones in Kochi and Madurai.",
+   "Nothing is said about that, so II is not certain.",
+   "So only I follows."
+  ],
+  "wrong": {
+   "Only II follows": "Money earned does not tell the number of phones Madurai sold.",
+   "Both follow": "Both includes II, for which there is no fact.",
+   "Neither follows": "Neither misses that fewer phones with more money means a higher price."
+  },
+  "tip": "Keep “most sold” (number) apart from “most earned” (money).",
+  "words": [
+   [
+    "average price",
+    "total money divided by number of items"
+   ]
+  ]
+ },
+ "critical-reasoning-conclusions-9": {
+  "answer": "Neither follows",
+  "ask": "When the main server fails, an alarm rings. The alarm rang at 2 am. We must see what surely follows.",
+  "steps": [
+   "The rule goes one way only: server failure leads to alarm.",
+   "It does not say that the alarm has no other cause.",
+   "Conclusion I says the server failed at 2 am. The alarm could be from a fire drill or a test. So I is not certain.",
+   "Conclusion II says the alarm rings only for server failure. The rule never says “only”. So II is not certain.",
+   "So neither follows."
+  ],
+  "wrong": {
+   "Only I follows": "Taking only I reads the rule backwards, from alarm to failure.",
+   "Only II follows": "Taking only II adds the word “only”, which is not in the statement.",
+   "Both follow": "Both rely on the idea that nothing else can ring the alarm."
+  },
+  "tip": "“If P then Q” does not mean “If Q then P”.",
+  "words": [
+   [
+    "whenever",
+    "every time that"
+   ],
+   [
+    "server",
+    "a main computer that serves others"
+   ]
+  ]
+ },
+ "critical-reasoning-conclusions-10": {
+  "answer": "Anand did not order the cake before noon",
+  "ask": "Every cake ordered before noon is delivered the same day. Anand’s cake was not delivered on the order day, and the rule was never broken. What is surely true?",
+  "steps": [
+   "The rule says: order before noon leads to delivery the same day.",
+   "Anand’s cake did not come the same day.",
+   "If he had ordered before noon, it would have come that day.",
+   "So he did not order before noon.",
+   "The other details, birthday and online payment, do not matter. The answer is that Anand did not order the cake before noon."
+  ],
+  "wrong": {
+   "The online payment of Anand had failed": "Nothing says the payment failed, and the late delivery is already explained by the order time.",
+   "Anand ordered the cake late in the night": "He may have ordered at 1 pm. “Not before noon” does not mean late at night.",
+   "The cake was delivered on the next day": "We know it did not come that day, but not when it did come."
+  },
+  "tip": "Turn the rule round with “not” on both sides and stop there.",
+  "words": [
+   [
+    "noon",
+    "12 o’clock in the day"
+   ]
+  ]
+ },
+ "critical-reasoning-arguments-1": {
+  "answer": "Only I is strong",
+  "ask": "Should companies allow work from home two days a week? We must decide which argument is strong.",
+  "steps": [
+   "A strong argument is about the main issue and gives a real, sensible reason.",
+   "Argument I: it saves travel time and money. This is a direct and real benefit. So I is strong.",
+   "Argument II: a famous company has not allowed it.",
+   "What one company does gives no reason why the idea is good or bad. So II is weak.",
+   "So only I is strong."
+  ],
+  "wrong": {
+   "Only II is strong": "II only copies someone else and gives no reason.",
+   "Both are strong": "Both includes II, which proves nothing.",
+   "Neither is strong": "Neither misses the clear benefit in I."
+  },
+  "tip": "“Because someone else does it (or does not)” is almost always weak.",
+  "words": [
+   [
+    "argument",
+    "a reason for or against"
+   ]
+  ]
+ },
+ "critical-reasoning-arguments-2": {
+  "answer": "Only II is strong",
+  "ask": "Should thin plastic bags be banned? We must pick the strong argument.",
+  "steps": [
+   "Look for the one that deals with the real problem of plastic bags.",
+   "Argument I says no, because people like the bright colours. Colour is a small matter and does not affect the harm. So I is weak.",
+   "Argument II says yes, because the bags block drains and hurt animals that eat them.",
+   "These are real and serious harms. So II is strong.",
+   "So only II is strong."
+  ],
+  "wrong": {
+   "Only I is strong": "Liking a colour is too small to decide a public matter.",
+   "Both are strong": "Both includes the colour reason, which is weak.",
+   "Neither is strong": "Neither misses the serious harm in II."
+  },
+  "tip": "Harm to health, animals or the town is strong. Taste and looks are weak.",
+  "words": [
+   [
+    "banned",
+    "not allowed by law"
+   ],
+   [
+    "drains",
+    "pipes or channels that carry dirty water"
+   ]
+  ]
+ },
+ "critical-reasoning-arguments-3": {
+  "answer": "Only I follows",
+  "ask": "Students fainted in a 90 minute assembly in the open sun. We must pick the right action.",
+  "steps": [
+   "A good action removes the cause and is not bigger than the problem.",
+   "The cause is a long stay in the sun.",
+   "Action I makes it shorter and moves it to shade. It removes the cause and is easy to do. So I follows.",
+   "Action II stops all outdoor activities for ever. Students need games and outdoor work. This is far too much. So II does not follow.",
+   "So only I follows."
+  ],
+  "wrong": {
+   "Only II follows": "Stopping everything outdoors for ever is much bigger than the problem.",
+   "Both follow": "Both includes the extreme step in II.",
+   "Neither follows": "Neither leaves the students fainting, although I solves it easily."
+  },
+  "tip": "Actions with “for ever”, “all” or “completely ban” are usually too extreme.",
+  "words": [
+   [
+    "fainted",
+    "lost consciousness for a short time"
+   ],
+   [
+    "assembly",
+    "a gathering of the whole school"
+   ]
+  ]
+ },
+ "critical-reasoning-arguments-4": {
+  "answer": "Both follow",
+  "ask": "Customers stand in long queues only to print passbooks. We must see which actions make sense.",
+  "steps": [
+   "The problem is too many people waiting for one job, which is printing.",
+   "Action I: machines let customers print by themselves. This takes people out of the queue and is practical. So I follows.",
+   "Action II: one more counter in busy hours. This serves people faster and is also practical. So II follows.",
+   "The two do not fight each other, and both can be done.",
+   "So both follow."
+  ],
+  "wrong": {
+   "Only I follows": "Taking only I ignores that an extra counter also cuts the queue.",
+   "Only II follows": "Taking only II ignores that machines also cut the queue.",
+   "Neither follows": "Neither leaves the queue as it is, although easy fixes exist."
+  },
+  "tip": "Two actions can both follow if each one is practical and helps the problem.",
+  "words": [
+   [
+    "passbook",
+    "a small book that shows your bank entries"
+   ],
+   [
+    "queue",
+    "a line of waiting people"
+   ]
+  ]
+ },
+ "critical-reasoning-arguments-5": {
+  "answer": "Both are strong",
+  "ask": "Should final-year students do paid internships during the semester? We must judge a “yes” and a “no” argument.",
+  "steps": [
+   "A strong argument is realistic and about the main issue, whether it says yes or no.",
+   "Argument I: they get work experience that helps them find a job. This is a real benefit. So I is strong.",
+   "Argument II: they may miss classes and fall behind. This is a real risk to their study. So II is strong.",
+   "Strength does not mean the argument is the winner. It means the reason matters.",
+   "So both are strong."
+  ],
+  "wrong": {
+   "Only I is strong": "Taking only I ignores a serious risk to studies.",
+   "Only II is strong": "Taking only II ignores the clear job benefit.",
+   "Neither is strong": "Neither does not fit, as both give sensible reasons."
+  },
+  "tip": "Judge each argument alone. A yes and a no can both be strong.",
+  "words": [
+   [
+    "internship",
+    "short work to learn a job"
+   ],
+   [
+    "semester",
+    "half of a college year"
+   ]
+  ]
+ },
+ "critical-reasoning-arguments-6": {
+  "answer": "Neither is strong",
+  "ask": "Should the town pull down its old cinema hall for a car park? We must judge two arguments.",
+  "steps": [
+   "A strong argument gives a fair reason about this particular issue.",
+   "Argument I says all old buildings are useless. Many old buildings are very useful. The word “all” makes it a wild claim. So I is weak.",
+   "Argument II says nothing in a town is more important than a cinema hall. Schools and hospitals are clearly more important. So II is weak.",
+   "Neither talks about parking need or how the hall is used.",
+   "So neither is strong."
+  ],
+  "wrong": {
+   "Only I is strong": "Calling every old building useless is not a fair reason.",
+   "Only II is strong": "Putting a cinema above everything else in a town is not sensible.",
+   "Both are strong": "Both are sweeping claims without proof, so neither one can be counted."
+  },
+  "tip": "Words like “all” and “nothing” in an argument usually make it weak.",
+  "words": [
+   [
+    "pull down",
+    "break and remove a building"
+   ]
+  ]
+ },
+ "critical-reasoning-arguments-7": {
+  "answer": "Only II follows",
+  "ask": "One in five phone covers is returned because buyers picked the wrong phone model. We must choose the right action.",
+  "steps": [
+   "The cause of the problem is a wrong choice of model.",
+   "Action II shows the model clearly and asks the buyer to confirm. This stops the mistake before payment. So II follows.",
+   "Action I stops all returns of phone covers. The wrong orders would still happen.",
+   "Buyers would only lose money and become angry. So I does not follow.",
+   "So only II follows."
+  ],
+  "wrong": {
+   "Only I follows": "Refusing returns hides the problem and does not stop wrong orders.",
+   "Both follow": "Both includes the refusal of returns, which hurts buyers.",
+   "Neither follows": "Neither misses the simple fix of confirming the model."
+  },
+  "tip": "Choose the action that stops the cause, not the one that punishes people.",
+  "words": [
+   [
+    "confirm",
+    "say again that something is correct"
+   ]
+  ]
+ },
+ "critical-reasoning-arguments-8": {
+  "answer": "Both follow",
+  "ask": "Some coaching centres have only one narrow staircase and no fire exit. We must see which actions follow.",
+  "steps": [
+   "This is a danger to life, so action is needed.",
+   "Action I: inspect all centres and give a date to repair the faults. This is practical and finds every unsafe place. So I follows.",
+   "Action II: no classes in an unsafe building until it has a fire exit. This protects students right now.",
+   "It stops only unsafe buildings and only till they are fixed, so it is not too extreme. So II follows.",
+   "So both follow."
+  ],
+  "wrong": {
+   "Only I follows": "Taking only I leaves students in danger while repairs are pending.",
+   "Only II follows": "Taking only II skips the check that finds the unsafe centres and their faults.",
+   "Neither follows": "Neither ignores a serious risk of life."
+  },
+  "tip": "A ban with “until it is made safe” is fair. A ban for ever is usually not.",
+  "words": [
+   [
+    "fire exit",
+    "a safe way out when there is a fire"
+   ],
+   [
+    "inspect",
+    "check carefully"
+   ]
+  ]
+ },
+ "critical-reasoning-arguments-9": {
+  "answer": "Agree with the client on a date after which changes go to the next version",
+  "ask": "A skilled team missed three deadlines because the client changes the requirements every week after work has started. We must find the best first step.",
+  "steps": [
+   "Find the cause first. The team is experienced and no one was on long leave, so the team is not the problem.",
+   "The cause is the late changes.",
+   "A cut-off date, after which changes go to the next version, stops the late changes from disturbing the current work.",
+   "It is polite, practical and keeps the client.",
+   "So the best step is to agree with the client on a date after which changes go to the next version."
+  ],
+  "wrong": {
+   "Ask the whole team to work on every weekend until the project is over": "Weekend work makes people tired and the changes still keep coming.",
+   "Tell the client in writing that the company will never work with them again": "Ending the relation with the client is far too harsh for a first step.",
+   "Replace the two most experienced members of the team with new people": "Replacing the best people loses skill and does nothing about the changes."
+  },
+  "tip": "Read for the sentence that rules out other causes. Then attack the one that remains.",
+  "words": [
+   [
+    "requirements",
+    "what the client asks for"
+   ],
+   [
+    "deadline",
+    "the last date to finish"
+   ]
+  ]
+ },
+ "critical-reasoning-arguments-10": {
+  "answer": "Only II is strong",
+  "ask": "Should wristwatches be banned in an exam hall? We must pick the strong argument.",
+  "steps": [
+   "The main issue in an exam hall is fairness and stopping cheating.",
+   "Argument I says no, because a watch is personal style. Style does not matter during an exam. So I is weak.",
+   "Argument II says yes, because some watches can store notes and it is hard to check each one.",
+   "This is about cheating and gives a practical reason. So II is strong.",
+   "So only II is strong."
+  ],
+  "wrong": {
+   "Only I is strong": "Personal style is too small a reason against exam fairness.",
+   "Both are strong": "Both includes the style reason, which is weak.",
+   "Neither is strong": "Neither misses the real risk of cheating in II."
+  },
+  "tip": "Ask what the place is for. Arguments that serve that purpose are strong.",
+  "words": [
+   [
+    "candidates",
+    "people taking the exam"
+   ]
+  ]
+ },
+ "critical-reasoning-cause-decision-1": {
+  "answer": "II is the cause, I is the effect",
+  "ask": "Onion prices doubled this week, and heavy rain destroyed most of the crop last month. We must find how the two are linked.",
+  "steps": [
+   "A cause happens first and makes the other event happen.",
+   "The crop was destroyed last month, which is earlier.",
+   "With fewer onions, the market had a short supply.",
+   "When supply falls and people still want onions, the price goes up.",
+   "So II is the cause, I is the effect."
+  ],
+  "wrong": {
+   "I is the cause, II is the effect": "A price rise this week cannot destroy a crop last month.",
+   "Both are effects of a common cause": "No third event is needed, because the rain loss directly raises the price.",
+   "They are unrelated": "Crop loss and onion price are clearly linked through supply."
+  },
+  "tip": "Check the time first. The later event cannot be the cause.",
+  "words": [
+   [
+    "crop",
+    "plants grown by farmers"
+   ]
+  ]
+ },
+ "critical-reasoning-cause-decision-2": {
+  "answer": "Both are effects of a common cause",
+  "ask": "Flights were late because pilots could not see the runway, and school buses drove slowly with headlights on. We must find the link.",
+  "steps": [
+   "Both events happened this morning in the same city.",
+   "A late flight cannot make buses slow, and slow buses cannot delay flights.",
+   "But both point to poor sight. Pilots could not see, and buses used headlights in the day.",
+   "One thing, such as thick fog, explains both.",
+   "So both are effects of a common cause."
+  ],
+  "wrong": {
+   "I is the cause, II is the effect": "Aeroplanes being late does not slow road traffic in this story.",
+   "II is the cause, I is the effect": "Bus speed has no power over the runway view.",
+   "They are unrelated": "Both show the same poor visibility, so they are not strangers."
+  },
+  "tip": "If two events share a clue but neither can cause the other, look for a third cause.",
+  "words": [
+   [
+    "runway",
+    "the road on which planes take off and land"
+   ]
+  ]
+ },
+ "critical-reasoning-cause-decision-3": {
+  "answer": "I is the cause, II is the effect",
+  "ask": "The state removed the tax on electric scooters in May, and sales doubled in June. We must find the link.",
+  "steps": [
+   "The tax was removed first, in May.",
+   "Without tax, the scooter price became lower.",
+   "A lower price makes more people buy.",
+   "Sales doubled in June, just after the change.",
+   "So I is the cause, II is the effect."
+  ],
+  "wrong": {
+   "II is the cause, I is the effect": "June sales cannot make the government act in May.",
+   "Both are effects of a common cause": "No third event is given that lowers the tax and raises sales at once.",
+   "They are unrelated": "Tax changes the price, and price changes sales, so they are connected."
+  },
+  "tip": "Tax or price cut followed by higher sales is a direct cause and effect.",
+  "words": [
+   [
+    "tax",
+    "money paid to the government"
+   ]
+  ]
+ },
+ "critical-reasoning-cause-decision-4": {
+  "answer": "They are unrelated",
+  "ask": "The canteen raised the tea price by ₹2, and the college cricket team won on Sunday. We must find the link.",
+  "steps": [
+   "Ask if the first could make the second happen. A tea price cannot win a cricket match.",
+   "Ask the other way. A match win does not force a canteen to charge more.",
+   "Ask for a shared cause. No single event is likely to explain both.",
+   "So they are unrelated."
+  ],
+  "wrong": {
+   "I is the cause, II is the effect": "Dearer tea gives no help to the players on the field.",
+   "II is the cause, I is the effect": "Nothing says the canteen raised the price because of the win.",
+   "Both are effects of a common cause": "A common cause would have to push both a price and a score, and none is given."
+  },
+  "tip": "Two events at about the same time are not linked just because of the time.",
+  "words": [
+   [
+    "unrelated",
+    "having no link"
+   ]
+  ]
+ },
+ "critical-reasoning-cause-decision-5": {
+  "answer": "II is the cause, I is the effect",
+  "ask": "The council sprayed against mosquitoes in September, and dengue patients rose sharply in August. We must find the link.",
+  "steps": [
+   "Do not go by the order of I and II. Look at the months.",
+   "The patients rose in August, which comes before September.",
+   "Dengue spreads through mosquitoes, so the council took action after seeing the rise.",
+   "So II is the cause, I is the effect."
+  ],
+  "wrong": {
+   "I is the cause, II is the effect": "Spraying in September cannot create patients in August.",
+   "Both are effects of a common cause": "The action was taken because of the patients, so no third cause is needed.",
+   "They are unrelated": "Mosquito spraying and dengue are closely linked."
+  },
+  "tip": "Read the dates carefully. Questions often list the effect first to trap you.",
+  "words": [
+   [
+    "dengue",
+    "a fever spread by mosquitoes"
+   ],
+   [
+    "ward",
+    "a small area of a city"
+   ]
+  ]
+ },
+ "critical-reasoning-cause-decision-6": {
+  "answer": "The shop cut all its prices to half in March",
+  "ask": "A gym opened next to a juice shop, and the shop’s sales rose 40% in the same month. The owner says the gym caused it. Which fact weakens this most?",
+  "steps": [
+   "To weaken a cause claim, show another cause that can explain the same result.",
+   "If the shop cut all prices to half in March, many more people could buy.",
+   "That alone can explain the rise, so the gym may not be the reason.",
+   "So the answer is that the shop cut all its prices to half in March."
+  ],
+  "wrong": {
+   "Most members of the gym are below thirty": "Young members may well like juice, which does not hurt the owner’s claim.",
+   "The shop also sells sandwiches and coffee": "The shop may have sold sandwiches and coffee before March too, so it explains no change.",
+   "The gym is open from six in the morning": "Early opening hours do not offer any other reason for more sales."
+  },
+  "tip": "Look for something new that happened at the same time.",
+  "words": [
+   [
+    "weakens",
+    "makes less believable"
+   ],
+   [
+    "claim",
+    "something said to be true"
+   ]
+  ]
+ },
+ "critical-reasoning-cause-decision-7": {
+  "answer": "Put on the waiting list",
+  "ask": "We must apply the company’s four rules to Nandini. The rules are in the passage.",
+  "steps": [
+   "Marks: 72% is at least 60%. Rule 1 passes.",
+   "Age: born 14 March 2003, so on 1 July 2026 she is 23. Rule 2 passes.",
+   "No active backlog. Rule 3 passes.",
+   "Test score 44 is below 50. Rule 4 fails. It is the only failure.",
+   "The exception for rule 4 needs a score of at least 40 and an internship of six months or more. She has 44 and six months.",
+   "So she is put on the waiting list."
+  ],
+  "wrong": {
+   "Select": "Selection needs all four rules, and her test score is below 50.",
+   "Send to the HR Manager": "The HR Manager gets cases where only rule 1 fails, and her marks are fine.",
+   "Reject": "Rejection ignores the waiting list exception, which she satisfies."
+  },
+  "tip": "Mark pass or fail for each rule first. Only then look at exceptions.",
+  "words": [
+   [
+    "active backlog",
+    "a failed subject not yet cleared"
+   ]
+  ]
+ },
+ "critical-reasoning-cause-decision-8": {
+  "answer": "Select",
+  "ask": "We must apply the same rules to Faisal.",
+  "steps": [
+   "Marks: exactly 60%. “At least 60%” includes 60. Rule 1 passes.",
+   "Age: born 1 July 2005, so on 1 July 2026 he turns 2026 − 2005 = 21. Rule 2 passes.",
+   "No active backlog. Rule 3 passes.",
+   "Test score: exactly 50. “At least 50” includes 50. Rule 4 passes.",
+   "All four rules are met, so he is selected. The answer is “Select”."
+  ],
+  "wrong": {
+   "Send to the HR Manager": "That path is only for someone who fails rule 1, and he does not fail it.",
+   "Put on the waiting list": "The waiting list is only for a failed test rule, and 50 is enough.",
+   "Reject": "No rule asks for an internship, so having none does not matter."
+  },
+  "tip": "“At least” includes the number itself. Birthdays on the cut-off date count.",
+  "words": [
+   [
+    "exactly",
+    "not more and not less"
+   ]
+  ]
+ },
+ "critical-reasoning-cause-decision-9": {
+  "answer": "Send to the HR Manager",
+  "ask": "We must apply the rules to Gaurav.",
+  "steps": [
+   "Marks: 57% is below 60%. Rule 1 fails.",
+   "Age: born 9 November 2002, so he is 23 on 1 July 2026. Rule 2 passes.",
+   "He cleared his backlog last year, so he has no active backlog. Rule 3 passes.",
+   "Test score 70 is at least 50. Rule 4 passes.",
+   "Only rule 1 fails. The exception needs at least 55% marks and a score of 70 or more. He has 57% and 70.",
+   "So the answer is “Send to the HR Manager”."
+  ],
+  "wrong": {
+   "Select": "Direct selection needs at least 60% marks.",
+   "Put on the waiting list": "The waiting list is for a failed test rule, and he passed the test.",
+   "Reject": "The old backlog is cleared and the exception for marks fits him, so he is not rejected."
+  },
+  "tip": "“Active” backlog means still pending. A cleared one does not count."
+ },
+ "critical-reasoning-cause-decision-10": {
+  "answer": "Reject",
+  "ask": "We must apply the rules to Shalini.",
+  "steps": [
+   "Marks: 58% is below 60%. Rule 1 fails.",
+   "Age and backlog: born 2001, so she is over 21, and she has no active backlog. Rules 2 and 3 pass.",
+   "Test score 46 is below 50. Rule 4 fails.",
+   "The HR Manager exception needs only rule 1 to fail. The waiting list exception needs only rule 4 to fail.",
+   "She fails two rules, so neither exception applies.",
+   "So the answer is “Reject”."
+  ],
+  "wrong": {
+   "Select": "She misses two of the four rules, so she cannot be selected.",
+   "Send to the HR Manager": "That path needs a score of 70 or more and only one failed rule.",
+   "Put on the waiting list": "The eight month internship helps only when rule 4 is the single failure."
+  },
+  "tip": "Count the failed rules. Two failures leave no exception."
+ },
+ "critical-reasoning-1": {
+  "answer": "Only I is implicit",
+  "ask": "A company will give each trainee a laptop to speed up training. We must find the hidden belief.",
+  "steps": [
+   "The goal is faster training, and the step is giving laptops.",
+   "Assumption I: laptops help training go faster. If they did not, the step would not serve the goal. So I is needed.",
+   "Assumption II: trainees cannot afford laptops.",
+   "The company may give laptops even if trainees could buy them, for example to give all the same tool. So II is not needed.",
+   "So only I is implicit."
+  ],
+  "wrong": {
+   "Only II is implicit": "Money troubles of trainees are never mentioned or needed.",
+   "Both are implicit": "Both includes II, which is a guess about trainees.",
+   "Neither is implicit": "Neither misses that the plan depends on laptops helping."
+  },
+  "tip": "The assumption links the action to the purpose given after “to”.",
+  "words": [
+   [
+    "afford",
+    "have enough money to buy"
+   ]
+  ]
+ },
+ "critical-reasoning-2": {
+  "answer": "Both are implicit",
+  "ask": "A notice bans smoking in a hall and says offenders will be fined. We must find the hidden beliefs.",
+  "steps": [
+   "A ban is put up only when the act can happen. So it assumes some people might smoke there. I is needed.",
+   "A fine is added to stop people. If a fine did not stop anyone, mentioning it would be useless.",
+   "So it assumes a fine will discourage people. II is needed.",
+   "So both are implicit."
+  ],
+  "wrong": {
+   "Only I is implicit": "Taking only I forgets why the fine is mentioned.",
+   "Only II is implicit": "Taking only II forgets that no one bans what nobody would do.",
+   "Neither is implicit": "Neither does not fit, because the notice needs both ideas."
+  },
+  "tip": "A rule assumes the problem can happen, and a penalty assumes people fear it.",
+  "words": [
+   [
+    "offenders",
+    "people who break the rule"
+   ],
+   [
+    "discourage",
+    "make someone less likely to do it"
+   ]
+  ]
+ },
+ "critical-reasoning-3": {
+  "answer": "Only I follows",
+  "ask": "Road accidents rise sharply in every rainy season. We must choose the sensible action.",
+  "steps": [
+   "A good action is practical and fits the size of the problem.",
+   "Rain fills potholes and blocks drains, which leads to accidents.",
+   "Action I repairs potholes and drains before the rains. It is practical and attacks a likely cause. So I follows.",
+   "Action II bans all vehicles for the whole season. People could not go to work or hospital. So II does not follow.",
+   "So only I follows."
+  ],
+  "wrong": {
+   "Only II follows": "A full ban on vehicles stops normal life and is far too much.",
+   "Both follow": "Both includes the ban, which cannot be done.",
+   "Neither follows": "Neither ignores a useful and easy repair step."
+  },
+  "tip": "Total bans are usually wrong answers. Repair and prevention are usually right.",
+  "words": [
+   [
+    "potholes",
+    "holes in the road"
+   ]
+  ]
+ },
+ "critical-reasoning-4": {
+  "answer": "Only I is strong",
+  "ask": "Should online exams replace paper exams? We must find the strong argument.",
+  "steps": [
+   "A strong argument gives a real benefit or harm about the issue.",
+   "Argument I: results can be processed faster. This is a real and useful gain. So I is strong.",
+   "Argument II: paper exams are a tradition. Doing something for a long time does not make it better. So II is weak.",
+   "So only I is strong."
+  ],
+  "wrong": {
+   "Only II is strong": "Tradition alone gives no real reason to keep paper.",
+   "Both are strong": "Both includes the tradition reason, which is weak.",
+   "Neither is strong": "Neither misses the clear speed benefit in I."
+  },
+  "tip": "“It is our custom” is a weak argument in these questions.",
+  "words": [
+   [
+    "tradition",
+    "a habit followed for a long time"
+   ],
+   [
+    "processed",
+    "worked through"
+   ]
+  ]
+ },
+ "critical-reasoning-5": {
+  "answer": "I is the cause, II is the effect",
+  "ask": "Heavy rain flooded the railway tracks, and many trains were cancelled today. We must find the link.",
+  "steps": [
+   "A cause comes first and makes the other event happen.",
+   "Trains cannot run safely on flooded tracks.",
+   "So the flood led the railway to cancel trains.",
+   "So I is the cause, II is the effect."
+  ],
+  "wrong": {
+   "II is the cause, I is the effect": "Cancelling trains cannot bring rain or flood the tracks.",
+   "Both are effects of a common cause": "The flood itself explains the cancellations, so no third cause is needed between them.",
+   "They are unrelated": "Water on tracks and cancelled trains are clearly linked."
+  },
+  "tip": "Ask which event can make the other happen. Rain can flood tracks and stop trains. Stopping trains cannot bring rain.",
+  "words": [
+   [
+    "cancelled",
+    "stopped, not run"
+   ]
+  ],
+  "rules": [
+   "critical-reasoning/cause-decision/cause-and-effect"
+  ]
+ },
+ "critical-reasoning-6": {
+  "answer": "Ravi did not finish the certification",
+  "ask": "Every employee who finished the certification got a bonus. Ravi did not get one. What is surely true?",
+  "steps": [
+   "The rule says: finished the certification leads to a bonus.",
+   "Suppose Ravi had finished it. Then he would have a bonus.",
+   "But he has no bonus.",
+   "So he did not finish the certification."
+  ],
+  "wrong": {
+   "Ravi is a new employee": "Nothing tells us how long Ravi has worked there.",
+   "Ravi failed the certification exam": "He may never have taken the exam, so failing it is only one possible story.",
+   "Only certified employees got a bonus": "The rule says certified people got a bonus, not that only they did."
+  },
+  "tip": "From “All who do P get Q”, the safe turn is “No Q means no P”.",
+  "words": [
+   [
+    "bonus",
+    "extra money on top of pay"
+   ]
+  ]
+ }
+}

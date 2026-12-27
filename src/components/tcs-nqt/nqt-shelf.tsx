@@ -34,8 +34,8 @@ export function NqtShelf() {
             TCS NQT preparation
           </h2>
           <p className="mt-1 text-sm text-muted-foreground tabular-nums">
-            {totals.topics} topics, {totals.questions} aptitude questions, {totals.coding} coding problems and{' '}
-            {totals.papers} timed papers.
+            {totals.topics} topics, {totals.questions.toLocaleString('en-IN')} aptitude questions, {totals.coding} coding
+            problems and {totals.papers} timed papers with {totals.paperQuestions} more questions.
           </p>
         </div>
         <Link

@@ -1,0 +1,1242 @@
+{
+ "averages-basics-1": {
+  "answer": "28",
+  "ask": "Five numbers average 20. Remove one and the average becomes 18. We want the removed one.",
+  "steps": [
+   "Sum = average × count.",
+   "Sum of 5 numbers = 20 × 5 = 100.",
+   "Sum of the 4 left = 18 × 4 = 72.",
+   "The removed number = 100 − 72 = 28."
+  ],
+  "wrong": {
+   "22": "22 is 20 + 2, which shares the change with no multiplying.",
+   "26": "26 does not match 100 − 72.",
+   "38": "38 is 20 + 18, adding the two averages."
+  },
+  "tip": "Removed = old average + change × new count = 20 + 2 × 4 = 28.",
+  "words": [
+   [
+    "removed",
+    "taken out"
+   ]
+  ]
+ },
+ "averages-basics-2": {
+  "answer": "5.5",
+  "ask": "We want the average of the first 10 counting numbers, 1 to 10.",
+  "steps": [
+   "Average = sum ÷ count.",
+   "Sum of 1 to 10 = 55.",
+   "Count = 10.",
+   "55 ÷ 10 = 5.5.",
+   "Or use (first + last) ÷ 2 = 5.5."
+  ],
+  "wrong": {
+   "5": "5 is half of 10, but the list starts at 1, not 0.",
+   "6": "6 rounds the answer up.",
+   "6.5": "6.5 does not come from 55 ÷ 10."
+  },
+  "tip": "For numbers in a row, average = (first + last) ÷ 2.",
+  "words": [
+   [
+    "natural numbers",
+    "1, 2, 3 and so on"
+   ]
+  ]
+ },
+ "averages-basics-3": {
+  "answer": "45",
+  "ask": "Seven numbers average 15. Each is multiplied by 3. We want the new average.",
+  "steps": [
+   "Multiplying every number by 3 multiplies the sum by 3.",
+   "The count stays 7.",
+   "So the average is multiplied by 3.",
+   "15 × 3 = 45.",
+   "The new average is 45."
+  ],
+  "wrong": {
+   "15": "15 thinks the average does not change.",
+   "18": "18 adds 3 instead of multiplying.",
+   "105": "105 is 7 × 15, which is the old sum."
+  },
+  "tip": "Whatever you do to every number, do to the average."
+ },
+ "averages-basics-4": {
+  "answer": "42",
+  "ask": "Three numbers average 28. The second is twice and the third is three times the first. We want the largest.",
+  "steps": [
+   "Total = 28 × 3 = 84.",
+   "Let the first be x. The others are 2x and 3x.",
+   "x + 2x + 3x = 6x = 84.",
+   "x = 14.",
+   "The largest is 3 × 14 = 42."
+  ],
+  "wrong": {
+   "14": "14 is the smallest number.",
+   "28": "28 is the average and also the middle number.",
+   "56": "56 would be 4 × 14, but the biggest is only three times."
+  },
+  "tip": "The parts are 1 : 2 : 3, so the largest is half of the total: 84 ÷ 2 = 42."
+ },
+ "averages-basics-5": {
+  "answer": "60",
+  "ask": "Ten scores average 80. Without the highest and lowest, the average is 81. The highest is 92. We want the lowest.",
+  "steps": [
+   "Total of 10 scores = 80 × 10 = 800.",
+   "Middle 8 scores = 81 × 8 = 648.",
+   "The two removed scores add to 800 − 648 = 152.",
+   "Lowest = 152 − 92 = 60.",
+   "The lowest score is 60."
+  ],
+  "wrong": {
+   "58": "58 would make the two add to 150, not 152.",
+   "62": "62 would make them add to 154.",
+   "70": "70 would make them add to 162."
+  },
+  "tip": "Use totals, not averages.",
+  "words": [
+   [
+    "judge",
+    "a person who gives marks in a show"
+   ]
+  ]
+ },
+ "averages-basics-6": {
+  "answer": "22",
+  "ask": "Pair averages of three girls are 20, 19 and 21. We want Asha’s age.",
+  "steps": [
+   "Asha + Bina = 40, Bina + Charu = 38 and Charu + Asha = 42.",
+   "Add all three: 40 + 38 + 42 = 120.",
+   "Each girl is counted twice, so the total is 60.",
+   "Asha = total − (Bina + Charu) = 60 − 38 = 22.",
+   "Asha is 22."
+  ],
+  "wrong": {
+   "18": "18 is 60 − 42, which is Bina’s age.",
+   "20": "20 is 60 − 40, which is Charu’s age.",
+   "21": "21 is the average of Asha and Charu, not Asha’s age."
+  },
+  "tip": "Add the pairs, halve, then take away the other pair."
+ },
+ "averages-basics-7": {
+  "answer": "21",
+  "ask": "Six numbers average 13. Each is doubled and then 5 is taken away. We want the new average.",
+  "steps": [
+   "Doubling each number doubles the average: 13 × 2 = 26.",
+   "Taking 5 from each number takes 5 from the average.",
+   "26 − 5 = 21.",
+   "The count of 6 does not matter.",
+   "The new average is 21."
+  ],
+  "wrong": {
+   "26": "26 forgets to take away 5.",
+   "16": "16 does not come from 2 × 13 − 5.",
+   "31": "31 adds 5 instead of taking it away."
+  },
+  "tip": "Do the same steps to the average as to each number."
+ },
+ "averages-basics-8": {
+  "answer": "₹12,000",
+  "ask": "Mr Rao spent three different monthly averages over a year and saved ₹24,000. We want the average monthly income.",
+  "steps": [
+   "First 4 months: 4 × 9,000 = 36,000.",
+   "Next 5 months: 5 × 10,200 = 51,000.",
+   "Last 3 months: 3 × 11,000 = 33,000.",
+   "Total spent = 1,20,000.",
+   "Income = 1,20,000 + 24,000 = 1,44,000, and 1,44,000 ÷ 12 = 12,000."
+  ],
+  "wrong": {
+   "₹10,000": "₹10,000 is the average spending, without the savings.",
+   "₹12,067": "₹12,067 takes the plain average of the three rates, 10,067, and adds 2,000.",
+   "₹14,000": "₹14,000 adds 24,000 ÷ 6 to the spending average."
+  },
+  "tip": "Income = spending + saving. Then divide by 12.",
+  "words": [
+   [
+    "income",
+    "money earned"
+   ]
+  ]
+ },
+ "averages-basics-9": {
+  "answer": "34",
+  "ask": "Four different positive whole numbers average 10. We want the biggest possible value of one.",
+  "steps": [
+   "The total is 4 × 10 = 40.",
+   "To make one number big, make the other three small.",
+   "They must be different and positive: 1, 2 and 3.",
+   "These add to 6.",
+   "The largest = 40 − 6 = 34."
+  ],
+  "wrong": {
+   "37": "37 is 40 − 3, using 1, 1, 1, but the numbers must be different.",
+   "31": "31 would make the other three add to 9. That is possible, but they can be smaller, so 31 is not the largest.",
+   "36": "36 would make the other three add to 4, but three different positive numbers add to at least 6."
+  },
+  "tip": "“Largest” means push the others to the smallest allowed values.",
+  "words": [
+   [
+    "different",
+    "not the same"
+   ]
+  ]
+ },
+ "averages-basics-10": {
+  "answer": "32,000 km",
+  "ask": "A car uses 4 tyres plus 1 spare, all used equally on a 40,000 km trip. We want the distance per tyre.",
+  "steps": [
+   "At any time 4 tyres are on the road.",
+   "Total tyre distance = 4 × 40,000 = 1,60,000 km.",
+   "Five tyres share this equally.",
+   "1,60,000 ÷ 5 = 32,000.",
+   "Each tyre runs 32,000 km."
+  ],
+  "wrong": {
+   "40,000 km": "40,000 km would need every tyre to run all the way.",
+   "8,000 km": "8,000 km is 40,000 ÷ 5, which forgets that 4 tyres run at once.",
+   "50,000 km": "50,000 km is more than the whole trip, which is impossible."
+  },
+  "tip": "Distance per tyre = trip × 4 ÷ 5.",
+  "words": [
+   [
+    "spare tyre",
+    "an extra tyre kept for trouble"
+   ]
+  ]
+ },
+ "averages-add-replace-1": {
+  "answer": "36",
+  "ask": "20 students have an average age of 15. A teacher joins them and the average becomes 16. We must find the teacher’s age.",
+  "steps": [
+   "Total age = average × number of people. For the students it is 15 × 20 = 300.",
+   "After the teacher joins there are 21 people.",
+   "Their total age is 16 × 21 = 336.",
+   "The only new person is the teacher, so the teacher’s age is the extra amount: 336 − 300 = 36.",
+   "The teacher is 36 years old."
+  ],
+  "wrong": {
+   "31": "31 does not work. The total would be 331, and 331 ÷ 21 is less than 16.",
+   "35": "35 comes from 15 + 20 × 1. It counts only the 20 old people, but all 21 must rise to 16.",
+   "40": "40 gives a total of 340, and 340 ÷ 21 is more than 16."
+  },
+  "tip": "Shortcut: the new person brings the new average, plus 1 extra year for each of the 20 old members. So 16 + 20 = 36.",
+  "words": [
+   [
+    "average",
+    "total divided by how many there are"
+   ]
+  ]
+ },
+ "averages-add-replace-2": {
+  "answer": "77 kg",
+  "ask": "A team has 10 members. One member of 62 kg leaves and a new one comes in. The average goes up by 1.5 kg. We must find the new member’s weight.",
+  "steps": [
+   "The team size stays 10, because one goes out and one comes in.",
+   "The average rises by 1.5 kg for each of the 10 members.",
+   "So the total weight rises by 10 × 1.5 = 15 kg.",
+   "This extra 15 kg comes only from the change of person. The new member is 15 kg heavier than the old one.",
+   "New member = 62 + 15 = 77 kg."
+  ],
+  "wrong": {
+   "72 kg": "72 kg is 62 + 10. It adds the team size and forgets the rise of 1.5 kg.",
+   "75 kg": "75 kg is only 13 kg more than 62. That raises the average by 1.3 kg, not 1.5 kg.",
+   "80 kg": "80 kg is 18 kg more than 62. That raises the average by 1.8 kg, which is too much."
+  },
+  "tip": "In a swap, new weight = old weight + (team size × change in average). You do not need the old total.",
+  "words": [
+   [
+    "replaced",
+    "one goes out and another takes the place"
+   ]
+  ]
+ },
+ "averages-add-replace-3": {
+  "answer": "36 kg",
+  "ask": "40 boys have an average weight of 50 kg. 5 boys leave and the others now average 52 kg. We must find the average weight of the 5 who left.",
+  "steps": [
+   "Total weight of all 40 boys = 40 × 50 = 2,000 kg.",
+   "Boys who stay = 40 − 5 = 35.",
+   "Their total weight = 35 × 52 = 1,820 kg.",
+   "The 5 who left weigh the difference: 2,000 − 1,820 = 180 kg.",
+   "Their average = 180 ÷ 5 = 36 kg."
+  ],
+  "wrong": {
+   "38 kg": "38 kg would give the five a total of 190 kg. Then the 35 left would not average exactly 52 kg.",
+   "40 kg": "40 kg would give a total of 200 kg, leaving 1,800 kg for 35 boys. That is about 51.4 kg, not 52 kg.",
+   "48 kg": "48 kg is 50 − 2. It treats the fall as equal to the rise, but the groups are 5 and 35, not the same size."
+  },
+  "tip": "The average went up, so the boys who left must be lighter than 50 kg. Use totals: all, minus those who stay."
+ },
+ "averages-add-replace-4": {
+  "answer": "34",
+  "ask": "25 readings have an average of 36. One reading of 28 was wrongly written as 78. We must find the true average.",
+  "steps": [
+   "The wrong total = 25 × 36 = 900.",
+   "The wrong entry was bigger than the true one by 78 − 28 = 50.",
+   "So the true total = 900 − 50 = 850.",
+   "The true average = 850 ÷ 25 = 34."
+  ],
+  "wrong": {
+   "35": "35 takes away only 1 from the average. That would fix an error of 25, but the error is 50.",
+   "38": "38 adds 2 to the average. The entry was too high, so we must take away.",
+   "33": "33 takes away 3 from the average. That would need an error of 75."
+  },
+  "tip": "Only the error matters: 50 ÷ 25 = 2. The written value was too high, so the average comes down from 36 to 34.",
+  "words": [
+   [
+    "reading",
+    "a measured number that is written down"
+   ]
+  ]
+ },
+ "averages-add-replace-5": {
+  "answer": "32 years",
+  "ask": "A committee has 8 members. Its average age today is the same as 4 years ago, because one old member left and a younger one came. We must find how many years younger the new one is.",
+  "steps": [
+   "In 4 years, each person gets 4 years older.",
+   "With no change in members, the total age of the 8 would rise by 8 × 4 = 32 years.",
+   "But the average today is the same as before. So the total is also the same.",
+   "This means the change of member removed exactly those 32 years.",
+   "So the new member is 32 years younger than the one who left."
+  ],
+  "wrong": {
+   "4 years": "4 years is only the time passed. It forgets that all 8 members aged, not just one.",
+   "24 years": "24 years does not cancel the full rise. The total would still be 8 years more than before.",
+   "36 years": "36 years is 32 + 4. It adds the 4 years once again, and then the average would fall."
+  },
+  "tip": "When the average stays the same after some years, age gap = number of members × years.",
+  "words": [
+   [
+    "committee",
+    "a small group chosen to do some work"
+   ],
+   [
+    "replaced",
+    "one goes out and another takes the place"
+   ]
+  ]
+ },
+ "averages-add-replace-6": {
+  "answer": "71 kg",
+  "ask": "In a crew of 12, two rowers of 60 kg and 64 kg are swapped for two new ones. The average rises by 1.5 kg. We must find the average weight of the two new rowers.",
+  "steps": [
+   "The crew size stays 12.",
+   "The total weight rises by 12 × 1.5 = 18 kg.",
+   "The two who left weighed 60 + 64 = 124 kg together.",
+   "The two new ones weigh 124 + 18 = 142 kg together.",
+   "Their average = 142 ÷ 2 = 71 kg."
+  ],
+  "wrong": {
+   "62 kg": "62 kg is just the average of the two who left. It ignores the rise of 1.5 kg.",
+   "80 kg": "80 kg is 62 + 18. It gives the whole rise of 18 kg to each rower, but the two share it.",
+   "65 kg": "65 kg would make the pair 130 kg. The crew total would rise by only 6 kg, which is 0.5 kg on average."
+  },
+  "tip": "The old pair averaged 62. The rise of 18 kg is shared by 2 people, so add 9: 62 + 9 = 71.",
+  "words": [
+   [
+    "crew",
+    "the team that works on a boat"
+   ]
+  ]
+ },
+ "averages-add-replace-7": {
+  "answer": "2",
+  "ask": "Three years ago a family of 5 had an average age of 17. Now there is also a baby, and the average of all 6 is again 17. We must find the baby’s age.",
+  "steps": [
+   "Total age of the five, three years ago = 5 × 17 = 85.",
+   "Since then each of the five is 3 years older. The total rose by 5 × 3 = 15.",
+   "So today the five add up to 85 + 15 = 100.",
+   "Today there are 6 people with average 17. Their total is 6 × 17 = 102.",
+   "The baby’s age = 102 − 100 = 2 years."
+  ],
+  "wrong": {
+   "1": "1 would make today’s total 101, and 101 ÷ 6 is less than 17.",
+   "3": "3 is only the number of years that passed. It would make the total 103, not 102.",
+   "4": "4 would make the total 104, so the average would be more than 17."
+  },
+  "tip": "Always move the old total to today first. Add (number of people × years passed).",
+  "words": [
+   [
+    "since then",
+    "from that time until now"
+   ]
+  ]
+ },
+ "averages-add-replace-8": {
+  "answer": "40",
+  "ask": "A student’s marks were typed as 83, but the true marks were 63. Because of this the class average went up by 0.5. We must find the number of students.",
+  "steps": [
+   "The extra marks by mistake = 83 − 63 = 20.",
+   "These 20 marks are shared equally by all students when we take the average.",
+   "Each student’s share is the rise in the average, which is 0.5.",
+   "So number of students = 20 ÷ 0.5 = 40."
+  ],
+  "wrong": {
+   "10": "10 would raise the average by 20 ÷ 10 = 2 marks, not half a mark.",
+   "20": "20 is just the error itself. With 20 students the average would rise by 1 mark.",
+   "73": "73 is the middle of 63 and 83. It has no link with the number of students."
+  },
+  "tip": "Number of students = error in total ÷ change in average. Dividing by one half is the same as multiplying by 2.",
+  "words": [
+   [
+    "raised",
+    "made higher"
+   ]
+  ]
+ },
+ "averages-add-replace-9": {
+  "answer": "36.14",
+  "ask": "50 readings have a mean of 36. Two were read wrongly: 48 was read as 23, and 35 was read as 53. We must find the true mean.",
+  "steps": [
+   "Mean is another word for average. The wrong total = 50 × 36 = 1,800.",
+   "First mistake: the true 48 is 48 − 23 = 25 more than what was used. So add 25.",
+   "Second mistake: the true 35 is 53 − 35 = 18 less than what was used. So take away 18.",
+   "The net change = 25 − 18 = 7.",
+   "True total = 1,800 + 7 = 1,807.",
+   "True mean = 1,807 ÷ 50 = 36.14."
+  ],
+  "wrong": {
+   "36.86": "36.86 comes from adding both gaps, 25 + 18 = 43, and dividing by 50. One gap must be taken away.",
+   "35.86": "35.86 takes the 7 away from the total. The true values are higher overall, so we must add.",
+   "36.5": "36.5 adds 0.5, which needs a change of 25. It fixes only the first mistake."
+  },
+  "tip": "Always do true value minus wrong value, keep the sign, add them, then divide by the count.",
+  "words": [
+   [
+    "mean",
+    "average"
+   ],
+   [
+    "later",
+    "after some time"
+   ]
+  ]
+ },
+ "averages-add-replace-10": {
+  "answer": "12",
+  "ask": "A class has an average age of 40. 12 students of average age 32 join, and the average falls by 4 years. We must find how many were there at first.",
+  "steps": [
+   "The new average is 40 − 4 = 36.",
+   "Each new student (32) is 36 − 32 = 4 years below the new average. In all, 12 × 4 = 48 years below.",
+   "Each old student (40) is 40 − 36 = 4 years above the new average.",
+   "The amount above must balance the amount below.",
+   "So the number of old students = 48 ÷ 4 = 12."
+  ],
+  "wrong": {
+   "10": "10 old students give only 40 years above, which cannot balance 48 years below.",
+   "16": "16 old students give 64 years above. The new average would then be more than 36.",
+   "24": "24 old students give 96 years above, twice the needed 48. The fall would be less than 4 years."
+  },
+  "tip": "The new average 36 is exactly in the middle of 40 and 32. So both groups have the same size.",
+  "words": [
+   [
+    "at first",
+    "in the beginning"
+   ]
+  ]
+ },
+ "averages-weighted-1": {
+  "answer": "43 kg",
+  "ask": "40 boys have an average weight of 45 kg and 20 girls have 39 kg. We must find the average of the whole class.",
+  "steps": [
+   "We cannot just average 45 and 39, because the two groups are not the same size.",
+   "Total weight of boys = 40 × 45 = 1,800 kg.",
+   "Total weight of girls = 20 × 39 = 780 kg.",
+   "Total of the class = 1,800 + 780 = 2,580 kg.",
+   "Number of students = 40 + 20 = 60.",
+   "Average = 2,580 ÷ 60 = 43 kg."
+  ],
+  "wrong": {
+   "42 kg": "42 kg is the plain middle of 45 and 39. It forgets there are twice as many boys.",
+   "44 kg": "44 kg is too close to the boys. The girls make up one third of the class and pull it down more.",
+   "41 kg": "41 kg comes from giving the girls double weight instead of the boys."
+  },
+  "tip": "Boys to girls is 2 : 1. The gap is 6 kg, so start at 39 and go 2/3 of the way: 39 + 4 = 43."
+ },
+ "averages-weighted-2": {
+  "answer": "5 : 3",
+  "ask": "The whole class averages 65. Boys average 62 and girls average 70. We must find the ratio of boys to girls.",
+  "steps": [
+   "Boys are 65 − 62 = 3 marks below the class average.",
+   "Girls are 70 − 65 = 5 marks above the class average.",
+   "The marks missing from the boys must equal the extra marks of the girls.",
+   "So 3 × (number of boys) = 5 × (number of girls).",
+   "This gives boys : girls = 5 : 3."
+  ],
+  "wrong": {
+   "3 : 5": "3 : 5 puts the two gaps in the same order. The ratio of numbers is the reverse of the gaps.",
+   "5 : 4": "5 : 4 gives an average of (5 × 62 + 4 × 70) ÷ 9, which is about 65.6, not 65.",
+   "8 : 5": "8 : 5 uses 8, the full gap between 62 and 70, in place of the girls’ share of the gap."
+  },
+  "tip": "The average is nearer to 62 than to 70, so there must be more boys. Cross the gaps: 5 : 3.",
+  "words": [
+   [
+    "ratio",
+    "how one number compares with another"
+   ]
+  ]
+ },
+ "averages-weighted-3": {
+  "answer": "34",
+  "ask": "100 items have an average of 46. 75 of them have an average of 50. We must find the average of the remaining 25.",
+  "steps": [
+   "Total of all 100 items = 100 × 46 = 4,600.",
+   "Total of the 75 items = 75 × 50 = 3,750.",
+   "Total of the other 25 = 4,600 − 3,750 = 850.",
+   "Their average = 850 ÷ 25 = 34."
+  ],
+  "wrong": {
+   "30": "30 would give a total of 750 for the 25. All 100 would then average 45, not 46.",
+   "38": "38 would give 950 for the 25, so the full average would be 47.",
+   "42": "42 is 46 − 4. It treats the two groups as equal in size, but one is three times the other."
+  },
+  "tip": "The 75 are 4 above 46. The 25 are one third as many, so they must be 3 × 4 = 12 below: 46 − 12 = 34.",
+  "words": [
+   [
+    "items",
+    "things or values in a list"
+   ]
+  ]
+ },
+ "averages-weighted-4": {
+  "answer": "36°",
+  "ask": "Monday to Wednesday averaged 37°. Tuesday to Thursday averaged 34°. Thursday was 4/5 of Monday. We must find Thursday’s temperature.",
+  "steps": [
+   "Monday + Tuesday + Wednesday = 3 × 37 = 111.",
+   "Tuesday + Wednesday + Thursday = 3 × 34 = 102.",
+   "Take the second from the first. Tuesday and Wednesday cancel, so Monday − Thursday = 111 − 102 = 9.",
+   "Thursday is 4/5 of Monday. So the gap is 1/5 of Monday.",
+   "1/5 of Monday = 9, so Monday = 9 × 5 = 45°.",
+   "Thursday = 45 − 9 = 36°."
+  ],
+  "wrong": {
+   "45°": "45° is Monday’s temperature. The question asks for Thursday.",
+   "32°": "32° needs Monday to be 40°. Then the gap is 8, but it must be 9.",
+   "40°": "40° needs Monday to be 50°. Then the gap is 10, not 9."
+  },
+  "tip": "When two groups share days, subtract the totals. The shared days disappear.",
+  "words": [
+   [
+    "temperature",
+    "how hot or cold it is"
+   ]
+  ]
+ },
+ "averages-weighted-5": {
+  "answer": "100",
+  "ask": "120 people took a test and averaged 35. Those who passed averaged 39 and those who failed averaged 15. We must find how many passed.",
+  "steps": [
+   "Passers are 39 − 35 = 4 above the overall average.",
+   "Failers are 35 − 15 = 20 below the overall average.",
+   "The total above must equal the total below, so 4 × passed = 20 × failed.",
+   "So passed : failed = 20 : 4 = 5 : 1.",
+   "There are 5 + 1 = 6 equal parts. One part = 120 ÷ 6 = 20.",
+   "Passed = 5 × 20 = 100."
+  ],
+  "wrong": {
+   "80": "80 passed would give (80 × 39 + 40 × 15) ÷ 120 = 31, not 35.",
+   "90": "90 passed would give (90 × 39 + 30 × 15) ÷ 120 = 33, not 35.",
+   "105": "105 passed would give (105 × 39 + 15 × 15) ÷ 120 = 36, which is too high."
+  },
+  "tip": "The average 35 is very close to 39, so most people passed. Cross the gaps to get the ratio.",
+  "words": [
+   [
+    "candidates",
+    "people who take a test"
+   ]
+  ]
+ },
+ "averages-weighted-6": {
+  "answer": "81.5",
+  "ask": "Three classes X, Y and Z average 83, 76 and 85. X with Y averages 79, and Y with Z averages 81. We must find the average of all three together.",
+  "steps": [
+   "For X and Y: X is 83 − 79 = 4 above and Y is 79 − 76 = 3 below. So X : Y = 3 : 4.",
+   "For Y and Z: Y is 81 − 76 = 5 below and Z is 85 − 81 = 4 above. So Y : Z = 4 : 5.",
+   "Y is 4 parts in both, so X : Y : Z = 3 : 4 : 5.",
+   "Total marks = 3 × 83 + 4 × 76 + 5 × 85 = 249 + 304 + 425 = 978.",
+   "Total parts = 3 + 4 + 5 = 12.",
+   "Average = 978 ÷ 12 = 81.5."
+  ],
+  "wrong": {
+   "81.33": "81.33 is (83 + 76 + 85) ÷ 3. It treats the three classes as equal in size.",
+   "80": "80 is the plain middle of 79 and 81. It ignores how big each class is.",
+   "82": "82 does not fit the class sizes. It would need a total of 12 × 82 = 984, not 978."
+  },
+  "tip": "No class sizes are given, so find their ratio from the pair averages. That is always the first step here.",
+  "words": [
+   [
+    "together",
+    "all joined as one group"
+   ]
+  ]
+ },
+ "averages-weighted-7": {
+  "answer": "65",
+  "ask": "In a class, 60% average 70 marks, 30% average 60 and the rest average 50. We must find the class average.",
+  "steps": [
+   "The rest = 100% − 60% − 30% = 10%.",
+   "Imagine there are 100 students: 60, 30 and 10.",
+   "Total marks = 60 × 70 + 30 × 60 + 10 × 50.",
+   "That is 4,200 + 1,800 + 500 = 6,500.",
+   "Average = 6,500 ÷ 100 = 65."
+  ],
+  "wrong": {
+   "60": "60 is (70 + 60 + 50) ÷ 3. It ignores that the three groups have different sizes.",
+   "62": "62 gives the big 70-mark group too little weight. The real total is 6,500, not 6,200.",
+   "67": "67 is too high. It does not give enough weight to the 40 students who scored below 70."
+  },
+  "tip": "Pretend the class has 100 students. Then each percent becomes a number of students.",
+  "words": [
+   [
+    "the rest",
+    "all the others"
+   ]
+  ]
+ },
+ "averages-weighted-8": {
+  "answer": "285",
+  "ask": "A library has 510 visitors each Sunday and 240 on each other day. The month has 30 days and starts on a Sunday. We must find the average visitors per day.",
+  "steps": [
+   "Sundays fall on the dates 1, 8, 15, 22 and 29. So there are 5 Sundays.",
+   "Other days = 30 − 5 = 25.",
+   "Sunday visitors = 5 × 510 = 2,550.",
+   "Other day visitors = 25 × 240 = 6,000.",
+   "Total = 2,550 + 6,000 = 8,550.",
+   "Average = 8,550 ÷ 30 = 285."
+  ],
+  "wrong": {
+   "276": "276 comes from counting only 4 Sundays: (4 × 510 + 26 × 240) ÷ 30 = 276.",
+   "280": "280 does not fit any count of Sundays. 5 Sundays give a total of 8,550, which divides to 285.",
+   "375": "375 is (510 + 240) ÷ 2. It treats Sundays and other days as equal in number."
+  },
+  "tip": "Each Sunday is 270 above 240. So 240 + 5 × 270 ÷ 30 = 285.",
+  "words": [
+   [
+    "visitors",
+    "people who come to a place"
+   ]
+  ]
+ },
+ "averages-weighted-9": {
+  "answer": "31 kg",
+  "ask": "A, B and C average 45 kg. A with B averages 40 kg, and B with C averages 43 kg. We must find B’s weight.",
+  "steps": [
+   "A + B + C = 3 × 45 = 135 kg.",
+   "A + B = 2 × 40 = 80 kg.",
+   "B + C = 2 × 43 = 86 kg.",
+   "Add the last two: 80 + 86 = 166. This holds A once, C once and B twice.",
+   "Take away the total of all three: 166 − 135 = 31. Only the extra B is left.",
+   "B weighs 31 kg."
+  ],
+  "wrong": {
+   "37 kg": "37 kg is 80 − 43. It takes the average of B and C away from a total of two people.",
+   "42 kg": "42 kg would make A = 38 and C = 44, so all three would add to 124, not 135.",
+   "34 kg": "34 kg would make A = 46 and C = 52, so all three would add to 132, not 135."
+  },
+  "tip": "Middle person = first pair total + second pair total − total of all three.",
+  "words": [
+   [
+    "weigh",
+    "to have a weight of"
+   ]
+  ]
+ },
+ "averages-weighted-10": {
+  "answer": "3.5 kg",
+  "ask": "Farah buys 2 kg of cashews at ₹800, 3 kg at ₹900 and some at ₹1,200 per kg. Her average price is ₹1,000 per kg. We must find how many kg she bought at ₹1,200.",
+  "steps": [
+   "Each kg at ₹800 is ₹200 below the average. For 2 kg that is 2 × 200 = 400 below.",
+   "Each kg at ₹900 is ₹100 below. For 3 kg that is 3 × 100 = 300 below.",
+   "Total below = 400 + 300 = ₹700.",
+   "Each kg at ₹1,200 is ₹200 above the average.",
+   "The amount above must balance the amount below, so kg needed = 700 ÷ 200 = 3.5 kg."
+  ],
+  "wrong": {
+   "3 kg": "3 kg gives only ₹600 above, which cannot balance ₹700.",
+   "4 kg": "4 kg gives ₹800 above, so the average would be more than ₹1,000.",
+   "2.5 kg": "2.5 kg gives ₹500 above, so the average would stay below ₹1,000."
+  },
+  "tip": "Work with the gaps from the average, not with full prices. The numbers stay small.",
+  "words": [
+   [
+    "cashews",
+    "a kind of nut"
+   ]
+  ]
+ },
+ "averages-consecutive-1": {
+  "answer": "50",
+  "ask": "We must find the average of the first 50 odd numbers, that is 1, 3, 5 and so on.",
+  "steps": [
+   "The nth odd number is 2 × n − 1. So the 50th odd number is 2 × 50 − 1 = 99.",
+   "These numbers go up by equal steps of 2.",
+   "For equal steps, average = (first + last) ÷ 2.",
+   "Average = (1 + 99) ÷ 2 = 50."
+  ],
+  "wrong": {
+   "49": "49 is half of 98. It uses 97 as the last number, but the 50th odd number is 99.",
+   "51": "51 uses 101 as the last number. That would be the 51st odd number.",
+   "99": "99 is the last number itself, not the average."
+  },
+  "tip": "Remember: the average of the first n odd numbers is n. So the answer is 50 at once.",
+  "words": [
+   [
+    "odd numbers",
+    "numbers that cannot be split into two equal whole parts"
+   ]
+  ]
+ },
+ "averages-consecutive-2": {
+  "answer": "51",
+  "ask": "We must find the average of all even numbers from 2 up to 100.",
+  "steps": [
+   "The numbers are 2, 4, 6 and so on up to 100.",
+   "They go up by equal steps of 2.",
+   "So the average is the middle of the first and the last.",
+   "Average = (2 + 100) ÷ 2 = 51."
+  ],
+  "wrong": {
+   "50": "50 is half of 100. It forgets that the list starts at 2, not at 0.",
+   "52": "52 would need a list from 4 to 100, but our list starts at 2.",
+   "49": "49 would need a list ending near 96. Our list ends at 100."
+  },
+  "tip": "The average of the first n even numbers is n + 1. Here n = 50, so the answer is 51.",
+  "words": [
+   [
+    "even numbers",
+    "numbers that can be divided by 2"
+   ]
+  ]
+ },
+ "averages-consecutive-3": {
+  "answer": "31",
+  "ask": "Five odd numbers come one after another and add up to 135. We must find the biggest one.",
+  "steps": [
+   "For equally spaced numbers, the average is the middle number.",
+   "Average = 135 ÷ 5 = 27. So the third number is 27.",
+   "Odd numbers go up by 2.",
+   "The five numbers are 23, 25, 27, 29, 31.",
+   "The largest is 31."
+  ],
+  "wrong": {
+   "27": "27 is the middle number, not the largest.",
+   "29": "29 is only one step above the middle. The largest is two steps above it.",
+   "33": "33 is three steps above 27. That would make a list of seven numbers."
+  },
+  "tip": "Find the middle by dividing the sum by the count, then add 2 for each step up.",
+  "words": [
+   [
+    "consecutive",
+    "coming one after another with no gap"
+   ]
+  ]
+ },
+ "averages-consecutive-4": {
+  "answer": "52.5",
+  "ask": "We must find the average of all numbers from 1 to 100 that are in the 7 times table.",
+  "steps": [
+   "The first multiple of 7 is 7.",
+   "The last one below 100 is 7 × 14 = 98.",
+   "The list 7, 14, 21 and so on goes up by equal steps of 7.",
+   "Average = (first + last) ÷ 2 = (7 + 98) ÷ 2.",
+   "That is 105 ÷ 2 = 52.5."
+  ],
+  "wrong": {
+   "50": "50 is just the middle of 1 to 100. The multiples of 7 do not reach 100 and do not start at 1.",
+   "49": "49 is 7 × 7. The middle of 14 multiples lies between the 7th and the 8th, not on the 7th.",
+   "53.5": "53.5 would need the last number to be 100, but 100 is not a multiple of 7."
+  },
+  "tip": "Always find the true first and last terms before you average them.",
+  "words": [
+   [
+    "multiple",
+    "a number you get by multiplying, like 14 = 7 × 2"
+   ]
+  ]
+ },
+ "averages-consecutive-5": {
+  "answer": "1",
+  "ask": "Five whole numbers in a row have average n. We then add the next two numbers. We must find how much the average goes up.",
+  "steps": [
+   "For numbers in a row, the average is the middle number.",
+   "With 5 numbers, the middle is the 3rd one. So the 3rd number is n.",
+   "With 7 numbers, the middle is the 4th one.",
+   "The 4th number is one more than the 3rd, so it is n + 1.",
+   "The average rises by 1."
+  ],
+  "wrong": {
+   "2": "2 is the count of new numbers. The average moves by half of that.",
+   "7": "7 is the new count of numbers, not the change in the average.",
+   "0": "0 is not possible. The new numbers are bigger than all the old ones, so the average must go up."
+  },
+  "tip": "Test with real numbers: 1 to 5 averages 3, and 1 to 7 averages 4. The rise is 1.",
+  "words": [
+   [
+    "included",
+    "added in"
+   ]
+  ]
+ },
+ "averages-consecutive-6": {
+  "answer": "60",
+  "ask": "Three multiples of 6 come one after another and add up to 162. We must find the biggest.",
+  "steps": [
+   "Numbers like these go up in equal steps of 6.",
+   "So the middle number is the average.",
+   "Middle number = 162 ÷ 3 = 54.",
+   "The three numbers are 54 − 6, 54 and 54 + 6, that is 48, 54, 60.",
+   "The largest is 60."
+  ],
+  "wrong": {
+   "54": "54 is the middle number. The question asks for the largest.",
+   "66": "66 is two steps above the middle. The list has only one step above it.",
+   "56": "56 is 54 + 2. The step here is 6, and 56 is not even a multiple of 6."
+  },
+  "tip": "Divide the sum by 3 to get the middle, then add one step.",
+  "words": [
+   [
+    "multiple",
+    "a number in the times table of another number"
+   ]
+  ]
+ },
+ "averages-consecutive-7": {
+  "answer": "20",
+  "ask": "A child adds page numbers starting from 1 but skips one page. The sum is 575. We must find the skipped page. The number of pages is not given.",
+  "steps": [
+   "The sum of 1 to n is n × (n + 1) ÷ 2.",
+   "The full sum must be a little more than 575.",
+   "For 34 pages the full sum is 34 × 35 ÷ 2 = 595.",
+   "The missed page = 595 − 575 = 20.",
+   "Check: 33 pages give only 561, which is too small. 35 pages give 630, so the gap would be 55, more than 35. So only 34 pages works.",
+   "The missed page is 20."
+  ],
+  "wrong": {
+   "14": "14 would need a full sum of 589, and no count of pages adds up to 589.",
+   "25": "25 would need a full sum of 600, which is not a sum of the form 1 to n.",
+   "34": "34 would need a full sum of 609, which also cannot happen."
+  },
+  "tip": "Find the first full sum above the given total. The difference is the missing page.",
+  "words": [
+   [
+    "misses",
+    "leaves out"
+   ]
+  ]
+ },
+ "averages-consecutive-8": {
+  "answer": "54",
+  "ask": "We must find the average of all numbers with two digits that divide exactly by 4.",
+  "steps": [
+   "Two-digit numbers run from 10 to 99.",
+   "The first one that divides by 4 is 12.",
+   "The last one is 96.",
+   "These numbers go up in equal steps of 4.",
+   "Average = (12 + 96) ÷ 2 = 54."
+  ],
+  "wrong": {
+   "52": "52 is (8 + 96) ÷ 2. It starts at 8, but 8 has only one digit.",
+   "50": "50 is near the middle of 1 to 100. It does not use the true first and last numbers.",
+   "56": "56 is (12 + 100) ÷ 2. It ends at 100, which has three digits."
+  },
+  "tip": "For equal steps you need only the first and the last number. No long adding is needed.",
+  "words": [
+   [
+    "divisible",
+    "can be divided with nothing left over"
+   ]
+  ]
+ },
+ "averages-consecutive-9": {
+  "answer": "27",
+  "ask": "Nine odd numbers in a row have an average of 35. We must find the smallest.",
+  "steps": [
+   "In equally spaced numbers, the average is the middle number.",
+   "With 9 numbers, the middle is the 5th one. So the 5th number is 35.",
+   "The smallest is 4 places before it.",
+   "Each step for odd numbers is 2, so go back 4 × 2 = 8.",
+   "Smallest = 35 − 8 = 27."
+  ],
+  "wrong": {
+   "31": "31 is only 2 steps below 35. That is the smallest of five numbers, not nine.",
+   "26": "26 is an even number, so it cannot be in a list of odd numbers.",
+   "19": "19 is 8 steps below 35. It goes back over the whole list instead of half of it."
+  },
+  "tip": "From the middle of 9 numbers there are 4 steps to each end. The list runs from 27 to 43.",
+  "words": [
+   [
+    "smallest",
+    "the least one"
+   ]
+  ]
+ },
+ "averages-consecutive-10": {
+  "answer": "39",
+  "ask": "There are eight odd numbers in a row. The first and last add up to 64. We must find the last one.",
+  "steps": [
+   "From the first to the eighth number there are 7 steps.",
+   "Each step is 2, so the largest = smallest + 7 × 2 = smallest + 14.",
+   "We know smallest + largest = 64.",
+   "If the sum is 64 and the gap is 14, the larger number is (64 + 14) ÷ 2.",
+   "Largest = 78 ÷ 2 = 39."
+  ],
+  "wrong": {
+   "32": "32 is half of 64. That is the middle of the list, not the largest.",
+   "41": "41 would make the smallest 27, and 27 + 41 = 68, not 64.",
+   "46": "46 is even, so it cannot be one of these odd numbers."
+  },
+  "tip": "Larger number = (sum + difference) ÷ 2. Here the list is 25 to 39.",
+  "words": [
+   [
+    "add up to",
+    "give this total"
+   ]
+  ]
+ },
+ "averages-cricket-1": {
+  "answer": "40",
+  "ask": "A batter scores 88 in the 17th innings and the average goes up by 3. We must find the new average.",
+  "steps": [
+   "Before this game there were 16 innings.",
+   "The 88 runs must give the new average to the 17th innings.",
+   "They must also give 3 extra runs to each of the 16 old innings: 16 × 3 = 48.",
+   "So the new average = 88 − 48 = 40."
+  ],
+  "wrong": {
+   "37": "37 is the old average, since 40 − 3 = 37. The question asks for the new one.",
+   "43": "43 is 3 more than the new average. It adds the rise one extra time.",
+   "45": "45 would mean an old average of 42. Then the new one is (16 × 42 + 88) ÷ 17, which is about 44.7, not 45."
+  },
+  "tip": "New average = score − (innings before × rise).",
+  "words": [
+   [
+    "innings",
+    "one turn of batting"
+   ]
+  ]
+ },
+ "averages-cricket-2": {
+  "answer": "85",
+  "ask": "A bowler’s average is 12.4 runs per wicket. He then takes 5 wickets for 26 runs and the average drops to 12. We must find how many wickets he had before.",
+  "steps": [
+   "Bowling average = runs given ÷ wickets. Call the old number of wickets w.",
+   "Old runs = 12.4 × w.",
+   "The new average = 12.4 − 0.4 = 12.",
+   "New runs = old runs + 26, and new wickets = w + 5.",
+   "So 12.4w + 26 = 12 × (w + 5) = 12w + 60.",
+   "This gives 0.4w = 34, so w = 34 ÷ 0.4 = 85."
+  ],
+  "wrong": {
+   "80": "80 wickets give 992 + 26 = 1,018 runs for 85 wickets, which is not an average of 12.",
+   "75": "75 wickets give 930 + 26 = 956 runs for 80 wickets, which is 11.95, not 12.",
+   "90": "90 is the number of wickets after the match, 85 + 5. The question asks for the number before."
+  },
+  "tip": "The 5 new wickets came at 26 runs, but at 12 each they could cost 60. The 34 runs saved ÷ 0.4 = 85.",
+  "words": [
+   [
+    "wicket",
+    "getting one batter out"
+   ]
+  ]
+ },
+ "averages-cricket-3": {
+  "answer": "6.25",
+  "ask": "A team has played 10 overs at 3.2 runs an over. It needs 282 runs in 50 overs. We must find the run rate needed for the rest.",
+  "steps": [
+   "Runs scored so far = 3.2 × 10 = 32.",
+   "Runs still needed = 282 − 32 = 250.",
+   "Overs left = 50 − 10 = 40.",
+   "Needed rate = 250 ÷ 40 = 6.25 runs an over."
+  ],
+  "wrong": {
+   "6": "6 an over for 40 overs gives only 240 runs, which is 10 short.",
+   "6.5": "6.5 an over gives 260 runs, which is more than needed.",
+   "6.75": "6.75 an over gives 270 runs, 20 more than needed."
+  },
+  "tip": "Always take away the runs made and the overs used first, then divide.",
+  "words": [
+   [
+    "over",
+    "a set of 6 balls"
+   ],
+   [
+    "run rate",
+    "runs scored in each over"
+   ]
+  ]
+ },
+ "averages-cricket-4": {
+  "answer": "174",
+  "ask": "A batter averages 50 in 40 innings. The best score is 172 more than the worst. Without these two, the average is 48. We must find the best score.",
+  "steps": [
+   "Total of 40 innings = 40 × 50 = 2,000.",
+   "Without two scores there are 38 innings. Their total = 38 × 48 = 1,824.",
+   "So highest + lowest = 2,000 − 1,824 = 176.",
+   "We also know highest − lowest = 172.",
+   "Highest = (176 + 172) ÷ 2 = 174."
+  ],
+  "wrong": {
+   "172": "172 is the difference between the two scores. It is the highest only if the lowest is 0, but the lowest is 2.",
+   "165": "165 is less than the gap of 172, so the lowest score would be below zero.",
+   "180": "180 is more than 176, the sum of both scores. That is not possible."
+  },
+  "tip": "With sum and difference known, the bigger number = (sum + difference) ÷ 2.",
+  "words": [
+   [
+    "innings",
+    "one turn of batting"
+   ]
+  ]
+ },
+ "averages-cricket-5": {
+  "answer": "16",
+  "ask": "A batter averages 45. Then he scores 0 twice and the average falls to 40. We must find the number of innings before these two.",
+  "steps": [
+   "Call the old number of innings n. Old total = 45 × n.",
+   "Two zeros add no runs, so the total stays 45n.",
+   "Now there are n + 2 innings with average 40.",
+   "So 45n = 40 × (n + 2) = 40n + 80.",
+   "Then 5n = 80, so n = 16."
+  ],
+  "wrong": {
+   "18": "18 is the number of innings after the two zeros. The question asks for the number before.",
+   "14": "14 innings give 630 runs, and 630 ÷ 16 is less than 40.",
+   "9": "9 innings give 405 runs, and 405 ÷ 11 is about 36.8, not 40."
+  },
+  "tip": "The two zeros are 2 × 40 = 80 short. Each old innings had 5 spare runs, so 80 ÷ 5 = 16.",
+  "words": [
+   [
+    "out for 0",
+    "got out without scoring a run"
+   ]
+  ]
+ },
+ "averages-cricket-6": {
+  "answer": "34.25",
+  "ask": "A player averages 38.9 over 10 innings. In the first 6 he averaged 42. We must find his average in the last 4.",
+  "steps": [
+   "Total runs in 10 innings = 10 × 38.9 = 389.",
+   "Runs in the first 6 innings = 6 × 42 = 252.",
+   "Runs in the last 4 = 389 − 252 = 137.",
+   "Average of the last 4 = 137 ÷ 4 = 34.25."
+  ],
+  "wrong": {
+   "35.8": "35.8 is 38.9 − 3.1, the same gap taken the other way. It treats both parts as equal in size.",
+   "35.25": "35.25 would give 141 runs in the last 4, and the total would be 393, not 389.",
+   "45.67": "45.67 comes from dividing the 137 runs by 3 instead of 4."
+  },
+  "tip": "The first six are 3.1 above the average, 18.6 in all. Share that over 4: 38.9 − 4.65 = 34.25.",
+  "words": [
+   [
+    "innings",
+    "one turn of batting"
+   ]
+  ]
+ },
+ "averages-cricket-7": {
+  "answer": "7",
+  "ask": "A team needs 180 runs in 20 overs and has 100 after 12. It plans 15 an over in the last 3 overs. We must find the rate needed in the 5 overs before those.",
+  "steps": [
+   "Runs still needed = 180 − 100 = 80.",
+   "Overs left = 20 − 12 = 8. These are 5 overs and then 3 overs.",
+   "Runs planned in the last 3 = 3 × 15 = 45.",
+   "Runs needed in the 5 overs = 80 − 45 = 35.",
+   "Rate = 35 ÷ 5 = 7 runs an over."
+  ],
+  "wrong": {
+   "10": "10 is 80 ÷ 8, the rate over all 8 overs. It ignores the plan for the last 3.",
+   "8": "8 would give 40 runs in 5 overs, making 185 in all, which is more than needed.",
+   "16": "16 is 80 ÷ 5. It forgets the 45 runs expected at the end."
+  },
+  "tip": "First remove the runs planned for the end, then share the rest over the remaining overs.",
+  "words": [
+   [
+    "expects",
+    "thinks it will happen"
+   ]
+  ]
+ },
+ "averages-cricket-8": {
+  "answer": "71",
+  "ask": "A bowler has 24 wickets at an average of 20. He takes 5 more wickets and the average becomes 19. We must find the runs given in that match.",
+  "steps": [
+   "Runs = average × wickets.",
+   "Runs before = 24 × 20 = 480.",
+   "Wickets after the match = 24 + 5 = 29.",
+   "Runs after = 29 × 19 = 551.",
+   "Runs in that match = 551 − 480 = 71."
+  ],
+  "wrong": {
+   "95": "95 is 5 × 19. It gives only the new wickets at the new average and forgets the old 24 wickets falling by 1.",
+   "76": "76 is 4 × 19. It uses 4 wickets, but he took 5.",
+   "100": "100 is 5 × 20, the old average. At that rate the average would stay at 20."
+  },
+  "tip": "Runs = 5 × 19 − 24 × 1 = 95 − 24 = 71.",
+  "words": [
+   [
+    "improves",
+    "gets better, which for a bowler means lower"
+   ]
+  ]
+ },
+ "averages-cricket-9": {
+  "answer": "59",
+  "ask": "Ten players average 26 runs. The captain scores 30 more than the average of all 11. We must find the captain’s score.",
+  "steps": [
+   "Total of the ten players = 10 × 26 = 260.",
+   "Call the team average x. The captain scored x + 30.",
+   "Team total = 11 × x. So 260 + x + 30 = 11x.",
+   "This gives 290 = 10x, so x = 29.",
+   "Captain’s score = 29 + 30 = 59."
+  ],
+  "wrong": {
+   "56": "56 is 26 + 30. It adds 30 to the average of the ten, not of the whole team.",
+   "86": "86 is 26 + 30 + 30. It adds 30 two times.",
+   "29": "29 is the team average. The captain scored 30 more than that."
+  },
+  "tip": "The extra 30 is shared by the other 10, raising their 26 by 3. So average = 29 and captain = 59.",
+  "words": [
+   [
+    "captain",
+    "leader of the team"
+   ]
+  ]
+ },
+ "averages-cricket-10": {
+  "answer": "84",
+  "ask": "A batter wants an average of exactly 60 over five matches, out once in each. Four scores are 48, 72, 35 and 61. We must find the fifth.",
+  "steps": [
+   "Out once in each match means 5 dismissals, so we divide by 5.",
+   "Total needed = 5 × 60 = 300.",
+   "Runs so far = 48 + 72 + 35 + 61 = 216.",
+   "Fifth score = 300 − 216 = 84."
+  ],
+  "wrong": {
+   "54": "54 is 216 ÷ 4, the average so far. Adding it keeps the average at 54.",
+   "60": "60 gives a total of 276, so the average would be only 55.2.",
+   "96": "96 gives a total of 312, so the average would be 62.4, above 60."
+  },
+  "tip": "Add the gaps from 60: −12, +12, −25, +1 make −24. So the last score is 60 + 24 = 84.",
+  "words": [
+   [
+    "series",
+    "a set of matches"
+   ]
+  ]
+ },
+ "averages-1": {
+  "answer": "48",
+  "ask": "11 numbers average 36. The first six average 33 and the last six average 41. We must find the sixth number.",
+  "steps": [
+   "Total of all 11 = 11 × 36 = 396.",
+   "Total of the first six = 6 × 33 = 198.",
+   "Total of the last six = 6 × 41 = 246.",
+   "The sixth number is in both groups. 198 + 246 = 444 counts it twice.",
+   "So the sixth number = 444 − 396 = 48."
+  ],
+  "wrong": {
+   "42": "42 does not fit. The other ten numbers would then make 444 − 2 × 42 = 360, and 360 + 42 = 402, not 396.",
+   "44": "44 gives the same check total of 400, which is more than 396.",
+   "52": "52 gives only 392 for all eleven, which is less than 396."
+  },
+  "tip": "Middle number = both group totals − total of all. The shared number is counted twice.",
+  "words": [
+   [
+    "sixth",
+    "number 6 in the list"
+   ]
+  ]
+ },
+ "averages-2": {
+  "answer": "60.5 kg",
+  "ask": "30 students average 45 kg. With the teacher, the average goes up by 0.5 kg. We must find the teacher’s weight.",
+  "steps": [
+   "Total weight of students = 30 × 45 = 1,350 kg.",
+   "With the teacher there are 31 people.",
+   "New average = 45 + 0.5 = 45.5 kg.",
+   "New total = 31 × 45.5 = 1,410.5 kg.",
+   "Teacher’s weight = 1,410.5 − 1,350 = 60.5 kg."
+  ],
+  "wrong": {
+   "58.5 kg": "58.5 kg would give a total of 1,408.5, which is less than 1,410.5.",
+   "60 kg": "60 kg is 45 + 30 × 0.5. It forgets that the teacher also counts in the 31.",
+   "62 kg": "62 kg would give a total of 1,412, so the average would rise by more than 0.5 kg."
+  },
+  "tip": "Teacher = old average + (new count × rise) = 45 + 31 × 0.5 = 60.5.",
+  "words": [
+   [
+    "included",
+    "added in"
+   ]
+  ]
+ },
+ "averages-3": {
+  "answer": "48.9",
+  "ask": "20 numbers were said to average 48. One number, 64, was read as 46 by mistake. We must find the true average.",
+  "steps": [
+   "The wrong total = 20 × 48 = 960.",
+   "The true number is bigger than the used one by 64 − 46 = 18.",
+   "So the true total = 960 + 18 = 978.",
+   "True average = 978 ÷ 20 = 48.9."
+  ],
+  "wrong": {
+   "47.1": "47.1 takes 0.9 away. The number was read too small, so we must add.",
+   "48.5": "48.5 adds 0.5, which fits an error of 10, not 18.",
+   "49.8": "49.8 adds 1.8, which is 18 ÷ 10. There are 20 numbers, not 10."
+  },
+  "tip": "Change in average = error ÷ count = 18 ÷ 20 = 0.9.",
+  "words": [
+   [
+    "misread",
+    "read wrongly"
+   ]
+  ]
+ },
+ "averages-4": {
+  "answer": "46",
+  "ask": "A batter scores 90 in the 12th innings and the average goes up by 4. We must find the new average.",
+  "steps": [
+   "Before this there were 11 innings. Call the old average a.",
+   "Old total = 11a. New total = 11a + 90.",
+   "The new average is a + 4 over 12 innings.",
+   "So 11a + 90 = 12 × (a + 4) = 12a + 48.",
+   "This gives a = 90 − 48 = 42.",
+   "New average = 42 + 4 = 46."
+  ],
+  "wrong": {
+   "42": "42 is the old average. We need to add the rise of 4.",
+   "44": "44 gives an old average of 40 and a total of 440 + 90 = 530, which over 12 is about 44.2, not 44.",
+   "50": "50 is 46 + 4. It adds the rise one time too many."
+  },
+  "tip": "New average = 90 − 11 × 4 = 46.",
+  "words": [
+   [
+    "raises",
+    "makes higher"
+   ]
+  ]
+ },
+ "averages-5": {
+  "answer": "32",
+  "ask": "Five even numbers in a row have an average of 28. We must find the biggest.",
+  "steps": [
+   "In equally spaced numbers, the average is the middle number.",
+   "So the third number is 28.",
+   "Even numbers go up by 2.",
+   "The five numbers are 24, 26, 28, 30, 32.",
+   "The largest is 32."
+  ],
+  "wrong": {
+   "30": "30 is only one step above the middle. There are two numbers above it.",
+   "34": "34 is three steps above 28. That would be a list of seven numbers.",
+   "36": "36 is four steps above 28. It goes up the whole length of the list from the middle."
+  },
+  "tip": "Largest = average + 2 × 2 for five even numbers.",
+  "words": [
+   [
+    "consecutive",
+    "coming one after another"
+   ]
+  ]
+ }
+}

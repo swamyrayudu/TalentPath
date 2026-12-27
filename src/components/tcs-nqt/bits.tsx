@@ -2,22 +2,44 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { ArrowRight, Check, ChevronDown, ExternalLink, Play } from 'lucide-react';
+import { ArrowRight, Check, ChevronDown, ExternalLink, Play, Star } from 'lucide-react';
 
 import { useSheetProgress } from '@/components/dsa/use-sheet-progress';
-import type { FormulaLink, NqtFormula, NqtTable, NqtVideo, Priority } from '@/lib/tcs-nqt/types';
+import type { FormulaLink, Level, NqtFormula, NqtTable, NqtVideo, Stars } from '@/lib/tcs-nqt/types';
 
-const PRIORITY: Record<Priority, { label: string; tone: string }> = {
-  must: { label: 'Must do', tone: 'border-rose-500/40 text-rose-600 dark:text-rose-400' },
-  high: { label: 'Important', tone: 'border-amber-500/40 text-amber-600 dark:text-amber-400' },
-  good: { label: 'Good to know', tone: 'border-emerald-500/40 text-emerald-600 dark:text-emerald-400' },
+const LEVELS: Record<Level, { label: string; tone: string }> = {
+  easy: { label: 'Easy', tone: 'border-emerald-500/40 text-emerald-700 dark:text-emerald-400' },
+  medium: { label: 'Medium', tone: 'border-amber-500/40 text-amber-700 dark:text-amber-400' },
+  hard: { label: 'Hard', tone: 'border-rose-500/40 text-rose-600 dark:text-rose-400' },
 };
 
-export function PriorityBadge({ priority }: { priority: Priority }) {
-  const { label, tone } = PRIORITY[priority];
+export function LevelBadge({ level }: { level: Level }) {
+  const { label, tone } = LEVELS[level];
+  return <span className={`shrink-0 rounded-full border px-2 py-0.5 text-[11px] font-medium ${tone}`}>{label}</span>;
+}
+
+/** Importance for the exam, 1 to 5. `small` shows one star and the number. */
+export function StarRating({ stars, small = false }: { stars: Stars; small?: boolean }) {
   return (
-    <span className={`shrink-0 rounded-full border px-2 py-0.5 text-[11px] font-medium ${tone}`}>
-      {label}
+    <span
+      role="img"
+      aria-label={`Importance ${stars} of 5`}
+      title={`Importance ${stars} of 5`}
+      className="inline-flex shrink-0 items-center gap-0.5 text-xs tabular-nums text-muted-foreground"
+    >
+      {small ? (
+        <>
+          {stars}
+          <Star className="size-3 fill-amber-500 text-amber-500" />
+        </>
+      ) : (
+        [1, 2, 3, 4, 5].map((n) => (
+          <Star
+            key={n}
+            className={`size-3.5 ${n <= stars ? 'fill-amber-500 text-amber-500' : 'text-muted-foreground/40'}`}
+          />
+        ))
+      )}
     </span>
   );
 }
@@ -102,9 +124,13 @@ export function RowLink({
 }
 
 /** The parts of a topic as compact links with their ticks. */
-export function PartLinks({ parts }: { parts: { key: string; href: string; title: string }[] }) {
+export function PartLinks({
+  parts,
+}: {
+  parts: { key: string; href: string; title: string; stars?: Stars; level?: Level }[];
+}) {
   return (
-    <ul className="grid gap-x-4 sm:grid-cols-2 lg:grid-cols-3">
+    <ul className="grid gap-x-6 sm:grid-cols-2">
       {parts.map((part) => (
         <li key={part.href}>
           <Link
@@ -112,7 +138,9 @@ export function PartLinks({ parts }: { parts: { key: string; href: string; title
             className="flex items-center gap-2.5 rounded-lg px-2 py-2 text-sm transition-colors hover:bg-muted"
           >
             <DoneTick progressKey={part.key} />
-            <span className="min-w-0 leading-snug">{part.title}</span>
+            <span className="min-w-0 flex-1 leading-snug">{part.title}</span>
+            {part.level && <span className="shrink-0 text-xs text-muted-foreground">{LEVELS[part.level].label}</span>}
+            {part.stars && <StarRating stars={part.stars} small />}
           </Link>
         </li>
       ))}
@@ -195,7 +223,9 @@ export function VideoCard({ video }: { video: NqtVideo }) {
   );
 }
 
-export function DataTable({ table }: { table: NqtTable }) {
+/** Numbers sit on the right. With `text`, every column starts on the left. */
+export function DataTable({ table, text = false }: { table: NqtTable; text?: boolean }) {
+  const align = (column: number) => (column && !text ? 'text-right' : 'text-left');
   return (
     <div className="mt-3 overflow-x-auto rounded-xl border">
       <table className="w-full text-sm tabular-nums">
@@ -207,7 +237,7 @@ export function DataTable({ table }: { table: NqtTable }) {
         <thead>
           <tr className="border-b bg-muted/40">
             {table.head.map((h, i) => (
-              <th key={h} className={`px-3 py-2 font-medium ${i ? 'text-right' : 'text-left'}`}>
+              <th key={h} className={`px-3 py-2 font-medium ${align(i)}`}>
                 {h}
               </th>
             ))}
@@ -217,7 +247,7 @@ export function DataTable({ table }: { table: NqtTable }) {
           {table.rows.map((row) => (
             <tr key={row[0]} className="border-b last:border-0">
               {row.map((cell, i) => (
-                <td key={i} className={`px-3 py-2 ${i ? 'text-right' : 'text-left'}`}>
+                <td key={i} className={`px-3 py-2 ${align(i)}`}>
                   {cell}
                 </td>
               ))}

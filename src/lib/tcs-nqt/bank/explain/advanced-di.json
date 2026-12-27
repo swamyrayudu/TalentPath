@@ -1,0 +1,899 @@
+{
+ "advanced-di-tables-1": {
+  "answer": "53",
+  "ask": "The table shows repairs by three centres. We need Pune’s June figure.",
+  "steps": [
+   "Look at the Pune row: April 42, May 55, June unknown, Total 150.",
+   "Add the known months: 42 + 55 = 97.",
+   "Subtract from the total: 150 − 97 = 53.",
+   "Pune repaired 53 laptops in June."
+  ],
+  "wrong": {
+   "97": "97 is the sum of April and May, not June.",
+   "43": "43 is a slip of 10 in the subtraction.",
+   "63": "63 is also a slip of 10: 42 + 55 + 63 = 160, not 150."
+  },
+  "tip": "Missing value = total − known values. Check by adding the row again.",
+  "words": [
+   [
+    "missing",
+    "not shown"
+   ]
+  ]
+ },
+ "advanced-di-tables-2": {
+  "answer": "148",
+  "ask": "We need the May total for all three centres. It is missing in the last row.",
+  "steps": [
+   "Look at the Total row: April 115, May unknown, June 161, grand total 424.",
+   "Add the known months: 115 + 161 = 276.",
+   "Subtract from the grand total: 424 − 276 = 148.",
+   "All centres repaired 148 laptops in May."
+  ],
+  "wrong": {
+   "103": "103 is 55 + 48. It forgets the missing Kochi value for May.",
+   "263": "263 is 148 + 115. It does not remove April: 424 − 161 = 263.",
+   "138": "138 is a slip of 10 in the subtraction."
+  },
+  "tip": "Use the total row. It is faster than finding each cell.",
+  "words": [
+   [
+    "grand total",
+    "the total of everything"
+   ]
+  ]
+ },
+ "advanced-di-tables-3": {
+  "answer": "26",
+  "ask": "Jaipur’s April value is missing. We need June minus April.",
+  "steps": [
+   "Jaipur row: April unknown, May 48, June 61, Total 144.",
+   "April = 144 − 48 − 61 = 35.",
+   "June is 61.",
+   "Difference = 61 − 35 = 26.",
+   "Jaipur repaired 26 more in June."
+  ],
+  "wrong": {
+   "13": "13 is 61 − 48, June minus May.",
+   "35": "35 is April itself, not the difference.",
+   "16": "16 is a slip of 10 in the subtraction: 61 − 35 is 26."
+  },
+  "tip": "Find the missing cell first, then compare the months asked.",
+  "words": [
+   [
+    "how many more",
+    "the difference"
+   ]
+  ]
+ },
+ "advanced-di-tables-4": {
+  "answer": "30%",
+  "ask": "Find Jaipur’s share of all April repairs.",
+  "steps": [
+   "Jaipur in April = 144 − 48 − 61 = 35.",
+   "All April repairs = 115 (from the total row).",
+   "Share = 35 ÷ 115 × 100.",
+   "That is about 30.4%.",
+   "So the answer is about 30%."
+  ],
+  "wrong": {
+   "24%": "24% is 35 ÷ 144, the share of April within Jaipur.",
+   "37%": "37% is 42 ÷ 115, Pune’s share of April.",
+   "33%": "33% is Kochi’s share: 38 ÷ 115."
+  },
+  "tip": "“Of all April repairs” means divide by the April total.",
+  "words": [
+   [
+    "about",
+    "nearly, rounded"
+   ]
+  ]
+ },
+ "advanced-di-tables-5": {
+  "answer": "36%",
+  "ask": "Four cities have some missing figures. Find the overall qualified percentage.",
+  "steps": [
+   "Nagpur qualified = 35% of 400 = 140.",
+   "Indore appeared = 126 ÷ 42 × 100 = 300. Mysuru qualified 120.",
+   "Surat qualified = 28% of 550 = 154.",
+   "Total qualified = 140 + 126 + 120 + 154 = 540.",
+   "Total appeared = 400 + 300 + 250 + 550 = 1,500.",
+   "540 ÷ 1,500 × 100 = 36%."
+  ],
+  "wrong": {
+   "38.25%": "38.25% is the simple average of the four percentages. The cities are of different sizes.",
+   "45%": "45% is 540 ÷ 1,200. It leaves Indore’s 300 people out of the total appeared.",
+   "27.6%": "27.6% does not fit: 27.6% of 1,500 is 414, but 540 qualified."
+  },
+  "tip": "Always add people first, then take the percentage.",
+  "words": [
+   [
+    "appeared",
+    "took the test"
+   ]
+  ]
+ },
+ "advanced-di-tables-6": {
+  "answer": "37.6%",
+  "ask": "24 more people qualify in Surat. Find the new overall percentage.",
+  "steps": [
+   "Before, 540 of 1,500 people qualified (from the question before).",
+   "New qualified = 540 + 24 = 564.",
+   "Appeared stays 1,500.",
+   "564 ÷ 1,500 × 100 = 37.6%.",
+   "The new percentage is 37.6%."
+  ],
+  "wrong": {
+   "40.4%": "40.4% adds Surat’s own rise (24 of 550, about 4.4%) to the overall 36%.",
+   "39.3%": "39.3% is the simple average of the four city percentages after the change.",
+   "36.6%": "36.6% would mean only 9 more people qualified."
+  },
+  "tip": "24 ÷ 1,500 = 1.6%. Add it to 36%.",
+  "words": [
+   [
+    "complaint",
+    "saying something is wrong"
+   ]
+  ]
+ },
+ "advanced-di-tables-7": {
+  "answer": "52%",
+  "ask": "Kota sends 500 people. Find its pass percentage so that all five cities show 40%.",
+  "steps": [
+   "New total appeared = 1,500 + 500 = 2,000.",
+   "40% of 2,000 = 800 must qualify.",
+   "The four cities already have 540.",
+   "Kota needs 800 − 540 = 260.",
+   "260 ÷ 500 × 100 = 52%."
+  ],
+  "wrong": {
+   "44%": "44% is 40 plus 4, taken as the old gap. But Kota is much smaller than the other group, so it must do more.",
+   "40%": "40% would keep the total below 40%, since the others are at 36%.",
+   "56%": "56% would give 280, making 820 in all, which is 41%."
+  },
+  "tip": "Gap is 4% of 1,500 = 60 people. Kota needs 40% of 500 = 200 plus 60.",
+  "words": [
+   [
+    "exactly",
+    "no more and no less"
+   ]
+  ]
+ },
+ "advanced-di-tables-8": {
+  "answer": "₹35,280",
+  "ask": "Fill the missing values and find the average pay of all employees.",
+  "steps": [
+   "Testing total = 24 × 35 = 840 thousand.",
+   "Support employees = 1,008 ÷ 28 = 36.",
+   "Sales total = 25 × 36 = 900. Design total is 780.",
+   "All pay = 840 + 1,008 + 780 + 900 = 3,528 thousand.",
+   "All employees = 24 + 36 + 15 + 25 = 100.",
+   "Average = 3,528 ÷ 100 = 35.28 thousand, that is ₹35,280."
+  ],
+  "wrong": {
+   "₹37,750": "37,750 is the simple average of 35, 28, 52 and 36. Departments are not the same size.",
+   "₹33,000": "33,000 is the simple average of the three printed pay values, without Design.",
+   "₹38,520": "38,520 does not fit: it would need a total pay of 3,852 thousand."
+  },
+  "tip": "Total pay ÷ total people, never the average of averages.",
+  "words": [
+   [
+    "average pay",
+    "total pay divided by number of people"
+   ]
+  ]
+ },
+ "advanced-di-tables-9": {
+  "answer": "It falls by ₹3,000",
+  "ask": "Design hires 5 people at ₹40,000. Find the change in the Design average.",
+  "steps": [
+   "Old average = 780 ÷ 15 = 52 thousand.",
+   "New pay added = 5 × 40 = 200 thousand.",
+   "New total = 780 + 200 = 980.",
+   "New people = 15 + 5 = 20.",
+   "New average = 980 ÷ 20 = 49 thousand.",
+   "It falls by ₹3,000."
+  ],
+  "wrong": {
+   "It falls by ₹6,000": "₹6,000 takes the middle of 52 and 40, which is 46. The groups have 15 and 5 people.",
+   "It falls by ₹12,000": "₹12,000 is 52 − 40. Only new people earn 40, not the whole team.",
+   "It falls by ₹4,000": "₹4,000 would mean an average of 48, a total of 960, but it is 980."
+  },
+  "tip": "5 new people are 1/4 of 20. The fall is 1/4 of 12 thousand.",
+  "words": [
+   [
+    "hire",
+    "give a job to"
+   ]
+  ]
+ },
+ "advanced-di-tables-10": {
+  "answer": "4%",
+  "ask": "Sales pay rises 10% and Support pay 5%. Find the percentage rise of the company’s total pay.",
+  "steps": [
+   "Sales total = 25 × 36 = 900 thousand. 10% of it = 90.",
+   "Support total = 1,008. 5% of it = 50.4.",
+   "Total rise = 140.4.",
+   "Old company total = 3,528.",
+   "140.4 ÷ 3,528 × 100 is about 3.98%.",
+   "That is about 4%."
+  ],
+  "wrong": {
+   "7.5%": "7.5% is the average of 10% and 5%. It ignores the two departments with no rise.",
+   "10%": "10% is the rise for Sales only.",
+   "15%": "15% adds 10% and 5%, but percentages of different amounts cannot be added."
+  },
+  "tip": "Estimate: 140 out of 3,500 is 4%.",
+  "words": [
+   [
+    "rise",
+    "increase"
+   ]
+  ]
+ },
+ "advanced-di-charts-1": {
+  "answer": "₹7,500",
+  "ask": "The bar chart shows books sold. PageTurn’s price is ₹250. Find the extra money in February over January.",
+  "steps": [
+   "PageTurn sold 120 in January and 150 in February.",
+   "Difference = 150 − 120 = 30 books.",
+   "Money = 30 × 250.",
+   "That is ₹7,500."
+  ],
+  "wrong": {
+   "₹37,500": "37,500 is all of February’s money: 150 × 250.",
+   "₹30,000": "30,000 is all of January’s money: 120 × 250.",
+   "₹67,500": "67,500 adds both months: 30,000 + 37,500."
+  },
+  "tip": "Find the difference in books first, then multiply once.",
+  "words": [
+   [
+    "collect",
+    "receive money"
+   ]
+  ]
+ },
+ "advanced-di-charts-2": {
+  "answer": "₹50,000",
+  "ask": "Find the January money of both shops together.",
+  "steps": [
+   "PageTurn sold 120 books at ₹250.",
+   "120 × 250 = 30,000.",
+   "BookNest sold 100 books at ₹200.",
+   "100 × 200 = 20,000.",
+   "Total = ₹50,000."
+  ],
+  "wrong": {
+   "₹44,000": "44,000 is 220 × 200. It uses the BookNest price for all books.",
+   "₹55,000": "55,000 is 220 × 250. It uses the PageTurn price for all books.",
+   "₹49,500": "49,500 is 220 × 225, the average of the prices. The shops sold different numbers."
+  },
+  "tip": "Each shop has its own price, so calculate each one.",
+  "words": [
+   [
+    "earn",
+    "get money from selling"
+   ]
+  ]
+ },
+ "advanced-di-charts-3": {
+  "answer": "40%",
+  "ask": "Find the percentage fall in PageTurn’s sales from February to March.",
+  "steps": [
+   "February = 150 and March = 90.",
+   "Fall = 150 − 90 = 60.",
+   "Percentage fall = fall ÷ old value × 100.",
+   "60 ÷ 150 × 100 = 40%."
+  ],
+  "wrong": {
+   "60%": "60% is what is left (90 of 150), not what fell. Also 60 is the number of books.",
+   "66.7%": "66.7% is 60 ÷ 90. It divides by the new value.",
+   "30%": "30% is 60 ÷ 200, a wrong base. Divide by 150."
+  },
+  "tip": "A change is always measured from the old value.",
+  "words": [
+   [
+    "fall",
+    "go down"
+   ]
+  ]
+ },
+ "advanced-di-charts-4": {
+  "answer": "54%",
+  "ask": "Find PageTurn’s share of all April book sales.",
+  "steps": [
+   "April: PageTurn 140, BookNest 120.",
+   "Total = 140 + 120 = 260.",
+   "Share = 140 ÷ 260 × 100.",
+   "That is about 53.8%, so about 54%."
+  ],
+  "wrong": {
+   "28%": "28% is 140 out of 500, the total of PageTurn’s four months. It is not an April share.",
+   "46%": "46% is BookNest’s share: 120 ÷ 260.",
+   "117%": "117% compares PageTurn with BookNest: 140 ÷ 120. It is not a share of the total."
+  },
+  "tip": "A share of a total can never be more than 100%.",
+  "words": [
+   [
+    "share",
+    "part of the whole"
+   ]
+  ]
+ },
+ "advanced-di-charts-5": {
+  "answer": "39.3%",
+  "ask": "The pie chart shows a hostel’s spending. Food goes up 20% and the rest stays. Find food’s new share.",
+  "steps": [
+   "Take the old total as 100 parts. Food is 35 parts.",
+   "A 20% rise on 35 is 7 parts.",
+   "New food = 42 parts.",
+   "New total = 100 + 7 = 107 parts.",
+   "Share = 42 ÷ 107 × 100, which is about 39.3%."
+  ],
+  "wrong": {
+   "42.0%": "42.0% forgets that the total also grows from 100 to 107.",
+   "55.0%": "55.0% adds 20 points to the 35, but the rise is 20% of 35.",
+   "32.7%": "32.7% is 35 ÷ 107. It grows the total but not the food."
+  },
+  "tip": "When one part grows, the total grows by the same amount.",
+  "words": [
+   [
+    "share",
+    "part of the whole"
+   ]
+  ]
+ },
+ "advanced-di-charts-6": {
+  "answer": "₹16,920",
+  "ask": "Solar panels cut the power cost by 45% and cost ₹9,000 a month. Find the monthly saving. The roof area is not needed.",
+  "steps": [
+   "Power is 8% of the pie, and the total is ₹7,20,000.",
+   "Power cost = 8% of 7,20,000 = ₹57,600.",
+   "Cut = 45% of 57,600 = ₹25,920.",
+   "Pay the panel company ₹9,000.",
+   "Saving = 25,920 − 9,000 = ₹16,920."
+  ],
+  "wrong": {
+   "₹25,920": "25,920 is the cut in the bill. It forgets the ₹9,000 fee.",
+   "₹22,680": "22,680 takes 55% of the power bill, the part still to be paid, as the saving and then subtracts the fee.",
+   "₹34,920": "34,920 adds the fee to the saving: 25,920 + 9,000 = 34,920."
+  },
+  "tip": "Work out the rupee value of the slice first.",
+  "words": [
+   [
+    "saving",
+    "money not spent"
+   ]
+  ]
+ },
+ "advanced-di-charts-7": {
+  "answer": "14.4°",
+  "ask": "Repairs money is split among three jobs 3 : 4 : 5. Find painting’s angle in the pie.",
+  "steps": [
+   "Repairs is 12% of the whole spending.",
+   "The ratio 3 : 4 : 5 has 12 parts. Painting has 4 parts.",
+   "Painting = 4/12 of 12% = 4% of the total.",
+   "A full circle is 360°, so 1% is 3.6°.",
+   "4 × 3.6° = 14.4°."
+  ],
+  "wrong": {
+   "43.2°": "43.2° is the angle of all repairs: 12 × 3.6.",
+   "120°": "120° is 4/12 of the whole circle. It forgets that painting is only part of repairs.",
+   "10.8°": "10.8° is the angle of plumbing, the 3 parts."
+  },
+  "tip": "1% of a pie is 3.6 degrees.",
+  "words": [
+   [
+    "slice",
+    "one part of the pie"
+   ]
+  ]
+ },
+ "advanced-di-charts-8": {
+  "answer": "20%",
+  "ask": "Nova’s share went from 25% in 2022 to 30% in 2023. Find the percentage rise.",
+  "steps": [
+   "Read the Nova line: 2022 is 25 and 2023 is 30.",
+   "Rise in points = 30 − 25 = 5.",
+   "Percentage rise = 5 ÷ old value × 100.",
+   "5 ÷ 25 × 100 = 20%.",
+   "So the share rose by 20%."
+  ],
+  "wrong": {
+   "5%": "5% is the rise in points, not the percentage rise.",
+   "16.7%": "16.7% is 5 ÷ 30. It divides by the new value.",
+   "25%": "25% is the old share itself, not the rise."
+  },
+  "tip": "A share going up 5 points from 25 is a 20% rise.",
+  "words": [
+   [
+    "points",
+    "the plain difference between two percentages"
+   ]
+  ]
+ },
+ "advanced-di-charts-9": {
+  "answer": "It rose by 12.5%",
+  "ask": "Total phones rose from 40 lakh to 50 lakh. Find the change in Nova phones from 2023 to 2024.",
+  "steps": [
+   "2023 Nova share is 30%: 30% of 40 lakh = 12 lakh.",
+   "2024 Nova share is 27%: 27% of 50 lakh = 13.5 lakh.",
+   "Change = 13.5 − 12 = 1.5 lakh more.",
+   "Percentage = 1.5 ÷ 12 × 100 = 12.5%.",
+   "The number rose by 12.5%."
+  ],
+  "wrong": {
+   "It fell by 10%": "A 10% fall comes from 30 to 27, the share only. The total grew too.",
+   "It fell by 3%": "3% fall is the drop in points, 30 − 27.",
+   "It rose by 25%": "25% is the rise of the total market, not of Nova."
+  },
+  "tip": "A lower share can still mean more phones if the total is bigger.",
+  "words": [
+   [
+    "lakh",
+    "one hundred thousand"
+   ]
+  ]
+ },
+ "advanced-di-charts-10": {
+  "answer": "93.75%",
+  "ask": "Compare Nova’s 2024 money with Zento’s, using phone prices.",
+  "steps": [
+   "In 2024 Nova has 27% and Zento 36% of the same total.",
+   "Money = number × price.",
+   "Nova: 27 × 15 = 405.",
+   "Zento: 36 × 12 = 432.",
+   "405 ÷ 432 × 100 = 93.75%."
+  ],
+  "wrong": {
+   "75%": "75% is 27 ÷ 36. It ignores the prices.",
+   "125%": "125% is 15 ÷ 12. It ignores the numbers sold.",
+   "106.7%": "106.7% is 432 ÷ 405. It compares Zento with Nova, the wrong way round."
+  },
+  "tip": "The same total cancels out, so use the percentages directly.",
+  "words": [
+   [
+    "revenue",
+    "money received from sales"
+   ]
+  ]
+ },
+ "advanced-di-caselets-1": {
+  "answer": "84",
+  "ask": "A canteen sold 240 plates: 40% thali, 25% dosa, the rest biryani. Find the biryani plates.",
+  "steps": [
+   "All plates make 100%.",
+   "Biryani = 100 − 40 − 25 = 35%.",
+   "35% of 240 = 35 × 240 ÷ 100.",
+   "That is 84 plates."
+  ],
+  "wrong": {
+   "156": "156 is the number of thali and dosa plates: 96 + 60.",
+   "60": "60 is the number of dosa plates, 25% of 240.",
+   "96": "96 is the number of thali plates, 40% of 240."
+  },
+  "tip": "Find the missing percentage first, then take it of the total.",
+  "words": [
+   [
+    "rest",
+    "what is left"
+   ]
+  ]
+ },
+ "advanced-di-caselets-2": {
+  "answer": "₹20,760",
+  "ask": "We need the total money from all 240 plates on Monday.",
+  "steps": [
+   "Thali plates: 40% of 240 = 96. Money: 96 × 80 = 7,680.",
+   "Dosa plates: 25% of 240 = 60. Money: 60 × 50 = 3,000.",
+   "Biryani plates: 84. Money: 84 × 120 = 10,080.",
+   "Total: 7,680 + 3,000 + 10,080 = 20,760.",
+   "The canteen collected ₹20,760."
+  ],
+  "wrong": {
+   "₹20,000": "20,000 is a rough guess. The exact sum is 20,760.",
+   "₹17,760": "17,760 is 7,680 + 10,080. It leaves out the dosa money.",
+   "₹10,680": "10,680 is 7,680 + 3,000. It leaves out the biryani money."
+  },
+  "tip": "Make a small table with plates, price and money.",
+  "words": [
+   [
+    "collect",
+    "receive"
+   ]
+  ]
+ },
+ "advanced-di-caselets-3": {
+  "answer": "49%",
+  "ask": "Find biryani’s share of Monday’s money, not of plates.",
+  "steps": [
+   "Biryani money = 84 × 120 = 10,080.",
+   "Total money = 20,760.",
+   "Share = 10,080 ÷ 20,760 × 100.",
+   "That is about 48.6%, so about 49%."
+  ],
+  "wrong": {
+   "35%": "35% is biryani’s share of plates.",
+   "37%": "37% is thali’s share of money: 7,680 ÷ 20,760.",
+   "14%": "14% is the share of the dosa money: 3,000 ÷ 20,760."
+  },
+  "tip": "Check what the question measures: plates or money.",
+  "words": [
+   [
+    "about",
+    "close to"
+   ]
+  ]
+ },
+ "advanced-di-caselets-4": {
+  "answer": "₹480",
+  "ask": "On Tuesday 12 people changed from thali to biryani. Find the extra money.",
+  "steps": [
+   "A thali costs ₹80 and a biryani ₹120.",
+   "Each person who changes pays 120 − 80 = 40 more.",
+   "12 people pay 12 × 40 = 480 more.",
+   "The canteen collected ₹480 more."
+  ],
+  "wrong": {
+   "₹1,440": "1,440 is 12 × 120. It forgets that these people no longer buy a thali.",
+   "₹960": "960 is 12 × 80, only the thali money that is lost.",
+   "₹840": "840 is 12 × 70. It takes the difference between biryani and dosa, 120 − 50."
+  },
+  "tip": "Only the price difference matters when people switch.",
+  "words": [
+   [
+    "switch",
+    "change from one to another"
+   ]
+  ]
+ },
+ "advanced-di-caselets-5": {
+  "answer": "300",
+  "ask": "A company of 700 has three offices with linked sizes. Find the Chennai size.",
+  "steps": [
+   "Let Noida have n people.",
+   "Chennai has 25% more: 1.25n.",
+   "Kolkata has 80 fewer: n − 80.",
+   "Total: 1.25n + n + n − 80 = 700.",
+   "3.25n = 780, so n = 240.",
+   "Chennai = 1.25 × 240 = 300."
+  ],
+  "wrong": {
+   "240": "240 is the Noida office.",
+   "160": "160 is the Kolkata office.",
+   "400": "400 does not fit: Noida would be 320 and the total would be 960."
+  },
+  "tip": "Make the office that others are compared with equal to n.",
+  "words": [
+   [
+    "fewer",
+    "less in number"
+   ]
+  ]
+ },
+ "advanced-di-caselets-6": {
+  "answer": "50%",
+  "ask": "Find the percentage of women in Kolkata.",
+  "steps": [
+   "Offices: Chennai 300, Noida 240, Kolkata 160.",
+   "Chennai women = 40% of 300 = 120.",
+   "Noida women = 35% of 240 = 84.",
+   "Kolkata women = 284 − 120 − 84 = 80.",
+   "80 ÷ 160 × 100 = 50%."
+  ],
+  "wrong": {
+   "40.6%": "40.6% is the share of women in the whole company: 284 ÷ 700.",
+   "28.2%": "28.2% is 80 ÷ 284, Kolkata’s part of all women.",
+   "37.5%": "37.5% is the average of 40% and 35%, which is not about Kolkata."
+  },
+  "tip": "Find the women left after the other offices, then divide by the Kolkata staff.",
+  "words": [
+   [
+    "staff",
+    "the people who work there"
+   ]
+  ]
+ },
+ "advanced-di-caselets-7": {
+  "answer": "92",
+  "ask": "20 people, 8 of them women, move from Noida to Kolkata. Find the men in Kolkata after that.",
+  "steps": [
+   "Kolkata has 160 people, 80 of them women.",
+   "So Kolkata has 160 − 80 = 80 men now.",
+   "Of the 20 movers, 20 − 8 = 12 are men.",
+   "New men = 80 + 12 = 92."
+  ],
+  "wrong": {
+   "88": "88 adds the 8 women movers to the men.",
+   "100": "100 adds all 20 movers as men.",
+   "72": "72 subtracts 8: 80 − 8 = 72."
+  },
+  "tip": "Keep a small table of men and women in each office.",
+  "words": [
+   [
+    "move",
+    "go to another place"
+   ]
+  ]
+ },
+ "advanced-di-caselets-8": {
+  "answer": "₹78,600",
+  "ask": "The dairy sells milk, curd and paneer. Find the money from all three in a day.",
+  "steps": [
+   "Milk sold: one fourth of 1,200 = 300 litres. 300 × 56 = 16,800.",
+   "Left: 900 litres. Curd uses one third: 300 litres = 300 kg.",
+   "Curd money: 300 × 70 = 21,000.",
+   "Paneer uses 600 litres: 600 ÷ 5 = 120 kg.",
+   "Paneer money: 120 × 340 = 40,800.",
+   "Total: 16,800 + 21,000 + 40,800 = 78,600."
+  ],
+  "wrong": {
+   "₹78,800": "78,800 is a slip of 200 in adding the three amounts.",
+   "₹2,41,800": "2,41,800 treats 600 litres as 600 kg of paneer: 600 × 340 = 2,04,000.",
+   "₹57,600": "57,600 is 16,800 + 40,800. It leaves out the curd."
+  },
+  "tip": "“One third of what is left” means one third of 900, not of 1,200.",
+  "words": [
+   [
+    "paneer",
+    "fresh white cheese made from milk"
+   ]
+  ]
+ },
+ "advanced-di-caselets-9": {
+  "answer": "Curd",
+  "ask": "Find which product earns most from one litre of milk.",
+  "steps": [
+   "Milk: 1 litre sells at ₹56.",
+   "Curd: 1 litre gives 1 kg, which sells at ₹70.",
+   "Paneer: 5 litres give 1 kg, sold at ₹340.",
+   "So 1 litre in paneer brings 340 ÷ 5 = ₹68.",
+   "The biggest is ₹70, so curd earns the most."
+  ],
+  "wrong": {
+   "Paneer": "340 is the price of 1 kg of paneer, but that needs 5 litres. Per litre it is 68.",
+   "Milk": "Milk brings only ₹56 per litre, the smallest.",
+   "Curd and paneer equally": "Curd and paneer give 70 and 68, which are not equal."
+  },
+  "tip": "Always turn the price into money per litre before comparing.",
+  "words": [
+   [
+    "bring in",
+    "earn"
+   ]
+  ]
+ },
+ "advanced-di-caselets-10": {
+  "answer": "It goes up by ₹300",
+  "ask": "150 litres move from paneer to curd. Find the change in money.",
+  "steps": [
+   "Paneer lost: 150 ÷ 5 = 30 kg.",
+   "Money lost: 30 × 340 = 10,200.",
+   "Curd gained: 150 kg.",
+   "Money gained: 150 × 70 = 10,500.",
+   "Change: 10,500 − 10,200 = 300 more.",
+   "It goes up by ₹300."
+  ],
+  "wrong": {
+   "It goes down by ₹300": "Down by 300 gets the sign wrong. Curd earns more per litre than paneer.",
+   "It goes up by ₹10,500": "10,500 is only the new curd money. The lost paneer money must be taken away.",
+   "It goes down by ₹40,500": "40,500 treats 150 litres as 150 kg of paneer, worth 51,000, and takes it from the curd money of 10,500."
+  },
+  "tip": "Per litre gain is 70 − 68 = 2, and 2 × 150 = 300.",
+  "words": [
+   [
+    "meant for",
+    "planned to be used for"
+   ]
+  ]
+ },
+ "advanced-di-1": {
+  "answer": "R",
+  "ask": "The table gives units and prices. Find the product that earned most in 2025.",
+  "steps": [
+   "Money = units × price.",
+   "P: 500 × 50 = 25,000.",
+   "Q: 540 × 80 = 43,200.",
+   "R: 400 × 120 = 48,000.",
+   "R earned the most."
+  ],
+  "wrong": {
+   "P": "P sold many units, but at a low price it earned only 25,000.",
+   "Q": "Q sold the most units (540), but earned 43,200, less than R.",
+   "P and Q equally": "P and Q earn 25,000 and 43,200, which are not equal."
+  },
+  "tip": "Most units does not mean most money. Multiply by price.",
+  "words": [
+   [
+    "earned",
+    "got money"
+   ]
+  ]
+ },
+ "advanced-di-2": {
+  "answer": "18.6%",
+  "ask": "Find the percentage growth of total money from 2024 to 2025.",
+  "steps": [
+   "2024: P 400 × 50 = 20,000, Q 600 × 80 = 48,000, R 250 × 120 = 30,000.",
+   "2024 total = 98,000.",
+   "2025 total = 25,000 + 43,200 + 48,000 = 1,16,200.",
+   "Growth = 1,16,200 − 98,000 = 18,200.",
+   "18,200 ÷ 98,000 × 100 is about 18.6%."
+  ],
+  "wrong": {
+   "15.7%": "15.7% is 18,200 ÷ 1,16,200. It divides by the new total.",
+   "15.2%": "15.2% is the rise in units, from 1,250 to 1,440.",
+   "22.4%": "22.4% does not fit: 22.4% of 98,000 is about 21,950, not 18,200."
+  },
+  "tip": "Growth is always divided by the old value.",
+  "words": [
+   [
+    "revenue",
+    "money from sales"
+   ]
+  ]
+ },
+ "advanced-di-3": {
+  "answer": "41.3%",
+  "ask": "Find R’s share of the 2025 money.",
+  "steps": [
+   "2025 money: P 25,000, Q 43,200, R 48,000.",
+   "Total = 1,16,200.",
+   "Share of R = 48,000 ÷ 1,16,200 × 100.",
+   "That is about 41.3%."
+  ],
+  "wrong": {
+   "37.2%": "37.2% is Q’s share: 43,200 ÷ 1,16,200.",
+   "43.5%": "43.5% of 1,16,200 is more than 50,000, but R earned only 48,000.",
+   "30.6%": "30.6% is R’s share in 2024: 30,000 ÷ 98,000."
+  },
+  "tip": "R is a bit under half. Check the order of size.",
+  "words": [
+   [
+    "share",
+    "part of the total"
+   ]
+  ]
+ },
+ "advanced-di-4": {
+  "answer": "31.1%",
+  "ask": "Four zones have people appeared and percent passed. Find the overall pass percent.",
+  "steps": [
+   "North: 30% of 1,200 = 360.",
+   "South: 24% of 1,500 = 360.",
+   "East: 40% of 800 = 320.",
+   "West: 36% of 1,000 = 360.",
+   "Passed = 1,400 and appeared = 4,500.",
+   "1,400 ÷ 4,500 × 100 is about 31.1%."
+  ],
+  "wrong": {
+   "32.5%": "32.5% is the simple average of the four percents. The zones have different sizes.",
+   "33.0%": "33.0% is the middle of 30 and 36, not a count of people.",
+   "34.2%": "34.2% does not fit: 34.2% of 4,500 is about 1,539, not 1,400."
+  },
+  "tip": "Add people, then find the percent.",
+  "words": [
+   [
+    "qualified",
+    "passed"
+   ]
+  ]
+ },
+ "advanced-di-5": {
+  "answer": "South",
+  "ask": "Find the zone with the most people who did not pass.",
+  "steps": [
+   "Did not pass = 100% − pass percent.",
+   "North: 70% of 1,200 = 840.",
+   "South: 76% of 1,500 = 1,140.",
+   "East: 60% of 800 = 480. West: 64% of 1,000 = 640.",
+   "The biggest is South."
+  ],
+  "wrong": {
+   "North": "North has 840, less than South’s 1,140.",
+   "East": "East has only 480, the smallest.",
+   "West": "West has 640, well below South."
+  },
+  "tip": "South has the most people and the lowest pass rate, so it wins without much work.",
+  "words": [
+   [
+    "candidates",
+    "people taking the test"
+   ]
+  ]
+ },
+ "advanced-di-6": {
+  "answer": "120",
+  "ask": "North wants East’s pass percent. Find how many more North people must pass.",
+  "steps": [
+   "East passed 40%.",
+   "North appeared 1,200.",
+   "40% of 1,200 = 480.",
+   "North has 30% of 1,200 = 360 now.",
+   "Extra = 480 − 360 = 120."
+  ],
+  "wrong": {
+   "100": "100 does not fit: 460 out of 1,200 is about 38.3%.",
+   "150": "150 would give 510, which is 42.5%, too high.",
+   "80": "80 would give 440, about 36.7%, too low."
+  },
+  "tip": "The gap is 10% of 1,200, which is 120.",
+  "words": [
+   [
+    "match",
+    "become equal to"
+   ]
+  ]
+ },
+ "advanced-di-7": {
+  "answer": "9",
+  "ask": "Find how many hours A worked on Tuesday.",
+  "steps": [
+   "Look at row A: Monday 8, Wednesday 7, Total 24.",
+   "Add the known days: 8 + 7 = 15.",
+   "Subtract from the total: 24 − 15 = 9.",
+   "So A logged 9 hours on Tuesday."
+  ],
+  "wrong": {
+   "7": "7 is A’s Wednesday figure.",
+   "8": "8 is A’s Monday figure.",
+   "10": "10 would make the total 25, not 24."
+  },
+  "tip": "Missing value = total minus the known values.",
+  "words": [
+   [
+    "logged",
+    "recorded"
+   ]
+  ]
+ },
+ "advanced-di-8": {
+  "answer": "Wednesday",
+  "ask": "Add each day’s hours for all developers and find the busiest day.",
+  "steps": [
+   "First fill the gaps. A on Tuesday = 24 − 15 = 9.",
+   "B on Monday = 22 − 15 = 7. C on Wednesday = 25 − 15 = 10.",
+   "Monday: 8 + 7 + 5 = 20.",
+   "Tuesday: 9 + 6 + 10 = 25.",
+   "Wednesday: 7 + 9 + 10 = 26.",
+   "Wednesday is the biggest."
+  ],
+  "wrong": {
+   "Monday": "Monday has only 20 hours, the lowest.",
+   "Tuesday": "Tuesday has 25, one less than Wednesday.",
+   "Monday and Tuesday equally": "Monday and Tuesday have 20 and 25, so they are not equal."
+  },
+  "tip": "Check: the three day totals must equal 24 + 22 + 25 = 71.",
+  "words": [
+   [
+    "overall",
+    "for everyone together"
+   ]
+  ],
+  "rules": [
+   "advanced-di/tables/missing-value"
+  ]
+ },
+ "advanced-di-9": {
+  "answer": "35%",
+  "ask": "Find B’s part of all Monday hours.",
+  "steps": [
+   "B’s row: Monday is missing, Tuesday 6, Wednesday 9, total 22.",
+   "B on Monday = 22 − 6 − 9 = 7.",
+   "Monday total = 8 + 7 + 5 = 20.",
+   "Share = 7 ÷ 20 × 100 = 35%."
+  ],
+  "wrong": {
+   "30%": "30% would be 6 hours out of 20.",
+   "40%": "40% is A’s share: 8 ÷ 20.",
+   "25%": "25% is C’s share: 5 ÷ 20."
+  },
+  "tip": "Find the missing cell before finding the share.",
+  "words": [
+   [
+    "share",
+    "part of the total"
+   ]
+  ]
+ }
+}

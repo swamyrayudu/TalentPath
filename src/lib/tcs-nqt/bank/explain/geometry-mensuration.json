@@ -1,0 +1,1454 @@
+{
+ "geometry-mensuration-triangles-1": {
+  "answer": "80°",
+  "ask": "The three angles of a triangle are like 2, 3 and 4 parts. We must find the biggest angle.",
+  "steps": [
+   "The three angles of any triangle add up to 180°.",
+   "Total parts = 2 + 3 + 4 = 9.",
+   "One part = 180 ÷ 9 = 20°.",
+   "The biggest angle has 4 parts, so it is 4 × 20 = 80°."
+  ],
+  "wrong": {
+   "60°": "60° is 3 × 20. That is the middle angle, not the largest.",
+   "90°": "90° is half of 180°. It would be right only if the biggest share were equal to the other two together, but 4 is less than 2 + 3.",
+   "100°": "100° is 5 parts. No angle here has 5 parts."
+  },
+  "tip": "Ratio questions: add the parts, divide the total by that, then multiply by the part you need.",
+  "words": [
+   [
+    "ratio",
+    "how two or more amounts compare"
+   ]
+  ]
+ },
+ "geometry-mensuration-triangles-2": {
+  "answer": "84 cm²",
+  "ask": "A triangle has sides 13 cm, 14 cm and 15 cm. No height is given. We must find its area.",
+  "steps": [
+   "When all three sides are known, use Heron’s formula: area = √(s(s − a)(s − b)(s − c)).",
+   "Here s is half the perimeter: (13 + 14 + 15) ÷ 2 = 21.",
+   "s − a = 21 − 13 = 8, s − b = 21 − 14 = 7, s − c = 21 − 15 = 6.",
+   "Multiply: 21 × 8 × 7 × 6 = 7,056.",
+   "√7,056 = 84, so the area is 84 cm²."
+  ],
+  "wrong": {
+   "91 cm²": "91 cm² is 13 × 14 ÷ 2. That works only if the sides 13 and 14 meet at a right angle.",
+   "90 cm²": "90 cm² does not fit. Its square is 8,100, but Heron’s formula gives 7,056.",
+   "105 cm²": "105 cm² is 14 × 15 ÷ 2. It treats 14 and 15 as base and height, which they are not."
+  },
+  "tip": "Remember it: the 13, 14, 15 triangle has area 84. Its height on the side 14 is 12.",
+  "words": [
+   [
+    "area",
+    "the space inside a shape"
+   ]
+  ]
+ },
+ "geometry-mensuration-triangles-3": {
+  "answer": "7 m",
+  "ask": "A 25 m ladder touches a wall at a height of 24 m. We must find how far the bottom of the ladder is from the wall.",
+  "steps": [
+   "The wall, the ground and the ladder make a right triangle. The ladder is the longest side.",
+   "So distance² + 24² = 25².",
+   "distance² = 625 − 576 = 49.",
+   "distance = √49 = 7 m."
+  ],
+  "wrong": {
+   "1 m": "1 m is 25 − 24. Sides of a right triangle cannot be simply subtracted. Subtract their squares.",
+   "5 m": "5 m does not fit, because 5² + 24² = 601, not 625.",
+   "9 m": "9 m does not fit, because 9² + 24² = 657, which is more than 625."
+  },
+  "tip": "Learn 7, 24, 25 as a ready set. If the longest side is 25 and another side is 24, the third side is 7.",
+  "words": [
+   [
+    "foot of the ladder",
+    "the bottom end that rests on the ground"
+   ]
+  ]
+ },
+ "geometry-mensuration-triangles-4": {
+  "answer": "10",
+  "ask": "A regular polygon has all sides and all angles equal. Each inside angle is 144°. We must find the number of sides.",
+  "steps": [
+   "At each corner, inside angle + outside angle = 180°.",
+   "So each outside angle = 180 − 144 = 36°.",
+   "All the outside angles of any polygon add up to 360°.",
+   "Number of sides = 360 ÷ 36 = 10."
+  ],
+  "wrong": {
+   "8": "8 sides give an inside angle of 135°, because 360 ÷ 8 = 45.",
+   "9": "9 sides give an inside angle of 140°, because 360 ÷ 9 = 40.",
+   "12": "12 sides give an inside angle of 150°, because 360 ÷ 12 = 30."
+  },
+  "tip": "Always switch to the outside angle first. It makes the sum very short.",
+  "words": [
+   [
+    "polygon",
+    "a flat shape with straight sides; regular = all sides and angles are equal"
+   ]
+  ]
+ },
+ "geometry-mensuration-triangles-5": {
+  "answer": "2 m",
+  "ask": "A 10 m ladder starts with its bottom 6 m from a wall. The bottom is pulled 2 m more. We must find how far the top comes down.",
+  "steps": [
+   "The ladder, wall and ground make a right triangle. The ladder stays 10 m all the time.",
+   "At first, height = √(10² − 6²) = √64 = 8 m.",
+   "The new distance of the bottom = 6 + 2 = 8 m.",
+   "New height = √(10² − 8²) = √36 = 6 m.",
+   "The top slides down 8 − 6 = 2 m."
+  ],
+  "wrong": {
+   "1 m": "1 m would leave the top at 7 m. Then 7² + 8² = 113, but the ladder gives only 100.",
+   "3 m": "3 m would leave the top at 5 m. Then 5² + 8² = 89, not 100.",
+   "4 m": "4 m would leave the top at 4 m. Then 4² + 8² = 80, not 100."
+  },
+  "tip": "This is the 6, 8, 10 triangle turned around. The two short sides just swap, so the answer is 8 − 6.",
+  "words": [
+   [
+    "leans",
+    "rests in a slanting way"
+   ]
+  ]
+ },
+ "geometry-mensuration-triangles-6": {
+  "answer": "13 m",
+  "ask": "Two poles of 6 m and 11 m stand 12 m apart. A wire joins the two tops. We must find the length of the wire.",
+  "steps": [
+   "Draw a flat line from the top of the short pole to the tall pole. Its length is 12 m.",
+   "Above this line, the tall pole has 11 − 6 = 5 m left.",
+   "The flat line, the 5 m part and the wire make a right triangle.",
+   "Wire² = 12² + 5² = 144 + 25 = 169.",
+   "Wire = √169 = 13 m."
+  ],
+  "wrong": {
+   "12 m": "12 m is only the flat gap between the poles. The wire slants, so it is longer.",
+   "17 m": "17 m is 12 + 5. A straight wire is shorter than going along two sides.",
+   "15 m": "15 m does not fit, because 15² = 225 but 12² + 5² = 169."
+  },
+  "tip": "Use only the difference of the heights. The 5, 12, 13 set then gives the answer at once.",
+  "words": [
+   [
+    "level ground",
+    "flat ground"
+   ]
+  ]
+ },
+ "geometry-mensuration-triangles-7": {
+  "answer": "13",
+  "ask": "Two sides of a triangle are 7 cm and 12 cm. The third side is a whole number. We must count how many values it can take.",
+  "steps": [
+   "Any two sides of a triangle together must be longer than the third side.",
+   "So the third side is less than 7 + 12 = 19.",
+   "It is also more than 12 − 7 = 5.",
+   "So it can be 6, 7, 8 and so on up to 18.",
+   "Count them: 18 − 6 + 1 = 13."
+  ],
+  "wrong": {
+   "12": "12 comes from 18 − 6 without adding 1.",
+   "14": "14 counts one end, 5 or 19, by mistake. With such a side the triangle becomes a flat line.",
+   "15": "15 counts both 5 and 19, which cannot make a triangle."
+  },
+  "tip": "Quick way: the count is 2 × smaller side − 1. Here 2 × 7 − 1 = 13.",
+  "words": [
+   [
+    "whole number",
+    "a number with no fraction or decimal part"
+   ]
+  ]
+ },
+ "geometry-mensuration-triangles-8": {
+  "answer": "120 cm²",
+  "ask": "A right triangle has a total boundary of 60 cm and its longest side is 26 cm. We must find its area.",
+  "steps": [
+   "The two shorter sides add up to 60 − 26 = 34.",
+   "In a right triangle, their squares add up to 26² = 676.",
+   "Now (a + b)² = a² + b² + 2ab, so 34² = 676 + 2ab.",
+   "1,156 − 676 = 480, so 2ab = 480 and ab = 240.",
+   "Area = ab ÷ 2 = 120 cm². (The sides are 10 and 24.)"
+  ],
+  "wrong": {
+   "240 cm²": "240 cm² is 10 × 24 without halving. A triangle is half of a rectangle.",
+   "130 cm²": "130 cm² is 10 × 26 ÷ 2. The longest side 26 is not used as base or height.",
+   "144 cm²": "144 cm² does not fit. It needs ab = 288, but the two facts give ab = 240."
+  },
+  "tip": "Spot 10, 24, 26. It is the 5, 12, 13 set made double.",
+  "words": [
+   [
+    "perimeter",
+    "the total length around a shape"
+   ]
+  ]
+ },
+ "geometry-mensuration-triangles-9": {
+  "answer": "12",
+  "ask": "In a polygon, the inside angles together are 5 times the outside angles together. We must find the number of sides.",
+  "steps": [
+   "The outside angles of any polygon add up to 360°.",
+   "So the inside angles add up to 5 × 360 = 1,800°.",
+   "The inside angles also add up to (n − 2) × 180°, where n is the number of sides.",
+   "So n − 2 = 1,800 ÷ 180 = 10.",
+   "n = 10 + 2 = 12."
+  ],
+  "wrong": {
+   "10": "10 is the value of n − 2. The 2 still has to be added.",
+   "11": "11 sides give inside angles of 9 × 180 = 1,620°, not 1,800°.",
+   "7": "7 sides give inside angles of 5 × 180 = 900°, which is only 2.5 times 360°."
+  },
+  "tip": "Shortcut: if the inside total is k times the outside total, the sides are 2k + 2."
+ },
+ "geometry-mensuration-triangles-10": {
+  "answer": "1 : 8",
+  "ask": "A fence parallel to one side cuts off a small triangle at a corner. Its sides are one-third of the big ones. We must compare the small area with the remaining area.",
+  "steps": [
+   "A line parallel to one side makes a small triangle of the same shape as the big one.",
+   "The sides are in the ratio 1 : 3.",
+   "Areas are in the ratio of the squares of the sides: 1² : 3² = 1 : 9.",
+   "So if the whole field is 9 parts, the small triangle is 1 part.",
+   "The rest is 9 − 1 = 8 parts. The ratio is 1 : 8."
+  ],
+  "wrong": {
+   "1 : 3": "1 : 3 compares the sides, not the areas.",
+   "1 : 9": "1 : 9 compares the small triangle with the whole field, not with the rest.",
+   "1 : 2": "1 : 2 comes from taking 1 part against the other 2 parts of the length. Area does not grow like length."
+  },
+  "tip": "Read the last words carefully. “The rest” means whole minus small.",
+  "words": [
+   [
+    "parallel",
+    "lines that never meet; the rest = what is left"
+   ]
+  ]
+ },
+ "geometry-mensuration-quadrilaterals-1": {
+  "answer": "180 cm²",
+  "ask": "A rectangle has a boundary of 56 cm and a length of 18 cm. We must find its area.",
+  "steps": [
+   "Perimeter = 2 × (length + breadth).",
+   "So length + breadth = 56 ÷ 2 = 28.",
+   "Breadth = 28 − 18 = 10 cm.",
+   "Area = length × breadth = 18 × 10 = 180 cm²."
+  ],
+  "wrong": {
+   "190 cm²": "190 cm² would need a breadth of about 10.6 cm, but the breadth is 10 cm.",
+   "160 cm²": "160 cm² is 16 × 10. It uses the wrong length.",
+   "200 cm²": "200 cm² is 20 × 10. The length is 18, not 20."
+  },
+  "tip": "Halve the perimeter first. Then one subtraction gives the other side.",
+  "words": [
+   [
+    "breadth",
+    "width, the shorter side"
+   ]
+  ]
+ },
+ "geometry-mensuration-quadrilaterals-2": {
+  "answer": "72 cm²",
+  "ask": "The line from one corner of a square to the opposite corner is 12 cm. We must find the area of the square.",
+  "steps": [
+   "Let the side be a. The diagonal and two sides make a right triangle.",
+   "So a² + a² = 12² = 144.",
+   "2a² = 144, so a² = 72.",
+   "The area of a square is a², so it is 72 cm²."
+  ],
+  "wrong": {
+   "144 cm²": "144 cm² is 12². That treats the diagonal as the side.",
+   "36 cm²": "36 cm² is 6². It halves the diagonal and then squares it, which gives only half the area.",
+   "64 cm²": "64 cm² is 8². A side of 8 has a diagonal of about 11.3 cm, not 12."
+  },
+  "tip": "Area of a square = diagonal² ÷ 2. No need to find the side.",
+  "words": [
+   [
+    "diagonal",
+    "a line joining two opposite corners"
+   ]
+  ]
+ },
+ "geometry-mensuration-quadrilaterals-3": {
+  "answer": "40 cm",
+  "ask": "A rhombus has all four sides equal. Its two cross lines are 16 cm and 12 cm. We must find the total boundary.",
+  "steps": [
+   "The two diagonals cut each other in half, at a right angle.",
+   "The half lengths are 16 ÷ 2 = 8 and 12 ÷ 2 = 6.",
+   "These two halves and one side make a right triangle.",
+   "Side² = 8² + 6² = 100, so the side is 10 cm.",
+   "Perimeter = 4 × 10 = 40 cm."
+  ],
+  "wrong": {
+   "28 cm": "28 cm is 16 + 12. That only adds the diagonals, which are not sides.",
+   "48 cm": "48 cm is 4 × 12. It takes a diagonal as the side.",
+   "56 cm": "56 cm is 2 × (16 + 12). That is the rectangle formula used on diagonals."
+  },
+  "tip": "Half the diagonals, then use 6, 8, 10.",
+  "words": [
+   [
+    "rhombus",
+    "a shape with four equal sides, like a leaning square"
+   ]
+  ]
+ },
+ "geometry-mensuration-quadrilaterals-4": {
+  "answer": "264 m²",
+  "ask": "A park is 30 m by 20 m. A path 3 m wide runs all around inside it. We must find the area of the path only.",
+  "steps": [
+   "Area of the whole park = 30 × 20 = 600 m².",
+   "The path takes 3 m from both ends, so take away 6 m from each side.",
+   "Inner part = 24 m by 14 m.",
+   "Inner area = 24 × 14 = 336 m².",
+   "Path = 600 − 336 = 264 m²."
+  ],
+  "wrong": {
+   "336 m²": "336 m² is the area of the inner grass part, not of the path.",
+   "300 m²": "300 m² is 3 × 100, the width times the full outer perimeter. It counts the four corners twice.",
+   "150 m²": "150 m² is 3 × 50. It takes only one length and one breadth."
+  },
+  "tip": "Path inside: subtract twice the width. Path outside: add twice the width.",
+  "words": [
+   [
+    "inside the edge",
+    "the path is part of the park"
+   ]
+  ]
+ },
+ "geometry-mensuration-quadrilaterals-5": {
+  "answer": "₹11,520",
+  "ask": "A floor of 12 m by 9 m needs carpet. The carpet roll is only 75 cm wide and is sold by length at ₹80 a metre. We must find the cost.",
+  "steps": [
+   "Floor area = 12 × 9 = 108 m².",
+   "Carpet width 75 cm = 0.75 m.",
+   "The carpet must cover the same area, so length × 0.75 = 108.",
+   "Length = 108 ÷ 0.75 = 144 m.",
+   "Cost = 144 × 80 = ₹11,520."
+  ],
+  "wrong": {
+   "₹8,640": "₹8,640 is 108 × 80. It pays ₹80 per square metre, but the price is per metre of length.",
+   "₹6,480": "₹6,480 is 81 × 80. It multiplies 108 by 0.75 instead of dividing.",
+   "₹14,400": "₹14,400 is 180 × 80. That needs 180 m of carpet, which is more than the floor needs."
+  },
+  "tip": "A narrow carpet means the length is more than the area number. So divide by 0.75.",
+  "words": [
+   [
+    "a metre",
+    "for each metre of length"
+   ]
+  ]
+ },
+ "geometry-mensuration-quadrilaterals-6": {
+  "answer": "475 m²",
+  "ask": "A park of 60 m by 40 m has two paths, each 5 m wide, that cross in the middle. We must find the total path area.",
+  "steps": [
+   "The path along the length = 60 × 5 = 300 m².",
+   "The path along the breadth = 40 × 5 = 200 m².",
+   "Where they cross, there is a small square of 5 × 5 = 25 m².",
+   "This square is in both paths, so it was counted twice.",
+   "Total = 300 + 200 − 25 = 475 m²."
+  ],
+  "wrong": {
+   "500 m²": "500 m² is 300 + 200. It counts the crossing square twice.",
+   "525 m²": "525 m² adds the crossing square again instead of taking it away.",
+   "450 m²": "450 m² takes the square away two times. It should be taken away only once."
+  },
+  "tip": "Formula: width × (length + breadth − width) = 5 × 95 = 475.",
+  "words": [
+   [
+    "crossing",
+    "the place where two paths meet"
+   ]
+  ]
+ },
+ "geometry-mensuration-quadrilaterals-7": {
+  "answer": "384 cm²",
+  "ask": "A square and a rectangle have the same boundary length. The square’s area is 400 cm². The rectangle’s sides are like 3 and 2. We must find the rectangle’s area.",
+  "steps": [
+   "Side of the square = √400 = 20 cm.",
+   "Perimeter = 4 × 20 = 80 cm.",
+   "For the rectangle, length + breadth = 80 ÷ 2 = 40.",
+   "Split 40 in the ratio 3 : 2. One part is 40 ÷ 5 = 8, so the sides are 24 and 16.",
+   "Area = 24 × 16 = 384 cm²."
+  ],
+  "wrong": {
+   "400 cm²": "400 cm² is the square’s area. Same perimeter does not mean same area.",
+   "376 cm²": "376 cm² does not fit. Sides 24 and 16 give 384, not 376.",
+   "600 cm²": "600 cm² is 30 × 20. That has a perimeter of 100, not 80."
+  },
+  "tip": "For the same perimeter, the square has the biggest area. So the answer must be less than 400."
+ },
+ "geometry-mensuration-quadrilaterals-8": {
+  "answer": "153 m²",
+  "ask": "Two changes are made to a rectangle, and we know how the area changes each time. We must find the first area.",
+  "steps": [
+   "Let length = l and breadth = b.",
+   "First change: (l − 5)(b + 3) = lb − 9. Open it: 3l − 5b − 15 = −9, so 3l − 5b = 6.",
+   "Second change: (l + 3)(b + 2) = lb + 67. Open it: 2l + 3b + 6 = 67, so 2l + 3b = 61.",
+   "Multiply the first by 3 and the second by 5: 9l − 15b = 18 and 10l + 15b = 305.",
+   "Add them: 19l = 323, so l = 17. Then b = 9.",
+   "Area = 17 × 9 = 153 m²."
+  ],
+  "wrong": {
+   "144 m²": "144 m² is 16 × 9. With length 16, 3 × 16 − 5 × 9 = 3, not 6.",
+   "162 m²": "162 m² is 18 × 9. With length 18, 3 × 18 − 5 × 9 = 9, not 6.",
+   "136 m²": "136 m² is 17 × 8. With breadth 8, 2 × 17 + 3 × 8 = 58, not 61."
+  },
+  "tip": "The lb term cancels, so you get two simple equations.",
+  "words": [
+   [
+    "falls by",
+    "becomes smaller by; rises by = becomes bigger by"
+   ]
+  ]
+ },
+ "geometry-mensuration-quadrilaterals-9": {
+  "answer": "560",
+  "ask": "A floor of 8 m by 6 m has an empty border of 50 cm on all sides. The middle is covered with 25 cm square tiles. We must count the tiles.",
+  "steps": [
+   "The border is on both sides, so take 0.5 + 0.5 = 1 m from each measure.",
+   "The tiled part is 7 m by 5 m.",
+   "In cm, that is 700 cm by 500 cm.",
+   "Along 700 cm there are 700 ÷ 25 = 28 tiles. Along 500 cm there are 500 ÷ 25 = 20 tiles.",
+   "Total = 28 × 20 = 560."
+  ],
+  "wrong": {
+   "768": "768 is 32 × 24, the tiles for the whole floor without leaving the border.",
+   "660": "660 is 30 × 22. It takes the border from only one side of each measure.",
+   "528": "528 is 24 × 22. These counts do not match a 7 m by 5 m space."
+  },
+  "tip": "A border is always removed twice, once from each end.",
+  "words": [
+   [
+    "border",
+    "the strip left around the edge"
+   ]
+  ]
+ },
+ "geometry-mensuration-quadrilaterals-10": {
+  "answer": "75 m",
+  "ask": "A trapezium has area 1,440 m². Its two parallel sides are like 3 and 5, and the height is 24 m. We must find the longer side.",
+  "steps": [
+   "Area of a trapezium = ½ × (sum of parallel sides) × height.",
+   "So 1,440 = ½ × sum × 24 = 12 × sum.",
+   "Sum = 1,440 ÷ 12 = 120 m.",
+   "There are 3 + 5 = 8 parts, so one part = 120 ÷ 8 = 15 m.",
+   "The longer side = 5 × 15 = 75 m."
+  ],
+  "wrong": {
+   "45 m": "45 m is 3 × 15. That is the shorter side.",
+   "60 m": "60 m is half of 120. It splits the sum equally and ignores the ratio.",
+   "72 m": "72 m does not fit. Its partner would be 48, and 72 : 48 is 3 : 2, not 5 : 3."
+  },
+  "tip": "First get the sum of the two sides, then share it in the ratio.",
+  "words": [
+   [
+    "trapezium",
+    "a four sided shape with one pair of parallel sides"
+   ]
+  ]
+ },
+ "geometry-mensuration-circles-1": {
+  "answer": "88 cm",
+  "ask": "A circle is 28 cm across through the middle. We must find the length around it.",
+  "steps": [
+   "Circumference = π × diameter. It is the same as 2 × π × radius.",
+   "Put in the values: 22/7 × 28.",
+   "28 ÷ 7 = 4.",
+   "22 × 4 = 88 cm."
+  ],
+  "wrong": {
+   "44 cm": "44 cm is 22/7 × 14. It uses the radius where the diameter is needed.",
+   "176 cm": "176 cm is 2 × 22/7 × 28. It takes 28 as the radius.",
+   "616 cm": "616 cm is 22/7 × 14 × 14, which is the area formula, not the length around."
+  },
+  "tip": "When the diameter is given, just multiply it by 22/7.",
+  "words": [
+   [
+    "circumference",
+    "the distance around a circle; diameter = the width through the centre"
+   ]
+  ]
+ },
+ "geometry-mensuration-circles-2": {
+  "answer": "1,100 m",
+  "ask": "A wheel with radius 35 cm turns 500 times. We must find the distance it travels, in metres.",
+  "steps": [
+   "In one turn, a wheel goes forward by its circumference.",
+   "Circumference = 2 × 22/7 × 35 = 220 cm.",
+   "In 500 turns: 220 × 500 = 1,10,000 cm.",
+   "100 cm = 1 m, so 1,10,000 ÷ 100 = 1,100 m."
+  ],
+  "wrong": {
+   "550 m": "550 m is half. It uses 35 cm as the diameter.",
+   "2,200 m": "2,200 m is double. It takes 70 cm as the radius.",
+   "1,000 m": "1,000 m takes one turn as 200 cm. One turn is 220 cm."
+  },
+  "tip": "Radius 35 gives a circumference of 220. Remember this pair, it comes often.",
+  "words": [
+   [
+    "turns",
+    "full rounds of the wheel"
+   ]
+  ]
+ },
+ "geometry-mensuration-circles-3": {
+  "answer": "231 cm²",
+  "ask": "A sector is a slice of a circle, like a pizza piece. The radius is 21 cm and the angle of the slice is 60°. We must find its area.",
+  "steps": [
+   "A full circle has 360°. So a 60° slice is 60/360 = 1/6 of the circle.",
+   "Area of the full circle = 22/7 × 21 × 21.",
+   "This is 22 × 3 × 21 = 1,386 cm².",
+   "One sixth = 1,386 ÷ 6 = 231 cm²."
+  ],
+  "wrong": {
+   "462 cm²": "462 cm² is 1/3 of the circle. That is for a 120° slice.",
+   "132 cm²": "132 cm² is 2 × 22/7 × 21, the full circumference. It is a length, not the slice area.",
+   "198 cm²": "198 cm² is 1/7 of the circle. A 60° slice is 1/6."
+  },
+  "tip": "Turn the angle into a fraction first: 60° is one sixth.",
+  "words": [
+   [
+    "sector",
+    "a slice of a circle between two radii"
+   ]
+  ]
+ },
+ "geometry-mensuration-circles-4": {
+  "answer": "154 cm²",
+  "ask": "A wire first makes a square of area 121 cm². The same wire then makes a circle. We must find the circle’s area.",
+  "steps": [
+   "Side of the square = √121 = 11 cm.",
+   "Length of the wire = 4 × 11 = 44 cm.",
+   "This 44 cm is now the circumference: 2 × 22/7 × r = 44.",
+   "So r = 7 cm.",
+   "Area = 22/7 × 7 × 7, which is 154 cm²."
+  ],
+  "wrong": {
+   "121 cm²": "121 cm² keeps the old area. The wire length stays the same, but the area changes.",
+   "144 cm²": "144 cm² is the area of a square of side 12. Our new shape is a circle of radius 7.",
+   "176 cm²": "176 cm² is 4 × 44. It does not use πr²."
+  },
+  "tip": "For the same length of wire, a circle holds more area than a square. 44 cm gives 154 cm².",
+  "words": [
+   [
+    "encloses",
+    "surrounds, holds inside"
+   ]
+  ]
+ },
+ "geometry-mensuration-circles-5": {
+  "answer": "154 m²",
+  "ask": "A cow is tied with a 14 m rope at a corner inside a square field of side 20 m. We must find the area it can reach.",
+  "steps": [
+   "A free cow on a rope could reach a full circle of radius 14 m.",
+   "At a corner of a square, the angle inside is 90°.",
+   "So only 90/360 = 1/4 of the circle is inside the field.",
+   "The rope (14 m) is shorter than the side (20 m), so nothing else is cut off.",
+   "Area = 1/4 × 22/7 × 14 × 14, which is 154 m²."
+  ],
+  "wrong": {
+   "616 m²": "616 m² is the full circle. The cow cannot go outside the field.",
+   "308 m²": "308 m² is half a circle. That is for a post at the middle of a side.",
+   "400 m²": "400 m² is the area of the whole field. The rope is too short to reach all of it."
+  },
+  "tip": "Corner of a square or rectangle means a quarter circle. The 20 m is used only to check the rope fits.",
+  "words": [
+   [
+    "graze",
+    "eat grass"
+   ]
+  ]
+ },
+ "geometry-mensuration-circles-6": {
+  "answer": "6,776 m²",
+  "ask": "A round track has an inner edge of 440 m and a width of 14 m. We must find the area of the track strip.",
+  "steps": [
+   "Find the inner radius r: 2 × 22/7 × r = 440, so r = 70 m.",
+   "The outer radius R = 70 + 14 = 84 m.",
+   "Track area = big circle − small circle = π × (R² − r²).",
+   "R² − r² = 7,056 − 4,900 = 2,156.",
+   "Area = 22/7 × 2,156 = 6,776 m²."
+  ],
+  "wrong": {
+   "6,160 m²": "6,160 m² is 440 × 14. It uses only the inner edge, but the outer edge is longer.",
+   "7,392 m²": "7,392 m² is 528 × 14. It uses only the outer edge, which is too big.",
+   "15,400 m²": "15,400 m² is the area of the inner circle. That is the ground inside the track."
+  },
+  "tip": "Quick way: width × average of the two edges = 14 × 484 = 6,776.",
+  "words": [
+   [
+    "inner edge",
+    "the inside border of the track"
+   ]
+  ]
+ },
+ "geometry-mensuration-circles-7": {
+  "answer": "115.5 cm²",
+  "ask": "The minute hand is 10.5 cm long. We must find the area it covers as it moves for 20 minutes.",
+  "steps": [
+   "The hand moves in a circle with radius 10.5 cm.",
+   "It takes 60 minutes for one full round, so 20 minutes is 20/60 = 1/3 of the circle.",
+   "Full area = 22/7 × 10.5 × 10.5, which is 346.5 cm².",
+   "One third = 346.5 ÷ 3 = 115.5 cm²."
+  ],
+  "wrong": {
+   "346.5 cm²": "346.5 cm² is the full circle, which takes 60 minutes.",
+   "22 cm²": "22 cm² is 1/3 of 66, the circumference. That is the path length of the tip, not an area.",
+   "57.75 cm²": "57.75 cm² is 1/6 of the circle. That is the area for 10 minutes."
+  },
+  "tip": "Each minute is 6°, so 20 minutes is 120°, one third of a circle.",
+  "words": [
+   [
+    "sweep",
+    "pass over and cover an area"
+   ]
+  ]
+ },
+ "geometry-mensuration-circles-8": {
+  "answer": "42 cm²",
+  "ask": "The biggest circle is cut out of a square sheet of side 14 cm. We must find the area of the leftover pieces.",
+  "steps": [
+   "The biggest circle touches all four sides, so its diameter = 14 cm and radius = 7 cm.",
+   "Area of the square = 14 × 14 = 196 cm².",
+   "Area of the circle = 22/7 × 7 × 7, which is 154 cm².",
+   "Waste = 196 − 154 = 42 cm²."
+  ],
+  "wrong": {
+   "154 cm²": "154 cm² is the circle that is kept, not the waste.",
+   "49 cm²": "49 cm² is 7², the radius squared. It is not a leftover area.",
+   "56 cm²": "56 cm² is 4 × 14, the perimeter of the sheet. It is a length."
+  },
+  "tip": "The waste is always 3/14 of the square when π = 22/7. Here 3/14 × 196 = 42.",
+  "words": [
+   [
+    "wasted",
+    "the part not used"
+   ]
+  ]
+ },
+ "geometry-mensuration-circles-9": {
+  "answer": "60 m",
+  "ask": "The front wheel goes 2 m in one turn and the back wheel goes 3 m. On one trip the front wheel turns 10 times more. We must find the trip length.",
+  "steps": [
+   "Turns = distance ÷ circumference.",
+   "Let the distance be d. Front turns = d/2 and back turns = d/3.",
+   "The difference is 10: d/2 − d/3 = 10.",
+   "d/2 − d/3 = d/6, so d/6 = 10.",
+   "d = 60 m."
+  ],
+  "wrong": {
+   "30 m": "30 m gives 15 front turns and 10 back turns. The difference is only 5.",
+   "50 m": "50 m is 10 × (2 + 3). At 48 m the difference is 8, so 50 m cannot give exactly 10.",
+   "120 m": "120 m gives 60 and 40 turns. The difference is 20, which is double."
+  },
+  "tip": "In every 6 m the front wheel gains 1 turn. To gain 10 turns, go 60 m."
+ },
+ "geometry-mensuration-circles-10": {
+  "answer": "7 m",
+  "ask": "A rope goes round a pond. A rope 44 m longer makes a bigger circle around it. We must find the gap between the two circles.",
+  "steps": [
+   "Old rope length = 2πr, where r is the pond radius.",
+   "New rope length = 2πR, where R is the new radius.",
+   "Extra length: 2πR − 2πr = 44, so 2π(R − r) = 44.",
+   "2 × 22/7 = 44/7, so R − r = 44 ÷ 44/7 = 7.",
+   "The gap is 7 m. The pond size is not needed."
+  ],
+  "wrong": {
+   "14 m": "14 m is 44 ÷ 22/7. That is the growth of the diameter, not of the radius.",
+   "22 m": "22 m is just half of 44. It forgets π.",
+   "11 m": "11 m is 44 ÷ 4. It treats the pond like a square and finds how much one side grows. The pond is a circle, so we divide by 2π."
+  },
+  "tip": "Gap between two circles = difference of circumferences ÷ 2π.",
+  "words": [
+   [
+    "pond",
+    "a small lake"
+   ]
+  ]
+ },
+ "geometry-mensuration-cubes-1": {
+  "answer": "17 m",
+  "ask": "A room is 12 m long, 9 m wide and 8 m high. We must find the longest straight rod that fits inside.",
+  "steps": [
+   "The longest line in a box goes from a bottom corner to the opposite top corner.",
+   "Its length = √(l² + b² + h²).",
+   "12² + 9² + 8² = 144 + 81 + 64 = 289.",
+   "√289 = 17 m."
+  ],
+  "wrong": {
+   "15 m": "15 m is √(144 + 81), the floor diagonal only. A rod can also go up.",
+   "29 m": "29 m is 12 + 9 + 8. A straight rod cannot bend along three edges.",
+   "16 m": "16 m does not reach the full corner line, because 16² = 256, less than 289."
+  },
+  "tip": "Think of the diagonal of a box as Pythagoras with three sides.",
+  "words": [
+   [
+    "rod",
+    "a straight stick"
+   ]
+  ]
+ },
+ "geometry-mensuration-cubes-2": {
+  "answer": "64",
+  "ask": "A big cube of edge 12 cm is cut into small cubes of edge 3 cm. We must count the small cubes.",
+  "steps": [
+   "Along one edge we can fit 12 ÷ 3 = 4 small cubes.",
+   "A cube has three directions: length, width and height.",
+   "Total = 4 × 4 × 4 = 64.",
+   "Check with volume: 1,728 ÷ 27 = 64."
+  ],
+  "wrong": {
+   "16": "16 is 4 × 4. That is only one flat layer.",
+   "48": "48 is 4 × 12. There are 4 layers of 16, not 3.",
+   "27": "27 is 3 × 3 × 3, the volume of one small cube. It is not the number of cubes."
+  },
+  "tip": "Divide the edges first, then cube the result.",
+  "words": [
+   [
+    "edge",
+    "one side line of a cube"
+   ]
+  ]
+ },
+ "geometry-mensuration-cubes-3": {
+  "answer": "170 m²",
+  "ask": "A room is 10 m long, 7 m wide and 5 m high. We must find the area of its four walls only.",
+  "steps": [
+   "Two walls are 10 m by 5 m. Their area = 2 × 50 = 100 m².",
+   "Two walls are 7 m by 5 m. Their area = 2 × 35 = 70 m².",
+   "Total = 100 + 70 = 170 m².",
+   "The floor and ceiling are not walls, so we leave them out."
+  ],
+  "wrong": {
+   "350 m²": "350 m² is 10 × 7 × 5. That is the volume of the room.",
+   "120 m²": "120 m² is 2 × 35 + 50. It counts only three walls.",
+   "240 m²": "240 m² is 170 + 70. It adds the floor or ceiling area once."
+  },
+  "tip": "Four walls = perimeter of the floor × height = 34 × 5."
+ },
+ "geometry-mensuration-cubes-4": {
+  "answer": "125%",
+  "ask": "Every edge of a cube is made 50% longer. We must find the percent growth of its outer area.",
+  "steps": [
+   "Take the old edge as 1. The new edge is 1.5.",
+   "Surface area depends on edge², because each face is a square.",
+   "Old area factor = 1. New area factor = 1.5 × 1.5 = 2.25.",
+   "Increase = 2.25 − 1 = 1.25.",
+   "As a percent, it is 125%."
+  ],
+  "wrong": {
+   "50%": "50% is the growth of the edge, not of the area.",
+   "100%": "100% comes from doubling 50. Areas must be multiplied, not just doubled.",
+   "150%": "150% does not match. The new area is 225% of the old one, so the rise is 125%."
+  },
+  "tip": "Area: square the factor. Volume: cube the factor.",
+  "words": [
+   [
+    "surface area",
+    "the total area of all outer faces"
+   ]
+  ]
+ },
+ "geometry-mensuration-cubes-5": {
+  "answer": "24",
+  "ask": "A 4 cm cube is painted outside and cut into 1 cm cubes. We must count the small cubes with paint on exactly two faces.",
+  "steps": [
+   "Along each edge there are 4 small cubes.",
+   "The two end ones are corners, and corners have 3 painted faces.",
+   "The middle ones have exactly 2 painted faces: 4 − 2 = 2 on each edge.",
+   "A cube has 12 edges.",
+   "Total = 12 × 2 = 24."
+  ],
+  "wrong": {
+   "8": "8 is the number of corner cubes, which have three red faces.",
+   "12": "12 counts only one cube on each edge. There are two.",
+   "48": "48 counts all 4 cubes on each of 12 edges, so it includes corners many times."
+  },
+  "tip": "Two faces painted = 12 × (n − 2). Here n = 4.",
+  "words": [
+   [
+    "exactly",
+    "no more and no less"
+   ]
+  ]
+ },
+ "geometry-mensuration-cubes-6": {
+  "answer": "9 cm",
+  "ask": "Ten iron cubes of edge 30 cm go into a tank with a 2 m by 1.5 m base. We must find how much the water goes up.",
+  "steps": [
+   "Volume of one cube = 30 × 30 × 30 = 27,000 cm³.",
+   "Ten cubes = 2,70,000 cm³. This much water is pushed up.",
+   "Base of the tank = 200 cm × 150 cm = 30,000 cm².",
+   "Rise = volume ÷ base area = 2,70,000 ÷ 30,000 = 9 cm."
+  ],
+  "wrong": {
+   "3 cm": "3 cm is 1/3 of the right value. The check 30,000 × 3 = 90,000 is far less than the cubes’ volume.",
+   "27 cm": "27 cm needs 8,10,000 cm³ of iron, which is 30 cubes, not 10.",
+   "90 cm": "90 cm is ten times too big. It comes from a slip of one zero."
+  },
+  "tip": "Change all lengths to cm before you start.",
+  "words": [
+   [
+    "sink completely",
+    "go fully under the water; spills = flows out"
+   ]
+  ]
+ },
+ "geometry-mensuration-cubes-7": {
+  "answer": "1,152 cm³",
+  "ask": "We cut 4 cm squares from the corners of a 32 cm by 20 cm sheet and fold it into a box without a lid. We must find the box volume.",
+  "steps": [
+   "A square is cut from both ends of each side, so take away 2 × 4 = 8 cm.",
+   "Length of the base = 32 − 8 = 24 cm.",
+   "Breadth of the base = 20 − 8 = 12 cm.",
+   "The folded flaps make the height, which is 4 cm.",
+   "Volume = 24 × 12 × 4 = 1,152 cm³."
+  ],
+  "wrong": {
+   "1,792 cm³": "1,792 cm³ is 28 × 16 × 4. It takes away 4 only once from each side.",
+   "2,560 cm³": "2,560 cm³ is 32 × 20 × 4. It does not remove the corners at all.",
+   "2,496 cm³": "2,496 cm³ is 32 × 20 × 4 − 64. It takes only the area of the four corners away from 2,560. The base of the box is 24 cm by 12 cm."
+  },
+  "tip": "Height = side of the cut square. Each base side loses twice that.",
+  "words": [
+   [
+    "open box",
+    "a box with no top"
+   ]
+  ]
+ },
+ "geometry-mensuration-cubes-8": {
+  "answer": "1,488 cm³",
+  "ask": "A closed box is 22 × 17 × 12 cm from outside and the wood is 1 cm thick. We must find the volume of only the wood.",
+  "steps": [
+   "Wood volume = outer volume − inner empty volume.",
+   "Outer volume = 22 × 17 × 12 = 4,488 cm³.",
+   "Wood is on both sides, so each inner size is 2 cm less: 20, 15 and 10 cm.",
+   "Inner volume = 20 × 15 × 10 = 3,000 cm³.",
+   "Wood = 4,488 − 3,000 = 1,488 cm³."
+  ],
+  "wrong": {
+   "3,000 cm³": "3,000 cm³ is the empty space inside, not the wood.",
+   "1,122 cm³": "1,122 cm³ is one quarter of 4,488. It is not the difference of the two volumes.",
+   "1,128 cm³": "1,128 cm³ is 4,488 − 3,360, where 3,360 = 21 × 16 × 10. That takes only 1 cm from two of the sizes."
+  },
+  "tip": "A closed box loses 2 × thickness in all three sizes.",
+  "words": [
+   [
+    "thick",
+    "how deep the wood is"
+   ]
+  ]
+ },
+ "geometry-mensuration-cubes-9": {
+  "answer": "60 cm³",
+  "ask": "Three faces of a box that meet at one corner have areas 12, 15 and 20 cm². We must find the volume.",
+  "steps": [
+   "Let the sides be l, b and h. The faces are lb, bh and hl.",
+   "So lb = 12, bh = 15 and hl = 20.",
+   "Multiply all three: l² × b² × h² = 12 × 15 × 20 = 3,600.",
+   "This is (volume)².",
+   "Volume = √3,600 = 60 cm³. (The sides are 4, 3 and 5.)"
+  ],
+  "wrong": {
+   "47 cm³": "47 cm³ is 12 + 15 + 20. Adding areas does not give a volume.",
+   "94 cm³": "94 cm³ is 2 × 47, which is the total surface area number.",
+   "3,600 cm³": "3,600 cm³ is the square of the volume. The square root is still needed."
+  },
+  "tip": "Volume = √(product of the three face areas).",
+  "words": [
+   [
+    "face",
+    "one flat side of a box"
+   ]
+  ]
+ },
+ "geometry-mensuration-cubes-10": {
+  "answer": "6,400",
+  "ask": "We build a wall 8 m long, 6 m high and 22.5 cm thick with bricks of 25 × 11.25 × 6 cm. We must count the bricks.",
+  "steps": [
+   "Change everything to cm: 8 m = 800 cm and 6 m = 600 cm.",
+   "Wall volume = 800 × 600 × 22.5 = 1,08,00,000 cm³.",
+   "Brick volume = 25 × 11.25 × 6 = 1,687.5 cm³.",
+   "Number of bricks = wall ÷ brick.",
+   "Cancel step by step: 800 ÷ 25 = 32, 600 ÷ 6 = 100, 22.5 ÷ 11.25 = 2.",
+   "So 32 × 100 × 2 = 6,400."
+  ],
+  "wrong": {
+   "5,600": "5,600 bricks fill only 94,50,000 cm³, so the wall would not be complete.",
+   "6,000": "6,000 is 30 × 100 × 2. It takes 750 cm for the length, but the wall is 800 cm.",
+   "7,200": "7,200 is 36 × 100 × 2. It takes 900 cm for the length, which is too long."
+  },
+  "tip": "Do not multiply the big numbers. Pair each wall size with one brick size and cancel.",
+  "words": [
+   [
+    "thick",
+    "the depth of the wall"
+   ]
+  ]
+ },
+ "geometry-mensuration-solids-1": {
+  "answer": "616 cm³",
+  "ask": "A cone has radius 7 cm and height 12 cm. We must find how much space is inside it.",
+  "steps": [
+   "A cone holds one third of a cylinder with the same base and height.",
+   "Volume = 1/3 × π × r² × h.",
+   "r² = 7 × 7 = 49.",
+   "22/7 × 49 = 154.",
+   "154 × 12 ÷ 3 = 616 cm³."
+  ],
+  "wrong": {
+   "1,848 cm³": "1,848 cm³ is 154 × 12. That is the cylinder, so the 1/3 is missing.",
+   "308 cm³": "308 cm³ is half of 616. It uses 1/6 in place of 1/3.",
+   "924 cm³": "924 cm³ is 1/2 of 1,848. A cone takes one third, not one half."
+  },
+  "tip": "154 is the base area for radius 7. Then multiply by one third of the height: 154 × 4.",
+  "words": [
+   [
+    "cone",
+    "a shape like an ice cream cone"
+   ]
+  ]
+ },
+ "geometry-mensuration-solids-2": {
+  "answer": "616 cm²",
+  "ask": "A ball shape has radius 7 cm. We must find its outside area.",
+  "steps": [
+   "Surface area of a sphere = 4 × π × r².",
+   "r² = 7 × 7 = 49.",
+   "22/7 × 49 = 154.",
+   "4 × 154 = 616 cm²."
+  ],
+  "wrong": {
+   "154 cm²": "154 cm² is the area of one flat circle. The ball has four times that.",
+   "308 cm²": "308 cm² is 2 × 154. That is the curved part of a half ball.",
+   "1,232 cm²": "1,232 cm² is 8 × 154. It is double the right value."
+  },
+  "tip": "A sphere’s surface is exactly 4 circles of the same radius.",
+  "words": [
+   [
+    "sphere",
+    "a perfectly round ball"
+   ]
+  ]
+ },
+ "geometry-mensuration-solids-3": {
+  "answer": "27",
+  "ask": "A metal ball of radius 6 cm is melted and made into small balls of radius 2 cm. We must count the small balls.",
+  "steps": [
+   "Melting does not change the total volume of metal.",
+   "The volume of a ball depends on radius³.",
+   "So the number = (big radius ÷ small radius)³.",
+   "6 ÷ 2 = 3.",
+   "3³ = 27 balls."
+  ],
+  "wrong": {
+   "3": "3 is only the ratio of the radii. It must be cubed.",
+   "9": "9 is 3². Squaring is for area, but volume needs the cube.",
+   "18": "18 is 6 × 3. It does not come from the volumes."
+  },
+  "tip": "Same shape, smaller size: count = (ratio of sizes)³.",
+  "words": [
+   [
+    "melted",
+    "heated until it becomes liquid"
+   ]
+  ]
+ },
+ "geometry-mensuration-solids-4": {
+  "answer": "13 cm",
+  "ask": "A cone has radius 5 cm and height 12 cm. We must find the slant height, the sloping line from the tip to the edge of the base.",
+  "steps": [
+   "The radius, the height and the slant height make a right triangle.",
+   "The slant height is the longest side.",
+   "l² = 5² + 12² = 25 + 144 = 169.",
+   "l = √169 = 13 cm."
+  ],
+  "wrong": {
+   "17 cm": "17 cm is 5 + 12. The sides cannot be simply added.",
+   "15 cm": "15 cm does not fit, because 15² = 225, not 169.",
+   "11 cm": "11 cm is shorter than the height 12, and the slant side must be the longest."
+  },
+  "tip": "Remember 5, 12, 13.",
+  "words": [
+   [
+    "slant height",
+    "the length along the slope"
+   ]
+  ]
+ },
+ "geometry-mensuration-solids-5": {
+  "answer": "3 cm",
+  "ask": "Ice cream in a cylinder (radius 6, height 15) is shared by 10 children. Each gets a cone with a half ball on top. The cone height is 4 times its radius. We must find that radius.",
+  "steps": [
+   "Cylinder volume = π × 36 × 15 = 540π.",
+   "Each child gets 540π ÷ 10 = 54π.",
+   "Cone volume = 1/3 × π × r² × 4r = (4/3)πr³.",
+   "Half ball volume = (2/3)πr³.",
+   "Together = 2πr³. So 2πr³ = 54π.",
+   "r³ = 27, so r = 3 cm."
+  ],
+  "wrong": {
+   "2 cm": "2 cm gives 2r³ = 16 for each child, much less than 54.",
+   "4 cm": "4 cm gives 2r³ = 128, more than 54.",
+   "6 cm": "6 cm is the radius of the big cylinder, not of a small cone."
+  },
+  "tip": "Cancel π on both sides. Here the two parts add neatly to 2r³.",
+  "words": [
+   [
+    "half-ball",
+    "half of a sphere"
+   ]
+  ]
+ },
+ "geometry-mensuration-solids-6": {
+  "answer": "2.5 m",
+  "ask": "Earth is dug from a round well 7 m across and 20 m deep. It is spread as a flat platform 22 m by 14 m. We must find the platform height.",
+  "steps": [
+   "The well radius = 7 ÷ 2 = 3.5 m.",
+   "Earth dug = π × r² × depth = 22/7 × 3.5 × 3.5 × 20, which is 770 m³.",
+   "The same earth makes the platform.",
+   "Platform base = 22 × 14 = 308 m².",
+   "Height = 770 ÷ 308 = 2.5 m."
+  ],
+  "wrong": {
+   "5 m": "5 m would need 1,540 m³ of earth, which is double.",
+   "3.5 m": "3.5 m is just the well radius. It would need 1,078 m³.",
+   "10 m": "10 m would need 3,080 m³. That happens if 7 is taken as the radius."
+  },
+  "tip": "“7 m across” means diameter. Halve it first.",
+  "words": [
+   [
+    "across",
+    "the diameter; platform = a raised flat area"
+   ]
+  ]
+ },
+ "geometry-mensuration-solids-7": {
+  "answer": "1,584 m²",
+  "ask": "A roller is 84 cm across and 120 cm long. It makes 500 turns. We must find the ground area it flattens.",
+  "steps": [
+   "In one turn the roller covers its curved surface area.",
+   "Curved area = π × diameter × length.",
+   "In metres: diameter 0.84 and length 1.2.",
+   "One turn = 22/7 × 0.84 × 1.2, which is 3.168 m².",
+   "500 turns = 3.168 × 500 = 1,584 m²."
+  ],
+  "wrong": {
+   "792 m²": "792 m² is half. It uses 42 cm as the diameter.",
+   "3,168 m²": "3,168 m² is double. It takes 84 cm as the radius.",
+   "1,008 m²": "1,008 m² is 0.84 × 1.2 × 1,000. It uses 2 where π, about 3.14, belongs."
+  },
+  "tip": "84 is a multiple of 7, so π cancels fast: 22/7 × 84 = 264 cm.",
+  "words": [
+   [
+    "levels",
+    "makes the ground flat"
+   ]
+  ]
+ },
+ "geometry-mensuration-solids-8": {
+  "answer": "2 cm",
+  "ask": "A ball of radius 6 cm is put fully into water in a cylinder of radius 12 cm. We must find the rise of water.",
+  "steps": [
+   "The water rises by the space the ball takes.",
+   "Ball volume = (4/3)π × 6³ = (4/3)π × 216 = 288π.",
+   "The rise h forms a flat cylinder: π × 12² × h = 144πh.",
+   "144πh = 288π.",
+   "h = 2 cm."
+  ],
+  "wrong": {
+   "1 cm": "1 cm gives only 144π of space, half of the ball.",
+   "3 cm": "3 cm gives 432π, which is more than the ball’s volume.",
+   "6 cm": "6 cm is the ball radius. The wider cylinder spreads the water, so the rise is much smaller."
+  },
+  "tip": "Cancel π and keep 288 ÷ 144.",
+  "words": [
+   [
+    "lowered",
+    "let down slowly"
+   ]
+  ]
+ },
+ "geometry-mensuration-solids-9": {
+  "answer": "450",
+  "ask": "Small coins (1.5 cm across, 0.2 cm thick) are melted into a cylinder 4.5 cm across and 10 cm high. We must count the coins.",
+  "steps": [
+   "A coin is also a small cylinder.",
+   "Number = big volume ÷ coin volume.",
+   "The width ratio is 4.5 ÷ 1.5 = 3. Area grows as the square: 3² = 9.",
+   "The height ratio is 10 ÷ 0.2 = 50.",
+   "Number = 9 × 50 = 450."
+  ],
+  "wrong": {
+   "150": "150 is 3 × 50. It does not square the width ratio.",
+   "225": "225 is 9 × 25. It would be right only if each coin were 0.4 cm thick. The coins are 0.2 cm thick.",
+   "50": "50 counts only the height ratio and treats the coin as wide as the cylinder."
+  },
+  "tip": "Compare ratios. You do not need π at all.",
+  "words": [
+   [
+    "across",
+    "the diameter"
+   ]
+  ]
+ },
+ "geometry-mensuration-solids-10": {
+  "answer": "50%",
+  "ask": "A solid ball is cut into two equal halves. We must find how much the total outer area grows, in percent.",
+  "steps": [
+   "The surface of the whole ball is 4πr².",
+   "Cutting it opens two new flat faces, one on each half.",
+   "Each flat face is a circle of area πr², so the new area is 2πr².",
+   "Increase in percent = new area ÷ old area × 100 = 2πr² ÷ 4πr² × 100.",
+   "πr² cancels, so the increase is 2 ÷ 4 = 50%."
+  ],
+  "wrong": {
+   "25%": "25% counts only one flat face, but there are two.",
+   "100%": "100% would need four new flat circles.",
+   "0%": "0% forgets that the cut makes new surfaces."
+  },
+  "tip": "A half ball has 3πr², so two halves have 6πr². Compare that with 4πr².",
+  "words": [
+   [
+    "solid",
+    "filled inside, not hollow"
+   ]
+  ]
+ },
+ "geometry-mensuration-percent-change-1": {
+  "answer": "Falls by 1%",
+  "ask": "A rectangle’s length grows by 10% and its breadth shrinks by 10%. We must find what happens to the area.",
+  "steps": [
+   "Area = length × breadth. Take both as 100, so the old area = 10,000.",
+   "New length = 110 and new breadth = 90.",
+   "New area = 110 × 90 = 9,900.",
+   "Change = 10,000 − 9,900 = 100 less.",
+   "100 out of 10,000 is 1%. So the area falls by 1%."
+  ],
+  "wrong": {
+   "Falls by 0%": "Falls by 0% thinks +10 and −10 cancel. They do not, because the 10% of the breadth is taken from the bigger length.",
+   "Falls by 2%": "Falls by 2% doubles the small term. 10% of 10% is only 1%.",
+   "Falls by 10%": "Falls by 10% counts only the breadth and forgets the rise in length."
+  },
+  "tip": "Same percent up and down gives a loss of x² ÷ 100. Here 100 ÷ 100 = 1%.",
+  "words": [
+   [
+    "falls",
+    "goes down"
+   ]
+  ]
+ },
+ "geometry-mensuration-percent-change-2": {
+  "answer": "8 times",
+  "ask": "Each edge of a cube becomes 2 times as long. We must find how many times the volume grows.",
+  "steps": [
+   "Volume of a cube = edge × edge × edge.",
+   "Take the old edge as 1. The old volume is 1.",
+   "The new edge is 2.",
+   "New volume = 2 × 2 × 2 = 8. So it is 8 times larger."
+  ],
+  "wrong": {
+   "2 times": "2 times is the growth of the edge only.",
+   "4 times": "4 times is 2 × 2. That is how the area of each face grows.",
+   "6 times": "6 times is the number of faces of a cube. It has no link with the growth."
+  },
+  "tip": "If every length is k times, area is k² times and volume is k³ times.",
+  "words": [
+   [
+    "doubled",
+    "made two times"
+   ]
+  ]
+ },
+ "geometry-mensuration-percent-change-3": {
+  "answer": "4 times",
+  "ask": "A cylinder’s radius is cut to half. We must find how many times the height must grow so the volume stays the same.",
+  "steps": [
+   "Volume of a cylinder = π × r² × h.",
+   "The new radius is r/2.",
+   "Its square is r²/4, so the base area becomes one quarter.",
+   "To keep the volume, the height must be 4 times.",
+   "Check: 1/4 × 4 = 1."
+  ],
+  "wrong": {
+   "2 times": "2 times forgets that the radius is squared.",
+   "8 times": "8 times treats the radius as cubed, which is for a sphere or cube.",
+   "3 times": "3 times does not balance. One quarter × 3 = 3/4 of the old volume."
+  },
+  "tip": "Radius changes count twice, height counts once.",
+  "words": [
+   [
+    "halved",
+    "made half"
+   ]
+  ]
+ },
+ "geometry-mensuration-percent-change-4": {
+  "answer": "3 times",
+  "ask": "The area of a square becomes 9 times. We must find how many times the side grows.",
+  "steps": [
+   "Area of a square = side × side.",
+   "If the side becomes k times, the area becomes k × k = k² times.",
+   "Here k² = 9.",
+   "So k = √9 = 3. The side is 3 times longer."
+  ],
+  "wrong": {
+   "9 times": "9 times gives an area of 81 times, not 9 times.",
+   "81 times": "81 times is 9². It squares where a square root is needed.",
+   "6 times": "6 times gives an area of 36 times."
+  },
+  "tip": "From area to length, take the square root.",
+  "words": [
+   [
+    "side",
+    "one edge of the square"
+   ]
+  ]
+ },
+ "geometry-mensuration-percent-change-5": {
+  "answer": "3 times",
+  "ask": "One big cube is cut into 27 small equal cubes. We must compare the total outer area of all small cubes with that of the big one.",
+  "steps": [
+   "27 = 3 × 3 × 3, so each edge is cut into 3 parts.",
+   "Let the big edge be 3. Then the small edge is 1.",
+   "Big surface = 6 × 3² = 54.",
+   "One small cube has 6 × 1² = 6. All 27 have 27 × 6 = 162.",
+   "162 ÷ 54 = 3 times."
+  ],
+  "wrong": {
+   "9 times": "9 times compares only the face area ratio, not the total surface.",
+   "27 times": "27 times is the number of cubes. Each small cube has a much smaller surface.",
+   "1 time": "1 time would mean cutting adds no new surface. But every cut opens new faces."
+  },
+  "tip": "Cutting a cube into n³ pieces makes the total surface n times. Here n = 3.",
+  "words": [
+   [
+    "surface area",
+    "total area of outside faces"
+   ]
+  ]
+ },
+ "geometry-mensuration-percent-change-6": {
+  "answer": "It rises by 8%",
+  "ask": "A cylinder’s radius grows by 20% and its height falls by 25%. We must find the change in volume.",
+  "steps": [
+   "Volume = π × r² × h, so the radius factor is used twice.",
+   "Radius factor = 1.2 and height factor = 0.75.",
+   "New volume factor = 1.2 × 1.2 × 0.75.",
+   "1.2 × 1.2 = 1.44, and 1.44 × 0.75 = 1.08.",
+   "So the volume rises by 8%."
+  ],
+  "wrong": {
+   "It rises by 5%": "It rises by 5% comes from a slip in multiplying. 1.44 × 0.75 is 1.08, not 1.05.",
+   "It rises by 15%": "It rises by 15% comes from 40 − 25, which simply adds and subtracts percents.",
+   "It rises by 10%": "It rises by 10% does not match the exact product 1.08."
+  },
+  "tip": "Multiply factors, never add percents. The radius counts two times.",
+  "words": [
+   [
+    "reduced",
+    "made smaller"
+   ]
+  ]
+ },
+ "geometry-mensuration-percent-change-7": {
+  "answer": "33.33%",
+  "ask": "A plot’s length grows by 50%. We must find how much the breadth must shrink so the area stays equal.",
+  "steps": [
+   "Area = length × breadth.",
+   "New length = 1.5 × old length.",
+   "To keep the area, new breadth = old breadth ÷ 1.5 = 2/3 of the old breadth.",
+   "The cut = 1 − 2/3 = 1/3.",
+   "As a percent, 1/3 = 33.33%."
+  ],
+  "wrong": {
+   "50%": "50% would give 1.5 × 0.5 = 0.75, so the area would fall.",
+   "25%": "25% would give 1.5 × 0.75 = 1.125, so the area would still be bigger.",
+   "20%": "20% would give 1.5 × 0.8 = 1.2, much bigger than before."
+  },
+  "tip": "Shortcut: cut = r ÷ (100 + r) × 100. Here 50 ÷ 150 gives one third.",
+  "words": [
+   [
+    "plot",
+    "a piece of land"
+   ]
+  ]
+ },
+ "geometry-mensuration-percent-change-8": {
+  "answer": "12.5%",
+  "ask": "One 12 inch pizza is compared with two 8 inch pizzas together. We must find how much bigger in percent the large one is.",
+  "steps": [
+   "Pizza size means area, and area grows with the square of the width.",
+   "Large pizza: 12² = 144 parts.",
+   "Two small: 8² + 8² = 128 parts.",
+   "Difference = 144 − 128 = 16.",
+   "Percent = 16 ÷ 128 × 100 = 12.5%."
+  ],
+  "wrong": {
+   "0%": "0% thinks the two 8 inch pizzas equal the 12 inch one. Their areas are not equal.",
+   "25%": "25% does not match. The small total is 128, and 25% more would be 160.",
+   "112.5%": "112.5% is 144 ÷ 128 written as a percent. It is the size, not the extra part."
+  },
+  "tip": "π cancels, so compare only the squares. “Than the two small ones” means divide by 128.",
+  "words": [
+   [
+    "measured across",
+    "the diameter"
+   ]
+  ]
+ },
+ "geometry-mensuration-percent-change-9": {
+  "answer": "72.8%",
+  "ask": "A balloon’s surface area grows by 44%. We must find how much its volume grows.",
+  "steps": [
+   "Surface area depends on radius².",
+   "The new area factor = 1.44.",
+   "So the radius factor = √1.44 = 1.2.",
+   "Volume depends on radius³: 1.2 × 1.2 × 1.2 = 1.728.",
+   "So the volume rises by 72.8%."
+  ],
+  "wrong": {
+   "44%": "44% is the area growth. Volume grows faster than area.",
+   "66%": "66% is 44 × 1.5. It guesses a simple multiple, which does not work for powers.",
+   "20%": "20% is the growth of the radius only."
+  },
+  "tip": "Area to radius: square root. Radius to volume: cube.",
+  "words": [
+   [
+    "pumped",
+    "pushed in"
+   ]
+  ]
+ },
+ "geometry-mensuration-percent-change-10": {
+  "answer": "0.8% too large",
+  "ask": "A student measures length 5% too long and breadth 4% too short. We must find the error in the area.",
+  "steps": [
+   "Area = length × breadth.",
+   "Length factor = 1.05 and breadth factor = 0.96.",
+   "Area factor = 1.05 × 0.96 = 1.008.",
+   "1.008 − 1 = 0.008, which is 0.8%.",
+   "Because it is above 1, the area is 0.8% too large."
+  ],
+  "wrong": {
+   "1% too large": "1% too large is 5 − 4. It forgets the small product term.",
+   "1.2% too large": "1.2% too large adds the product term 0.2 to 1. It must be taken away.",
+   "9% too large": "9% too large is 5 + 4. The 4% is too small, so it cannot be added."
+  },
+  "tip": "Use a + b + ab ÷ 100 with b negative: 5 − 4 − 0.2 = 0.8.",
+  "words": [
+   [
+    "error",
+    "the mistake in the result"
+   ]
+  ]
+ },
+ "geometry-mensuration-1": {
+  "answer": "4% decrease",
+  "ask": "A rectangle’s length grows by 20% and breadth shrinks by 20%. We must find the change in area.",
+  "steps": [
+   "Take length 10 and breadth 10. Old area = 100.",
+   "New length = 12 and new breadth = 8.",
+   "New area = 12 × 8 = 96.",
+   "100 − 96 = 4, so there is a 4% decrease."
+  ],
+  "wrong": {
+   "No change": "No change thinks +20% and −20% cancel. The breadth loss is taken from a longer rectangle.",
+   "4% increase": "4% increase has the right size but the wrong direction. The area became smaller.",
+   "2% decrease": "2% decrease halves the real loss. 20 × 20 ÷ 100 is 4."
+  },
+  "tip": "Same percent up and down always gives a loss of x² ÷ 100.",
+  "words": [
+   [
+    "decrease",
+    "a fall"
+   ]
+  ]
+ },
+ "geometry-mensuration-2": {
+  "answer": "154 cm²",
+  "ask": "The length around a circle is 44 cm. We must find its area.",
+  "steps": [
+   "Circumference = 2 × π × r.",
+   "2 × 22/7 × r = 44, so r = 7 cm.",
+   "Area = π × r².",
+   "22/7 × 7 × 7, which is 154 cm²."
+  ],
+  "wrong": {
+   "144 cm²": "144 cm² is 12². It is not a circle result for radius 7.",
+   "176 cm²": "176 cm² is 4 × 44. It only multiplies the circumference.",
+   "616 cm²": "616 cm² is the area for radius 14. It takes the diameter as the radius."
+  },
+  "tip": "Remember the pair: circumference 44 means radius 7 and area 154.",
+  "words": [
+   [
+    "circumference",
+    "distance around a circle"
+   ]
+  ]
+ },
+ "geometry-mensuration-3": {
+  "answer": "6 cm",
+  "ask": "Three metal cubes of edges 3, 4 and 5 cm are melted into one cube. We must find its edge.",
+  "steps": [
+   "Melting keeps the total volume the same.",
+   "Volumes: 27, 64 and 125.",
+   "Total = 27 + 64 + 125 = 216 cm³.",
+   "New edge = cube root of 216. Since 6 × 6 × 6 = 216, the edge is 6 cm."
+  ],
+  "wrong": {
+   "5.5 cm": "5.5 cm gives a volume of about 166, which is less than 216.",
+   "7 cm": "7 cm gives 343, much more than the metal available.",
+   "12 cm": "12 cm is 3 + 4 + 5. Edges cannot be added. Volumes are added."
+  },
+  "tip": "Remember 3³ + 4³ + 5³ = 6³.",
+  "words": [
+   [
+    "melted",
+    "turned into liquid by heat"
+   ]
+  ]
+ },
+ "geometry-mensuration-4": {
+  "answer": "156 m²",
+  "ask": "A garden of 20 m by 15 m has a 2 m path all around outside. We must find the path area.",
+  "steps": [
+   "The path adds 2 m on each side, so 4 m to the length and 4 m to the breadth.",
+   "Outer size = 24 m by 19 m.",
+   "Outer area = 24 × 19 = 456 m².",
+   "Garden area = 20 × 15 = 300 m².",
+   "Path = 456 − 300 = 156 m²."
+  ],
+  "wrong": {
+   "140 m²": "140 m² is 2 × 70, width × garden perimeter. It misses the four corner squares of 16 m².",
+   "148 m²": "148 m² counts only two of the four corner squares.",
+   "160 m²": "160 m² does not match 456 − 300. It adds one extra small square of 4 m²."
+  },
+  "tip": "Outside path: add twice the width to both sides.",
+  "words": [
+   [
+    "outside",
+    "beyond the garden edge"
+   ]
+  ]
+ },
+ "geometry-mensuration-5": {
+  "answer": "It doubles",
+  "ask": "A cylinder’s radius is doubled and its height is halved. We must find what happens to the volume.",
+  "steps": [
+   "Volume = π × r² × h.",
+   "Double radius: r² becomes 4 times.",
+   "Half height: h becomes 1/2.",
+   "Total factor = 4 × 1/2 = 2. So the answer is: It doubles."
+  ],
+  "wrong": {
+   "It stays the same": "It stays the same forgets that the radius is squared.",
+   "It halves": "It halves looks only at the height and ignores the radius.",
+   "It becomes 4 times": "It becomes 4 times looks only at the radius and ignores the height."
+  },
+  "tip": "Radius counts twice, height once.",
+  "words": [
+   [
+    "doubled",
+    "made two times"
+   ]
+  ]
+ }
+}

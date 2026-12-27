@@ -1,0 +1,870 @@
+{
+ "series-patterns-1": {
+  "answer": "52",
+  "ask": "We see the numbers 7, 12, 19, 28, 39. We must find the number that comes next.",
+  "steps": [
+   "In a number series, first look at the gap between each pair of neighbours.",
+   "12 − 7 = 5 and 19 − 12 = 7.",
+   "28 − 19 = 9 and 39 − 28 = 11.",
+   "The gaps are 5, 7, 9, 11. Each gap is 2 bigger than the one before, so the next gap is 11 + 2 = 13.",
+   "The next number is 39 + 13 = 52."
+  ],
+  "wrong": {
+   "50": "50 comes from adding the old gap of 11 again. The gaps grow each time.",
+   "54": "54 comes from adding 15, which jumps over the gap of 13.",
+   "51": "51 comes from adding 12. The gaps are all odd numbers, so 12 cannot be a gap."
+  },
+  "tip": "When numbers rise slowly, write the gaps under them first. The pattern usually shows at once.",
+  "words": [
+   [
+    "series",
+    "numbers that follow a rule"
+   ]
+  ]
+ },
+ "series-patterns-2": {
+  "answer": "97",
+  "ask": "We have 4, 7, 13, 25, 49 and must find the next number.",
+  "steps": [
+   "The numbers almost double each time, so test “times 2”.",
+   "4 × 2 = 8, and 8 − 1 = 7.",
+   "7 × 2 − 1 = 13 and 13 × 2 − 1 = 25.",
+   "25 × 2 − 1 = 49, so the rule works for every step.",
+   "The next number is 49 × 2 − 1 = 97."
+  ],
+  "wrong": {
+   "73": "73 comes from adding the last gap of 24 again. The gaps are 3, 6, 12, 24 and they double.",
+   "98": "98 is 49 doubled, but the 1 was not taken away.",
+   "99": "99 comes from adding 1 instead of taking it away."
+  },
+  "tip": "The gaps double (3, 6, 12, 24), so the next gap is 48 and 49 + 48 = 97."
+ },
+ "series-patterns-3": {
+  "answer": "17",
+  "ask": "We see 3, 5, 7, 11, 13. We must find the next number.",
+  "steps": [
+   "The gaps are 2, 2, 4, 2. They do not grow in a steady way, so think of special numbers.",
+   "A prime number can be divided only by 1 and by itself.",
+   "The primes in order are 2, 3, 5, 7, 11, 13, 17, 19.",
+   "Our series is these primes starting from 3.",
+   "After 13 we check 14, 15 and 16. Each can be divided by another number, so none is prime.",
+   "The next prime is 17."
+  ],
+  "wrong": {
+   "15": "15 looks like the next odd number, but 15 = 3 × 5, so it is not prime.",
+   "16": "16 is even. It can be divided by 2, so it is not prime.",
+   "19": "19 is a prime, but it skips 17."
+  },
+  "tip": "Learn the primes up to 50. They come often in series questions.",
+  "words": [
+   [
+    "prime",
+    "a number that only 1 and itself can divide"
+   ]
+  ]
+ },
+ "series-patterns-4": {
+  "answer": "29",
+  "ask": "The numbers are 3, 4, 7, 11, 18. We must find the next one.",
+  "steps": [
+   "The gaps are 1, 3, 4, 7. These gaps look like the series itself, so try adding neighbours.",
+   "3 + 4 = 7.",
+   "4 + 7 = 11 and 7 + 11 = 18.",
+   "So each number is the sum of the two numbers just before it.",
+   "The next number is 11 + 18 = 29."
+  ],
+  "wrong": {
+   "25": "25 comes from adding only the last gap of 7 to 18.",
+   "27": "27 comes from adding 9, as if the gaps were odd numbers. They are 1, 3, 4, 7.",
+   "28": "28 is one less than the true sum of 11 and 18."
+  },
+  "tip": "If the gaps repeat the numbers of the series, the rule is “add the last two”.",
+  "words": [
+   [
+    "sum",
+    "the total after adding"
+   ]
+  ]
+ },
+ "series-patterns-5": {
+  "answer": "479",
+  "ask": "We have 3, 7, 23, 95 and must find the next number. The numbers grow very fast, so the rule uses multiplying.",
+  "steps": [
+   "7 is about 2 times 3. Indeed 3 × 2 + 1 = 7.",
+   "23 is about 3 times 7. Indeed 7 × 3 + 2 = 23.",
+   "95 is about 4 times 23. Indeed 23 × 4 + 3 = 95.",
+   "The multiplier goes 2, 3, 4 and the number added goes 1, 2, 3.",
+   "So the next step is times 5, then add 4.",
+   "95 × 5 + 4 = 479."
+  ],
+  "wrong": {
+   "475": "475 is only 95 × 5. The extra 4 was not added.",
+   "383": "383 comes from using times 4 again and adding 3.",
+   "480": "480 comes from adding 5 instead of 4."
+  },
+  "tip": "When numbers jump fast, divide each number by the one before to guess the multiplier."
+ },
+ "series-patterns-6": {
+  "answer": "20",
+  "ask": "The plates left at every 10 minutes are 150, 142, 127, 103 and 68. We must find the number left at 12:50. The price of ₹85 is not needed.",
+  "steps": [
+   "Find how many plates were sold in each 10 minutes: 150 − 142 = 8 and 142 − 127 = 15.",
+   "Also 127 − 103 = 24 and 103 − 68 = 35.",
+   "The sales are 8, 15, 24, 35. Now find their gaps: 7, 9, 11.",
+   "These gaps rise by 2, so the next gap is 13.",
+   "The next sale is 35 + 13 = 48 plates.",
+   "Plates left at 12:50 = 68 − 48 = 20."
+  ],
+  "wrong": {
+   "33": "33 comes from selling 35 plates again. The sales keep growing.",
+   "22": "22 comes from a next sale of 46, which uses a gap of 11 again.",
+   "24": "24 comes from a next sale of 44, which uses a gap of 9."
+  },
+  "tip": "If the first gaps are not regular, find the gaps of the gaps. Also remember that here you must subtract at the end.",
+  "words": [
+   [
+    "pattern",
+    "a rule that keeps repeating"
+   ]
+  ]
+ },
+ "series-patterns-7": {
+  "answer": "201",
+  "ask": "A food app got 12, 15, 21, 33 and 57 orders on days 1 to 5. We must find the orders on day 7. The ₹40 per order is not needed.",
+  "steps": [
+   "Find the gaps: 15 − 12 = 3 and 21 − 15 = 6.",
+   "Also 33 − 21 = 12 and 57 − 33 = 24.",
+   "The gaps are 3, 6, 12, 24. Each gap is double the one before.",
+   "Day 6 gap is 48, so day 6 has 57 + 48 = 105 orders.",
+   "Day 7 gap is 96, so day 7 has 105 + 96 = 201 orders."
+  ],
+  "wrong": {
+   "105": "105 is the answer for day 6. The question asks for day 7.",
+   "153": "153 comes from adding 96 to 57, which skips the day 6 orders.",
+   "210": "210 is 105 doubled. The gap doubles, not the number of orders."
+  },
+  "tip": "Read which day is asked before you stop. Exams often keep the day before as a trap.",
+  "words": [
+   [
+    "expect",
+    "think something will happen"
+   ]
+  ]
+ },
+ "series-patterns-8": {
+  "answer": "169",
+  "ask": "The numbers are 4, 9, 25, 49, 121. We must find the next one.",
+  "steps": [
+   "Each number is a square, which means a number multiplied by itself.",
+   "4 = 2², 9 = 3², 25 = 5².",
+   "49 = 7² and 121 = 11².",
+   "The base numbers are 2, 3, 5, 7, 11. These are prime numbers in order.",
+   "The next prime after 11 is 13.",
+   "13 × 13 = 169."
+  ],
+  "wrong": {
+   "144": "144 is 12 × 12, but 12 is not a prime number.",
+   "196": "196 is 14 × 14, and 14 is not prime.",
+   "225": "225 is 15 × 15, and 15 is not prime."
+  },
+  "tip": "Know the squares up to 25. When you see 121 or 169, think of squares at once.",
+  "words": [
+   [
+    "square",
+    "a number times itself"
+   ]
+  ]
+ },
+ "series-patterns-9": {
+  "answer": "252",
+  "ask": "We have 2, 12, 36, 80, 150 and must find the next number.",
+  "steps": [
+   "The gaps are 10, 24, 44, 70.",
+   "The gaps of these gaps are 14, 20, 26.",
+   "Now these rise by 6 each time, so the next one is 32.",
+   "The next gap is 70 + 32 = 102.",
+   "The next number is 150 + 102 = 252."
+  ],
+  "wrong": {
+   "246": "246 comes from using 26 again, so the next gap becomes 96.",
+   "250": "250 comes from a next gap of 100. The gap must be 70 plus 32.",
+   "258": "258 comes from a next gap of 108, which means the second gap jumped to 38 instead of 32."
+  },
+  "tip": "Another way to see it: the numbers are n³ + n² (1 + 1, 8 + 4, 27 + 9). So 6³ + 6² = 216 + 36 = 252."
+ },
+ "series-patterns-10": {
+  "answer": "62",
+  "ask": "The numbers are 5, 8, 14, 23, 38. We must find the next one.",
+  "steps": [
+   "Try adding two neighbours: 5 + 8 = 13. The next number is 14, which is 1 more.",
+   "Check again: 8 + 14 + 1 = 23.",
+   "Check once more: 14 + 23 + 1 = 38.",
+   "So the rule is: add the last two numbers, then add 1.",
+   "The next number is 23 + 38 + 1 = 62."
+  ],
+  "wrong": {
+   "61": "61 is 23 + 38 with the extra 1 forgotten.",
+   "53": "53 comes from adding the last gap of 15 to 38.",
+   "59": "59 comes from adding 21 to 38, as if the gaps went 3, 6, 9, 15, 21. The rule needs a gap of 24."
+  },
+  "tip": "If adding two neighbours gives a result that is 1 short each time, the rule is “add two, then add 1”."
+ },
+ "series-mixed-1": {
+  "answer": "14",
+  "ask": "We have 5, 30, 8, 27, 11, 24 and must find the next number. The values go up and down.",
+  "steps": [
+   "When values jump up and down, there are two series mixed together.",
+   "Take the 1st, 3rd and 5th numbers: 5, 8, 11. They rise by 3.",
+   "Take the 2nd, 4th and 6th numbers: 30, 27, 24. They fall by 3.",
+   "The missing number is in the 7th place. That is an odd place, so it belongs to the first series.",
+   "11 + 3 = 14."
+  ],
+  "wrong": {
+   "21": "21 is 24 − 3. That is the next term of the falling series, which comes later.",
+   "13": "13 comes from adding 2 to 11. The step in that series is 3.",
+   "17": "17 comes from adding 6 to 11, which skips 14."
+  },
+  "tip": "Count the place of the missing number first. It tells you which series to use.",
+  "words": [
+   [
+    "alternate",
+    "every second one"
+   ]
+  ]
+ },
+ "series-mixed-2": {
+  "answer": "74",
+  "ask": "We have 4, 7, 14, 17, 34, 37 and must find the next number.",
+  "steps": [
+   "4 to 7 is plus 3.",
+   "7 to 14 is times 2.",
+   "14 to 17 is plus 3, and 17 to 34 is times 2.",
+   "34 to 37 is plus 3.",
+   "The two steps take turns, so now it is times 2.",
+   "37 × 2 = 74."
+  ],
+  "wrong": {
+   "40": "40 comes from adding 3 again. The steps take turns.",
+   "77": "77 comes from doing the double and then also adding 3.",
+   "71": "71 comes from doubling 37 and taking away 3."
+  },
+  "tip": "If you see one small step and one big jump again and again, the rule takes turns."
+ },
+ "series-mixed-3": {
+  "answer": "720",
+  "ask": "The numbers are 1, 2, 6, 24, 120. We must find the next one.",
+  "steps": [
+   "Divide each number by the one before it.",
+   "2 ÷ 1 = 2 and 6 ÷ 2 = 3.",
+   "24 ÷ 6 = 4 and 120 ÷ 24 = 5.",
+   "The multiplier grows by 1 each time, so the next one is 6.",
+   "120 × 6 = 720."
+  ],
+  "wrong": {
+   "600": "600 is 120 × 5. The multiplier 5 is already used.",
+   "840": "840 is 120 × 7, which skips the step of 6.",
+   "480": "480 is 120 × 4, an old step."
+  },
+  "tip": "1, 2, 6, 24, 120, 720 are called factorials. It helps to remember them."
+ },
+ "series-mixed-4": {
+  "answer": "24",
+  "ask": "We have 10, 3, 12, 6, 14, 12, 16 and must find the next number.",
+  "steps": [
+   "The values go up and down, so split them into two series.",
+   "Odd places: 10, 12, 14, 16. They rise by 2.",
+   "Even places: 3, 6, 12. Each one is double the one before.",
+   "The missing number is in the 8th place, which is even.",
+   "So double 12: 12 × 2 = 24."
+  ],
+  "wrong": {
+   "18": "18 is the next number of the other series, 10, 12, 14, 16. It belongs to the 9th place.",
+   "20": "20 does not fit either series. The even series needs 12 doubled.",
+   "48": "48 is 24 doubled. It skips one term."
+  },
+  "tip": "Always check if the missing place is odd or even."
+ },
+ "series-mixed-5": {
+  "answer": "225",
+  "ask": "The numbers are 7, 14, 17, 51, 55, 220. We must find the next one.",
+  "steps": [
+   "7 to 14 is times 2.",
+   "14 to 17 is plus 3.",
+   "17 to 51 is times 3.",
+   "51 to 55 is plus 4.",
+   "55 to 220 is times 4.",
+   "Times and plus take turns, and the numbers used grow: × 2, + 3, × 3, + 4, × 4. The next step is + 5.",
+   "220 + 5 = 225."
+  ],
+  "wrong": {
+   "224": "224 comes from adding 4 again. The plus number grows to 5.",
+   "880": "880 is 220 × 4. A times step has just been used, so now it must be a plus step.",
+   "1,100": "1,100 is 220 × 5. The next step is plus 5, not times 5."
+  },
+  "tip": "Write the step above each gap. The next step is then easy to read."
+ },
+ "series-mixed-6": {
+  "answer": "17",
+  "ask": "A group has 24 members on Monday morning. Each day 16 join, then half leave at night. We must find the count on Thursday morning. The months June and December are not needed.",
+  "steps": [
+   "Each day has two steps: first add 16, then divide by 2.",
+   "Monday: 24 + 16 = 40, and half of 40 is 20. So Tuesday morning has 20.",
+   "Tuesday: 20 + 16 = 36, and half of 36 is 18. So Wednesday morning has 18.",
+   "Wednesday: 18 + 16 = 34, and half of 34 is 17.",
+   "So on Thursday morning there are 17 members."
+  ],
+  "wrong": {
+   "18": "18 is the count on Wednesday morning, one day too early.",
+   "33": "33 is 17 + 16. That is the count on Thursday afternoon, not Thursday morning.",
+   "20": "20 is the count on Tuesday morning."
+  },
+  "tip": "Make a small day-by-day list. Count the nights: Monday to Thursday has 3 nights.",
+  "words": [
+   [
+    "exactly half",
+    "divide by 2"
+   ]
+  ]
+ },
+ "series-mixed-7": {
+  "answer": "12th",
+  "ask": "Two bank counters call tokens in turn. The calls are 12, 85, 17, 81, 22, 77, 27, 73. We must find which call number is token 65. The 40 minutes is not needed.",
+  "steps": [
+   "Calls 1, 3, 5, 7 are one counter: 12, 17, 22, 27. They rise by 5.",
+   "Calls 2, 4, 6, 8 are the other counter: 85, 81, 77, 73. They fall by 4.",
+   "The rising counter goes 32, 37, 42, 47, 52, 57, 62, 67. It never calls 65.",
+   "The falling counter continues: 69, then 65.",
+   "In that series 85, 81, 77, 73, 69, 65, the token 65 is the 6th number.",
+   "These are the even calls, so the 6th of them is call 6 × 2 = 12. It is the 12th call."
+  ],
+  "wrong": {
+   "6th": "6th is the place of 65 inside one counter only. All calls of both counters must be counted.",
+   "10th": "10th is the call for token 69, which comes just before 65.",
+   "11th": "11th is an odd call. Odd calls belong to the rising counter, which never calls 65."
+  },
+  "tip": "In a mixed series, the k-th term of the even series is at position 2k.",
+  "words": [
+   [
+    "token",
+    "a ticket with a number"
+   ]
+  ]
+ },
+ "series-mixed-8": {
+  "answer": "90",
+  "ask": "We have 8, 4, 4, 6, 12, 30 and must find the next number.",
+  "steps": [
+   "8 to 4 is times 0.5.",
+   "4 to 4 is times 1, and 4 to 6 is times 1.5.",
+   "6 to 12 is times 2.",
+   "12 to 30 is times 2.5.",
+   "The multiplier rises by 0.5 each time, so the next is 3.",
+   "30 × 3 = 90."
+  ],
+  "wrong": {
+   "75": "75 is 30 × 2.5. The multiplier 2.5 has already been used.",
+   "105": "105 is 30 × 3.5, which skips the step of 3.",
+   "60": "60 is 30 × 2, an old step."
+  },
+  "tip": "If numbers first fall, stay the same and then grow fast, try multipliers like 0.5, 1, 1.5."
+ },
+ "series-mixed-9": {
+  "answer": "52",
+  "ask": "We have 2, 90, 6, 82, 14, 73, 30, 63, 62 and must find the next number.",
+  "steps": [
+   "The numbers go up and down, so split them into two series.",
+   "Odd places: 2, 6, 14, 30, 62.",
+   "Even places: 90, 82, 73, 63.",
+   "The missing number is in the 10th place, which is even.",
+   "In the even series the fall is 8, then 9, then 10.",
+   "So the next fall is 11, and 63 − 11 = 52."
+  ],
+  "wrong": {
+   "53": "53 comes from taking away 10 again. The fall grows by 1 each time.",
+   "126": "126 is 62 × 2 + 2, the next number of the other series. It belongs to the 11th place.",
+   "54": "54 comes from taking away 9, an old step."
+  },
+  "tip": "You only need to solve the series that owns the missing place. Ignore the other one."
+ },
+ "series-mixed-10": {
+  "answer": "12",
+  "ask": "We have 2, 3, 5, 6, 10, 9, 17 and must find the next number.",
+  "steps": [
+   "Split the numbers by odd and even places.",
+   "Odd places: 2, 5, 10, 17.",
+   "Even places: 3, 6, 9.",
+   "The missing number is in the 8th place, so it belongs to the even places.",
+   "The even places rise by 3, so 9 + 3 = 12."
+  ],
+  "wrong": {
+   "26": "26 is the next number of the other series: 2, 5, 10, 17, 26. It comes in the 9th place.",
+   "15": "15 comes from adding 6 to 9, which skips 12.",
+   "10": "10 comes from adding only 1 to 9. The step in this series is 3."
+  },
+  "tip": "The odd places here are squares plus 1, but you do not even need them for this answer."
+ },
+ "series-letters-1": {
+  "answer": "T",
+  "ask": "We see the letters D, H, L, P. We must find the next letter.",
+  "steps": [
+   "Change the letters into their places in the alphabet: D = 4, H = 8, L = 12, P = 16.",
+   "The gap each time is 4.",
+   "The next place is 16 + 4 = 20.",
+   "The 20th letter is T."
+  ],
+  "wrong": {
+   "S": "S is the 19th letter. It comes from a gap of 3.",
+   "U": "U is the 21st letter. It comes from a gap of 5.",
+   "R": "R is the 18th letter. It comes from a gap of 2."
+  },
+  "tip": "Remember EJOTY: E = 5, J = 10, O = 15, T = 20, Y = 25."
+ },
+ "series-letters-2": {
+  "answer": "L",
+  "ask": "The letters are Z, X, U, Q. We must find the next one.",
+  "steps": [
+   "Write the places: Z = 26, X = 24, U = 21, Q = 17.",
+   "The drops are 26 − 24 = 2, 24 − 21 = 3 and 21 − 17 = 4.",
+   "The drop grows by 1 each time, so the next drop is 5.",
+   "17 − 5 = 12.",
+   "The 12th letter is L."
+  ],
+  "wrong": {
+   "M": "M is place 13. It comes from going back 4 again.",
+   "K": "K is place 11. It comes from going back 6, which skips 5.",
+   "N": "N is place 14. It comes from going back only 3."
+  },
+  "tip": "When letters go backwards, write the numbers first. Counting backwards in your head causes mistakes."
+ },
+ "series-letters-3": {
+  "answer": "NP",
+  "ask": "We have the letter pairs BD, EG, HJ, KM. We must find the next pair.",
+  "steps": [
+   "Look at the first letters alone: B, E, H, K. Their places are 2, 5, 8, 11.",
+   "They rise by 3, so the next is 14, which is N.",
+   "Look at the second letters: D, G, J, M. Their places are 4, 7, 10, 13.",
+   "They also rise by 3, so the next is 16, which is P.",
+   "Put them together: NP."
+  ],
+  "wrong": {
+   "NO": "NO moves the second letter only 2 places, from M to O.",
+   "MO": "MO moves both letters only 2 places.",
+   "LN": "LN moves both letters only 1 place."
+  },
+  "tip": "Check just the first letter and throw out the pairs that do not start with N."
+ },
+ "series-letters-4": {
+  "answer": "M32",
+  "ask": "The terms are A2, D4, G8, J16. Each has a letter and a number. We must find the next term.",
+  "steps": [
+   "Treat the letters and the numbers separately.",
+   "Letters: A = 1, D = 4, G = 7, J = 10. They rise by 3.",
+   "So the next letter is at 13, which is M.",
+   "Numbers: 2, 4, 8, 16. Each one doubles.",
+   "So the next number is 16 × 2 = 32. The term is M32."
+  ],
+  "wrong": {
+   "M24": "M24 has the right letter, but it adds 8 to 16 instead of doubling.",
+   "L32": "L32 moves the letter only 2 places.",
+   "N32": "N32 moves the letter 4 places."
+  },
+  "tip": "Solve one part first and remove options that fail it. Then solve the other part."
+ },
+ "series-letters-5": {
+  "answer": "OL",
+  "ask": "Four badge codes are CX, FU, IR, LO. We must find the fifth code for Farhan. The date and floor are not needed.",
+  "steps": [
+   "First letters: C, F, I, L are places 3, 6, 9, 12.",
+   "They go forward by 3, so the next is 15, which is O.",
+   "Second letters: X, U, R, O are places 24, 21, 18, 15.",
+   "They go back by 3, so the next is 12, which is L.",
+   "Farhan’s code is OL."
+  ],
+  "wrong": {
+   "OM": "OM moves the second letter back only 2 places.",
+   "NL": "NL moves the first letter forward only 2 places.",
+   "PK": "PK moves both letters 4 places instead of 3."
+  },
+  "tip": "One letter can go forward while the other goes back. Always check them one at a time."
+ },
+ "series-letters-6": {
+  "answer": "T63C",
+  "ask": "The terms are B3C, E7H, I15N, N31U. We must find the next term. Each has a letter, a number and a letter.",
+  "steps": [
+   "First letters: B, E, I, N are places 2, 5, 9, 14. The gaps are 3, 4, 5.",
+   "The next gap is 6, so 14 + 6 = 20, which is T.",
+   "Numbers: 3, 7, 15, 31. Each is double the last one plus 1.",
+   "So the next number is 31 × 2 + 1 = 63.",
+   "Last letters: C, H, N, U are places 3, 8, 14, 21. The gaps are 5, 6, 7.",
+   "The next gap is 8, so 21 + 8 = 29. After 26 we start again at A, so 29 − 26 = 3, which is C.",
+   "The term is T63C."
+  ],
+  "wrong": {
+   "T62C": "T62C uses 31 × 2 without adding the 1.",
+   "S63C": "S63C moves the first letter only 5 places, an old gap.",
+   "T63B": "T63B counts the wrap after Z wrongly and lands one letter early."
+  },
+  "tip": "Each option differs in only one part, so check all three parts before you choose."
+ },
+ "series-letters-7": {
+  "answer": "aacc",
+  "ask": "The line a _ b c a _ b _ a a b _ has four blanks. We must fill them so that one block repeats.",
+  "steps": [
+   "Count the places: there are 12.",
+   "A block of 4 letters can repeat 3 times.",
+   "Split the line: a _ b c, then a _ b _, then a a b _.",
+   "The third group starts with a a b. So the block looks like aab and one more letter.",
+   "The first group ends in c, so the block is aabc.",
+   "The blanks are places 2, 6, 8 and 12. In aabc aabc aabc they are a, a, c, c. So the answer is aacc."
+  ],
+  "wrong": {
+   "acac": "acac gives the groups aabc, acba, aabc. The middle group does not match.",
+   "caac": "caac gives the groups acbc, aaba, aabc. All three are different.",
+   "acca": "acca gives the groups aabc, acbc, aaba. These cannot be one repeating block."
+  },
+  "tip": "Divide the total length into equal blocks and compare the blocks letter by letter.",
+  "words": [
+   [
+    "blank",
+    "an empty space"
+   ]
+  ]
+ },
+ "series-letters-8": {
+  "answer": "YO25",
+  "ask": "Shelf labels are KA7, MC10, PF14, TJ19. We must find the next label. The number of books is not needed.",
+  "steps": [
+   "First letters: K, M, P, T are places 11, 13, 16, 20. The gaps are 2, 3, 4.",
+   "The next gap is 5, so 20 + 5 = 25, which is Y.",
+   "Second letters: A, C, F, J are places 1, 3, 6, 10. The gaps are 2, 3, 4.",
+   "So the next is 10 + 5 = 15, which is O.",
+   "Numbers: 7, 10, 14, 19. The gaps are 3, 4, 5.",
+   "The next number is 19 + 6 = 25. The label is YO25."
+  ],
+  "wrong": {
+   "YO24": "YO24 adds 5 again to the number. The next number gap is 6.",
+   "XN25": "XN25 moves both letters 4 places again instead of 5.",
+   "YN24": "YN24 moves the second letter only 4 and the number only 5."
+  },
+  "tip": "All three parts have growing gaps. Do not repeat the last gap."
+ },
+ "series-letters-9": {
+  "answer": "J",
+  "ask": "The letters are P, R, U, Y, D. We must find the next one.",
+  "steps": [
+   "Places: P = 16, R = 18, U = 21, Y = 25, D = 4.",
+   "The gaps are 2, 3, 4.",
+   "From Y to D we pass Z: 25 + 5 = 30, and 30 − 26 = 4, which is D. So that gap is 5.",
+   "The next gap is 6.",
+   "4 + 6 = 10, which is J."
+  ],
+  "wrong": {
+   "I": "I is place 9. It comes from using a gap of 5 again.",
+   "K": "K is place 11. It comes from a gap of 7, which skips 6.",
+   "H": "H is place 8. It comes from using a gap of 4."
+  },
+  "tip": "After Z the alphabet starts again at A. Add 26 or take away 26 when you cross the end."
+ },
+ "series-letters-10": {
+  "answer": "Q",
+  "ask": "We have A, Z, C, X, F, U, J and must find the next letter.",
+  "steps": [
+   "The letters jump, so split them into two series.",
+   "Odd places: A, C, F, J. Their places are 1, 3, 6, 10.",
+   "Even places: Z, X, U. Their places are 26, 24, 21.",
+   "The missing letter is in the 8th place, which is even.",
+   "The even series goes back by 2, then 3, so the next step is back by 4.",
+   "21 − 4 = 17, which is Q."
+  ],
+  "wrong": {
+   "O": "O is the next letter of the other series, A, C, F, J. It belongs to the 9th place.",
+   "R": "R is place 18. It comes from going back 3 again.",
+   "P": "P is place 16. It comes from going back 5, which skips 4."
+  },
+  "tip": "First mark which series the blank belongs to, then solve only that one."
+ },
+ "series-wrong-missing-1": {
+  "answer": "22",
+  "ask": "In 6, 11, 16, 22, 26, 31 one number is wrong. We must find it.",
+  "steps": [
+   "Check the gaps: 11 − 6 = 5 and 16 − 11 = 5.",
+   "Then 22 − 16 = 6 and 26 − 22 = 4.",
+   "Then 31 − 26 = 5.",
+   "The gap should always be 5. The two odd gaps, 6 and 4, both touch the number 22.",
+   "The correct value is 16 + 5 = 21, so the wrong number is 22."
+  ],
+  "wrong": {
+   "16": "16 fits well, because 11 + 5 = 16.",
+   "26": "26 fits, because 21 + 5 = 26 and 26 + 5 = 31.",
+   "11": "11 fits, because 6 + 5 = 11."
+  },
+  "tip": "The wrong number usually sits between two strange gaps."
+ },
+ "series-wrong-missing-2": {
+  "answer": "26",
+  "ask": "In 5, 10, 17, ?, 37, 50 one number is missing. We must find it.",
+  "steps": [
+   "The known gaps at the start are 10 − 5 = 5 and 17 − 10 = 7.",
+   "The known gap at the end is 50 − 37 = 13.",
+   "So the gaps look like odd numbers: 5, 7, 9, 11, 13.",
+   "The missing number is 17 + 9 = 26.",
+   "Check the other side: 26 + 11 = 37. It fits, so the answer is 26."
+  ],
+  "wrong": {
+   "27": "27 gives a last gap of 10 before 37, which breaks the odd pattern.",
+   "25": "25 gives gaps of 8 and 12. The pattern needs 9 and 11.",
+   "28": "28 gives gaps of 11 and 9, in the wrong order."
+  },
+  "tip": "Check the missing number from both sides before you mark it."
+ },
+ "series-wrong-missing-3": {
+  "answer": "160",
+  "ask": "In 2, 6, 18, 54, 160, 486 one number is wrong. We must find it.",
+  "steps": [
+   "The numbers grow fast, so check “times 3”.",
+   "2 × 3 = 6 and 6 × 3 = 18.",
+   "18 × 3 = 54.",
+   "54 × 3 = 162, but the series shows 160.",
+   "162 × 3 = 486, so the rest is fine. The wrong number is 160."
+  ],
+  "wrong": {
+   "54": "54 fits, because it is 18 × 3.",
+   "18": "18 fits, because it is 6 × 3.",
+   "486": "486 fits, because it is 162 × 3, which is the correct value before it."
+  },
+  "tip": "Divide the last number by 3 to get the number before it: 486 ÷ 3 = 162."
+ },
+ "series-wrong-missing-4": {
+  "answer": "36",
+  "ask": "In 4, 12, ?, 108, 324 one number is missing. We must find it.",
+  "steps": [
+   "12 ÷ 4 = 3.",
+   "324 ÷ 108 = 3.",
+   "So each number is 3 times the one before.",
+   "The missing number is 12 × 3 = 36.",
+   "Check: 36 × 3 = 108. It fits, so the answer is 36."
+  ],
+  "wrong": {
+   "60": "60 is the middle point between 12 and 108. The series multiplies, it does not add equal steps.",
+   "48": "48 is 12 × 4, but 48 × 3 = 144, not 108.",
+   "24": "24 is 12 × 2, but 24 × 3 = 72, not 108."
+  },
+  "tip": "You can also go backwards: 108 ÷ 3 = 36."
+ },
+ "series-wrong-missing-5": {
+  "answer": "47",
+  "ask": "In 8, 13, 21, 32, 47, 63, 83 one number is wrong. We must find it.",
+  "steps": [
+   "The gaps are 5, 8, 11, 15, 16, 20.",
+   "The first three gaps rise by 3: 5, 8, 11.",
+   "So the gaps should be 5, 8, 11, 14, 17, 20.",
+   "After 32 the next number should be 32 + 14 = 46.",
+   "Then 46 + 17 = 63 and 63 + 20 = 83. Both fit.",
+   "So the wrong number is 47."
+  ],
+  "wrong": {
+   "32": "32 fits, because 21 + 11 = 32.",
+   "63": "63 fits, because 46 + 17 = 63.",
+   "21": "21 fits, because 13 + 8 = 21."
+  },
+  "tip": "The two bad gaps, 15 and 16, sit on both sides of the wrong number."
+ },
+ "series-wrong-missing-6": {
+  "answer": "142",
+  "ask": "In 7, 16, 34, 70, ?, 286 one number is missing. We must find it.",
+  "steps": [
+   "Each number is a bit more than double the one before.",
+   "7 × 2 + 2 = 16.",
+   "16 × 2 + 2 = 34 and 34 × 2 + 2 = 70.",
+   "So the missing number is 70 × 2 + 2 = 142.",
+   "Check: 142 × 2 + 2 = 286. It fits, so the answer is 142."
+  ],
+  "wrong": {
+   "178": "178 is the middle of 70 and 286. The series does not have equal steps.",
+   "140": "140 is just 70 × 2. The extra 2 is missing.",
+   "144": "144 comes from adding 4 after doubling."
+  },
+  "tip": "The gaps are 9, 18, 36, so they double. The next gap is 72, and 70 + 72 = 142."
+ },
+ "series-wrong-missing-7": {
+  "answer": "78",
+  "ask": "Kavya copied 3, 8, 18, 38, 76, 158 and made one mistake. We must find the right reading, not the wrong one. The closing time is not needed.",
+  "steps": [
+   "Test “double and add 2”: 3 × 2 + 2 = 8.",
+   "8 × 2 + 2 = 18 and 18 × 2 + 2 = 38.",
+   "38 × 2 + 2 = 78, but she wrote 76.",
+   "Check the next one: 78 × 2 + 2 = 158. It fits.",
+   "So the true reading is 78."
+  ],
+  "wrong": {
+   "76": "76 is the wrong value she copied. The question wants the correct value in its place.",
+   "80": "80 does not give the next reading, since 80 × 2 + 2 = 162, not 158.",
+   "98": "98 does not fit, because 38 × 2 + 2 is 78, far from 98."
+  },
+  "tip": "Read the last line carefully. “In place of the wrong one” means give the correct number."
+ },
+ "series-wrong-missing-8": {
+  "answer": "32",
+  "ask": "In 9, 40, 13, 36, 18, ?, 24, 28 one number is missing. We must find it.",
+  "steps": [
+   "The numbers go up and down, so there are two series.",
+   "Odd places: 9, 13, 18, 24.",
+   "Even places: 40, 36, ?, 28.",
+   "The blank is in the 6th place, so it is in the even series.",
+   "40 to 36 is a fall of 4. So the next is 36 − 4 = 32.",
+   "Check: 32 − 4 = 28. It fits, so the answer is 32."
+  ],
+  "wrong": {
+   "21": "21 comes from the odd series, between 18 and 24. The blank is not there.",
+   "30": "30 gives falls of 6 and 2, which are not equal.",
+   "34": "34 gives falls of 2 and 6, which are not equal."
+  },
+  "tip": "Check the number after the blank. It confirms your step."
+ },
+ "series-wrong-missing-9": {
+  "answer": "216",
+  "ask": "In 0, 7, 26, 63, 124, 216, 342 one number is wrong. We must find it.",
+  "steps": [
+   "These numbers are close to cubes. A cube is a number used three times in a product.",
+   "The cubes are 1, 8, 27, 64, 125, 216, 343.",
+   "Take 1 away from each: 0, 7, 26, 63, 124, 215, 342.",
+   "Compare with the series. Only the sixth number is different.",
+   "It shows 216, but it should be 215. So 216 is wrong."
+  ],
+  "wrong": {
+   "124": "124 fits, because 125 − 1 = 124.",
+   "342": "342 fits, because 343 − 1 = 342.",
+   "63": "63 fits, because 64 − 1 = 63."
+  },
+  "tip": "A number that is a perfect cube among “cube minus 1” numbers is the odd one.",
+  "words": [
+   [
+    "cube",
+    "n × n × n"
+   ]
+  ]
+ },
+ "series-wrong-missing-10": {
+  "answer": "₹820",
+  "ask": "A shop sold 11, 13, 17, 25 SIM cards from Monday to Thursday, then an unknown number, then 73 and 137. One card costs ₹20. We must find the money on Friday.",
+  "steps": [
+   "Find the gaps: 2, 4 and 8.",
+   "The gaps double, so the next gaps are 16, 32 and 64.",
+   "Friday sales = 25 + 16 = 41 cards.",
+   "Check: 41 + 32 = 73 and 73 + 64 = 137. Both fit.",
+   "Money on Friday = 41 × ₹20 = ₹820."
+  ],
+  "wrong": {
+   "₹980": "₹980 is 49 cards × ₹20. That is the middle of 25 and 73, but the gaps double, they are not equal.",
+   "₹660": "₹660 is 33 cards × ₹20, which comes from repeating the gap of 8.",
+   "₹780": "₹780 is 39 cards × ₹20, but 39 + 32 = 71, not 73."
+  },
+  "tip": "Find the card count first, then multiply. The spilled tea only hides Friday.",
+  "words": [
+   [
+    "entry",
+    "one written item in a record"
+   ]
+  ]
+ },
+ "series-1": {
+  "answer": "159",
+  "ask": "We have 4, 9, 19, 39, 79 and must find the next number.",
+  "steps": [
+   "Each number is about double the one before.",
+   "4 × 2 + 1 = 9.",
+   "9 × 2 + 1 = 19 and 19 × 2 + 1 = 39.",
+   "39 × 2 + 1 = 79.",
+   "So the next number is 79 × 2 + 1 = 159."
+  ],
+  "wrong": {
+   "149": "149 comes from adding 70. The gap must be 80.",
+   "157": "157 is 79 × 2 − 1. The rule adds 1, it does not take it away.",
+   "169": "169 comes from adding 90, which breaks the doubling gaps."
+  },
+  "tip": "The gaps are 5, 10, 20, 40, so the next gap is 80."
+ },
+ "series-2": {
+  "answer": "42",
+  "ask": "We have 2, 6, 12, 20, 30 and must find the next number.",
+  "steps": [
+   "The gaps are 4, 6, 8 and 10.",
+   "Each gap is 2 bigger than the one before.",
+   "So the next gap is 12.",
+   "30 + 12 = 42."
+  ],
+  "wrong": {
+   "40": "40 comes from adding 10 again. The gap must grow to 12.",
+   "44": "44 comes from adding 14, which skips the gap of 12.",
+   "36": "36 comes from adding only 6, an old gap."
+  },
+  "tip": "These are also n × (n + 1): 1 × 2, 2 × 3, 3 × 4. So 6 × 7 = 42."
+ },
+ "series-3": {
+  "answer": "65",
+  "ask": "We have 3, 5, 9, 17, 33 and must find the next number.",
+  "steps": [
+   "The gaps are 2, 4, 8 and 16.",
+   "Each gap is double the one before.",
+   "So the next gap is 32.",
+   "33 + 32 = 65."
+  ],
+  "wrong": {
+   "49": "49 comes from adding 16 again. The gap must double.",
+   "57": "57 comes from adding 24, which is not double of 16.",
+   "66": "66 is 33 doubled. The rule is double and then take away 1."
+  },
+  "tip": "Another view: each number is the last one × 2 − 1."
+ },
+ "series-4": {
+  "answer": "DW",
+  "ask": "We have the letter pairs AZ, BY, CX. We must find the next pair.",
+  "steps": [
+   "Look at the first letters: A, B, C. They move forward by 1.",
+   "So the next first letter is D.",
+   "Look at the second letters: Z, Y, X. They move back by 1.",
+   "So the next second letter is W.",
+   "The pair is DW."
+  ],
+  "wrong": {
+   "DV": "DV moves the second letter back 2 places.",
+   "EW": "EW jumps the first letter 2 places.",
+   "DX": "DX keeps X again. The second letter must move back."
+  },
+  "tip": "These are pairs from the two ends of the alphabet. Their places always add to 27."
+ },
+ "series-5": {
+  "answer": "232",
+  "ask": "We have 7, 8, 18, 57 and must find the next number.",
+  "steps": [
+   "7 × 1 + 1 = 8.",
+   "8 × 2 + 2 = 18.",
+   "18 × 3 + 3 = 57.",
+   "The number used to multiply and to add goes up by 1 each time.",
+   "So next is 57 × 4 + 4 = 232."
+  ],
+  "wrong": {
+   "228": "228 is only 57 × 4. The extra 4 was not added.",
+   "236": "236 adds 8 after multiplying, which is double the right amount.",
+   "285": "285 is 57 × 5, the wrong multiplier."
+  },
+  "tip": "When a series starts slowly and then jumps, try × 1, × 2, × 3 with a small addition."
+ },
+ "series-6": {
+  "answer": "T",
+  "ask": "We have the letters B, E, I, N and must find the next one.",
+  "steps": [
+   "Write their places: B = 2, E = 5, I = 9, N = 14.",
+   "The gaps are 3, 4 and 5.",
+   "The next gap is 6.",
+   "14 + 6 = 20.",
+   "The 20th letter is T."
+  ],
+  "wrong": {
+   "S": "S is place 19. It comes from a gap of 5 again.",
+   "U": "U is place 21. It comes from a gap of 7.",
+   "V": "V is place 22. It comes from a gap of 8."
+  },
+  "tip": "Remember that T = 20 from the word EJOTY."
+ }
+}

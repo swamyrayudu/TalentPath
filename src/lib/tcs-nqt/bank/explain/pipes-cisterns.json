@@ -1,0 +1,1078 @@
+{
+ "pipes-cisterns-filling-1": {
+  "answer": "8 hours",
+  "ask": "Two pipes fill a tank in 12 and 24 hours. We must find the time together.",
+  "steps": [
+   "Take the tank as 24 units.",
+   "Pipe one fills 2 an hour and pipe two fills 1.",
+   "Together 3 an hour.",
+   "Time = 24 ÷ 3 = 8 hours."
+  ],
+  "wrong": {
+   "6 hours": "6 hours needs 4 units an hour.",
+   "9 hours": "9 hours is half of 18, the average of the two times.",
+   "18 hours": "18 is the average time, but two pipes must be faster than 12 hours."
+  },
+  "tip": "a × b ÷ (a + b) = 288 ÷ 36 = 8.",
+  "words": [
+   [
+    "tank",
+    "a big container for water"
+   ]
+  ]
+ },
+ "pipes-cisterns-filling-2": {
+  "answer": "3 hours",
+  "ask": "Three pipes fill a tank in 6, 10, 15 hours. We must find the time together.",
+  "steps": [
+   "Take the tank as 30 units.",
+   "They fill 5, 3 and 2 units an hour.",
+   "Together 10 units an hour.",
+   "Time = 30 ÷ 10 = 3 hours."
+  ],
+  "wrong": {
+   "2 hours": "2 hours needs 15 units an hour.",
+   "4 hours": "4 hours needs only 7.5 units an hour.",
+   "5 hours": "5 hours is 30 ÷ 6, using a smaller rate than 10."
+  },
+  "tip": "Use 30, the LCM of the three times."
+ },
+ "pipes-cisterns-filling-3": {
+  "answer": "60 minutes",
+  "ask": "One pipe is twice as fast as another. Together they take 20 minutes. We must find the slower alone.",
+  "steps": [
+   "Let the slow pipe fill 1 unit a minute. The fast one fills 2.",
+   "Together 3 units a minute.",
+   "Tank = 3 × 20 = 60 units.",
+   "Slow pipe time = 60 ÷ 1 = 60 minutes."
+  ],
+  "wrong": {
+   "30 minutes": "30 minutes is the fast pipe’s time.",
+   "40 minutes": "40 minutes is 2 × 20, not the right share of 3.",
+   "45 minutes": "45 minutes does not fit speeds 2 : 1 with 20 minutes together."
+  },
+  "tip": "Slow pipe = 3 × the joint time.",
+  "words": [
+   [
+    "twice as fast",
+    "2 times the speed"
+   ]
+  ]
+ },
+ "pipes-cisterns-filling-4": {
+  "answer": "10 hours",
+  "ask": "Two pipes fill a tank in 6 hours. One takes 5 hours more than the other. We must find the faster.",
+  "steps": [
+   "Let the faster take t hours and the slower t + 5.",
+   "Together: 1/t + 1/(t + 5) = 1/6.",
+   "Try t = 10: then 1/10 + 1/15.",
+   "That is 3/30 + 2/30 = 5/30 = 1/6.",
+   "The faster takes 10 hours."
+  ],
+  "wrong": {
+   "8 hours": "8 hours gives 1/8 + 1/13, about 0.20, not 0.167.",
+   "12 hours": "12 hours gives 1/12 + 1/17, about 0.14.",
+   "15 hours": "15 hours is the slower pipe’s time."
+  },
+  "tip": "Put options into the sum of rates."
+ },
+ "pipes-cisterns-filling-5": {
+  "answer": "10",
+  "ask": "5 equal pipes fill a tank in 8 hours. One is blocked. We must find the time now.",
+  "steps": [
+   "Total pipe-hours = 5 × 8 = 40.",
+   "Now only 4 pipes work.",
+   "Time = 40 ÷ 4 = 10 hours."
+  ],
+  "wrong": {
+   "9": "9 hours adds only 1 hour, but 4 pipes need 10.",
+   "12": "12 hours needs only 3.33 pipes.",
+   "6": "6 hours is less than 8. Fewer pipes must take longer."
+  },
+  "tip": "Pipes × hours stays the same.",
+  "words": [
+   [
+    "blocked",
+    "stopped from working"
+   ]
+  ]
+ },
+ "pipes-cisterns-filling-6": {
+  "answer": "36",
+  "ask": "A pipe’s flow grows with the square of its width. Widths are 1, 1 1/3 and 2 cm. The widest fills the tank in 61 minutes. We must find the time for all three.",
+  "steps": [
+   "Squares: 1² = 1, (4/3)² = 16/9 and 2² = 4.",
+   "So the rates are 1, 16/9 and 4.",
+   "Total rate = 9/9 + 16/9 + 36/9 = 61/9.",
+   "Tank = rate of widest × time = 4 × 61 = 244 units.",
+   "Time = 244 ÷ 61/9 = 36 minutes."
+  ],
+  "wrong": {
+   "28": "28 minutes at 61/9 units a minute fills only about 190 of the 244 units.",
+   "30": "30 would need a total rate of about 8.13, but it is about 6.78.",
+   "45": "45 is longer than needed. At 61/9 a minute, 45 minutes fills 305."
+  },
+  "tip": "Rate goes with diameter², not diameter.",
+  "words": [
+   [
+    "diameter",
+    "width of a circle through its centre"
+   ],
+   [
+    "proportional",
+    "grows in step with"
+   ]
+  ]
+ },
+ "pipes-cisterns-filling-7": {
+  "answer": "6 2/3",
+  "ask": "Pipe A is 5 times as fast as B and takes 32 minutes less. We must find the time together.",
+  "steps": [
+   "Times are in the ratio A : B = 1 : 5.",
+   "Difference = 4 parts = 32 minutes.",
+   "So 1 part = 8. A takes 8 and B takes 40 minutes.",
+   "Take the tank as 40 units. A fills 5 and B fills 1.",
+   "Time = 40 ÷ 6 = 6 2/3 minutes."
+  ],
+  "wrong": {
+   "6 2/5": "6 2/5 is 32 ÷ 5 and does not use both pipes.",
+   "8": "8 is A’s time alone. With B it must be less.",
+   "5 1/3": "5 1/3 is 32 ÷ 6, using the difference as the tank."
+  },
+  "tip": "Find each time from the gap first."
+ },
+ "pipes-cisterns-filling-8": {
+  "answer": "18",
+  "ask": "A tank takes 12 buckets of 13.5 L. We must find how many 9 L buckets fill it.",
+  "steps": [
+   "Tank size = 12 × 13.5 = 162 L.",
+   "Each new bucket holds 9 L.",
+   "Buckets = 162 ÷ 9 = 18."
+  ],
+  "wrong": {
+   "8": "8 is 12 × 9 ÷ 13.5. Smaller buckets must be more, not fewer.",
+   "16": "16 buckets hold only 144 L.",
+   "20": "20 buckets hold 180 L, too much."
+  },
+  "tip": "Smaller bucket, more buckets.",
+  "words": [
+   [
+    "bucket",
+    "a small container to carry water"
+   ]
+  ]
+ },
+ "pipes-cisterns-filling-9": {
+  "answer": "30",
+  "ask": "A and B fill in 6 hours, B and C in 10, A and C in 7 1/2. We must find C alone.",
+  "steps": [
+   "Take the tank as 30 units.",
+   "A + B fill 5, B + C fill 3, A + C fill 4 units an hour.",
+   "Adding gives 12, with each pipe counted twice.",
+   "All three fill 12 ÷ 2 = 6.",
+   "C = 6 − 5 = 1 unit an hour, so 30 hours."
+  ],
+  "wrong": {
+   "15": "15 hours means C fills 2, but then all three fill 7.",
+   "20": "20 hours means C fills 1.5, but C is exactly 1.",
+   "10": "10 hours is the time of B and C together."
+  },
+  "tip": "All three minus A + B gives C.",
+  "words": [
+   [
+    "alone",
+    "by itself"
+   ]
+  ]
+ },
+ "pipes-cisterns-filling-10": {
+  "answer": "30",
+  "ask": "A fills in 60 minutes and B in 40. B alone runs the first half of the time and both run the second half. We must find the total minutes.",
+  "steps": [
+   "Take the tank as 120 units. A fills 2 and B fills 3 a minute.",
+   "First half: B fills 3 a minute.",
+   "Second half: both fill 5 a minute.",
+   "The halves are equal, so the average rate = (3 + 5) ÷ 2 = 4.",
+   "Time = 120 ÷ 4 = 30 minutes."
+  ],
+  "wrong": {
+   "24": "24 is the time when both pipes run all the time.",
+   "32": "32 minutes would fill 16 × 3 + 16 × 5 = 128 units, more than the tank.",
+   "45": "45 is far too long. 45 minutes at an average of 4 would fill 180 units."
+  },
+  "tip": "Equal time halves mean you can average the two rates.",
+  "words": [
+   [
+    "cistern",
+    "a water tank"
+   ]
+  ]
+ },
+ "pipes-cisterns-emptying-1": {
+  "answer": "24 hours",
+  "ask": "One pipe fills a tank in 8 hours. A drain can empty it in 12 hours. Both work together, and we must find the time to fill the tank.",
+  "steps": [
+   "Take the tank as 24 units, because 24 divides by both 8 and 12.",
+   "The pipe adds 24 ÷ 8 = 3 units in one hour.",
+   "The drain removes 24 ÷ 12 = 2 units in one hour.",
+   "The water gained in one hour is 3 − 2 = 1 unit. We subtract because the drain takes water out.",
+   "Time to fill = 24 ÷ 1 = 24 hours."
+  ],
+  "wrong": {
+   "20 hours": "20 hours comes from adding 8 and 12. Times of pipes can never be added like this.",
+   "18 hours": "In 18 hours the tank gets only 18 × 1 = 18 units, which is less than 24.",
+   "30 hours": "In 30 hours the tank would get 30 units. It holds only 24, so it was full long before."
+  },
+  "tip": "For one filling pipe and one drain, use 8 × 12 ÷ (12 − 8) = 24.",
+  "words": [
+   [
+    "drain",
+    "a pipe that lets water out"
+   ]
+  ]
+ },
+ "pipes-cisterns-emptying-2": {
+  "answer": "7 1/2 hours",
+  "ask": "Two pipes fill a tank in 10 and 12 hours. A drain empties it in 20 hours. All three are open, and we must find the filling time.",
+  "steps": [
+   "Take the tank as 60 units, the smallest number that 10, 12 and 20 all divide.",
+   "First pipe: 60 ÷ 10 = 6 units an hour. Second pipe: 60 ÷ 12 = 5 units an hour.",
+   "Drain: 60 ÷ 20 = 3 units an hour going out.",
+   "Net gain in one hour = 6 + 5 − 3 = 8 units.",
+   "Time = 60 ÷ 8 = 7.5 hours, that is 7 1/2 hours."
+  ],
+  "wrong": {
+   "7 hours": "In 7 hours only 7 × 8 = 56 units come in, so 4 units are still missing.",
+   "8 hours": "In 8 hours 8 × 8 = 64 units would come in, which is more than the tank holds.",
+   "8 4/7 hours": "8 4/7 comes from a net rate of 7 units, because 60 ÷ 7 = 8 4/7. The right net rate is 8."
+  },
+  "tip": "Filling pipes get a plus sign and drains get a minus sign. Then divide the tank by the total."
+ },
+ "pipes-cisterns-emptying-3": {
+  "answer": "30 hours",
+  "ask": "The tank starts full. A pipe can fill it in 15 hours and a drain can empty it in 10 hours. We must find when it becomes empty.",
+  "steps": [
+   "Take the tank as 30 units, because 15 and 10 both divide it.",
+   "The inlet adds 30 ÷ 15 = 2 units an hour.",
+   "The drain removes 30 ÷ 10 = 3 units an hour.",
+   "The drain is stronger, so the tank loses 3 − 2 = 1 unit an hour.",
+   "A full tank has 30 units, so it is empty after 30 ÷ 1 = 30 hours."
+  ],
+  "wrong": {
+   "25 hours": "25 hours comes from adding 15 and 10. After 25 hours there are still 5 units left.",
+   "5 hours": "5 hours comes from 15 − 10. Times cannot be subtracted like this.",
+   "20 hours": "After 20 hours only 20 units have gone, so 10 units are still inside."
+  },
+  "tip": "First see which is faster. Here the drain is faster, so a full tank will empty.",
+  "words": [
+   [
+    "inlet",
+    "a pipe that brings water in"
+   ]
+  ]
+ },
+ "pipes-cisterns-emptying-4": {
+  "answer": "120 gallons",
+  "ask": "Two pipes fill a tank in 20 and 24 minutes. A drain takes out 3 gallons every minute. With all three open it fills in 15 minutes, and we must find the tank size.",
+  "steps": [
+   "Take the tank as 120 units, because 20, 24 and 15 all divide it.",
+   "The two pipes add 120 ÷ 20 = 6 and 120 ÷ 24 = 5 units a minute, so 11 units together.",
+   "With the drain, the tank gains only 120 ÷ 15 = 8 units a minute.",
+   "So the drain removes 11 − 8 = 3 units a minute.",
+   "The drain also removes 3 gallons a minute. So 1 unit is 1 gallon.",
+   "The tank holds 120 units, that is 120 gallons."
+  ],
+  "wrong": {
+   "60 gallons": "For 60 gallons the drain would be 1/40 of 60, which is only 1.5 gallons a minute.",
+   "100 gallons": "For 100 gallons the drain would remove 100 ÷ 40 = 2.5 gallons a minute, not 3.",
+   "150 gallons": "For 150 gallons the drain would remove 150 ÷ 40 = 3.75 gallons a minute, not 3."
+  },
+  "tip": "Drain rate = filling rate minus real rate. Then match it with the gallons given.",
+  "words": [
+   [
+    "gallon",
+    "a unit for measuring water"
+   ]
+  ]
+ },
+ "pipes-cisterns-emptying-5": {
+  "answer": "12:36 pm",
+  "ask": "A fills in 6 hours, B fills in 8 hours and a drain empties in 12 hours. They start at 8, 9 and 10 am. We must find the clock time when the tank is full.",
+  "steps": [
+   "Take the tank as 24 units. A gives 4 units an hour, B gives 3 and the drain takes 2.",
+   "From 8 to 9 only A works, so it adds 4 units.",
+   "From 9 to 10 both A and B work, so they add 4 + 3 = 7 units. The total at 10 am is 11 units.",
+   "Units still needed = 24 − 11 = 13.",
+   "After 10 am the net gain is 4 + 3 − 2 = 5 units an hour.",
+   "Time needed = 13 ÷ 5 = 2.6 hours = 2 hours 36 minutes.",
+   "10:00 am + 2 hours 36 minutes = 12:36 pm."
+  ],
+  "wrong": {
+   "12:00 pm": "At 12:00 pm only 11 + 10 = 21 units are in, so the tank is not yet full.",
+   "12:48 pm": "12:48 pm would give 2.8 hours after 10 am, which is 14 units. Only 13 are needed.",
+   "1:12 pm": "1:12 pm gives 3.2 hours, which is 16 units. That is more than the 13 needed."
+  },
+  "tip": "Fill the tank stage by stage. Remember that 0.6 hour is 36 minutes, not 60."
+ },
+ "pipes-cisterns-emptying-6": {
+  "answer": "20",
+  "ask": "A pipe fills a tank in 8 hours and an outlet empties it in 10 hours. The tank is already half full. We must find the time to fill the rest.",
+  "steps": [
+   "Take the whole tank as 40 units, because 8 and 10 both divide it.",
+   "The inlet adds 40 ÷ 8 = 5 units an hour.",
+   "The outlet removes 40 ÷ 10 = 4 units an hour.",
+   "The net gain is 5 − 4 = 1 unit an hour.",
+   "The tank is half full, so only 40 ÷ 2 = 20 units are missing.",
+   "Time = 20 ÷ 1 = 20 hours."
+  ],
+  "wrong": {
+   "40": "40 hours is the time to fill an empty tank. This tank already has half the water.",
+   "4": "4 comes from halving 8. That ignores the outlet taking water out.",
+   "18": "18 hours comes from adding 8 and 10. In 18 hours only 18 units come in, not 20."
+  },
+  "tip": "Always check how full the tank is at the start. Here fill only the half that is left.",
+  "words": [
+   [
+    "outlet",
+    "a pipe that lets water out"
+   ]
+  ]
+ },
+ "pipes-cisterns-emptying-7": {
+  "answer": "4",
+  "ask": "There are 8 pipes. A filling pipe takes 8 hours and a drain pipe takes 6 hours. Together they empty a full tank in 6 hours, and we must find the number of filling pipes.",
+  "steps": [
+   "Take the tank as 24 units. One filling pipe adds 24 ÷ 8 = 3 units an hour.",
+   "One drain pipe removes 24 ÷ 6 = 4 units an hour.",
+   "All 8 pipes together empty the tank in 6 hours, so the loss is 24 ÷ 6 = 4 units an hour.",
+   "Let the filling pipes be x. Then the drain pipes are 8 − x.",
+   "Loss = 4 × (8 − x) − 3x = 32 − 7x.",
+   "So 32 − 7x = 4, which gives 7x = 28 and x = 4.",
+   "There are 4 filling pipes."
+  ],
+  "wrong": {
+   "3": "With 3 filling and 5 draining, the loss is 20 − 9 = 11 units an hour, which is too fast.",
+   "5": "With 5 filling and 3 draining, the tank gains 15 − 12 = 3 units an hour, so it never empties.",
+   "6": "With 6 filling and 2 draining, the tank gains 18 − 8 = 10 units an hour."
+  },
+  "tip": "In the exam, test the options. Only 4 and 4 gives a loss of exactly 4 units."
+ },
+ "pipes-cisterns-emptying-8": {
+  "answer": "1,250",
+  "ask": "A tank has 500 litres. Water goes out at 25 litres a minute and comes in at 15 litres a minute. We must find how much water went out through the outlet by the time the tank is empty.",
+  "steps": [
+   "Each minute the tank loses 25 − 15 = 10 litres.",
+   "It has 500 litres, so it is empty after 500 ÷ 10 = 50 minutes.",
+   "The outlet works for all 50 minutes at 25 litres a minute.",
+   "Water through the outlet = 25 × 50 = 1,250 litres. This is the old 500 litres plus the new water that came in."
+  ],
+  "wrong": {
+   "500": "500 is only the water at the start. The new water from the inlet also leaves through the outlet.",
+   "750": "750 is the water added by the inlet, 15 × 50. It is not the total that went out.",
+   "1,000": "1,000 comes from 25 × 40. The tank still has water after 40 minutes."
+  },
+  "tip": "Water out = water at the start + water that came in = 500 + 750 = 1,250."
+ },
+ "pipes-cisterns-emptying-9": {
+  "answer": "4.5",
+  "ask": "Two pipes fill a tank in 10 and 15 hours, and a drain empties it in 12 hours. The drain stays open for the first 3 hours. We must find the extra time needed after closing it.",
+  "steps": [
+   "Take the tank as 60 units. The pipes add 6 and 4 units an hour, and the drain takes 5.",
+   "In the first 3 hours the net gain is 6 + 4 − 5 = 5 units an hour.",
+   "So after 3 hours the tank has 3 × 5 = 15 units.",
+   "Units still needed = 60 − 15 = 45.",
+   "Now the drain is closed, so the pipes add 10 units an hour.",
+   "Extra time = 45 ÷ 10 = 4.5 hours."
+  ],
+  "wrong": {
+   "3": "In 3 more hours only 30 units come in, but 45 are needed.",
+   "7.5": "7.5 is 4.5 plus the first 3 hours. The question asks only for the extra hours.",
+   "5": "5 hours would add 50 units, which is more than the 45 missing."
+  },
+  "tip": "Read the words “how many more hours”. Do not add the first 3 hours."
+ },
+ "pipes-cisterns-emptying-10": {
+  "answer": "48",
+  "ask": "Two pipes fill a tank in 12 and 16 hours. With a drain open too, it fills in 8 hours. We must find how long the drain alone takes to empty the tank.",
+  "steps": [
+   "Take the tank as 48 units, because 12, 16 and 8 all divide it.",
+   "The first pipe adds 48 ÷ 12 = 4 units an hour. The second adds 48 ÷ 16 = 3 units.",
+   "With all three open, the gain is only 48 ÷ 8 = 6 units an hour.",
+   "So the drain takes out 4 + 3 − 6 = 1 unit an hour.",
+   "The drain alone needs 48 ÷ 1 = 48 hours to empty the tank."
+  ],
+  "wrong": {
+   "24": "In 24 hours a drain would remove 2 units an hour. Then the gain would be 5, not 6.",
+   "36": "36 hours does not fit, because the drain removes 1 unit an hour and the tank has 48 units, not 36.",
+   "28": "28 comes from adding 12 and 16. Times cannot be added."
+  },
+  "tip": "Drain rate = rate of the filling pipes minus the real rate."
+ },
+ "pipes-cisterns-leak-1": {
+  "answer": "40 hours",
+  "ask": "A pipe should fill a tank in 8 hours. A leak makes it take 10 hours. We must find how long the leak alone needs to empty the tank.",
+  "steps": [
+   "Take the tank as 40 units, because 8 and 10 both divide it.",
+   "Without the leak the pipe adds 40 ÷ 8 = 5 units an hour.",
+   "With the leak the tank gains only 40 ÷ 10 = 4 units an hour.",
+   "So the leak loses 5 − 4 = 1 unit an hour.",
+   "To empty 40 units it needs 40 ÷ 1 = 40 hours."
+  ],
+  "wrong": {
+   "18 hours": "18 comes from adding 8 and 10. Times cannot be added.",
+   "20 hours": "20 would mean the leak loses 2 units an hour. Then the tank would gain only 3, not 4.",
+   "80 hours": "80 comes from 8 × 10 without dividing by the difference 2."
+  },
+  "tip": "Leak time = 8 × 10 ÷ (10 − 8) = 40.",
+  "words": [
+   [
+    "leak",
+    "a hole or crack that lets water out"
+   ]
+  ]
+ },
+ "pipes-cisterns-leak-2": {
+  "answer": "8 hours",
+  "ask": "A tap fills a tank in 6 hours. A leak can empty it in 24 hours. We must find the filling time when both act together.",
+  "steps": [
+   "Take the tank as 24 units.",
+   "The tap adds 24 ÷ 6 = 4 units an hour.",
+   "The leak removes 24 ÷ 24 = 1 unit an hour.",
+   "The net gain is 4 − 1 = 3 units an hour.",
+   "Time = 24 ÷ 3 = 8 hours."
+  ],
+  "wrong": {
+   "7 hours": "In 7 hours only 21 units are in, so the tank is not full.",
+   "9 hours": "In 9 hours 27 units would come in, which is more than the tank holds.",
+   "10 hours": "In 10 hours 30 units would come in, so the tank was full much earlier."
+  },
+  "tip": "A leak always makes the time longer than 6 hours. Then use 6 × 24 ÷ (24 − 6) = 8."
+ },
+ "pipes-cisterns-leak-3": {
+  "answer": "112 hours",
+  "ask": "Two pipes fill a tank in 14 and 16 hours. A leak makes them 32 minutes slower when working together. We must find how long the leak takes to empty the tank.",
+  "steps": [
+   "Take the tank as 112 units. The pipes add 112 ÷ 14 = 8 and 112 ÷ 16 = 7 units an hour.",
+   "Together they add 15 units, so the time is 112 ÷ 15 hours. This is 7 hours 28 minutes.",
+   "With the leak it takes 32 minutes more, which is exactly 8 hours.",
+   "So with the leak the tank gains 112 ÷ 8 = 14 units an hour.",
+   "The leak loses 15 − 14 = 1 unit an hour.",
+   "It needs 112 ÷ 1 = 112 hours to empty the tank."
+  ],
+  "wrong": {
+   "96 hours": "96 hours would mean a loss of more than 1 unit an hour, so the delay would be more than 32 minutes.",
+   "120 hours": "120 hours is a weaker leak. It would cause a delay of less than 32 minutes.",
+   "108 hours": "108 hours is close, but the working gives a loss of exactly 1 unit in 112."
+  },
+  "tip": "Change the time to hours and minutes first. 7 h 28 min plus 32 min gives a neat 8 hours."
+ },
+ "pipes-cisterns-leak-4": {
+  "answer": "8,640 litres",
+  "ask": "A leak empties a full tank in 8 hours. When a tap adds 6 litres a minute, emptying takes 12 hours. We must find the size of the tank.",
+  "steps": [
+   "Take the tank as 24 units.",
+   "The leak alone removes 24 ÷ 8 = 3 units an hour.",
+   "With the tap on, the tank loses only 24 ÷ 12 = 2 units an hour.",
+   "So the tap adds 3 − 2 = 1 unit an hour.",
+   "In litres the tap adds 6 × 60 = 360 litres an hour. So 1 unit is 360 litres.",
+   "Tank size = 24 × 360 = 8,640 litres."
+  ],
+  "wrong": {
+   "5,760 litres": "5,760 comes from 16 units of 360. The tank has 24 units.",
+   "7,200 litres": "7,200 comes from 20 units of 360, taken from 8 + 12. The tank has 24 units.",
+   "2,880 litres": "2,880 is 360 × 8. It forgets that the tap fills only 1/24 of the tank in an hour."
+  },
+  "tip": "Change litres per minute to litres per hour before you start, because the times are in hours."
+ },
+ "pipes-cisterns-leak-5": {
+  "answer": "12.5",
+  "ask": "A pipe fills a tank in 10 hours. A hole in the middle of the wall leaks only when water is above it. We must find the total filling time.",
+  "steps": [
+   "Below the hole nothing leaks. So the first half takes 10 ÷ 2 = 5 hours.",
+   "Take the tank as 30 units. The pipe adds 30 ÷ 10 = 3 units an hour.",
+   "The hole can drain the top half, 15 units, in 15 hours. So it removes 1 unit an hour.",
+   "Above the hole the net gain is 3 − 1 = 2 units an hour.",
+   "The top half needs 15 ÷ 2 = 7.5 hours.",
+   "Total time = 5 + 7.5 = 12.5 hours."
+  ],
+  "wrong": {
+   "15": "15 comes from using the net rate of 2 units for the whole tank. The bottom half has no leak.",
+   "13.33": "13.33 hours would leave about 8.33 hours for the top half. The gain there would be only 1.8 units an hour, but it is 2.",
+   "11": "11 gives only 6 hours for the top half, which is 12 units. It needs 15."
+  },
+  "tip": "A hole halfway up splits the question into two parts. Solve each half separately."
+ },
+ "pipes-cisterns-leak-6": {
+  "answer": "5 km/h",
+  "ask": "A ship is 200 km from land. Water comes in and pumps throw some out. We must find the speed needed to reach land before the ship holds 60 tonnes.",
+  "steps": [
+   "Water comes in at 5 tonnes in 2 hours, that is 5 ÷ 2 = 2.5 tonnes an hour.",
+   "The pumps throw out 1 tonne an hour.",
+   "So the water in the ship rises by 2.5 − 1 = 1.5 tonnes an hour.",
+   "The ship sinks at 60 tonnes. Time available = 60 ÷ 1.5 = 40 hours.",
+   "Speed = distance ÷ time = 200 ÷ 40 = 5 km/h."
+  ],
+  "wrong": {
+   "4 km/h": "At 4 km/h the trip takes 50 hours, and the ship sinks before that.",
+   "8 km/h": "At 8 km/h the trip takes only 25 hours. The ship has 40 hours, so this is more speed than needed.",
+   "10 km/h": "10 km/h takes only 20 hours. It is safe, but it is more speed than needed."
+  },
+  "tip": "Treat the ship like a tank. First find the time it can float, then find the speed.",
+  "words": [
+   [
+    "shore",
+    "the land beside the sea"
+   ],
+   [
+    "average",
+    "the single speed over the whole trip"
+   ]
+  ]
+ },
+ "pipes-cisterns-leak-7": {
+  "answer": "55",
+  "ask": "A pump fills a tank in 5 hours. With a leak it needs half an hour more. We must find how long the leak takes to empty the full tank.",
+  "steps": [
+   "The new filling time is 5 + 0.5 = 5.5 hours.",
+   "Take the tank as 55 units, because both 5 and 5.5 divide it neatly.",
+   "The pump adds 55 ÷ 5 = 11 units an hour.",
+   "With the leak the gain is 55 ÷ 5.5 = 10 units an hour.",
+   "The leak loses 11 − 10 = 1 unit an hour.",
+   "It empties the tank in 55 hours."
+  ],
+  "wrong": {
+   "10": "10 comes from 5 ÷ 0.5. That is not the leak time.",
+   "50": "50 comes from 5 × 5 ÷ 0.5. It uses 5 twice and forgets the new time 5.5.",
+   "60": "60 is a weaker leak. It would add less than half an hour."
+  },
+  "tip": "Use old time × new time ÷ extra time. Here 5 × 5.5 ÷ 0.5 = 55."
+ },
+ "pipes-cisterns-leak-8": {
+  "answer": "12",
+  "ask": "A pipe fills a tank in 10 hours. A crack lets out one sixth of the water that comes in. We must find the new filling time.",
+  "steps": [
+   "One sixth of the water is lost, so 1 − 1/6 = 5/6 of it stays in.",
+   "Take the tank as 60 units. The pipe brings 6 units an hour.",
+   "One sixth of 6 units is 1 unit, which goes out through the crack.",
+   "So the tank keeps 6 − 1 = 5 units an hour.",
+   "Time = 60 ÷ 5 = 12 hours."
+  ],
+  "wrong": {
+   "16": "16 comes from adding 6 to 10. The six here is part of a fraction, not hours.",
+   "11": "11 gives only 55 of the 60 units, so the tank is not full.",
+   "15": "15 would mean one third of the water is lost, not one sixth."
+  },
+  "tip": "If 5/6 of the water stays, the time becomes 10 × 6 ÷ 5 = 12. Flip the fraction.",
+  "words": [
+   [
+    "crack",
+    "a thin break in a wall"
+   ]
+  ]
+ },
+ "pipes-cisterns-leak-9": {
+  "answer": "60",
+  "ask": "A pipe fills a tank in 10 hours. Two leaks can empty it in 30 and 20 hours. All act together, and we must find the filling time.",
+  "steps": [
+   "Take the tank as 60 units.",
+   "The pipe adds 60 ÷ 10 = 6 units an hour.",
+   "The first leak removes 60 ÷ 30 = 2 units an hour.",
+   "The second leak removes 60 ÷ 20 = 3 units an hour.",
+   "The net gain is 6 − 2 − 3 = 1 unit an hour.",
+   "Time = 60 ÷ 1 = 60 hours."
+  ],
+  "wrong": {
+   "12": "12 hours is the time the two leaks take together to empty the tank. It ignores the filling pipe.",
+   "40": "40 comes from 10 + 30. It does not use the rates.",
+   "50": "In 50 hours only 50 units are in, so 10 units are missing."
+  },
+  "tip": "With two leaks, subtract both of them from the filling rate."
+ },
+ "pipes-cisterns-leak-10": {
+  "answer": "24",
+  "ask": "A tap adds 8 litres a minute to a 2,880 litre tank that also leaks. The tank fills in 8 hours. We must find how long the leak alone takes to empty it.",
+  "steps": [
+   "Change 8 hours into minutes: 8 × 60 = 480 minutes.",
+   "The real gain each minute is 2,880 ÷ 480 = 6 litres.",
+   "The tap brings 8 litres, so the leak loses 8 − 6 = 2 litres a minute.",
+   "To empty 2,880 litres the leak needs 2,880 ÷ 2 = 1,440 minutes.",
+   "In hours this is 1,440 ÷ 60 = 24 hours."
+  ],
+  "wrong": {
+   "6": "6 comes from the net gain of 6 litres. That is a rate, not the leak time.",
+   "8": "8 hours is the filling time given in the question.",
+   "12": "12 hours would need a loss of 4 litres a minute, so the gain would be only 4, not 6."
+  },
+  "tip": "Keep litres and minutes together, and change to hours only at the end."
+ },
+ "pipes-cisterns-closing-1": {
+  "answer": "3 3/4 minutes",
+  "ask": "Two pipes fill a tank in 12 and 15 minutes. Both run for 5 minutes, then the first is closed. We must find the extra time the second needs.",
+  "steps": [
+   "Take the tank as 60 units.",
+   "The first pipe adds 60 ÷ 12 = 5 units a minute and the second adds 60 ÷ 15 = 4.",
+   "In 5 minutes together they add 9 × 5 = 45 units.",
+   "Units left = 60 − 45 = 15.",
+   "The second pipe alone needs 15 ÷ 4 = 3 3/4 minutes."
+  ],
+  "wrong": {
+   "4 minutes": "In 4 minutes it adds 16 units, which is 1 more than needed.",
+   "5 minutes": "5 minutes would add 20 units, but only 15 are left.",
+   "3 1/2 minutes": "In 3 1/2 minutes it adds only 14 units, so 1 unit is still missing."
+  },
+  "tip": "First find what is filled, then divide what is left by the rate of the pipe still open."
+ },
+ "pipes-cisterns-closing-2": {
+  "answer": "8 minutes",
+  "ask": "Two pipes fill a tank in 24 and 32 minutes. The tank must be full in 18 minutes, with the second pipe closed early. We must find after how many minutes to close it.",
+  "steps": [
+   "The first pipe is never closed, so it works all 18 minutes.",
+   "Take the tank as 96 units. The first adds 96 ÷ 24 = 4 units a minute and the second adds 96 ÷ 32 = 3.",
+   "In 18 minutes the first adds 4 × 18 = 72 units.",
+   "The second must add 96 − 72 = 24 units.",
+   "It needs 24 ÷ 3 = 8 minutes, so close it after 8 minutes."
+  ],
+  "wrong": {
+   "6 minutes": "In 6 minutes the second adds only 18 units, so the total is 90, not 96.",
+   "10 minutes": "10 minutes gives 30 units and a total of 102, so the tank fills before 18 minutes.",
+   "12 minutes": "12 minutes gives 36 units and a total of 108, which is too much."
+  },
+  "tip": "Start with the pipe that runs the whole time. The rest is the job of the other pipe."
+ },
+ "pipes-cisterns-closing-3": {
+  "answer": "3 3/4 hours",
+  "ask": "One pipe fills a tank in 6 hours. At half full, three more equal pipes are opened. We must find the total time.",
+  "steps": [
+   "One pipe needs 6 ÷ 2 = 3 hours for the first half.",
+   "Now there are 1 + 3 = 4 pipes, not 3, because the first one is still open.",
+   "Four pipes are 4 times as fast, so the full tank would take 6 ÷ 4 = 1.5 hours.",
+   "The second half needs 1.5 ÷ 2 = 0.75 hour, which is 3/4 hour.",
+   "Total time = 3 + 3/4 = 3 3/4 hours."
+  ],
+  "wrong": {
+   "4 hours": "4 hours would give 1 hour for the second half, as if only 3 pipes were working.",
+   "3 1/2 hours": "3 1/2 hours gives only half an hour for the second half, which needs 6 pipes.",
+   "4 1/2 hours": "4 1/2 hours would give 1 1/2 hours for the second half, which is the speed of just 2 pipes."
+  },
+  "tip": "“Three more pipes” means four pipes in all. Count the first one."
+ },
+ "pipes-cisterns-closing-4": {
+  "answer": "14 minutes",
+  "ask": "Two pipes fill a tank in 20 and 30 minutes. Both start together, and the second stops 5 minutes before the end. We must find the total time.",
+  "steps": [
+   "Take the tank as 60 units. The first adds 3 units a minute and the second adds 2.",
+   "The second pipe is off for the last 5 minutes.",
+   "In those 5 minutes only the first works and adds 3 × 5 = 15 units.",
+   "Both pipes together fill the other 60 − 15 = 45 units at 5 units a minute.",
+   "That takes 45 ÷ 5 = 9 minutes.",
+   "Total time = 9 + 5 = 14 minutes."
+  ],
+  "wrong": {
+   "12 minutes": "12 minutes is the time when both stay open the whole time.",
+   "13 minutes": "In 13 minutes the tank gets 8 × 5 + 15 = 55 units, so it is not full.",
+   "15 minutes": "15 minutes gives 10 × 5 + 15 = 65 units, which is more than the tank."
+  },
+  "tip": "Imagine the second pipe never closed. It would add 2 × 5 = 10 extra units, so (60 + 10) ÷ 5 = 14."
+ },
+ "pipes-cisterns-closing-5": {
+  "answer": "9",
+  "ask": "A fills in 37 1/2 minutes and B in 45 minutes. The tank must be full in exactly 30 minutes, and we must find when to close B.",
+  "steps": [
+   "A stays open for all 30 minutes.",
+   "Take the tank as 225 units. A adds 225 ÷ 37.5 = 6 units a minute and B adds 225 ÷ 45 = 5.",
+   "In 30 minutes A adds 6 × 30 = 180 units.",
+   "B must add 225 − 180 = 45 units.",
+   "B needs 45 ÷ 5 = 9 minutes. So B is closed after 9 minutes."
+  ],
+  "wrong": {
+   "5": "In 5 minutes B adds 25 units, so the total is only 205 of 225.",
+   "10": "In 10 minutes B adds 50 units, so the total is 230 and the tank fills too soon.",
+   "15": "15 minutes gives B 75 units and a total of 255, which is much too much."
+  },
+  "tip": "A fills 30 ÷ 37.5 = 4/5. So B gives only 1/5 of its 45 minutes, which is 9."
+ },
+ "pipes-cisterns-closing-6": {
+  "answer": "14",
+  "ask": "A, B and C together fill a tank in 6 hours. C stops after 2 hours, and A and B take 7 more hours. We must find the time for C alone.",
+  "steps": [
+   "In 2 hours, out of 6, the three pipes fill 2/6 = 1/3 of the tank.",
+   "The part left is 2/3.",
+   "Take the tank as 42 units. All three add 42 ÷ 6 = 7 units an hour.",
+   "The part left is 2/3 of 42 = 28 units. A and B fill it in 7 hours, so they add 28 ÷ 7 = 4 units an hour.",
+   "So C adds 7 − 4 = 3 units an hour.",
+   "C alone needs 42 ÷ 3 = 14 hours."
+  ],
+  "wrong": {
+   "10": "If C took 10 hours, A and B would fill only about 0.47 of the tank in 7 hours, not 2/3.",
+   "12": "If C took 12 hours, A and B would fill 7/12 in 7 hours, which is less than 2/3.",
+   "21": "If C took 21 hours, it would add 2 units an hour and A and B would add 5. In 7 hours they would fill 35 units, not 28."
+  },
+  "tip": "C = all three minus (A and B). Find the hourly rate of each group first."
+ },
+ "pipes-cisterns-closing-7": {
+  "answer": "17 1/7",
+  "ask": "A fills in 20 minutes and B in 30 minutes. Mud cuts the flow of A to half. We must find the time for both together.",
+  "steps": [
+   "Take the tank as 60 units.",
+   "Normally A adds 60 ÷ 20 = 3 units a minute. With mud it adds half, which is 1.5.",
+   "B adds 60 ÷ 30 = 2 units a minute.",
+   "Together they add 1.5 + 2 = 3.5 units a minute.",
+   "Time = 60 ÷ 3.5 = 120 ÷ 7 = 17 1/7 minutes."
+  ],
+  "wrong": {
+   "12": "12 minutes is the time with a clean pipe A. It ignores the mud.",
+   "16 2/3": "16 2/3 comes from 50 ÷ 3. The rates here give 60 ÷ 3.5, which is a little more.",
+   "15": "In 15 minutes only 15 × 3.5 = 52.5 units come in, so the tank is not full."
+  },
+  "tip": "Half the flow means double the time. A now takes 40 minutes, and 40 × 30 ÷ 70 = 17 1/7.",
+  "words": [
+   [
+    "mud",
+    "soft wet soil"
+   ]
+  ]
+ },
+ "pipes-cisterns-closing-8": {
+  "answer": "6 3/4",
+  "ask": "Two pipes fill a tank in 10 and 15 hours. After 3 hours a drain that empties in 30 hours is opened too. We must find the total filling time.",
+  "steps": [
+   "Take the tank as 30 units. The pipes add 3 and 2 units an hour, and the drain takes 1.",
+   "In the first 3 hours the pipes add 5 × 3 = 15 units.",
+   "Units left = 30 − 15 = 15.",
+   "With the drain open the net gain is 5 − 1 = 4 units an hour.",
+   "Time for the rest = 15 ÷ 4 = 3 3/4 hours.",
+   "Total = 3 + 3 3/4 = 6 3/4 hours."
+  ],
+  "wrong": {
+   "7 1/2": "7 1/2 comes from using the net rate of 4 from the very start, 30 ÷ 4. The drain opens only after 3 hours.",
+   "6": "6 hours is the time with no drain at all, 30 ÷ 5.",
+   "3 3/4": "3 3/4 is only the time after the drain opens. The first 3 hours must be added."
+  },
+  "tip": "The question asks “in all”, so always add the first stage."
+ },
+ "pipes-cisterns-closing-9": {
+  "answer": "2:24 pm",
+  "ask": "A fills in 12 hours and B in 8 hours. A starts at 6 am, and B joins when the tank is half full. We must find the time it becomes full.",
+  "steps": [
+   "A needs 12 ÷ 2 = 6 hours to fill half. So B starts at 12:00 noon.",
+   "Take the tank as 24 units. A adds 2 units an hour and B adds 3.",
+   "The half that is left is 12 units.",
+   "Together they add 5 units an hour, so time = 12 ÷ 5 = 2.4 hours.",
+   "2.4 hours is 2 hours 24 minutes, because 0.4 × 60 = 24.",
+   "Noon plus 2 hours 24 minutes is 2:24 pm."
+  ],
+  "wrong": {
+   "2:00 pm": "2:00 pm gives only 10 units after noon, but 12 are needed.",
+   "2:40 pm": "2:40 pm comes from reading 2.4 hours as 2 hours 40 minutes.",
+   "4:48 pm": "4:48 pm comes from B joining late, as if both filled the whole tank after noon, which takes 4.8 hours."
+  },
+  "tip": "Change the decimal part of an hour into minutes by multiplying by 60."
+ },
+ "pipes-cisterns-closing-10": {
+  "answer": "7.5",
+  "ask": "A, B and C fill a tank in 20, 30 and 15 minutes. A and B start at once, C joins later, and the tank is full in 10 minutes. We must find when C opens.",
+  "steps": [
+   "Take the tank as 60 units. A adds 3, B adds 2 and C adds 4 units a minute.",
+   "A and B work all 10 minutes and add 5 × 10 = 50 units.",
+   "C must add 60 − 50 = 10 units.",
+   "C needs 10 ÷ 4 = 2.5 minutes of work.",
+   "These are the last 2.5 minutes, so C opens after 10 − 2.5 = 7.5 minutes."
+  ],
+  "wrong": {
+   "2.5": "2.5 is how long C runs, not when it is opened.",
+   "5": "Opening at 5 gives C 5 minutes, which is 20 units and too much water.",
+   "8": "Opening at 8 gives C only 2 minutes, which is 8 units, so 2 units are missing."
+  },
+  "tip": "Find the running time of C, then subtract it from the total time."
+ },
+ "pipes-cisterns-alternate-1": {
+  "answer": "13 1/4 hours",
+  "ask": "Two pipes fill a tank in 12 and 15 hours. They take turns of one hour each, starting with the first. We must find when the tank is full.",
+  "steps": [
+   "Take the tank as 60 units. The first adds 5 units an hour and the second adds 4.",
+   "One round of 2 hours adds 5 + 4 = 9 units.",
+   "6 rounds take 12 hours and add 6 × 9 = 54 units.",
+   "Left = 60 − 54 = 6 units. The first pipe adds 5 in hour 13, leaving 1.",
+   "The second pipe needs 1 ÷ 4 = 1/4 hour for the last unit.",
+   "Total = 13 1/4 hours."
+  ],
+  "wrong": {
+   "13 hours": "After 13 hours only 59 units are in, so 1 unit is missing.",
+   "14 hours": "By 14 hours 63 units would come in, more than the tank holds.",
+   "13 1/2 hours": "13 1/2 comes from taking half an hour for the last unit. The second pipe needs only a quarter."
+  },
+  "tip": "Count full rounds first, then fill the small rest pipe by pipe."
+ },
+ "pipes-cisterns-alternate-2": {
+  "answer": "13 hours",
+  "ask": "A pipe fills a tank in 4 hours and a drain empties it in 8. They work one hour each in turn, pipe first. We must find when the tank is first full.",
+  "steps": [
+   "Take the tank as 8 units. The pipe adds 2 units in its hour and the drain removes 1.",
+   "One round of 2 hours gives a gain of 2 − 1 = 1 unit.",
+   "After 6 rounds, or 12 hours, there are 6 units.",
+   "In hour 13 the pipe adds 2 units and reaches 8.",
+   "The tank is full at 13 hours, before the drain gets another turn."
+  ],
+  "wrong": {
+   "16 hours": "16 comes from 8 rounds of 2 hours. It forgets that the tank fills during a pipe hour.",
+   "14 hours": "At hour 14 the drain has already taken water out again, and the tank was full earlier.",
+   "12 hours": "After 12 hours there are only 6 of the 8 units."
+  },
+  "tip": "Stop the rounds when what is left can be filled by the pipe alone in one turn."
+ },
+ "pipes-cisterns-alternate-3": {
+  "answer": "12 minutes",
+  "ask": "Two pipes fill a tank in 8 and 24 minutes. They work one minute each in turn. We must find when the tank is full.",
+  "steps": [
+   "Take the tank as 24 units.",
+   "The first adds 24 ÷ 8 = 3 units a minute and the second adds 24 ÷ 24 = 1.",
+   "One round of 2 minutes adds 3 + 1 = 4 units.",
+   "Rounds needed = 24 ÷ 4 = 6.",
+   "Time = 6 × 2 = 12 minutes."
+  ],
+  "wrong": {
+   "6 minutes": "6 is the number of rounds. Each round lasts 2 minutes. Also, 6 minutes is the time if both run together.",
+   "10 minutes": "10 minutes is 5 rounds, which gives only 20 units.",
+   "16 minutes": "16 minutes is 8 rounds or 32 units, more than the tank holds."
+  },
+  "tip": "A round is two minutes. Do not forget to multiply the number of rounds by 2."
+ },
+ "pipes-cisterns-alternate-4": {
+  "answer": "13 minutes",
+  "ask": "A monkey goes up 3 m in one minute and slides down 1 m in the next. We must find when it reaches the top of a 15 m pole.",
+  "steps": [
+   "In every 2 minutes the monkey gains 3 − 1 = 2 m.",
+   "The last climb is 3 m, and after reaching the top it does not slip. So first reach 15 − 3 = 12 m.",
+   "To gain 12 m it needs 6 rounds, which is 12 minutes.",
+   "In minute 13 it climbs 3 m and reaches 12 + 3 = 15 m.",
+   "So it takes 13 minutes."
+  ],
+  "wrong": {
+   "15 minutes": "15 comes from gaining 1 m a minute. The top is reached earlier, in one big climb.",
+   "14 minutes": "In minute 14 the monkey would be slipping, but it already reached the top at minute 13.",
+   "12 minutes": "After 12 minutes it is only at 12 m."
+  },
+  "tip": "Always take away the last climb first, then count the rounds.",
+  "words": [
+   [
+    "slips",
+    "slides back down"
+   ],
+   [
+    "pole",
+    "a tall straight stick"
+   ]
+  ]
+ },
+ "pipes-cisterns-alternate-5": {
+  "answer": "6 3/4",
+  "ask": "A fills a tank in 6 hours and B in 8 hours. They work one hour each in turn, A first. We must find the filling time.",
+  "steps": [
+   "Take the tank as 24 units. A adds 4 units an hour and B adds 3.",
+   "One round of 2 hours adds 4 + 3 = 7 units.",
+   "3 rounds take 6 hours and add 3 × 7 = 21 units.",
+   "Left = 24 − 21 = 3 units.",
+   "It is the turn of A, which needs 3 ÷ 4 = 3/4 hour.",
+   "Total time = 6 3/4 hours."
+  ],
+  "wrong": {
+   "6 6/7": "6 6/7 comes from 24 ÷ 3.5, using the average rate. The last part is filled by A alone, at its own rate.",
+   "7": "In 7 hours 25 units would come in, so the tank was full before.",
+   "6 1/2": "In 6 1/2 hours only 21 + 2 = 23 units are in."
+  },
+  "tip": "Never use the average rate for the last part. Check whose turn it is."
+ },
+ "pipes-cisterns-alternate-6": {
+  "answer": "167",
+  "ask": "A and B fill in 20 and 30 minutes, and C empties in 15 minutes. They work one minute each in the order A, B, C. We must find when the tank is first full.",
+  "steps": [
+   "Take the tank as 60 units. A adds 3, B adds 2 and C removes 4 in a minute.",
+   "One round of 3 minutes gains 3 + 2 − 4 = 1 unit.",
+   "Within a round the water rises by 5 before C opens. So we stop when the level is 60 − 5 = 55.",
+   "55 rounds are needed, which is 55 × 3 = 165 minutes.",
+   "Then A adds 3 and B adds 2, giving 60 units in 2 more minutes.",
+   "The tank is full at 165 + 2 = 167 minutes."
+  ],
+  "wrong": {
+   "180": "180 comes from 60 rounds. The tank fills long before 60 rounds are over.",
+   "165": "At 165 minutes there are only 55 units.",
+   "178": "At 178 minutes the tank has already been full, because it reached 60 at minute 167."
+  },
+  "tip": "With a drain, stop the rounds early. Keep room equal to what the filling pipes add in one round."
+ },
+ "pipes-cisterns-alternate-7": {
+  "answer": "8 4/9",
+  "ask": "A fills in 12 hours and runs all the time. B fills in 15 hours and runs only in every other hour. We must find the filling time.",
+  "steps": [
+   "Take the tank as 60 units. A adds 5 units an hour and B adds 4.",
+   "In the 1st hour both work and add 9. In the 2nd hour only A works and adds 5.",
+   "So every 2 hours add 9 + 5 = 14 units.",
+   "In 8 hours there are 4 rounds, which give 4 × 14 = 56 units.",
+   "In the 9th hour B is open again, so the rate is 9 units.",
+   "The last 4 units take 4/9 hour, so the total is 8 4/9 hours."
+  ],
+  "wrong": {
+   "8": "After 8 hours only 56 of the 60 units are in.",
+   "8 4/7": "8 4/7 comes from 60 ÷ 7, using the average rate for the last part too.",
+   "6 2/3": "6 2/3 is the time if B stayed open all the time, 60 ÷ 9."
+  },
+  "tip": "Odd hours have both pipes. Check this before filling the last part."
+ },
+ "pipes-cisterns-alternate-8": {
+  "answer": "6:00 pm",
+  "ask": "Three pumps fill a tank in 8, 12 and 24 hours. They work one hour each in turn from 6 am. We must find the time when the tank is full.",
+  "steps": [
+   "Take the tank as 24 units.",
+   "The pumps add 24 ÷ 8 = 3, 24 ÷ 12 = 2 and 24 ÷ 24 = 1 unit an hour.",
+   "One round of 3 hours adds 3 + 2 + 1 = 6 units.",
+   "Rounds needed = 24 ÷ 6 = 4, which is 12 hours.",
+   "12 hours after 6:00 am is 6:00 pm."
+  ],
+  "wrong": {
+   "10:00 am": "10:00 am is only 4 hours later. It counts 4 rounds as 4 hours.",
+   "4:00 pm": "At 4:00 pm only 10 hours have passed, giving 18 + 3 = 21 units.",
+   "6:00 am": "6:00 am would mean 24 hours, as if 1 unit came in each hour."
+  },
+  "tip": "Each round has 3 hours here. Multiply rounds by 3 before using the clock."
+ },
+ "pipes-cisterns-alternate-9": {
+  "answer": "20",
+  "ask": "Two pipes fill a tank in 4 and 6 hours, one hour each in turn. We must find how many minutes are saved when the faster pipe starts.",
+  "steps": [
+   "Take the tank as 12 units. The faster pipe adds 3 units an hour and the slower adds 2.",
+   "In either order, 2 hours add 5 units and 4 hours add 10 units.",
+   "Only 2 units are left after 4 hours.",
+   "If the faster pipe starts, it is its turn again and needs 2/3 hour, which is 40 minutes.",
+   "If the slower pipe starts, it needs 2 ÷ 2 = 1 hour, which is 60 minutes.",
+   "Time saved = 60 − 40 = 20 minutes."
+  ],
+  "wrong": {
+   "0": "The total per round is the same, but the last part is done by different pipes, so the times differ.",
+   "30": "30 minutes is just half an hour and does not match 60 minus 40.",
+   "60": "60 is the full time of the slower pipe for the last part, not the difference."
+  },
+  "tip": "Only the last part changes. Compare just that part.",
+  "words": [
+   [
+    "sooner",
+    "earlier"
+   ]
+  ]
+ },
+ "pipes-cisterns-alternate-10": {
+  "answer": "7",
+  "ask": "A tank is half full. A pump adds 1/5 of a tank in its hour, and a drain removes 1/10 in its hour. We must find when it is first full.",
+  "steps": [
+   "Take the tank as 10 units. It starts with 5.",
+   "The pump adds 10 ÷ 5 = 2 units and the drain removes 10 ÷ 10 = 1 unit.",
+   "One round of 2 hours gains 2 − 1 = 1 unit.",
+   "After 3 rounds, or 6 hours, there are 5 + 3 = 8 units.",
+   "In hour 7 the pump adds 2 units and reaches 10.",
+   "The tank is first full after 7 hours."
+  ],
+  "wrong": {
+   "5": "After 5 hours there are only 9 units, at the end of a pump hour.",
+   "6": "After 6 hours there are 8 units.",
+   "10": "10 comes from 5 missing units × 2 hours each. It forgets that the pump reaches the top before the drain acts."
+  },
+  "tip": "Watch the level after each pump hour, not only after full rounds."
+ },
+ "pipes-cisterns-1": {
+  "answer": "4 h 48 min",
+  "ask": "A and B fill a tank in 6 and 8 hours, and C empties it in 12 hours. All are open, and we must find the filling time.",
+  "steps": [
+   "Take the tank as 24 units.",
+   "A adds 24 ÷ 6 = 4 units an hour and B adds 24 ÷ 8 = 3.",
+   "C removes 24 ÷ 12 = 2 units an hour.",
+   "Net gain = 4 + 3 − 2 = 5 units an hour.",
+   "Time = 24 ÷ 5 = 4.8 hours.",
+   "0.8 hour is 0.8 × 60 = 48 minutes, so the answer is 4 h 48 min."
+  ],
+  "wrong": {
+   "4 h 24 min": "In 4 h 24 min only 4.4 × 5 = 22 units come in.",
+   "5 h": "In 5 hours 25 units would come in, which is more than 24.",
+   "5 h 12 min": "5 h 12 min is 5.2 hours, which gives 26 units."
+  },
+  "tip": "Never read 4.8 hours as 4 hours 8 minutes. Multiply the 0.8 by 60."
+ },
+ "pipes-cisterns-2": {
+  "answer": "30 h",
+  "ask": "A pipe fills a tank in 5 hours, but a leak makes it 6 hours. We must find the time the leak takes to empty a full tank.",
+  "steps": [
+   "Take the tank as 30 units.",
+   "The pipe alone adds 30 ÷ 5 = 6 units an hour.",
+   "With the leak it gains 30 ÷ 6 = 5 units an hour.",
+   "So the leak removes 6 − 5 = 1 unit an hour.",
+   "It empties 30 units in 30 h."
+  ],
+  "wrong": {
+   "25 h": "25 comes from 5 × 5. The formula needs 5 × 6.",
+   "11 h": "11 comes from adding 5 and 6. Times cannot be added.",
+   "36 h": "36 comes from 6 × 6. The formula needs both times, 5 × 6, divided by 1."
+  },
+  "tip": "Multiply the two times and divide by their difference: 5 × 6 ÷ 1 = 30."
+ },
+ "pipes-cisterns-3": {
+  "answer": "21 min",
+  "ask": "Two pipes fill a tank in 20 and 30 minutes. Both start, and the faster one stops after 6 minutes. We must find the total time.",
+  "steps": [
+   "Take the tank as 60 units. The faster pipe, 20 minutes, adds 3 units a minute. The slower adds 2.",
+   "In 6 minutes both add 5 × 6 = 30 units.",
+   "Units left = 60 − 30 = 30.",
+   "The slower pipe alone needs 30 ÷ 2 = 15 minutes.",
+   "Total time = 6 + 15 = 21 min."
+  ],
+  "wrong": {
+   "18 min": "In 18 minutes there are 30 + 24 = 54 units, so it is not full.",
+   "20 min": "In 20 minutes there are 30 + 28 = 58 units, still short.",
+   "24 min": "In 24 minutes the tank would get 30 + 18 × 2 = 66 units, which is more than it holds."
+  },
+  "tip": "The faster pipe is the one with the smaller time. Close the right one."
+ },
+ "pipes-cisterns-4": {
+  "answer": "144 min",
+  "ask": "One pipe is three times as fast as another. Together they need 36 minutes. We must find the time for the slow pipe alone.",
+  "steps": [
+   "Let the slow pipe add 1 unit a minute. Then the fast pipe adds 3 units.",
+   "Together they add 1 + 3 = 4 units a minute.",
+   "The tank size = 4 × 36 = 144 units.",
+   "The slow pipe adds 1 unit a minute, so it needs 144 min."
+  ],
+  "wrong": {
+   "108 min": "108 comes from 36 × 3. You must use the total speed, which is 4.",
+   "120 min": "120 gives a fast pipe time of 40 minutes, and together they would take 30 minutes, not 36.",
+   "160 min": "160 gives a fast pipe time of 53 1/3 minutes, and together they would take 40 minutes."
+  },
+  "tip": "Slow pipe time = together time × (3 + 1).",
+  "words": [
+   [
+    "as fast as",
+    "the speed compared with another"
+   ]
+  ]
+ },
+ "pipes-cisterns-5": {
+  "answer": "7,200 L",
+  "ask": "A leak empties a full tank in 10 hours. With a tap adding 4 litres a minute, it takes 15 hours. We must find the tank size.",
+  "steps": [
+   "Take the tank as 30 units.",
+   "The leak alone removes 30 ÷ 10 = 3 units an hour.",
+   "With the tap, the loss is 30 ÷ 15 = 2 units an hour.",
+   "So the tap adds 3 − 2 = 1 unit an hour.",
+   "The tap adds 4 × 60 = 240 litres an hour. So 1 unit is 240 litres.",
+   "Capacity = 30 × 240 = 7,200 L."
+  ],
+  "wrong": {
+   "4,800 L": "4,800 is 20 units of 240. The tank has 30 units.",
+   "6,000 L": "6,000 is 25 units of 240, taken from 10 + 15. The tank has 30 units.",
+   "9,600 L": "9,600 is 40 units of 240, which does not match the 30 units."
+  },
+  "tip": "Change minutes to hours first: 4 litres a minute is 240 litres an hour.",
+  "words": [
+   [
+    "capacity",
+    "how much the tank can hold"
+   ]
+  ]
+ }
+}

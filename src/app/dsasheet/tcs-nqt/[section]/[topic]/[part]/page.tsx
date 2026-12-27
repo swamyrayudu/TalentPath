@@ -3,9 +3,11 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 
 import { FormulaTable, FormulasUsed } from '@/components/tcs-nqt/bits';
+import { JumpLinks, StudyNotes } from '@/components/tcs-nqt/study-notes';
 import { TopicFrame } from '@/components/tcs-nqt/topic-frame';
 import { TopicQuiz } from '@/components/tcs-nqt/topic-quiz';
 import { MIXED, SECTIONS, getSection, getTopic, topicParts } from '@/lib/tcs-nqt';
+import { getStudyNote } from '@/lib/tcs-nqt/study-notes';
 
 type PartParams = { section: string; topic: string; part: string };
 type Params = { params: Promise<PartParams> };
@@ -37,17 +39,37 @@ export default async function NqtPartPage({ params }: Params) {
   const found = find(await params);
   if (!found) notFound();
   const { section, topic, part, subtopic } = found;
+  const isQuant = section.slug === 'numerical' || section.slug === 'advanced';
+  const note = subtopic && getStudyNote(`${topic.slug}/${subtopic.slug}`);
 
   return (
     <TopicFrame section={section} topic={topic} part={part}>
       {subtopic && (
         <>
-          <section className="mt-8">
-            <h2 className="text-base font-semibold tracking-tight">Formulas and methods</h2>
+          <JumpLinks
+            links={[
+              ...(note ? [{ id: 'notes', label: 'Notes' }] : []),
+              { id: 'formulas', label: isQuant ? 'Formulas' : 'Rules' },
+              { id: 'example', label: 'Solved example' },
+              { id: 'practice', label: 'Practice questions' },
+            ]}
+            seconds={note?.seconds}
+          />
+          {note && (
+            <section id="notes" className="mt-8 scroll-mt-24">
+              <h2 className="text-base font-semibold tracking-tight">Notes</h2>
+              <StudyNotes note={note} />
+            </section>
+          )}
+
+          <section id="formulas" className="mt-8 scroll-mt-24">
+            <h2 className="text-base font-semibold tracking-tight">
+              {isQuant ? 'Formulas and methods' : 'Rules to remember'}
+            </h2>
             <FormulaTable formulas={subtopic.formulas} />
           </section>
 
-          <section className="mt-8">
+          <section id="example" className="mt-8 scroll-mt-24">
             <h2 className="text-base font-semibold tracking-tight">Solved example</h2>
             <div className="mt-3 rounded-2xl border bg-card p-5 text-sm leading-relaxed">
               <p className="font-medium">{subtopic.example.question}</p>
@@ -65,8 +87,13 @@ export default async function NqtPartPage({ params }: Params) {
         </>
       )}
 
-      <div className="mt-10">
-        <TopicQuiz key={part.key} questions={(subtopic ?? topic).questions} progressKey={part.key} />
+      <div id="practice" className="mt-10 scroll-mt-24">
+        <TopicQuiz
+          key={part.key}
+          questions={(subtopic ?? topic).questions}
+          progressKey={part.key}
+          page={{ title: `${topic.title}: ${part.title}`, href: part.href }}
+        />
       </div>
     </TopicFrame>
   );

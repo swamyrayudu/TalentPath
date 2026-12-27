@@ -15,8 +15,6 @@ export const REASONING: RawTopic[] = [
   {
     slug: 'series',
     title: 'Number and letter series',
-    priority: 'must',
-    perPaper: 2,
     summary: 'Find the rule linking each term to the next.',
     formulas: [
       { label: 'Look at the gaps', text: 'Differences, then differences of differences' },
@@ -38,8 +36,6 @@ export const REASONING: RawTopic[] = [
   {
     slug: 'coding-decoding',
     title: 'Coding and decoding',
-    priority: 'must',
-    perPaper: 2,
     summary: 'Letter shifts, reversed alphabet, sentence codes and swapped symbols.',
     formulas: [
       { label: 'Reversed alphabet', text: 'Letter + its pair = 27 (A–Z, B–Y, …, M–N)' },
@@ -61,8 +57,6 @@ export const REASONING: RawTopic[] = [
   {
     slug: 'blood-relations',
     title: 'Blood relations',
-    priority: 'must',
-    perPaper: 2,
     summary: 'Family trees, pointing questions and coded relations.',
     formulas: [
       { label: 'Mother’s or father’s brother', text: 'Uncle' },
@@ -84,8 +78,6 @@ export const REASONING: RawTopic[] = [
   {
     slug: 'direction-sense',
     title: 'Direction sense',
-    priority: 'high',
-    perPaper: 2,
     summary: 'Turns, displacement and shadows.',
     formulas: [
       { label: 'Shortest distance', text: '√(net north–south² + net east–west²)' },
@@ -107,8 +99,6 @@ export const REASONING: RawTopic[] = [
   {
     slug: 'seating-arrangement',
     title: 'Seating and floor arrangements',
-    priority: 'must',
-    perPaper: 2,
     summary: 'One set of clues, several questions. Solve it once and collect every mark.',
     formulas: [
       { label: 'Facing north', text: 'Your left is their left' },
@@ -129,8 +119,6 @@ export const REASONING: RawTopic[] = [
   {
     slug: 'syllogism',
     title: 'Syllogism',
-    priority: 'must',
-    perPaper: 2,
     summary: 'Decide what must be true from the given statements.',
     formulas: [
       { label: 'All A are B', text: 'Some A are B and some B are A, but not all B are A' },
@@ -153,8 +141,6 @@ export const REASONING: RawTopic[] = [
   {
     slug: 'data-sufficiency',
     title: 'Data sufficiency',
-    priority: 'must',
-    perPaper: 2,
     summary: 'You do not need the answer, only whether it can be found.',
     formulas: [
       { label: 'Step 1', text: 'Test statement I alone, forgetting II' },
@@ -176,8 +162,6 @@ export const REASONING: RawTopic[] = [
   {
     slug: 'critical-reasoning',
     title: 'Statements, assumptions and arguments',
-    priority: 'high',
-    perPaper: 2,
     summary: 'Judge assumptions, conclusions, courses of action and causes.',
     formulas: [
       { label: 'Assumption', text: 'Something the speaker takes for granted. Deny it, and the statement falls apart' },
@@ -199,8 +183,6 @@ export const REASONING: RawTopic[] = [
   {
     slug: 'clocks-calendars',
     title: 'Clocks and calendars',
-    priority: 'high',
-    perPaper: 1,
     summary: 'Angles between hands, odd days and faulty clocks.',
     formulas: [
       { label: 'Angle', text: '|30H − 5.5M|; subtract from 360° if it is over 180°' },
@@ -220,8 +202,6 @@ export const REASONING: RawTopic[] = [
   {
     slug: 'analogy-odd-one-out',
     title: 'Analogy and odd one out',
-    priority: 'good',
-    perPaper: 1,
     summary: 'Match a relationship, or spot the item that breaks it.',
     formulas: [
       { label: 'Number pairs', text: 'Try n², n² ± 1, n² + n, n³, multiples' },
@@ -240,8 +220,6 @@ export const REASONING: RawTopic[] = [
   {
     slug: 'ranking-order',
     title: 'Ranking and order',
-    priority: 'high',
-    perPaper: 1,
     summary: 'Positions from either end, and comparing heights or ages.',
     formulas: [
       { label: 'Total', text: 'Rank from left + rank from right − 1' },
@@ -260,8 +238,6 @@ export const REASONING: RawTopic[] = [
   {
     slug: 'quick-puzzles',
     title: 'Sets, operators and quick puzzles',
-    priority: 'good',
-    perPaper: 1,
     summary: 'Venn counts, invented operators, word formation and short logic problems.',
     formulas: [
       { label: 'Two sets', text: 'Either = A + B − both; neither = total − either' },
@@ -276,5 +252,21 @@ export const REASONING: RawTopic[] = [
       mc('If A $ B means A² + B, what is 3 $ (2 $ 1)?', ['12', '26', '14', '34'], 2, '2 $ 1 = 5, and 3 $ 5 = 9 + 5 = 14.'),
       mc('A monkey climbs 3 m and then slips 1 m in every minute. In which minute does it reach the top of a 15 m pole?', ['7th', '6th', '8th', '15th'], 0, 'After 6 minutes it is at 12 m. In the 7th it climbs 3 m and reaches the top.'),
     ],
+  },
+  {
+    slug: 'visual-reasoning',
+    title: 'Pictures: mirrors, folds and dice',
+    summary: 'Mirror images, folded paper, cubes, counting shapes and picture series.',
+    formulas: [
+      { label: 'Side mirror', text: 'Left and right swap. The order reverses and every letter turns' },
+      { label: 'Water image', text: 'Top and bottom swap. The order stays, every letter turns upside down' },
+      { label: 'Open one fold at a time', text: 'Start with the last fold. Copy each hole to the other side of the fold line' },
+      { label: 'Common face', text: 'Two views share a number: the four numbers beside it are its neighbours, the one left out is opposite' },
+      { label: 'Net: skip one', text: 'In a straight line of the net, a face is opposite the one two steps away' },
+      { label: 'Lines from one corner', text: 'With n lines meeting at the top and one base: n(n − 1) ÷ 2 triangles' },
+    ],
+    tips: ['Look at one part that has a clear side, such as the letter E, and throw out options first.', 'Draw it on rough paper. Turning the picture in your head takes longer.'],
+    // Its mixed practice is in bank/mixed.json.
+    questions: [],
   },
 ];

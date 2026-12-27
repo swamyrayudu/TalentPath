@@ -1,0 +1,933 @@
+{
+ "counting-probability-arrangements-1": {
+  "answer": "9",
+  "ask": "Four friends each take one phone from a box. We count the ways in which no one gets their own phone.",
+  "steps": [
+   "This is called a derangement: everything goes to a wrong place.",
+   "Name the friends A, B, C, D. A can take B’s, C’s or D’s phone, which is 3 choices.",
+   "Suppose A takes B’s phone. Then B, C, D can get the rest in 3 good ways: BADC, BCDA, BDAC.",
+   "The same happens for each of A’s 3 choices.",
+   "Total: 3 × 3 = 9."
+  ],
+  "wrong": {
+   "23": "23 is all the ways except the one where everyone is correct. It still has some correct phones.",
+   "12": "12 counts ways where some friend still gets their own phone.",
+   "6": "6 is 3!, the ways when one friend is fixed. It is not the count of all wrong ways."
+  },
+  "tip": "Learn these values: D₂ = 1, D₃ = 2, D₄ = 9, D₅ = 44.",
+  "words": [
+   [
+    "derangement",
+    "an arrangement where nothing is in its own place"
+   ]
+  ]
+ },
+ "counting-probability-arrangements-2": {
+  "answer": "21",
+  "ask": "We walk from the stop to the office, 5 blocks right and 2 blocks up. We count the routes.",
+  "steps": [
+   "Every route has 5 right moves (R) and 2 up moves (U).",
+   "So each route is a word of 7 letters, like RRURRUR.",
+   "We only need to choose which 2 of the 7 steps are U.",
+   "7C2 = (7 × 6) ÷ 2 = 21.",
+   "So there are 21 routes."
+  ],
+  "wrong": {
+   "10": "10 is 5 × 2. Multiplying the block numbers does not count routes.",
+   "42": "42 is 7 × 6. It counts the two up moves in both orders, but they look the same.",
+   "35": "35 is 7C3. That would be for 4 right and 3 up."
+  },
+  "tip": "Routes on a grid = (right + up) choose (up).",
+  "words": [
+   [
+    "routes",
+    "different paths from one place to another"
+   ]
+  ]
+ },
+ "counting-probability-arrangements-3": {
+  "answer": "120",
+  "ask": "We arrange the letters of ORANGE so that O is before A, and A is before E.",
+  "steps": [
+   "ORANGE has 6 different letters. All arrangements: 6! = 720.",
+   "Look only at O, A and E. They can appear in 3! = 6 different orders.",
+   "All 6 orders happen equally often.",
+   "Only one order, O then A then E, is allowed.",
+   "So the count is 720 ÷ 6 = 120."
+  ],
+  "wrong": {
+   "720": "720 is the count with no condition at all.",
+   "24": "24 is 4!. It treats O, A, E as one block side by side, and the question does not ask that.",
+   "360": "360 is 720 ÷ 2. That fixes the order of only two letters."
+  },
+  "tip": "When r letters must keep one order, divide the total by r!.",
+  "words": [
+   [
+    "side by side",
+    "next to each other"
+   ]
+  ]
+ },
+ "counting-probability-arrangements-4": {
+  "answer": "14",
+  "ask": "We make four digit numbers with 1, 2, 3, 4, each used once. The number must not start with 1 and must not end with 4.",
+  "steps": [
+   "All numbers: 4! = 24.",
+   "Bad case one, starting with 1: the other three digits give 3! = 6.",
+   "Bad case two, ending with 4: also 6.",
+   "Numbers that start with 1 and end with 4: 2 (1234 and 1324).",
+   "These 2 were removed twice, so add them back.",
+   "Answer: 24 − 6 − 6 + 2 = 14."
+  ],
+  "wrong": {
+   "12": "12 is 24 − 12. It subtracts both bad cases but does not add back the overlap.",
+   "18": "18 removes only one bad case: 24 − 6 = 18.",
+   "10": "10 subtracts the overlap again: 24 − 6 − 6 − 2 = 10."
+  },
+  "tip": "All minus first bad minus second bad plus both bad.",
+  "words": [
+   [
+    "overlap",
+    "the part counted in both groups"
+   ]
+  ]
+ },
+ "counting-probability-arrangements-5": {
+  "answer": "135",
+  "ask": "Six people pick up six ID cards at random. We count the ways in which exactly two get their own card.",
+  "steps": [
+   "First choose the two lucky people: 6C2 = 15 ways.",
+   "They take their own cards, which can happen in only one way.",
+   "The other 4 people must all get wrong cards.",
+   "The number of ways for 4 items to all be wrong is D₄ = 9.",
+   "Multiply: 15 × 9 = 135.",
+   "So the answer is 135."
+  ],
+  "wrong": {
+   "15": "15 only chooses the two people. It does not arrange the other four.",
+   "360": "360 is 15 × 24. It lets the other four take any cards, so some of them are also right.",
+   "9": "9 is only D₄. It forgets to choose which two people are correct."
+  },
+  "tip": "“Exactly k correct” = (choose k) × (derange the rest).",
+  "words": [
+   [
+    "exactly two",
+    "two, not more and not fewer"
+   ],
+   [
+    "drill",
+    "practice for an emergency"
+   ]
+  ]
+ },
+ "counting-probability-arrangements-6": {
+  "answer": "34",
+  "ask": "Ravi goes 4 blocks east and 4 blocks north. One middle crossing is closed. We count the routes that avoid it.",
+  "steps": [
+   "All routes: choose the 4 east moves out of 8 steps: 8C4 = 70.",
+   "Now count the bad routes that pass through the closed crossing.",
+   "Home to the crossing is 2 east and 2 north: 4C2 = 6 routes.",
+   "Crossing to office is also 2 east and 2 north: 6 routes.",
+   "Bad routes: 6 × 6 = 36.",
+   "Good routes: 70 − 36 = 34."
+  ],
+  "wrong": {
+   "36": "36 is the number of routes through the closed crossing, which he cannot use.",
+   "64": "64 is 70 − 6. It takes away only the first part of the trip.",
+   "70": "70 is the total with nothing closed."
+  },
+  "tip": "Count all routes, then subtract: (routes to the point) × (routes from the point).",
+  "words": [
+   [
+    "crossing",
+    "a place where two roads meet"
+   ]
+  ]
+ },
+ "counting-probability-arrangements-7": {
+  "answer": "11",
+  "ask": "Five letters go into five envelopes. We count the ways in which three or more letters are in the right envelope.",
+  "steps": [
+   "“At least three” means exactly 3, exactly 4 or exactly 5 are right.",
+   "Exactly 3 right: choose them in 5C3 = 10 ways. The other 2 must swap, which is 1 way.",
+   "Exactly 4 right is impossible. The fifth letter would have only its own envelope.",
+   "All 5 right: 1 way.",
+   "Total: 10 + 1 = 11."
+  ],
+  "wrong": {
+   "16": "16 counts exactly 4 as 5 ways: 10 + 5 + 1 = 16. Four right forces the fifth to be right.",
+   "10": "10 counts only exactly 3 and forgets the case where all are right.",
+   "15": "15 is 10 + 5. It counts the impossible case of exactly 4 and misses all 5."
+  },
+  "tip": "Exactly n − 1 items in the right place can never happen.",
+  "words": [
+   [
+    "at least three",
+    "three or more"
+   ]
+  ]
+ },
+ "counting-probability-arrangements-8": {
+  "answer": "300",
+  "ask": "We arrange the letters of SUCCESS so that the two Cs are not next to each other.",
+  "steps": [
+   "SUCCESS has 7 letters: three S, two C, one U, one E.",
+   "All arrangements: 7! ÷ (3! × 2!) = 5,040 ÷ 12 = 420.",
+   "Now count the bad ones, where the Cs are together. Treat CC as one letter.",
+   "Then we have 6 items with three S: 6! ÷ 3! = 120.",
+   "Good ones: 420 − 120 = 300.",
+   "The answer is 300."
+  ],
+  "wrong": {
+   "420": "420 is the total. It still includes the words with CC together.",
+   "120": "120 is the number of words where the Cs are together, the opposite of what is asked.",
+   "180": "180 takes the bad count twice: 420 − 240 = 180. The two Cs are the same, so do not double."
+  },
+  "tip": "“Not together” = total − together. Divide by the factorial of each repeated letter.",
+  "words": [
+   [
+    "not next to each other",
+    "at least one other letter between them"
+   ]
+  ]
+ },
+ "counting-probability-arrangements-9": {
+  "answer": "420",
+  "ask": "Seven tasks are done one by one. Design, coding, testing must keep that order. Writing the guide must come before printing. We count the possible orders.",
+  "steps": [
+   "With no rules, 7 tasks have 7! = 5,040 orders.",
+   "Design, coding and testing can appear in 3! = 6 orders. Only 1 is allowed.",
+   "So divide by 6: 5,040 ÷ 6 = 840.",
+   "The guide pair can appear in 2 orders. Only 1 is allowed.",
+   "Divide by 2: 840 ÷ 2 = 420.",
+   "The answer is 420."
+  ],
+  "wrong": {
+   "840": "840 applies only the rule for design, coding and testing.",
+   "2,520": "2,520 applies only the rule for the user guide: 5,040 ÷ 2 = 2,520.",
+   "210": "210 divides one extra time by 2. The two office tasks have no order rule."
+  },
+  "tip": "Divide the total by r! for every group that has a fixed order.",
+  "words": [
+   [
+    "in between",
+    "other tasks may come in the middle"
+   ]
+  ]
+ },
+ "counting-probability-arrangements-10": {
+  "answer": "8",
+  "ask": "Two couples sit in four seats in a row. No husband may sit next to his own wife. We count the seatings.",
+  "steps": [
+   "Four people can sit in 4! = 24 ways.",
+   "Bad case one: the Raos sit together. Treat them as one block: 3! × 2 = 12 ways.",
+   "Bad case two: the Shahs sit together: also 12 ways.",
+   "Both couples together: the 2 blocks can stand in 2 orders, and each couple can swap. That is 2 × 2 × 2 = 8 ways.",
+   "These 8 were subtracted twice, so add them back.",
+   "Answer: 24 − 12 − 12 + 8 = 8."
+  ],
+  "wrong": {
+   "0": "0 comes from 24 − 12 − 12. It forgets to add back the 8 cases counted twice.",
+   "16": "16 is 24 − 8. It removes only the case where both couples sit together.",
+   "4": "4 is too small. Alternating one Rao and one Shah in every seat gives 8 seatings."
+  },
+  "tip": "Glue a couple into one block, then multiply by 2 because they can swap places.",
+  "words": [
+   [
+    "quarrel",
+    "an angry argument"
+   ],
+   [
+    "next to",
+    "in the seat beside"
+   ]
+  ]
+ },
+ "counting-probability-distribution-1": {
+  "answer": "35",
+  "ask": "We give 8 same balloons to 4 children. Every child must get at least one.",
+  "steps": [
+   "Put the 8 balloons in a row. There are 7 gaps between them.",
+   "To split them into 4 groups, we put 3 dividers in 3 different gaps.",
+   "Every group then has at least one balloon.",
+   "Number of ways = 7C3.",
+   "7C3 = (7 × 6 × 5) ÷ 6 = 35.",
+   "So there are 35 ways."
+  ],
+  "wrong": {
+   "165": "165 is 11C3. That is the count when a child may get zero balloons.",
+   "70": "70 is 8C4. It chooses balloons, but the balloons are all the same.",
+   "56": "56 is 8C3. There are only 7 gaps between 8 balloons, not 8."
+  },
+  "tip": "Each gets at least one: (n − 1) choose (r − 1).",
+  "words": [
+   [
+    "identical",
+    "exactly the same"
+   ]
+  ]
+ },
+ "counting-probability-distribution-2": {
+  "answer": "81",
+  "ask": "We give 4 different books to 3 students. Any student may get any number, even none or all.",
+  "steps": [
+   "Look at one book at a time.",
+   "The first book can go to any of 3 students: 3 choices.",
+   "The second book also has 3 choices, and so do the third and fourth.",
+   "Multiply: 3 × 3 × 3 × 3 = 81.",
+   "So there are 81 ways."
+  ],
+  "wrong": {
+   "64": "64 is 4³. It lets each student choose one book, so books can be repeated or left out.",
+   "12": "12 is just 4 × 3. The choices for the books must be multiplied four times.",
+   "15": "15 is 6C2, the answer for 4 identical books. These books are different."
+  },
+  "tip": "Ask “who decides?”. Every item picks a person, so it is (persons) to the power (items).",
+  "words": [
+   [
+    "different",
+    "not the same as each other"
+   ]
+  ]
+ },
+ "counting-probability-distribution-3": {
+  "answer": "42",
+  "ask": "Ten people meet. Three of them do not shake hands among themselves. We count all other handshakes.",
+  "steps": [
+   "A handshake needs 2 people. With 10 people: 10 × 9 ÷ 2 = 45.",
+   "The 3 team members would make 3 × 2 ÷ 2 = 3 handshakes among themselves.",
+   "These 3 do not happen.",
+   "So 45 − 3 = 42.",
+   "The number of handshakes is 42."
+  ],
+  "wrong": {
+   "45": "45 is the count if everyone shakes hands. It ignores the team rule.",
+   "21": "21 is 7 × 6 ÷ 2. It counts only the other 7 and misses their handshakes with the team.",
+   "44": "44 removes only one handshake, but the three members have three pairs."
+  },
+  "tip": "Count all pairs, then take away the pairs that are not allowed.",
+  "words": [
+   [
+    "each other",
+    "among themselves"
+   ]
+  ]
+ },
+ "counting-probability-distribution-4": {
+  "answer": "36",
+  "ask": "x, y and z are whole numbers from 0 upwards. We count the ways to make x + y + z = 7.",
+  "steps": [
+   "Think of 7 same sweets shared among 3 people. A person may get zero.",
+   "Draw 7 stars and 2 bars. The bars cut the stars into 3 groups.",
+   "There are 9 places in all. We choose 2 of them for the bars.",
+   "9C2 = (9 × 8) ÷ 2 = 36.",
+   "So there are 36 solutions."
+  ],
+  "wrong": {
+   "15": "15 is 6C2. That is for x, y, z all at least 1.",
+   "21": "21 is 7C2. It forgets to add the 2 bar places to the 7 stars.",
+   "84": "84 is 9C3. It uses 3 bars, but 3 groups need only 2."
+  },
+  "tip": "Zero allowed: (n + r − 1) choose (r − 1).",
+  "words": [
+   [
+    "solution",
+    "a set of values that makes the equation true"
+   ]
+  ]
+ },
+ "counting-probability-distribution-5": {
+  "answer": "220",
+  "ask": "A manager shares 15 same vouchers among 4 teams. Sales needs at least 3, the others at least 1. We count the ways. The ₹500 value does not matter.",
+  "steps": [
+   "First give the minimum: 3 + 1 + 1 + 1 = 6 vouchers.",
+   "Vouchers left: 15 − 6 = 9.",
+   "Now the 9 can go to the 4 teams freely, zero allowed.",
+   "Use (n + r − 1) choose (r − 1): 12C3.",
+   "12C3 = (12 × 11 × 10) ÷ 6 = 220.",
+   "So there are 220 ways."
+  ],
+  "wrong": {
+   "364": "364 is 14C3. It gives at least 1 to each team but ignores the 3 for Sales.",
+   "816": "816 is 18C3. It shares all 15 with no minimum at all.",
+   "56": "56 is 8C3, the count with 9 vouchers and at least one more for each team. The 9 left may give zero."
+  },
+  "tip": "Hand out the compulsory items first. Then use the “zero allowed” formula.",
+  "words": [
+   [
+    "voucher",
+    "a paper that can be used like money"
+   ],
+   [
+    "at least",
+    "that number or more"
+   ]
+  ]
+ },
+ "counting-probability-distribution-6": {
+  "answer": "150",
+  "ask": "Five different gifts go to 3 children, and no child is left without a gift. We count the ways.",
+  "steps": [
+   "With no rule, each gift has 3 choices: 3⁵ = 243.",
+   "Now remove the cases where a child gets nothing. If one chosen child gets nothing: 2⁵ = 32.",
+   "There are 3 children, so 3 × 32 = 96.",
+   "A case where two children get nothing was removed twice. There are 3 such cases.",
+   "Add them back: 243 − 96 + 3 = 150.",
+   "So there are 150 ways."
+  ],
+  "wrong": {
+   "243": "243 allows some children to get nothing.",
+   "147": "147 is 243 − 96. It does not add back the 3 cases removed twice.",
+   "6": "6 is 3!. It only counts how three gifts can go to three children."
+  },
+  "tip": "“Everyone gets something” means all, minus one left out, plus two left out.",
+  "words": [
+   [
+    "every child",
+    "none is left out"
+   ]
+  ]
+ },
+ "counting-probability-distribution-7": {
+  "answer": "10",
+  "ask": "Some people have shaken hands. Three more come and shake hands with everyone, also with each other. This adds 33 handshakes. We find the first number of people.",
+  "steps": [
+   "Let n be the number of people at the start.",
+   "Each new friend shakes n hands, so the three make 3 × n handshakes.",
+   "The three also shake hands among themselves: 3 handshakes.",
+   "So 3n + 3 = 33.",
+   "3n = 30, so n = 10.",
+   "There were 10 people."
+  ],
+  "wrong": {
+   "11": "11 is 33 ÷ 3. It forgets the 3 handshakes among the new friends.",
+   "13": "13 would give 3 × 13 + 3 = 42 new handshakes, not 33.",
+   "9": "9 would give 3 × 9 + 3 = 30 new handshakes, not 33."
+  },
+  "tip": "Count only the new handshakes. The old ones do not matter.",
+  "words": [
+   [
+    "reunion",
+    "a meeting of old friends"
+   ]
+  ]
+ },
+ "counting-probability-distribution-8": {
+  "answer": "99",
+  "ask": "We pick 4 people from 5 men and 4 women. There must be a man and a woman, and Mr and Mrs Nair cannot both be picked.",
+  "steps": [
+   "All committees: 9C4 = 126.",
+   "Only men: 5C4 = 5. Only women: 4C4 = 1.",
+   "Mixed committees: 126 − 5 − 1 = 120.",
+   "Committees with both Nairs: choose 2 more from 7: 7C2 = 21.",
+   "Those 21 already have a man and a woman, so they are inside the 120.",
+   "Answer: 120 − 21 = 99."
+  ],
+  "wrong": {
+   "120": "120 removes the one gender committees but forgets the Nair rule.",
+   "105": "105 is 126 − 21. It forgets to remove the all men and all women groups.",
+   "126": "126 is every possible committee, with no rule used."
+  },
+  "tip": "Start with all, then remove bad cases one by one. Check that no case is removed twice.",
+  "words": [
+   [
+    "committee",
+    "a small group chosen to do a job"
+   ]
+  ]
+ },
+ "counting-probability-distribution-9": {
+  "answer": "28",
+  "ask": "A box holds 6 sweets of 3 kinds, in any mix. We count the different boxes.",
+  "steps": [
+   "Order does not matter. A box is described only by how many of each sweet it has.",
+   "Let these be x, y, z with x + y + z = 6, and zero allowed.",
+   "Use (n + r − 1) choose (r − 1) with n = 6 and r = 3.",
+   "8C2 = (8 × 7) ÷ 2 = 28.",
+   "So 28 different boxes are possible."
+  ],
+  "wrong": {
+   "729": "729 is 3⁶. It would count the order of the six pieces, but a box has no order.",
+   "10": "10 is 5C2. It forces at least one of each sweet.",
+   "18": "18 is 6 × 3. Multiplying pieces by kinds does not count the mixes."
+  },
+  "tip": "Same items going into kinds: use stars and bars.",
+  "words": [
+   [
+    "alike",
+    "the same, cannot be told apart"
+   ]
+  ]
+ },
+ "counting-probability-distribution-10": {
+  "answer": "19",
+  "ask": "We put 9 same laptops in 3 labs. Each lab gets from 1 to 5 laptops. We count the ways.",
+  "steps": [
+   "With at least one in each lab: 8C2 = 28 ways.",
+   "Now find the bad ways, where a lab has 6 or more.",
+   "Give that lab 5 extra laptops first. Then 9 − 5 = 4 laptops remain.",
+   "Share 4 with at least one each: 3C2 = 3 ways.",
+   "There are 3 labs, so 3 × 3 = 9 bad ways. Two labs cannot both have 6.",
+   "Answer: 28 − 9 = 19."
+  ],
+  "wrong": {
+   "28": "28 ignores the limit of 5 laptops.",
+   "25": "25 removes the bad cases for only one lab: 28 − 3 = 25.",
+   "55": "55 is 11C2, the count with no minimum and no limit."
+  },
+  "tip": "For an upper limit, count with no limit, then subtract the cases that cross it.",
+  "words": [
+   [
+    "space",
+    "room to keep things"
+   ]
+  ]
+ },
+ "counting-probability-probability-1": {
+  "answer": "2/5",
+  "ask": "Two dice show a total of 8. Knowing this, we find the chance that one die shows 5.",
+  "steps": [
+   "Write all ways to get 8: (2,6), (3,5), (4,4), (5,3), (6,2).",
+   "There are 5 equally likely ways. Now these are our only possibilities.",
+   "Ways with a 5: (3,5) and (5,3). That is 2.",
+   "Probability = 2 ÷ 5.",
+   "The answer is 2/5."
+  ],
+  "wrong": {
+   "1/18": "1/18 is 2 out of all 36 throws. We already know the sum is 8.",
+   "1/5": "1/5 counts only one of (3,5) and (5,3).",
+   "11/36": "11/36 is the chance of at least one 5 when nothing is known."
+  },
+  "tip": "“Given that” means shrink the list of outcomes first.",
+  "words": [
+   [
+    "given",
+    "already known to be true"
+   ]
+  ]
+ },
+ "counting-probability-probability-2": {
+  "answer": "Loss of ₹10",
+  "ask": "1 ticket in 50 wins ₹1,000. Each ticket costs ₹30. We find the average gain or loss.",
+  "steps": [
+   "The chance of winning is 1/50.",
+   "Average win = 1,000 × 1/50 = ₹20.",
+   "Each buyer pays ₹30.",
+   "Average result = 20 − 30 = −₹10.",
+   "The minus sign means a loss of ₹10."
+  ],
+  "wrong": {
+   "Gain of ₹20": "20 is the average prize. The price of the ticket is not subtracted.",
+   "Loss of ₹30": "30 is only the price paid. It forgets the chance of winning.",
+   "Gain of ₹10": "10 has the right size but the wrong sign. The price is more than the average prize."
+  },
+  "tip": "Average result = average prize − price.",
+  "words": [
+   [
+    "average result",
+    "what one gets per ticket over many tickets"
+   ]
+  ]
+ },
+ "counting-probability-probability-3": {
+  "answer": "1/13",
+  "ask": "A card is drawn and we know it is red. We find the chance it is a king.",
+  "steps": [
+   "A pack has 26 red cards: hearts and diamonds.",
+   "Since the card is red, only these 26 are possible.",
+   "Among them there are 2 kings.",
+   "Probability = 2 ÷ 26 = 1/13.",
+   "The answer is 1/13."
+  ],
+  "wrong": {
+   "1/26": "1/26 counts only one red king. There are two.",
+   "1/52": "1/52 is the chance of one special card from the full pack.",
+   "2/13": "2/13 is twice the right value. It counts all 4 kings over 26."
+  },
+  "tip": "New information removes cards. Count only inside what remains.",
+  "words": [
+   [
+    "pack",
+    "a full set of 52 playing cards"
+   ]
+  ]
+ },
+ "counting-probability-probability-4": {
+  "answer": "3",
+  "ask": "We throw a die until we get more than 4. We find the average number of throws.",
+  "steps": [
+   "Numbers greater than 4 are 5 and 6.",
+   "The chance of success in one throw is 2/6 = 1/3.",
+   "When success has chance p, the average number of tries is 1 ÷ p.",
+   "1 ÷ (1/3) = 3.",
+   "So 3 throws are needed on average."
+  ],
+  "wrong": {
+   "2": "2 is the number of good faces. It is not the number of throws.",
+   "6": "6 would be right for waiting for one special number.",
+   "4": "4 would fit a chance of 1/4, but the chance here is 1/3."
+  },
+  "tip": "Average tries = total faces ÷ good faces, which is 6 ÷ 2.",
+  "words": [
+   [
+    "on average",
+    "if we repeat many times and take the mean"
+   ]
+  ]
+ },
+ "counting-probability-probability-5": {
+  "answer": "9/11",
+  "ask": "20% of emails are spam. The filter catches 90% of spam, but also marks 5% of good emails. A marked email is checked. We find the chance it is really spam.",
+  "steps": [
+   "Imagine 1,000 emails. Spam: 200. Good: 800.",
+   "Spam marked: 90% of 200 = 180.",
+   "Good marked by mistake: 5% of 800 = 40.",
+   "All marked emails: 180 + 40 = 220.",
+   "Real spam among them: 180 ÷ 220 = 9/11."
+  ],
+  "wrong": {
+   "9/10": "9/10 is the chance that spam gets marked. The question asks the reverse.",
+   "1/5": "1/5 is the share of spam before the filter says anything.",
+   "2/11": "2/11 is the chance that a marked email is good: 40 out of 220."
+  },
+  "tip": "Use a round number like 1,000 and count people or emails. No formula is needed.",
+  "words": [
+   [
+    "spam",
+    "unwanted email"
+   ],
+   [
+    "filter",
+    "a tool that separates things"
+   ]
+  ]
+ },
+ "counting-probability-probability-6": {
+  "answer": "13/30",
+  "ask": "One ball goes from bag P to bag Q, and then a ball is drawn from Q. We find the chance it is red.",
+  "steps": [
+   "P has 3 red out of 5. So a red ball moves with chance 3/5, a blue one with 2/5.",
+   "Q then has 6 balls.",
+   "If red moved, Q has 3 red: chance of red is 3/6.",
+   "If blue moved, Q has 2 red: chance of red is 2/6.",
+   "Total = 3/5 × 3/6 + 2/5 × 2/6 = 9/30 + 4/30.",
+   "That gives 13/30."
+  ],
+  "wrong": {
+   "2/5": "2/5 is the chance of red from Q before any ball is moved.",
+   "1/2": "1/2 assumes that the moved ball is surely red.",
+   "5/12": "5/12 just takes the middle of 1/2 and 1/3. The two cases are not equally likely."
+  },
+  "tip": "Split into cases, multiply along each case and add the cases.",
+  "words": [
+   [
+    "without looking",
+    "the colour is not known"
+   ]
+  ]
+ },
+ "counting-probability-probability-7": {
+  "answer": "₹3,000",
+  "ask": "The stall gains ₹6,000 on a dry day and loses ₹1,500 on a rainy day. Rain has a 40% chance. Find the average daily profit. The rent is already inside these figures.",
+  "steps": [
+   "Chance of a dry day = 100% − 40% = 60%.",
+   "Dry day part: 60% of 6,000 = 3,600.",
+   "Rainy day part: 40% of 1,500 = 600, and this is a loss.",
+   "Average = 3,600 − 600 = 3,000.",
+   "The average profit is ₹3,000 per day."
+  ],
+  "wrong": {
+   "₹2,200": "2,200 subtracts the rent of ₹800 again, but it is already counted.",
+   "₹4,200": "4,200 adds the rainy loss instead of subtracting it.",
+   "₹2,250": "2,250 is the simple middle of 6,000 and −1,500. The chances are not 50 and 50."
+  },
+  "tip": "Multiply each result by its chance and add. A loss goes in with a minus sign.",
+  "words": [
+   [
+    "profit",
+    "money gained"
+   ]
+  ]
+ },
+ "counting-probability-probability-8": {
+  "answer": "2/3",
+  "ask": "There are three coins: head and head, tail and tail, and head and tail. A toss shows a head. We find the chance the other side is a head too.",
+  "steps": [
+   "Think about faces, not coins. There are 3 head faces in all.",
+   "Two head faces are on the double head coin. One is on the normal coin.",
+   "Each head face was equally likely to show.",
+   "For 2 of these 3 faces, the other side is a head.",
+   "So the probability is 2/3."
+  ],
+  "wrong": {
+   "1/2": "1/2 thinks the two coins are equally likely. The double head coin shows a head twice as often.",
+   "1/3": "1/3 is the chance that the hidden side is a tail.",
+   "3/4": "3/4 does not come from the faces. There are only 3 head faces, so the answer is in thirds."
+  },
+  "tip": "In such puzzles, count the faces that could be on top.",
+  "words": [
+   [
+    "tails",
+    "the side of a coin opposite to heads"
+   ]
+  ]
+ },
+ "counting-probability-probability-9": {
+  "answer": "Gain of ₹5",
+  "ask": "Ravi pays ₹20 and can win ₹90 for a sum of 7, or ₹60 for a double. We find his average result.",
+  "steps": [
+   "Two dice give 36 results.",
+   "Sum 7 happens in 6 ways, so its chance is 6/36 = 1/6.",
+   "A double (same numbers) also happens in 6 ways: 1/6.",
+   "A double has an even sum, so it can never be 7. The two cases do not overlap.",
+   "Average win = 90 ÷ 6 + 60 ÷ 6 = 25.",
+   "Result = 25 − 20 = 5. It is a gain of ₹5."
+  ],
+  "wrong": {
+   "Gain of ₹25": "25 is the average prize. The ₹20 fee is not subtracted.",
+   "Loss of ₹5": "5 has the right size but the sign is wrong. The average prize is larger than the fee.",
+   "Loss of ₹10": "10 would mean an average prize of only ₹10. The sum 7 alone gives ₹15."
+  },
+  "tip": "Find the average prize first, then take away the fee.",
+  "words": [
+   [
+    "double",
+    "both dice show the same number"
+   ]
+  ]
+ },
+ "counting-probability-probability-10": {
+  "answer": "1/5",
+  "ask": "4 of 10 bulbs are bad. Two are tested, and at least one is bad. We find the chance that both are bad.",
+  "steps": [
+   "All pairs of bulbs: 10C2 = 45.",
+   "Pairs with two good bulbs: 6C2 = 15.",
+   "Pairs with at least one bad bulb: 45 − 15 = 30.",
+   "Pairs with both bad: 4C2 = 6.",
+   "Probability = 6 ÷ 30 = 1/5.",
+   "The answer is 1/5."
+  ],
+  "wrong": {
+   "2/15": "2/15 is 6 ÷ 45. It ignores what the owner told us.",
+   "1/3": "1/3 is 3 ÷ 9. That is for when one named bulb is already known to be bad.",
+   "2/5": "2/5 is the share of bad bulbs in the box, not the chance for this pair."
+  },
+  "tip": "“At least one” is total minus none. Then divide the good cases by that number.",
+  "words": [
+   [
+    "at least one",
+    "one or both"
+   ]
+  ]
+ },
+ "counting-probability-1": {
+  "answer": "36",
+  "ask": "We give 10 same chocolates to 3 children, each gets at least one.",
+  "steps": [
+   "Put 10 chocolates in a row. There are 9 gaps.",
+   "Choose 2 gaps to cut the row into 3 parts.",
+   "Each part has at least one chocolate.",
+   "9C2 = (9 × 8) ÷ 2 = 36.",
+   "So there are 36 ways."
+  ],
+  "wrong": {
+   "45": "45 is 10C2. There are only 9 gaps between 10 chocolates.",
+   "66": "66 is 12C2, the count when a child may get none.",
+   "28": "28 is 8C2. That would be for 9 chocolates."
+  },
+  "tip": "At least one each: (n − 1) choose (r − 1).",
+  "words": [
+   [
+    "identical",
+    "exactly the same"
+   ]
+  ]
+ },
+ "counting-probability-2": {
+  "answer": "34,650",
+  "ask": "We count the different ways to arrange the letters of MISSISSIPPI.",
+  "steps": [
+   "Count the letters: M 1, I 4, S 4, P 2. That is 11 letters.",
+   "If all were different, we would get 11! = 39,916,800.",
+   "Swapping the same letters gives the same word, so divide by 4! × 4! × 2!.",
+   "4! × 4! × 2! = 24 × 24 × 2 = 1,152.",
+   "39,916,800 ÷ 1,152 = 34,650.",
+   "There are 34,650 arrangements."
+  ],
+  "wrong": {
+   "39,916": "39,916 is a part of the digits of 11!, with no real division done.",
+   "69,300": "69,300 is twice the answer. It forgets to divide by 2! for the two Ps.",
+   "11,550": "11,550 is one third of the answer, which comes from dividing by 3 more than needed."
+  },
+  "tip": "Total factorial divided by the factorial of each repeated letter.",
+  "words": [
+   [
+    "distinct",
+    "different from each other"
+   ]
+  ]
+ },
+ "counting-probability-3": {
+  "answer": "1/221",
+  "ask": "Two cards are taken together from 52. We find the chance both are aces.",
+  "steps": [
+   "Ways to take any 2 cards: 52C2 = 52 × 51 ÷ 2 = 1,326.",
+   "There are 4 aces. Ways to take 2 aces: 4C2 = 6.",
+   "Probability = 6 ÷ 1,326.",
+   "Divide both by 6: 1 ÷ 221.",
+   "The answer is 1/221."
+  ],
+  "wrong": {
+   "1/169": "1/169 is 1/13 × 1/13. That is right only if the first card is put back.",
+   "1/26": "1/26 is 2 ÷ 52, which is not the chance of two aces together.",
+   "4/221": "4/221 is four times too big. There are only 6 pairs of aces."
+  },
+  "tip": "Or multiply 4/52 × 3/51. The second card has fewer cards to pick from.",
+  "words": [
+   [
+    "drawn together",
+    "taken at the same time, none put back"
+   ]
+  ]
+ },
+ "counting-probability-4": {
+  "answer": "44",
+  "ask": "Five letters go into five envelopes. We count ways where every letter is in a wrong one.",
+  "steps": [
+   "This is a derangement of 5 things.",
+   "Use the rule Dₙ = (n − 1) × (Dₙ₋₁ + Dₙ₋₂).",
+   "Known values: D₃ = 2 and D₄ = 9.",
+   "D₅ = 4 × (9 + 2) = 44.",
+   "So there are 44 ways."
+  ],
+  "wrong": {
+   "24": "24 is 4!. It is not the number of all wrong placements.",
+   "119": "119 is 120 − 1. It removes only the case where all are correct.",
+   "60": "60 is half of 120. Being wrong is not a fifty fifty rule."
+  },
+  "tip": "Remember 1, 2, 9, 44 for 2, 3, 4, 5 items.",
+  "words": [
+   [
+    "wrong envelope",
+    "an envelope meant for another letter"
+   ]
+  ]
+ },
+ "counting-probability-5": {
+  "answer": "1/3",
+  "ask": "The first die shows 5. We find the chance that the total is 10 or more.",
+  "steps": [
+   "The first die is fixed at 5.",
+   "So we need the second die to be at least 10 − 5 = 5.",
+   "The second die can be 5 or 6. That is 2 results.",
+   "The second die has 6 possible results.",
+   "Probability = 2 ÷ 6 = 1/3."
+  ],
+  "wrong": {
+   "1/6": "1/6 counts only the 6 and forgets the 5, which gives exactly 10.",
+   "1/2": "1/2 would need three good numbers, such as 4, 5, 6. A 4 gives only 9.",
+   "1/9": "1/9 does not use what we know about the first die. It is not out of 6."
+  },
+  "tip": "Once one die is fixed, only the other die matters.",
+  "words": [
+   [
+    "at least 10",
+    "10 or more"
+   ]
+  ]
+ },
+ "counting-probability-6": {
+  "answer": "35",
+  "ask": "We count paths on a 4 by 3 block grid, going only right or up.",
+  "steps": [
+   "Any path has 4 right moves and 3 up moves.",
+   "That is 7 moves in all.",
+   "Choose which 3 moves are up: 7C3.",
+   "7C3 = (7 × 6 × 5) ÷ 6 = 35.",
+   "So there are 35 paths."
+  ],
+  "wrong": {
+   "12": "12 is just 4 × 3, the number of small squares.",
+   "24": "24 is 4!. It does not count the order of right and up moves.",
+   "70": "70 is 8C4, which belongs to a 4 × 4 grid."
+  },
+  "tip": "Routes = (right + up) choose (up).",
+  "words": [
+   [
+    "opposite corner",
+    "the corner across the grid"
+   ]
+  ]
+ },
+ "counting-probability-7": {
+  "answer": "9/14",
+  "ask": "One of two boxes is chosen, and a red ball comes out. We find the chance it was box 1.",
+  "steps": [
+   "Each box is chosen with chance 1/2.",
+   "Red from box 1: 3 of 5 balls, so 3/5.",
+   "Red from box 2: 2 of 6 balls, so 1/3.",
+   "The 1/2 is the same for both, so it cancels.",
+   "Chance of box 1 = (3/5) ÷ (3/5 + 1/3).",
+   "3/5 + 1/3 = 14/15, and 3/5 ÷ 14/15 = 9/14."
+  ],
+  "wrong": {
+   "3/5": "3/5 is the chance of red if box 1 is used. The question asks the reverse.",
+   "1/2": "1/2 is the chance of box 1 before we see the ball.",
+   "5/14": "5/14 is the chance of box 2, which is 1 − 9/14."
+  },
+  "tip": "Compare only the red chances: 9 parts and 5 parts, so box 1 is 9 of 14.",
+  "words": [
+   [
+    "at random",
+    "by chance, with no favourite"
+   ]
+  ]
+ },
+ "counting-probability-8": {
+  "answer": "952",
+  "ask": "We count 4 digit numbers with no repeated digit that divide by 5.",
+  "steps": [
+   "A number divides by 5 if it ends in 0 or 5. Fix the last digit first.",
+   "Ending in 0: the first three places have 9 × 8 × 7 = 504 choices.",
+   "Ending in 5: the first digit cannot be 0 or 5, so 8 choices.",
+   "The next has 8 choices (0 is now allowed), and then 7.",
+   "8 × 8 × 7 = 448.",
+   "Total: 504 + 448 = 952."
+  ],
+  "wrong": {
+   "1,008": "1,008 is 2 × 504. It lets a number ending in 5 start with 0.",
+   "896": "896 is 2 × 448. It wrongly removes a choice for numbers ending in 0.",
+   "504": "504 counts only the numbers ending in 0."
+  },
+  "tip": "Always fill the special places first: the last digit, then the first.",
+  "words": [
+   [
+    "repeated digit",
+    "the same digit used more than once"
+   ]
+  ]
+ },
+ "counting-probability-9": {
+  "answer": "Loss of ₹0.50",
+  "ask": "You pay ₹4, roll a die and win as many rupees as the number. We find the average gain or loss.",
+  "steps": [
+   "Each face 1 to 6 has chance 1/6.",
+   "Average win = (1 + 2 + 3 + 4 + 5 + 6) ÷ 6.",
+   "The sum is 21, and 21 ÷ 6 = 3.5.",
+   "You pay ₹4 each time.",
+   "Result = 3.5 − 4 = −0.5. It is a loss of ₹0.50."
+  ],
+  "wrong": {
+   "Gain of ₹0.50": "0.50 gain has the sign reversed. You pay more than you win on average.",
+   "Zero": "Zero would need a fee of ₹3.50, but the fee is ₹4.",
+   "Loss of ₹1": "1 rupee loss comes from taking the average face as 3. It is 3.5."
+  },
+  "tip": "The average of a fair die is always 3.5.",
+  "words": [
+   [
+    "net result",
+    "win minus what you paid"
+   ]
+  ]
+ }
+}

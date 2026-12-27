@@ -1,0 +1,1001 @@
+{
+ "mixtures-alligation-alligation-1": {
+  "answer": "1 : 2",
+  "ask": "Dal at ₹40 and at ₹55 per kg is mixed to cost ₹50. We must find the ratio of cheap to costly.",
+  "steps": [
+   "The cheaper dal is 50 − 40 = 10 below the mixture price.",
+   "The costlier dal is 55 − 50 = 5 above it.",
+   "Alligation rule: cheaper : dearer = (dearer − mean) : (mean − cheaper).",
+   "That is 5 : 10 = 1 : 2."
+  ],
+  "wrong": {
+   "2 : 1": "2 : 1 is reversed. It gives more cheap dal, so the price would be 45, not 50.",
+   "1 : 3": "1 : 3 gives (40 + 3 × 55) ÷ 4 = 51.25, not 50.",
+   "2 : 3": "2 : 3 gives (80 + 165) ÷ 5 = 49, not 50."
+  },
+  "tip": "The price 50 is nearer to 55, so there is more of the costly dal.",
+  "words": [
+   [
+    "mean",
+    "the price of the mixture"
+   ],
+   [
+    "dearer",
+    "costlier"
+   ]
+  ]
+ },
+ "mixtures-alligation-alligation-2": {
+  "answer": "20 kg",
+  "ask": "30 kg of tea at ₹50 is mixed with some at ₹80 so that the mix costs ₹62. We must find the kg of ₹80 tea.",
+  "steps": [
+   "The cheap tea is 62 − 50 = 12 below the mixture price.",
+   "The costly tea is 80 − 62 = 18 above it.",
+   "Cheaper : dearer = 18 : 12 = 3 : 2.",
+   "3 parts = 30 kg, so one part = 10 kg.",
+   "Costly tea = 2 parts = 20 kg."
+  ],
+  "wrong": {
+   "15 kg": "15 kg gives (1,500 + 1,200) ÷ 45 = ₹60, not ₹62.",
+   "25 kg": "25 kg gives (1,500 + 2,000) ÷ 55, about ₹63.6.",
+   "45 kg": "45 kg reverses the ratio and gives ₹68."
+  },
+  "tip": "Check by gaps: 30 × 12 = 360 below, and 20 × 18 = 360 above."
+ },
+ "mixtures-alligation-alligation-3": {
+  "answer": "600 kg",
+  "ask": "1,000 kg of sugar is sold, part at 8% profit and part at 18%. The overall profit is 14%. We must find the kg sold at 18%.",
+  "steps": [
+   "8% is 14 − 8 = 6 below the overall figure.",
+   "18% is 18 − 14 = 4 above it.",
+   "Sugar at 8% : sugar at 18% = 4 : 6 = 2 : 3.",
+   "Total parts = 5, so sugar at 18% = 3/5 × 1,000 = 600 kg."
+  ],
+  "wrong": {
+   "400 kg": "400 kg is the amount sold at 8%.",
+   "500 kg": "500 kg would give the middle value 13%, not 14%.",
+   "640 kg": "640 kg would give 8 + 10 × 0.64 = 14.4%."
+  },
+  "tip": "14 is nearer to 18, so more than half is sold at 18%.",
+  "words": [
+   [
+    "overall",
+    "for everything together"
+   ]
+  ]
+ },
+ "mixtures-alligation-alligation-4": {
+  "answer": "2 : 3",
+  "ask": "Boys average 70, girls 80 and the class 76. We must find boys : girls.",
+  "steps": [
+   "Boys are 76 − 70 = 6 below the class average.",
+   "Girls are 80 − 76 = 4 above it.",
+   "The numbers are in the reverse ratio of these gaps.",
+   "Boys : girls = 4 : 6 = 2 : 3."
+  ],
+  "wrong": {
+   "3 : 2": "3 : 2 is reversed. It gives more boys, so the average would be 74.",
+   "1 : 2": "1 : 2 gives (70 + 160) ÷ 3, about 76.7.",
+   "3 : 4": "3 : 4 gives (210 + 320) ÷ 7, about 75.7."
+  },
+  "tip": "76 is nearer to 80, so girls are more.",
+  "words": [
+   [
+    "class average",
+    "average of everyone"
+   ]
+  ]
+ },
+ "mixtures-alligation-alligation-5": {
+  "answer": "₹175.5",
+  "ask": "Two teas cost ₹126 and ₹135 per kg. A third is mixed with them in the ratio 1 : 1 : 2. The mix costs ₹153. We must find the third price.",
+  "steps": [
+   "Take 1 kg, 1 kg and 2 kg, so 4 kg in all.",
+   "Value of the mixture = 4 × 153 = ₹612.",
+   "First two teas cost 126 + 135 = ₹261.",
+   "The 2 kg of third tea cost 612 − 261 = ₹351.",
+   "Price per kg = 351 ÷ 2 = ₹175.5."
+  ],
+  "wrong": {
+   "₹180": "₹180 would make the mix (261 + 360) ÷ 4 = 155.25.",
+   "₹170.5": "₹170.5 would make the mix (261 + 341) ÷ 4 = 150.5.",
+   "₹169.5": "₹169.5 would make the mix (261 + 339) ÷ 4 = 150."
+  },
+  "tip": "With a ratio, pretend you buy that many kg and work with total cost."
+ },
+ "mixtures-alligation-alligation-6": {
+  "answer": "5%",
+  "ask": "26 kg of rice at ₹20 and 30 kg at ₹36 are mixed and sold at ₹30 per kg. We must find the profit percent.",
+  "steps": [
+   "Cost of first rice = 26 × 20 = ₹520.",
+   "Cost of second rice = 30 × 36 = ₹1,080.",
+   "Total cost = ₹1,600 for 26 + 30 = 56 kg.",
+   "Selling price = 56 × 30 = ₹1,680.",
+   "Profit = 1,680 − 1,600 = ₹80.",
+   "Profit percent = 80 ÷ 1,600 × 100 = 5%."
+  ],
+  "wrong": {
+   "7%": "7% would be a profit of ₹112, but the real profit is ₹80.",
+   "8%": "8% would be ₹128 of profit.",
+   "10%": "10% would be ₹160, twice the real profit."
+  },
+  "tip": "Percent profit is always on the cost, not on the selling price.",
+  "words": [
+   [
+    "profit",
+    "money gained"
+   ]
+  ]
+ },
+ "mixtures-alligation-alligation-7": {
+  "answer": "16 km",
+  "ask": "A traveller goes 61 km in 9 hours, walking at 4 km/h and cycling at 9 km/h. We must find the walking distance.",
+  "steps": [
+   "Suppose he walked all 9 hours. Distance = 9 × 4 = 36 km.",
+   "The real distance is more by 61 − 36 = 25 km.",
+   "Each hour of cycling adds 9 − 4 = 5 km.",
+   "Cycling time = 25 ÷ 5 = 5 hours.",
+   "Walking time = 9 − 5 = 4 hours.",
+   "Walking distance = 4 × 4 = 16 km."
+  ],
+  "wrong": {
+   "20 km": "20 km means 5 hours of walking. Then 4 hours cycling gives 36 km, a total of only 56.",
+   "45 km": "45 km is the cycling distance, 5 × 9.",
+   "12 km": "12 km means 3 hours of walking. Then 6 hours cycling gives 54, a total of 66."
+  },
+  "tip": "Assume all the time is at the slow speed, then fill the gap with the fast one.",
+  "words": [
+   [
+    "traveller",
+    "a person on a journey"
+   ]
+  ]
+ },
+ "mixtures-alligation-alligation-8": {
+  "answer": "₹4,000",
+  "ask": "₹10,000 is invested, part at 8% and the rest at 11%. Total interest is ₹920. We must find the part at 11%.",
+  "steps": [
+   "If all ₹10,000 were at 8%, interest = 800.",
+   "The real interest is more by 920 − 800 = 120.",
+   "Money at 11% earns 3% more than money at 8%.",
+   "So 3% of that money is 120.",
+   "Money = 120 × 100 ÷ 3 = ₹4,000."
+  ],
+  "wrong": {
+   "₹6,000": "₹6,000 is the part at 8%.",
+   "₹3,000": "₹3,000 gives 560 + 330 = 890, not 920.",
+   "₹5,000": "₹5,000 gives 400 + 550 = 950, not 920."
+  },
+  "tip": "Average rate is 9.2%. Gaps are 1.2 and 1.8, so the split is 3 : 2 with 2 parts at 11%.",
+  "words": [
+   [
+    "interest",
+    "extra money earned on money kept or lent"
+   ]
+  ]
+ },
+ "mixtures-alligation-alligation-9": {
+  "answer": "1 : 5",
+  "ask": "Milk costs ₹48 a litre and water is free. The mix is sold at ₹48 with 20% gain. We must find water : milk.",
+  "steps": [
+   "Selling price is 120% of the cost of the mixture.",
+   "Cost of 1 litre of mix = 48 ÷ 1.2 = ₹40.",
+   "Alligation with water at 0 and milk at 48.",
+   "Water : milk = (48 − 40) : (40 − 0) = 8 : 40.",
+   "That is 1 : 5."
+  ],
+  "wrong": {
+   "1 : 4": "1 : 4 gives a cost of 38.4 a litre and a 25% gain.",
+   "1 : 6": "1 : 6 gives a gain of only one sixth, about 16.7%.",
+   "1 : 20": "1 : 20 gives only a 5% gain."
+  },
+  "tip": "When you sell at cost price, the gain percent = water ÷ milk × 100. 20% is 1/5.",
+  "words": [
+   [
+    "dairyman",
+    "a person who sells milk"
+   ]
+  ]
+ },
+ "mixtures-alligation-alligation-10": {
+  "answer": "3 : 2",
+  "ask": "Coffee at ₹600 and ₹650 per kg is mixed. It sells at ₹682 with 10% gain. We must find the ratio cheap to costly.",
+  "steps": [
+   "682 is 110% of the cost price.",
+   "Cost of the blend = 682 ÷ 1.1 = ₹620.",
+   "Cheaper : dearer = (650 − 620) : (620 − 600).",
+   "That is 30 : 20 = 3 : 2."
+  ],
+  "wrong": {
+   "2 : 3": "2 : 3 is reversed. It gives a cost of 630, not 620.",
+   "3 : 1": "3 : 1 gives a cost of (1,800 + 650) ÷ 4 = 612.5.",
+   "32 : 82": "32 : 82 uses 682 directly, but that is the selling price. We must use the cost, 620."
+  },
+  "tip": "Always remove the profit first, then apply alligation.",
+  "words": [
+   [
+    "blend",
+    "mixture"
+   ]
+  ]
+ },
+ "mixtures-alligation-changing-1": {
+  "answer": "20 L",
+  "ask": "80 L of milk and water are mixed as 5 : 3. We must find how much water to add so the ratio becomes 1 : 1.",
+  "steps": [
+   "Total parts = 5 + 3 = 8, so one part = 80 ÷ 8 = 10 L.",
+   "Milk = 5 × 10 = 50 L and water = 3 × 10 = 30 L.",
+   "Adding water does not change the milk.",
+   "For 1 : 1 the water must equal the milk, 50 L.",
+   "Water to add = 50 − 30 = 20 L."
+  ],
+  "wrong": {
+   "10 L": "10 L gives 40 L of water against 50 L of milk, which is 5 : 4.",
+   "15 L": "15 L gives 45 L of water, which is still less than 50 L.",
+   "30 L": "30 L gives 60 L of water, more than the milk."
+  },
+  "tip": "For 1 : 1, the water to add is just milk minus water.",
+  "words": [
+   [
+    "mixture",
+    "things mixed together"
+   ]
+  ]
+ },
+ "mixtures-alligation-changing-2": {
+  "answer": "16.67%",
+  "ask": "15 L of a liquid is 20% alcohol. We add 3 L of water. We must find the new percent of alcohol.",
+  "steps": [
+   "Alcohol = 20% of 15 = 3 L.",
+   "Adding water does not change the alcohol.",
+   "New total = 15 + 3 = 18 L.",
+   "New strength = 3 ÷ 18 × 100 = 16.67%."
+  ],
+  "wrong": {
+   "15%": "15% would need a total of 20 L, but we have 18 L.",
+   "17%": "17% is 20 − 3. You cannot take litres away from a percent.",
+   "18%": "18% does not match 3 L out of 18 L, which is one sixth."
+  },
+  "tip": "One sixth is 16.67%. Strength = pure part ÷ new total.",
+  "words": [
+   [
+    "strength",
+    "percent of the main liquid"
+   ],
+   [
+    "solution",
+    "a liquid with something mixed in it"
+   ]
+  ]
+ },
+ "mixtures-alligation-changing-3": {
+  "answer": "5 L",
+  "ask": "We have 25 L of a 40% acid solution. We add pure acid until it is 50%. We must find the litres added.",
+  "steps": [
+   "Acid = 40% of 25 = 10 L. Water = 25 − 10 = 15 L.",
+   "Adding pure acid does not change the water.",
+   "In a 50% mix, water is also half.",
+   "So 15 L is half, and the total is 30 L.",
+   "Acid added = 30 − 25 = 5 L."
+  ],
+  "wrong": {
+   "4 L": "4 L gives 14 L acid in 29 L, about 48%.",
+   "10 L": "10 L gives 20 L in 35 L, about 57%.",
+   "8 L": "8 L gives 18 L in 33 L, about 55%."
+  },
+  "tip": "Follow the liquid that does not change. Here it is water.",
+  "words": [
+   [
+    "pure",
+    "with nothing else mixed in"
+   ]
+  ]
+ },
+ "mixtures-alligation-changing-4": {
+  "answer": "22.5 L",
+  "ask": "60 L of salt water is 5% salt. Water goes away as steam until it is 8% salt. We must find the water lost.",
+  "steps": [
+   "Salt = 5% of 60 = 3 L.",
+   "Only water leaves, so the salt stays 3 L.",
+   "At the end 3 L is 8% of the total.",
+   "New total = 3 × 100 ÷ 8 = 37.5 L.",
+   "Water lost = 60 − 37.5 = 22.5 L."
+  ],
+  "wrong": {
+   "20 L": "20 L leaves 40 L, and 3 ÷ 40 = 7.5%, not 8%.",
+   "24 L": "24 L leaves 36 L, which is about 8.33%.",
+   "37.5 L": "37.5 L is the amount that stays, not the amount that evaporates."
+  },
+  "tip": "The amount of salt never changes. Find the new total from it.",
+  "words": [
+   [
+    "evaporate",
+    "turn into steam and leave"
+   ]
+  ]
+ },
+ "mixtures-alligation-changing-5": {
+  "answer": "81 ml",
+  "ask": "729 ml of milk and water are in the ratio 7 : 2. We must add water so the ratio becomes 7 : 3.",
+  "steps": [
+   "Total parts = 7 + 2 = 9, so one part = 729 ÷ 9 = 81 ml.",
+   "Milk = 7 × 81 = 567 ml and water = 2 × 81 = 162 ml.",
+   "Milk stays as 7 parts in the new ratio too.",
+   "So one part is still 81 ml.",
+   "New water = 3 × 81 = 243 ml.",
+   "Water to add = 243 − 162 = 81 ml."
+  ],
+  "wrong": {
+   "71 ml": "71 ml gives 233 ml of water, not the needed 243 ml.",
+   "162 ml": "162 ml is the water already there, not the water to add.",
+   "60 ml": "60 ml gives 222 ml of water, which is too little."
+  },
+  "tip": "Milk has 7 parts both times, so only water changes, by 1 part of 81 ml.",
+  "words": [
+   [
+    "contains",
+    "has inside"
+   ]
+  ]
+ },
+ "mixtures-alligation-changing-6": {
+  "answer": "3 : 2",
+  "ask": "A can has 40 L of milk and water as 3 : 1. 8 L of the mix is taken out and 8 L of water is put in. We must find the new ratio.",
+  "steps": [
+   "At first milk = 30 L and water = 10 L.",
+   "The 8 L removed is also 3 : 1, so it has 6 L milk and 2 L water.",
+   "After removing: milk = 24 L, water = 8 L.",
+   "Add 8 L of water: water = 16 L.",
+   "Ratio = 24 : 16 = 3 : 2."
+  ],
+  "wrong": {
+   "11 : 9": "11 : 9 means 22 L milk, but 24 L of milk stays.",
+   "2 : 1": "2 : 1 removes too little milk. It does not give 24 : 16.",
+   "5 : 3": "5 : 3 means 25 L of milk and 15 L water, but milk is 24 L."
+  },
+  "tip": "A fifth is taken out, so milk left = 4/5 × 30 = 24. The total stays 40, so water = 16."
+ },
+ "mixtures-alligation-changing-7": {
+  "answer": "60 kg",
+  "ask": "40 kg of sea water has 5% salt. We add fresh water until it has 2% salt. We must find the kg of water added.",
+  "steps": [
+   "Salt = 5% of 40 = 2 kg.",
+   "Fresh water has no salt, so the salt stays 2 kg.",
+   "Now 2 kg must be 2% of the total.",
+   "New total = 2 × 100 ÷ 2 = 100 kg.",
+   "Water added = 100 − 40 = 60 kg."
+  ],
+  "wrong": {
+   "40 kg": "40 kg gives 80 kg total, and 2 ÷ 80 = 2.5% salt.",
+   "50 kg": "50 kg gives 90 kg total, about 2.2% salt.",
+   "100 kg": "100 kg is the new total weight, not the water added."
+  },
+  "tip": "Total × strength stays the same: 40 × 5 = 100 × 2.",
+  "words": [
+   [
+    "fresh water",
+    "water without salt"
+   ]
+  ]
+ },
+ "mixtures-alligation-changing-8": {
+  "answer": "10 kg",
+  "ask": "A 20 kg alloy is 40% copper. We melt in pure copper until it is 60% copper. We must find the copper added.",
+  "steps": [
+   "Copper = 40% of 20 = 8 kg. Other metal = 12 kg.",
+   "Adding copper does not change the other metal.",
+   "At the end the other metal is 100 − 60 = 40%.",
+   "New total = 12 × 100 ÷ 40 = 30 kg.",
+   "Copper added = 30 − 20 = 10 kg."
+  ],
+  "wrong": {
+   "4 kg": "4 kg gives 12 kg copper in 24 kg, which is only 50%.",
+   "8 kg": "8 kg gives 16 kg in 28 kg, about 57%.",
+   "12 kg": "12 kg gives 20 kg in 32 kg, which is 62.5%."
+  },
+  "tip": "Follow the metal that does not change.",
+  "words": [
+   [
+    "alloy",
+    "metals melted together"
+   ]
+  ]
+ },
+ "mixtures-alligation-changing-9": {
+  "answer": "21",
+  "ask": "Liquids A and B are 7 : 5. We draw 9 L of the mix and pour in 9 L of B. The ratio becomes 7 : 9. We must find the litres of A at first.",
+  "steps": [
+   "Test the total of 36 L, which gives 21 L of A and 15 L of B.",
+   "Drawing 9 L, one quarter of 36, takes a quarter of each.",
+   "A left = 21 × 3/4 = 15.75 L. B left = 15 × 3/4 = 11.25 L.",
+   "Add 9 L of B: B = 20.25 L.",
+   "15.75 : 20.25 = 7 : 9. It matches.",
+   "So A was 21 L at first."
+  ],
+  "wrong": {
+   "28": "28 means a total of 48 L. After the swap the ratio is 91 : 101, not 7 : 9.",
+   "36": "36 is the total amount in the can, not the amount of A.",
+   "14": "14 means a total of 24 L. After the swap A : B is 35 : 61, not 7 : 9."
+  },
+  "tip": "With B added, the total is unchanged. A fell from 7/12 to 7/16, so 3/4 stayed and 9 L is a quarter of 36.",
+  "words": [
+   [
+    "drawn off",
+    "taken out"
+   ]
+  ]
+ },
+ "mixtures-alligation-changing-10": {
+  "answer": "33.33%",
+  "ask": "8 L of liquid is 25% alcohol. We add 4 L water and then 3 L pure alcohol. We must find the new strength.",
+  "steps": [
+   "Alcohol at first = 25% of 8 = 2 L.",
+   "Water adds no alcohol. Pure alcohol adds 3 L, so alcohol = 2 + 3 = 5 L.",
+   "Total = 8 + 4 + 3 = 15 L.",
+   "Strength = 5 ÷ 15 × 100 = 33.33%."
+  ],
+  "wrong": {
+   "25%": "25% is the old strength. The pouring changes it.",
+   "41.67%": "41.67% is 5 ÷ 12. It leaves out the 3 L of alcohol from the total.",
+   "30%": "30% does not match 5 L out of 15 L, which is one third."
+  },
+  "tip": "Keep two counts only: pure alcohol and total liquid.",
+  "words": [
+   [
+    "poured",
+    "put a liquid in"
+   ]
+  ]
+ },
+ "mixtures-alligation-two-mixtures-1": {
+  "answer": "30%",
+  "ask": "30 L of a 20% solution is mixed with 20 L of a 45% solution. We must find the new strength.",
+  "steps": [
+   "Pure part in the first = 20% of 30 = 6 L.",
+   "Pure part in the second = 45% of 20 = 9 L.",
+   "Total pure = 6 + 9 = 15 L.",
+   "Total liquid = 30 + 20 = 50 L.",
+   "Strength = 15 ÷ 50 × 100 = 30%."
+  ],
+  "wrong": {
+   "28%": "28% does not match 15 L in 50 L.",
+   "32%": "32% is the plain middle of 20 and 45 rounded down. The sizes are not equal.",
+   "35%": "35% would be right if the amounts were swapped: 20 L of 20% and 30 L of 45%."
+  },
+  "tip": "More of the weak one, so the answer is nearer 20 than 45.",
+  "words": [
+   [
+    "solution",
+    "liquid with something mixed in"
+   ]
+  ]
+ },
+ "mixtures-alligation-two-mixtures-2": {
+  "answer": "11 : 19",
+  "ask": "Equal amounts of two milk and water mixes, 1 : 2 and 2 : 3, are joined. We must find the new milk to water ratio.",
+  "steps": [
+   "Milk fraction in the first = 1 ÷ 3. In the second = 2 ÷ 5.",
+   "Take 15 L of each, since 15 divides by 3 and 5.",
+   "Milk = 5 L + 6 L = 11 L.",
+   "Water = 10 L + 9 L = 19 L.",
+   "Ratio = 11 : 19."
+  ],
+  "wrong": {
+   "3 : 5": "3 : 5 just adds 1 + 2 and 2 + 3. You cannot add ratio numbers from different totals.",
+   "2 : 5": "2 : 5 is the milk share of the second mix only, not of the new mix.",
+   "19 : 11": "19 : 11 is water : milk, the answer upside down."
+  },
+  "tip": "Pick an equal amount that divides by both totals.",
+  "words": [
+   [
+    "combined",
+    "joined together"
+   ]
+  ]
+ },
+ "mixtures-alligation-two-mixtures-3": {
+  "answer": "7 : 9",
+  "ask": "8 kg of gold and copper 5 : 3 is melted with 8 kg of 1 : 3. We must find gold : copper.",
+  "steps": [
+   "First alloy: 8 parts, so gold = 5 kg and copper = 3 kg.",
+   "Second alloy: 4 parts of 2 kg each, so gold = 2 kg and copper = 6 kg.",
+   "Total gold = 5 + 2 = 7 kg.",
+   "Total copper = 3 + 6 = 9 kg.",
+   "Ratio = 7 : 9."
+  ],
+  "wrong": {
+   "9 : 7": "9 : 7 is copper : gold, reversed.",
+   "6 : 10": "6 : 10 counts only 1 kg of gold from the second alloy. Its 1 part of gold is 2 kg.",
+   "3 : 4": "3 : 4 means gold 6.86 kg out of 16, but gold is exactly 7 kg."
+  },
+  "tip": "Turn each ratio into kg first, then add.",
+  "words": [
+   [
+    "melted",
+    "made liquid by heat"
+   ]
+  ]
+ },
+ "mixtures-alligation-two-mixtures-4": {
+  "answer": "2 : 1",
+  "ask": "We mix a 40% and a 70% solution to get 50%. We must find the ratio of 40% to 70%.",
+  "steps": [
+   "40% is 50 − 40 = 10 below the target.",
+   "70% is 70 − 50 = 20 above it.",
+   "40% solution : 70% solution = 20 : 10.",
+   "That is 2 : 1."
+  ],
+  "wrong": {
+   "1 : 2": "1 : 2 is reversed. It gives 60%.",
+   "3 : 1": "3 : 1 gives (120 + 70) ÷ 4 = 47.5%.",
+   "3 : 2": "3 : 2 gives (120 + 140) ÷ 5 = 52%."
+  },
+  "tip": "50 is nearer to 40, so there is more of the 40% liquid.",
+  "words": [
+   [
+    "target",
+    "the value we want"
+   ]
+  ]
+ },
+ "mixtures-alligation-two-mixtures-5": {
+  "answer": "1 : 3",
+  "ask": "Vessel P is milk : water 4 : 1 and Q is 3 : 2. We must mix them to get 65% milk. Find P : Q.",
+  "steps": [
+   "P has 4 out of 5 = 80% milk.",
+   "Q has 3 out of 5 = 60% milk.",
+   "P is 80 − 65 = 15 above the target. Q is 65 − 60 = 5 below it.",
+   "P : Q = 5 : 15.",
+   "That is 1 : 3."
+  ],
+  "wrong": {
+   "3 : 1": "3 : 1 is reversed. It gives 75% milk.",
+   "1 : 2": "1 : 2 gives (80 + 120) ÷ 3, about 66.7%.",
+   "2 : 3": "2 : 3 gives (160 + 180) ÷ 5 = 68%."
+  },
+  "tip": "65 is close to 60, so most of the mix is Q.",
+  "words": [
+   [
+    "vessel",
+    "a container"
+   ]
+  ]
+ },
+ "mixtures-alligation-two-mixtures-6": {
+  "answer": "23 : 13",
+  "ask": "Three equal glasses of milk and water have ratios 2 : 1, 3 : 1 and 1 : 1. All go into one jug. We must find milk : water.",
+  "steps": [
+   "Milk fraction in each glass is 2/3, 3/4 and 1/2.",
+   "Let each glass hold 12 units.",
+   "Milk = 8 + 9 + 6 = 23 units.",
+   "Water = 4 + 3 + 6 = 13 units.",
+   "Milk : water = 23 : 13."
+  ],
+  "wrong": {
+   "2 : 1": "2 : 1 is 6 : 3, from adding ratio numbers. That ignores different totals in each glass.",
+   "11 : 6": "11 : 6 does not match 23 milk units and 13 water units.",
+   "3 : 2": "3 : 2 is too low. It would need less milk than 23 of 36."
+  },
+  "tip": "Use 12, the LCM of 3, 4 and 2, as the glass size.",
+  "words": [
+   [
+    "emptied",
+    "poured out completely"
+   ]
+  ]
+ },
+ "mixtures-alligation-two-mixtures-7": {
+  "answer": "50%",
+  "ask": "A 3 L can is 2/3 milk and a 5 L can is 3/5 milk. Both go into a 10 L bucket, which is then filled with water. We must find the percent of milk.",
+  "steps": [
+   "Milk from first can = 2/3 × 3 = 2 L.",
+   "Milk from second can = 3/5 × 5 = 3 L.",
+   "Total milk = 5 L.",
+   "The bucket is full, so it has 10 L.",
+   "Percent = 5 ÷ 10 × 100 = 50%."
+  ],
+  "wrong": {
+   "62.5%": "62.5% is 5 ÷ 8. It forgets the extra water added up to 10 L.",
+   "63.33%": "63.33% is the middle of 2/3 and 3/5. It ignores sizes and the added water.",
+   "60%": "60% is only the strength of the second can."
+  },
+  "tip": "Count the milk litres, then divide by the final total.",
+  "words": [
+   [
+    "filled to the top",
+    "made completely full"
+   ]
+  ]
+ },
+ "mixtures-alligation-two-mixtures-8": {
+  "answer": "7 : 5",
+  "ask": "Alloy X is gold : copper 7 : 2 and Y is 7 : 11. Equal weights are melted together. We must find the new ratio.",
+  "steps": [
+   "X has 9 parts and Y has 18 parts. Take 18 kg of each.",
+   "X gives gold 14 kg and copper 4 kg.",
+   "Y gives gold 7 kg and copper 11 kg.",
+   "Total gold = 21 kg. Total copper = 15 kg.",
+   "21 : 15 = 7 : 5."
+  ],
+  "wrong": {
+   "14 : 13": "14 : 13 is 7 + 7 and 2 + 11. It ignores that the two alloys have different totals.",
+   "5 : 7": "5 : 7 is copper : gold, the answer reversed.",
+   "7 : 6": "7 : 6 is the same as 21 : 18. The gold is 21 kg, but the copper is 15 kg and not 18 kg."
+  },
+  "tip": "Use a weight that divides by both part totals, here 18.",
+  "words": [
+   [
+    "equal weights",
+    "the same amount of each"
+   ]
+  ]
+ },
+ "mixtures-alligation-two-mixtures-9": {
+  "answer": "8",
+  "ask": "We have 12 L of 15% acid. We add 40% acid to get 25%. We must find how many litres to add.",
+  "steps": [
+   "The 15% acid is 25 − 15 = 10 below the target.",
+   "The 40% acid is 40 − 25 = 15 above it.",
+   "Weak : strong = 15 : 10 = 3 : 2.",
+   "3 parts = 12 L, so one part = 4 L.",
+   "Strong acid = 2 × 4 = 8 L."
+  ],
+  "wrong": {
+   "6": "6 L gives (1.8 + 2.4) ÷ 18, about 23.3%.",
+   "10": "10 L gives 5.8 ÷ 22, about 26.4%.",
+   "12": "12 L gives the middle value 27.5%."
+  },
+  "tip": "Gap balance: 12 × 10 = 8 × 15 = 120.",
+  "words": [
+   [
+    "acid",
+    "a sour chemical liquid"
+   ]
+  ]
+ },
+ "mixtures-alligation-two-mixtures-10": {
+  "answer": "55%",
+  "ask": "10 L from drum A (30% alcohol) is mixed with 15 L from drum B. The result is 45%. We must find B’s strength.",
+  "steps": [
+   "Total liquid = 10 + 15 = 25 L.",
+   "Alcohol in the mix = 45% of 25 = 11.25 L.",
+   "Alcohol from A = 30% of 10 = 3 L.",
+   "Alcohol from B = 11.25 − 3 = 8.25 L.",
+   "B’s strength = 8.25 ÷ 15 × 100 = 55%."
+  ],
+  "wrong": {
+   "60%": "60% would make the mix (3 + 9) ÷ 25 = 48%.",
+   "50%": "50% would make the mix 42%.",
+   "65%": "65% would make the mix 51%."
+  },
+  "tip": "A is 15 below 45. With 10 : 15 litres, B is 10 above 45.",
+  "words": [
+   [
+    "drum",
+    "a big round container"
+   ]
+  ]
+ },
+ "mixtures-alligation-replacement-1": {
+  "answer": "45 L",
+  "ask": "From 80 L of milk, 20 L is taken out and water is put in. This happens twice. We must find the milk left.",
+  "steps": [
+   "Each time the fraction removed is 20 ÷ 80 = 1/4.",
+   "So 3/4 of the milk stays each time.",
+   "After the first time: 80 × 3/4 = 60 L.",
+   "After the second time: 60 × 3/4 = 45 L."
+  ],
+  "wrong": {
+   "40 L": "40 L takes 20 L of pure milk two times. The second time the liquid is mixed with water.",
+   "48 L": "48 L would need a fraction that does not match 1/4 twice.",
+   "50 L": "50 L is more than 45 L. It removes less milk than really goes out."
+  },
+  "tip": "Milk left = start × (fraction kept) × (fraction kept).",
+  "words": [
+   [
+    "replaced",
+    "taken out and put back with something else"
+   ]
+  ]
+ },
+ "mixtures-alligation-replacement-2": {
+  "answer": "48.6 L",
+  "ask": "From 60 L of milk, 6 L is replaced with water, two times. We must find the milk left.",
+  "steps": [
+   "Fraction removed each time = 6 ÷ 60 = 1/10.",
+   "So 9/10 stays each time.",
+   "After the first time: 60 × 0.9 = 54 L.",
+   "After the second time: 54 × 0.9 = 48.6 L."
+  ],
+  "wrong": {
+   "48 L": "48 L takes 6 L of pure milk twice. The second 6 L has some water in it.",
+   "49.5 L": "49.5 L does not match 60 × 0.81.",
+   "54 L": "54 L is the milk after only one time."
+  },
+  "tip": "Keep 0.9 each time: 0.9 × 0.9 = 0.81, and 0.81 × 60 = 48.6."
+ },
+ "mixtures-alligation-replacement-3": {
+  "answer": "16 L",
+  "ask": "A vessel has 64 L of milk. The same amount is swapped for water two times, leaving 36 L of milk. We must find that amount.",
+  "steps": [
+   "Fraction of milk left after two times = 36 ÷ 64 = 9/16.",
+   "This is the fraction kept, used two times.",
+   "So the fraction kept each time = √(9/16) = 3/4.",
+   "So 1/4 is removed each time.",
+   "1/4 of 64 = 16 L."
+  ],
+  "wrong": {
+   "12 L": "12 L leaves 64 × (52/64)², which is about 42 L.",
+   "14 L": "14 L leaves 64 × (50/64)², about 39 L. It is also half of 28, the total milk lost, which ignores mixing.",
+   "18 L": "18 L leaves about 33 L, less than 36."
+  },
+  "tip": "Take the square root of the fraction left first.",
+  "words": [
+   [
+    "vessel",
+    "container"
+   ]
+  ]
+ },
+ "mixtures-alligation-replacement-4": {
+  "answer": "9 : 7",
+  "ask": "10 L of 40 L milk is replaced with water, twice. We must find milk : water.",
+  "steps": [
+   "Fraction kept each time = 30 ÷ 40 = 3/4.",
+   "Milk left = 3/4 × 3/4 = 9/16 of the total.",
+   "Water = 1 − 9/16 = 7/16.",
+   "Milk : water = 9 : 7."
+  ],
+  "wrong": {
+   "3 : 1": "3 : 1 is the ratio after just one round.",
+   "9 : 16": "9 : 16 is milk : total, not milk : water.",
+   "7 : 9": "7 : 9 is water : milk, reversed."
+  },
+  "tip": "Once you have 9/16 milk, water is the other 7/16."
+ },
+ "mixtures-alligation-replacement-5": {
+  "answer": "24 litres",
+  "ask": "8 L of juice is swapped for water 4 times in all. Juice : water becomes 16 : 65. We must find the size of the cask.",
+  "steps": [
+   "Total parts = 16 + 65 = 81, so juice is 16/81 of the cask.",
+   "There were 4 rounds. 16/81 = (2/3) × (2/3) × (2/3) × (2/3).",
+   "So 2/3 stays each round and 1/3 is removed.",
+   "1/3 of the cask = 8 L.",
+   "The cask holds 24 litres."
+  ],
+  "wrong": {
+   "18 litres": "18 L would keep 10/18 each time, which gives about 0.095, not 16/81.",
+   "32 litres": "32 L keeps 3/4 each time, giving 81/256.",
+   "36 litres": "36 L keeps 7/9 each time, giving about 0.37."
+  },
+  "tip": "“Done three more times” means 4 rounds in total. Take the fourth root.",
+  "words": [
+   [
+    "cask",
+    "a wooden barrel"
+   ]
+  ]
+ },
+ "mixtures-alligation-replacement-6": {
+  "answer": "30 litres",
+  "ask": "A drum has 60 L of milk. First one quarter is replaced with water, then one third. We must find the milk left.",
+  "steps": [
+   "Removing one quarter keeps 3/4 of the milk.",
+   "After step one: 60 × 3/4 = 45 L.",
+   "Removing one third of the mix keeps 2/3 of the milk.",
+   "After step two: 45 × 2/3 = 30 L."
+  ],
+  "wrong": {
+   "25 litres": "25 L is 60 − 15 − 20. It takes one third of the full drum as pure milk the second time, and a quarter first.",
+   "35 litres": "35 L does not match 3/4 then 2/3.",
+   "40 litres": "40 L is 60 × 2/3. It does only the second step."
+  },
+  "tip": "Multiply the fractions kept: 3/4 × 2/3 = 1/2.",
+  "words": [
+   [
+    "quarter",
+    "one of four equal parts"
+   ]
+  ]
+ },
+ "mixtures-alligation-replacement-7": {
+  "answer": "36.45 litres",
+  "ask": "50 L of pure honey has 10% swapped for syrup, three times. We must find the honey left.",
+  "steps": [
+   "Each time 90% of the honey stays.",
+   "Round 1: 50 × 0.9 = 45 L.",
+   "Round 2: 45 × 0.9 = 40.5 L.",
+   "Round 3: 40.5 × 0.9 = 36.45 L."
+  ],
+  "wrong": {
+   "35 litres": "35 L removes 5 L of pure honey each time: 50 − 3 × 5. Later rounds remove less honey.",
+   "40.5 litres": "40.5 L is after only two rounds.",
+   "36.5 litres": "36.5 L is a rounded guess. The exact value is 36.45."
+  },
+  "tip": "0.9 × 0.9 × 0.9 = 0.729, and half of 72.9 is 36.45.",
+  "words": [
+   [
+    "syrup",
+    "thick sweet liquid"
+   ]
+  ]
+ },
+ "mixtures-alligation-replacement-8": {
+  "answer": "4",
+  "ask": "Each day 20% of a tank of milk is swapped for water. We must find the first day when milk is less than half.",
+  "steps": [
+   "Each day 80% of the milk stays, so multiply by 0.8.",
+   "Day 1: 0.8. Day 2: 0.64.",
+   "Day 3: 0.512. This is still more than half.",
+   "Day 4: 0.4096. This is less than half.",
+   "So it takes 4 days."
+  ],
+  "wrong": {
+   "2": "2 days leave 64% milk, more than half.",
+   "3": "3 days leave 51.2% milk, just above half.",
+   "5": "5 days give 32.8%, but day 4 was already below half."
+  },
+  "tip": "Do not say 20% × 3 = 60% gone. Each day takes 20% of what is left.",
+  "words": [
+   [
+    "make up",
+    "form a part of"
+   ]
+  ]
+ },
+ "mixtures-alligation-replacement-9": {
+  "answer": "13 : 3",
+  "ask": "80 L of milk and water is 3 : 1. 20 L is drawn off and pure milk is put in. We must find the new ratio.",
+  "steps": [
+   "At first milk = 60 L and water = 20 L.",
+   "20 L of the mix has 15 L milk and 5 L water.",
+   "After removing: milk = 45 L, water = 15 L.",
+   "Add 20 L of milk: milk = 65 L.",
+   "Ratio = 65 : 15 = 13 : 3."
+  ],
+  "wrong": {
+   "4 : 1": "4 : 1 is 64 : 16, but water is 15 L, not 16 L.",
+   "3 : 1": "3 : 1 is the old ratio. Adding pure milk raises it.",
+   "9 : 2": "9 : 2 does not match 65 L and 15 L."
+  },
+  "tip": "Water drops by a quarter: 20 to 15. The rest of 80, 65, is milk.",
+  "words": [
+   [
+    "drawn off",
+    "taken out"
+   ]
+  ]
+ },
+ "mixtures-alligation-replacement-10": {
+  "answer": "45",
+  "ask": "9 L of wine is swapped for water two times. Wine : water is then 16 : 9. We must find the size of the cask.",
+  "steps": [
+   "Total parts = 25, so wine is 16/25 of the cask.",
+   "There were two rounds, so the fraction kept each time = √(16/25) = 4/5.",
+   "So 1/5 was removed each time.",
+   "1/5 of the cask is 9 L.",
+   "Cask = 9 × 5 = 45 L."
+  ],
+  "wrong": {
+   "36": "36 L keeps 3/4 each time, so wine is 9/16, not 16/25.",
+   "54": "54 L keeps 5/6 each time, giving 25/36.",
+   "25": "25 is the number of ratio parts, not the litres."
+  },
+  "tip": "Square root the wine fraction, then 9 L is the removed part.",
+  "words": [
+   [
+    "cask",
+    "a wooden barrel"
+   ]
+  ]
+ },
+ "mixtures-alligation-1": {
+  "answer": "2 : 1",
+  "ask": "Tea at ₹180 and ₹240 per kg is mixed to cost ₹200. We must find cheap : costly.",
+  "steps": [
+   "The cheap tea is 200 − 180 = 20 below the mix price.",
+   "The costly tea is 240 − 200 = 40 above it.",
+   "Cheap : costly = 40 : 20.",
+   "That is 2 : 1."
+  ],
+  "wrong": {
+   "1 : 2": "1 : 2 is reversed. It gives a price of ₹220.",
+   "3 : 2": "3 : 2 gives (540 + 480) ÷ 5 = ₹204.",
+   "3 : 1": "3 : 1 gives (540 + 240) ÷ 4 = ₹195."
+  },
+  "tip": "200 is close to 180, so there is more of the cheap tea.",
+  "words": [
+   [
+    "worth",
+    "having a price of"
+   ]
+  ]
+ },
+ "mixtures-alligation-2": {
+  "answer": "60 L",
+  "ask": "60 L of milk and water is 2 : 1. We add water until the ratio is 1 : 2. Find the water added.",
+  "steps": [
+   "Milk = 2/3 × 60 = 40 L. Water = 20 L.",
+   "Adding water keeps milk at 40 L.",
+   "For milk : water = 1 : 2, water must be 2 × 40 = 80 L.",
+   "Water to add = 80 − 20 = 60 L."
+  ],
+  "wrong": {
+   "40 L": "40 L gives water 60 L, which makes 40 : 60 = 2 : 3.",
+   "50 L": "50 L gives water 70 L, which makes 4 : 7.",
+   "80 L": "80 L is the final water amount, not the amount added."
+  },
+  "tip": "Keep the milk fixed and find the new water."
+ },
+ "mixtures-alligation-3": {
+  "answer": "29.16 L",
+  "ask": "A vessel has 40 L of milk. 4 L is swapped for water, three times in all. We must find the milk left.",
+  "steps": [
+   "Each time 4 ÷ 40 = 1/10 is removed, so 0.9 stays.",
+   "Round 1: 40 × 0.9 = 36 L.",
+   "Round 2: 36 × 0.9 = 32.4 L.",
+   "Round 3: 32.4 × 0.9 = 29.16 L."
+  ],
+  "wrong": {
+   "28.8 L": "28.8 L is 40 × 0.72. It does not follow 0.9 × 0.9 × 0.9 = 0.729.",
+   "30.4 L": "30.4 L does not match three rounds. Removing 4 L of pure milk each time gives 28 L instead.",
+   "32.4 L": "32.4 L is after two rounds only."
+  },
+  "tip": "0.9³ = 0.729, so multiply by 40.",
+  "words": [
+   [
+    "vessel",
+    "container"
+   ]
+  ]
+ },
+ "mixtures-alligation-4": {
+  "answer": "30",
+  "ask": "We have 10 L of 30% alcohol. We add 50% alcohol to get 45%. Find the litres of 50% liquid.",
+  "steps": [
+   "30% is 45 − 30 = 15 below the target.",
+   "50% is 50 − 45 = 5 above it.",
+   "30% liquid : 50% liquid = 5 : 15 = 1 : 3.",
+   "1 part = 10 L, so 3 parts = 30 L."
+  ],
+  "wrong": {
+   "20": "20 L gives (3 + 10) ÷ 30, about 43.3%.",
+   "25": "25 L gives 15.5 ÷ 35, about 44.3%.",
+   "40": "40 L gives 23 ÷ 50 = 46%."
+  },
+  "tip": "Balance the gaps: 10 × 15 = 150, and 150 ÷ 5 = 30.",
+  "words": [
+   [
+    "added",
+    "put in"
+   ]
+  ]
+ },
+ "mixtures-alligation-5": {
+  "answer": "21",
+  "ask": "The average pay in a workshop is ₹8,000. 7 technicians average ₹12,000 and the rest ₹6,000. We must find all workers.",
+  "steps": [
+   "Each technician is 12,000 − 8,000 = 4,000 above the average.",
+   "7 technicians give 7 × 4,000 = 28,000 above.",
+   "Each other worker is 8,000 − 6,000 = 2,000 below.",
+   "Others = 28,000 ÷ 2,000 = 14.",
+   "Total workers = 7 + 14 = 21."
+  ],
+  "wrong": {
+   "14": "14 is the number of other workers only.",
+   "18": "18 means 11 others. The average would be (84,000 + 66,000) ÷ 18, about ₹8,333.",
+   "28": "28 means 21 others. The average would be ₹7,500."
+  },
+  "tip": "Gaps are 4 and 2 thousand, so others are twice the technicians.",
+  "words": [
+   [
+    "salary",
+    "pay"
+   ],
+   [
+    "technicians",
+    "workers with special machine skills"
+   ]
+  ]
+ }
+}

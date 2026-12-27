@@ -14,9 +14,7 @@ export const VERBAL: RawTopic[] = [
   {
     slug: 'sentence-completion',
     title: 'Sentence completion',
-    priority: 'must',
-    perPaper: 6,
-    summary: 'Prep sites report this as the biggest part of the 2026 verbal section, with about 20 of the 25 questions.',
+    summary: 'Reports on the 2026 test disagree: one prep site says about 20 of the 25 questions, another says 3 to 4. Practise this and reading.',
     formulas: [
       { label: 'Contrast words', text: 'although, but, despite, however → the blank opposes the other half' },
       { label: 'Support words', text: 'because, so, therefore, moreover → the blank agrees with the other half' },
@@ -49,9 +47,7 @@ export const VERBAL: RawTopic[] = [
   {
     slug: 'passage-recall',
     title: 'Passage recall',
-    priority: 'must',
-    perPaper: 0,
-    summary: 'Read a short passage, then rewrite it from memory in your own words. Prep sites report about 4 of these in 2026.',
+    summary: 'Read a short passage, then rewrite it from memory in your own words. One prep site reports about 4 of these in 2026. Others do not mention them.',
     formulas: [
       { label: 'First read', text: 'Who, what, where, when, why and the result' },
       { label: 'Writing', text: 'Same order as the passage, in full sentences' },
@@ -94,8 +90,6 @@ export const VERBAL: RawTopic[] = [
   {
     slug: 'email-writing',
     title: 'Email writing',
-    priority: 'must',
-    perPaper: 0,
     summary: 'One professional email from a given situation. Reported as part of the 2026 verbal pattern, though sources do not fully agree.',
     formulas: [
       { label: 'Subject', text: 'Specific and under ten words' },
@@ -144,8 +138,6 @@ export const VERBAL: RawTopic[] = [
   {
     slug: 'reading-comprehension',
     title: 'Reading comprehension',
-    priority: 'must',
-    perPaper: 4,
     summary: 'Main idea, detail, inference and word meaning from a short passage.',
     formulas: [
       { label: 'Main idea', text: 'Covers the whole passage, not one line' },
@@ -173,8 +165,6 @@ export const VERBAL: RawTopic[] = [
   {
     slug: 'error-spotting',
     title: 'Error spotting and correction',
-    priority: 'must',
-    perPaper: 4,
     summary: 'Subject–verb agreement, tense, pronouns, modifiers and comparisons.',
     formulas: [
       { label: 'Each, every, either, neither', text: 'Take a singular verb' },
@@ -204,8 +194,6 @@ export const VERBAL: RawTopic[] = [
   {
     slug: 'para-jumbles',
     title: 'Para jumbles',
-    priority: 'high',
-    perPaper: 3,
     summary: 'Put shuffled sentences back in order.',
     formulas: [
       { label: 'Opening line', text: 'Introduces a person or idea. No “he”, “this” or “however”' },
@@ -230,8 +218,6 @@ export const VERBAL: RawTopic[] = [
   {
     slug: 'vocabulary',
     title: 'Synonyms and antonyms',
-    priority: 'high',
-    perPaper: 3,
     summary: 'Common workplace and exam words.',
     formulas: [
       { label: 'Prefixes', text: 'bene- good, mal- bad, ambi- both, anti- against, omni- all' },
@@ -255,8 +241,6 @@ export const VERBAL: RawTopic[] = [
   {
     slug: 'grammar',
     title: 'Articles, prepositions and tenses',
-    priority: 'high',
-    perPaper: 3,
     summary: 'Small words that decide many questions.',
     formulas: [
       { label: 'A or an', text: 'By sound, not spelling: an hour, a university, an MBA' },
@@ -282,8 +266,6 @@ export const VERBAL: RawTopic[] = [
   {
     slug: 'idioms-voice-speech',
     title: 'Idioms, voice and one-word answers',
-    priority: 'good',
-    perPaper: 2,
     summary: 'Idioms, active and passive voice, reported speech and one-word substitutes.',
     formulas: [
       { label: 'Passive', text: 'Object + form of be + past participle (+ by subject)' },

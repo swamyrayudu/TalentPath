@@ -1,0 +1,557 @@
+{
+ "ranking-order-ranks-1": {
+  "answer": "34th",
+  "ask": "There are 52 students and Farid is 19th from the top. We must find his rank from the bottom.",
+  "steps": [
+   "Count the students below Farid: 52 − 19 = 33.",
+   "Farid stands just above these 33.",
+   "So from the bottom he is the next one after 33.",
+   "33 + 1 = 34, so he is 34th."
+  ],
+  "wrong": {
+   "33rd": "33rd is the number of students below him and forgets to count Farid.",
+   "35th": "35th adds 2 instead of 1.",
+   "32nd": "32nd takes 1 away instead of adding it."
+  },
+  "tip": "Rank from the other end = total − rank + 1.",
+  "words": [
+   [
+    "rank",
+    "place in order"
+   ]
+  ]
+ },
+ "ranking-order-ranks-2": {
+  "answer": "33",
+  "ask": "Pooja is 13th from the left and 21st from the right. We must find the total people in the row.",
+  "steps": [
+   "13 from the left includes Pooja.",
+   "21 from the right also includes Pooja.",
+   "Adding them gives 13 + 21 = 34, with Pooja counted twice.",
+   "Remove one Pooja: 34 − 1 = 33.",
+   "So there are 33 people."
+  ],
+  "wrong": {
+   "34": "34 forgets that Pooja is counted two times.",
+   "35": "35 adds 1 instead of taking it away.",
+   "32": "32 takes away 2 instead of 1."
+  },
+  "tip": "Total = left rank + right rank − 1.",
+  "words": [
+   [
+    "row",
+    "people standing side by side in a line"
+   ]
+  ]
+ },
+ "ranking-order-ranks-3": {
+  "answer": "15",
+  "ask": "In a row of 45, Ajit is 12th from the left and Bela is 18th from the right. We must find the people between them.",
+  "steps": [
+   "From the left, 12 people are used up to and including Ajit.",
+   "From the right, 18 people are used up to and including Bela.",
+   "Together that is 12 + 18 = 30. This is less than 45, so they do not cross.",
+   "The rest stand between them: 45 − 30 = 15.",
+   "So 15 people are between them."
+  ],
+  "wrong": {
+   "14": "14 takes one more away, as if 31 were used.",
+   "16": "16 gives back one person, although Ajit and Bela are not between themselves.",
+   "17": "17 gives back both Ajit and Bela, who are not between themselves."
+  },
+  "tip": "If the two ranks add to less than the total, just subtract the sum from the total.",
+  "words": [
+   [
+    "between",
+    "in the space from one to the other"
+   ]
+  ]
+ },
+ "ranking-order-ranks-4": {
+  "answer": "20",
+  "ask": "Sunil is 6th from the front and 14 people are behind him. We must find the queue size.",
+  "steps": [
+   "Being 6th means there are 6 people from the front up to and including Sunil.",
+   "Behind him are 14 more people.",
+   "These two groups do not share anyone.",
+   "Total = 6 + 14 = 20."
+  ],
+  "wrong": {
+   "19": "19 takes away 1, but 14 is a count of people behind, not a rank from the back.",
+   "21": "21 counts Sunil twice.",
+   "22": "22 adds 2 extra people who do not exist."
+  },
+  "tip": "Subtract 1 only when both numbers are ranks. Here one is just a count of people behind.",
+  "words": [
+   [
+    "queue",
+    "a line of waiting people"
+   ]
+  ]
+ },
+ "ranking-order-ranks-5": {
+  "answer": "28",
+  "ask": "A mango tree is 9th from the left and a neem tree is 14th from the right. The mango tree is on the left, with 5 trees between. We must find the total.",
+  "steps": [
+   "From the left end up to the mango tree there are 9 trees.",
+   "Then come the 5 trees between.",
+   "From the neem tree to the right end there are 14 trees.",
+   "Total = 9 + 5 + 14 = 28.",
+   "So the row has 28 trees."
+  ],
+  "wrong": {
+   "27": "27 subtracts 1 for no reason, since no tree is counted twice.",
+   "29": "29 adds 1 extra tree.",
+   "23": "23 leaves out the 5 trees between them."
+  },
+  "tip": "Draw a line and mark three parts: left part, middle, right part.",
+  "words": [
+   [
+    "neem",
+    "a common Indian tree"
+   ]
+  ]
+ },
+ "ranking-order-ranks-6": {
+  "answer": "4",
+  "ask": "In a row of 30, Rekha is 20th from the left and Sameer is 16th from the right. We must count the students between them.",
+  "steps": [
+   "Turn both into ranks from the left.",
+   "Sameer from left = 30 − 16 + 1 = 15.",
+   "Rekha is 20th from the left.",
+   "The places between 15 and 20 are 16, 17, 18 and 19.",
+   "So there are 4 students between them."
+  ],
+  "wrong": {
+   "6": "6 uses 36 − 30, the extra from the overlap, and forgets to take away the 2 students themselves.",
+   "5": "5 is 20 − 15 and counts one of the two students.",
+   "3": "3 takes away too many."
+  },
+  "tip": "If the two ranks add to more than the total, the people cross. Between = sum − total − 2 = 36 − 30 − 2 = 4.",
+  "words": [
+   [
+    "overlap",
+    "cross over each other"
+   ]
+  ]
+ },
+ "ranking-order-ranks-7": {
+  "answer": "30",
+  "ask": "Latha is 8th from the left and Mohan is 17th from the right. They swap, and Latha becomes 14th from the left. We must find the total. The time and city do not matter.",
+  "steps": [
+   "After swapping, Latha stands on Mohan’s old place.",
+   "So that one place is 14th from the left.",
+   "The same place was 17th from the right, as it was Mohan’s.",
+   "Total = 14 + 17 − 1 = 30.",
+   "So there are 30 people."
+  ],
+  "wrong": {
+   "24": "24 comes from 8 + 17 − 1, using Latha’s old place with Mohan’s place, which are two different places.",
+   "31": "31 forgets to subtract 1.",
+   "29": "29 subtracts 2."
+  },
+  "tip": "In swap questions, pick one place and find its rank from both ends.",
+  "words": [
+   [
+    "change places",
+    "swap positions"
+   ]
+  ]
+ },
+ "ranking-order-ranks-8": {
+  "answer": "30th",
+  "ask": "50 students took a test and 6 failed. Zoya is 15th from the top among those who passed. We must find her rank from the bottom among them.",
+  "steps": [
+   "The rank is only among passed students.",
+   "Passed = 50 − 6 = 44.",
+   "Rank from bottom = 44 − 15 + 1.",
+   "That is 30.",
+   "So she is 30th from the bottom."
+  ],
+  "wrong": {
+   "36th": "36th uses all 50 students and forgets that the failed ones are not in this list.",
+   "29th": "29th forgets to add 1.",
+   "35th": "35th uses 50 and also forgets to add 1."
+  },
+  "tip": "Check which group the rank is counted in before using the total.",
+  "words": [
+   [
+    "mock test",
+    "a practice test"
+   ]
+  ]
+ },
+ "ranking-order-ranks-9": {
+  "answer": "8",
+  "ask": "A team of 45 has twice as many men as women. Divya is 20th from the top with 13 men above her. We must find the women below her.",
+  "steps": [
+   "Twice as many men: women are 45 ÷ 3 = 15 and men are 30.",
+   "Above Divya there are 20 − 1 = 19 people.",
+   "13 of them are men, so 19 − 13 = 6 are women.",
+   "Women below = 15 − 6 above − 1 (Divya herself) = 8.",
+   "So 8 women are below her."
+  ],
+  "wrong": {
+   "9": "9 forgets to take away Divya herself.",
+   "6": "6 is the number of women above her, not below.",
+   "17": "17 is 30 − 13, which is the number of men below her."
+  },
+  "tip": "Split the list into above, the person, and below. Do it for one group at a time.",
+  "words": [
+   [
+    "twice",
+    "two times"
+   ]
+  ]
+ },
+ "ranking-order-ranks-10": {
+  "answer": "18th",
+  "ask": "Kavita is 16th from the right in a row of 40, then moves 7 places left. We must find her new place from the left.",
+  "steps": [
+   "First find her place from the left: 40 − 16 + 1 = 25.",
+   "Moving left brings her closer to the left end.",
+   "So her rank from the left becomes smaller.",
+   "25 − 7 = 18.",
+   "So she is 18th from the left."
+  ],
+  "wrong": {
+   "32nd": "32nd adds 7, which would mean moving to the right.",
+   "25th": "25th is her old place before she moved.",
+   "23rd": "23rd is 16 + 7, which is her new place from the right."
+  },
+  "tip": "Moving towards an end makes the rank from that end smaller.",
+  "words": [
+   [
+    "place",
+    "position in the row"
+   ]
+  ]
+ },
+ "ranking-order-comparison-1": {
+  "answer": "Chetan",
+  "ask": "We are given who is taller than whom. We must find the shortest.",
+  "steps": [
+   "Amit is taller than Bharat: Amit > Bharat.",
+   "Bharat is taller than Chetan: Amit > Bharat > Chetan.",
+   "Dev is taller than Amit, so he goes in front.",
+   "The chain is Dev > Amit > Bharat > Chetan.",
+   "The shortest is Chetan."
+  ],
+  "wrong": {
+   "Bharat": "Bharat is taller than Chetan, so he is not last.",
+   "Amit": "Amit is taller than both Bharat and Chetan.",
+   "Dev": "Dev is the tallest, at the other end."
+  },
+  "tip": "Write one chain with > signs, from biggest to smallest.",
+  "words": [
+   [
+    "taller",
+    "more in height"
+   ]
+  ]
+ },
+ "ranking-order-comparison-2": {
+  "answer": "Red",
+  "ask": "We must arrange four bags by weight and find the second heaviest.",
+  "steps": [
+   "Red is heavier than blue: Red > Blue.",
+   "Green is lighter than blue: Red > Blue > Green.",
+   "Black is heavier than red: Black > Red > Blue > Green.",
+   "The second from the heavy end is Red."
+  ],
+  "wrong": {
+   "Black": "Black is the heaviest, so it is first.",
+   "Blue": "Blue is third in the chain.",
+   "Green": "Green is the lightest."
+  },
+  "tip": "“Lighter than” turns the sign round, so write the lighter one on the right.",
+  "words": [
+   [
+    "lighter",
+    "less heavy"
+   ]
+  ]
+ },
+ "ranking-order-comparison-3": {
+  "answer": "Yash",
+  "ask": "Four runners finish a race. We must find who came third.",
+  "steps": [
+   "Zaid finished before Yash and after Wasim. So the order is Wasim, Zaid, Yash.",
+   "“Before” means a better place.",
+   "Varun finished after Yash, so he goes at the end.",
+   "The order is Wasim, Zaid, Yash, Varun.",
+   "The third is Yash."
+  ],
+  "wrong": {
+   "Zaid": "Zaid is second, just after Wasim.",
+   "Varun": "Varun is fourth and last.",
+   "Wasim": "Wasim came first."
+  },
+  "tip": "Write the winner on the left and add names one by one.",
+  "words": [
+   [
+    "before",
+    "earlier, so a better place"
+   ]
+  ]
+ },
+ "ranking-order-comparison-4": {
+  "answer": "Paul",
+  "ask": "We must compare four ages and find the youngest.",
+  "steps": [
+   "“Meena is not as old as Nila” means Nila is older than Meena.",
+   "Omi is older than Nila: Omi > Nila > Meena.",
+   "Paul is younger than Meena, so he goes at the end.",
+   "The chain is Omi > Nila > Meena > Paul.",
+   "The youngest is Paul."
+  ],
+  "wrong": {
+   "Meena": "Meena is older than Paul.",
+   "Nila": "Nila is older than Meena, so she is near the top.",
+   "Omi": "Omi is the oldest, the opposite end."
+  },
+  "tip": "Turn every “not as ... as” sentence into a simple “older than” first.",
+  "words": [
+   [
+    "not as old as",
+    "younger than"
+   ]
+  ]
+ },
+ "ranking-order-comparison-5": {
+  "answer": "Gita",
+  "ask": "Five friends compare salaries. We must find who is in the middle.",
+  "steps": [
+   "Gita is more than Hari but less than Irfan: Irfan > Gita > Hari.",
+   "Jiya earns more than Irfan: Jiya > Irfan > Gita > Hari.",
+   "Kunal earns more than Hari but less than Gita, so he goes between them.",
+   "The chain is Jiya > Irfan > Gita > Kunal > Hari.",
+   "The third of five is Gita."
+  ],
+  "wrong": {
+   "Irfan": "Irfan is second from the top.",
+   "Kunal": "Kunal is fourth.",
+   "Hari": "Hari earns the least."
+  },
+  "tip": "With five people, the middle one is the third from either end.",
+  "words": [
+   [
+    "salary",
+    "pay for a job"
+   ]
+  ]
+ },
+ "ranking-order-comparison-6": {
+  "answer": "₹2,500",
+  "ask": "Five laptops have prices linked to each other. We must find the gap between the costliest and the second costliest. The free bag does not matter.",
+  "steps": [
+   "Take Q as the base, 0.",
+   "P = + 4,000 and R = − 2,000.",
+   "S = R + 3,000 = + 1,000.",
+   "T = S + 500 = + 1,500.",
+   "The order is P (4,000), T (1,500), S (1,000), Q (0), R (− 2,000).",
+   "Gap = 4,000 − 1,500 = ₹2,500."
+  ],
+  "wrong": {
+   "₹3,000": "₹3,000 is the gap between P and S, but T costs more than S.",
+   "₹4,000": "₹4,000 is the gap between P and Q, but Q is not second.",
+   "₹3,500": "₹3,500 does not fit, since P minus 3,500 is 500 and no laptop has that price."
+  },
+  "tip": "Give one item the value 0 and write all others as plus or minus.",
+  "words": [
+   [
+    "costliest",
+    "having the highest price"
+   ]
+  ]
+ },
+ "ranking-order-comparison-7": {
+  "answer": "It is Kabir or Manoj",
+  "ask": "We compare heights of Kabir, Leela, Manoj and Nitin. We must say what is sure about the tallest.",
+  "steps": [
+   "Kabir > Leela.",
+   "Manoj > Leela.",
+   "Nitin is shorter than Leela: Leela > Nitin.",
+   "So Kabir and Manoj are both above Leela and Nitin.",
+   "No clue compares Kabir with Manoj.",
+   "So the tallest is Kabir or Manoj."
+  ],
+  "wrong": {
+   "It is Kabir": "Kabir may be shorter than Manoj, so it is not sure.",
+   "It is Manoj": "Manoj may be shorter than Kabir, so it is not sure.",
+   "It is Leela or Manoj": "Leela is shorter than Kabir and Manoj, so she cannot be the tallest."
+  },
+  "tip": "If two top people are never compared, the answer is “one of the two”.",
+  "words": [
+   [
+    "for sure",
+    "without any doubt"
+   ]
+  ]
+ },
+ "ranking-order-comparison-8": {
+  "answer": "Jyoti",
+  "ask": "Six girls ran a race with no ties. We must find the winner. Her being new does not matter.",
+  "steps": [
+   "Heena came last, so she is 6th.",
+   "Esha came just after Fiza: Fiza, Esha.",
+   "Gauri finished before Fiza, and Isha after Esha: Gauri, ..., Fiza, Esha, ..., Isha.",
+   "Gauri did not win, so someone is in front of Gauri.",
+   "Fiza, Esha and Isha are all behind Gauri, and Heena is last. Only Jyoti is left.",
+   "The order is Jyoti, Gauri, Fiza, Esha, Isha, Heena. So Jyoti won."
+  ],
+  "wrong": {
+   "Gauri": "The clue clearly says Gauri did not win.",
+   "Fiza": "Gauri finished before Fiza, so Fiza cannot be first.",
+   "Isha": "Isha finished after Esha, so she cannot be first."
+  },
+  "tip": "To find the winner, cross out everyone who has somebody in front.",
+  "words": [
+   [
+    "final",
+    "the last race that decides the winner"
+   ]
+  ]
+ },
+ "ranking-order-comparison-9": {
+  "answer": "2",
+  "ask": "We compare ages of five people and count those younger than Usha.",
+  "steps": [
+   "Tara is older than Usha and younger than Vani: Vani > Tara > Usha.",
+   "Wasim is younger than Usha: Usha > Wasim.",
+   "Wasim is older than Xavier: Wasim > Xavier.",
+   "The chain is Vani > Tara > Usha > Wasim > Xavier.",
+   "Younger than Usha are Wasim and Xavier, so the count is 2."
+  ],
+  "wrong": {
+   "3": "3 counts Usha herself along with the two.",
+   "1": "1 counts only Wasim and forgets Xavier, who is even younger.",
+   "4": "4 counts everyone except Usha."
+  },
+  "tip": "After making the chain, count only the names on the smaller side.",
+  "words": [
+   [
+    "younger",
+    "less in age"
+   ]
+  ]
+ },
+ "ranking-order-comparison-10": {
+  "answer": "Q",
+  "ask": "Five people have different heights. We must find the middle one.",
+  "steps": [
+   "Make five places from tall (1st) to short (5th).",
+   "T is taller than only one person, S. So T is 4th and S is 5th.",
+   "Only one person is taller than R, so R is 2nd.",
+   "Places 1 and 3 are left for P and Q.",
+   "Q is shorter than R, so Q is 3rd and P is 1st.",
+   "The order is P, R, Q, T, S, so Q is in the middle."
+  ],
+  "wrong": {
+   "R": "R is second from the tall end.",
+   "T": "T is fourth, since only S is shorter.",
+   "P": "P is the tallest."
+  },
+  "tip": "Fill the fixed places first, then place the rest.",
+  "words": [
+   [
+    "middle",
+    "the third of five"
+   ]
+  ]
+ },
+ "ranking-order-1": {
+  "answer": "24",
+  "ask": "Ravi is 8th from the left and 17th from the right. We must find the row size.",
+  "steps": [
+   "Both counts include Ravi.",
+   "Add them: 8 + 17 = 25.",
+   "Ravi has been counted twice, so subtract 1.",
+   "25 − 1 = 24.",
+   "So there are 24 people."
+  ],
+  "wrong": {
+   "23": "23 subtracts 2 instead of 1.",
+   "25": "25 forgets that Ravi is counted twice.",
+   "26": "26 adds 1 instead of subtracting."
+  },
+  "tip": "Total = left + right − 1.",
+  "words": [
+   [
+    "row",
+    "a line side by side"
+   ]
+  ]
+ },
+ "ranking-order-2": {
+  "answer": "14",
+  "ask": "In a row of 40, A is 14th from the left and B is 12th from the right. We must count the people between them.",
+  "steps": [
+   "A and everyone left of A make 14 people.",
+   "B and everyone right of B make 12 people.",
+   "Together that is 14 + 12 = 26, which is less than 40.",
+   "People between = 40 − 26 = 14.",
+   "So there are 14 between them."
+  ],
+  "wrong": {
+   "12": "12 is only the rank of B, not a gap.",
+   "13": "13 takes away one extra person.",
+   "15": "15 gives back one person who is not between them."
+  },
+  "tip": "Between = total − sum of the two ranks, when the sum is smaller than the total.",
+  "words": [
+   [
+    "between",
+    "in the middle part"
+   ]
+  ]
+ },
+ "ranking-order-3": {
+  "answer": "T",
+  "ask": "We compare heights of five people and find the second shortest.",
+  "steps": [
+   "R is taller than P, and P is taller than Q: R > P > Q.",
+   "S is taller than R: S > R > P > Q.",
+   "T is taller than Q but shorter than P: put T between P and Q.",
+   "The chain is S > R > P > T > Q.",
+   "Q is the shortest and the second shortest is T."
+  ],
+  "wrong": {
+   "P": "P is third from the top and third from the bottom.",
+   "Q": "Q is the shortest, not the second shortest.",
+   "R": "R is the second tallest, which is the other end."
+  },
+  "tip": "Read carefully whether the question wants “second shortest” or “second tallest”.",
+  "words": [
+   [
+    "second shortest",
+    "only one person is shorter"
+   ]
+  ],
+  "rules": [
+   "ranking-order/comparison/one-line-with-signs"
+  ]
+ },
+ "ranking-order-4": {
+  "answer": "16th",
+  "ask": "Meena is 11th from the top in a class of 30 and drops 4 places. We must find her new rank from the bottom.",
+  "steps": [
+   "To drop means to go down the list, so the rank number becomes bigger.",
+   "New rank from the top = 11 + 4 = 15.",
+   "Rank from bottom = 30 − 15 + 1.",
+   "That is 16th."
+  ],
+  "wrong": {
+   "15th": "15th is her new rank from the top, or forgets to add 1.",
+   "17th": "17th adds 2 instead of 1.",
+   "20th": "20th uses her old rank 11 and ignores the drop."
+  },
+  "tip": "Do the change first, then turn the rank to the other end.",
+  "words": [
+   [
+    "drops",
+    "goes down"
+   ]
+  ]
+ }
+}

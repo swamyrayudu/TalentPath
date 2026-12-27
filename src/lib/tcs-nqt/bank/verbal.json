@@ -1,0 +1,4950 @@
+[
+ {
+  "topic": "sentence-completion",
+  "slug": "logic-words",
+  "title": "Contrast and support words",
+  "formulas": [
+   {
+    "label": "Contrast words",
+    "text": "although, but, despite, however → the blank opposes the other half"
+   },
+   {
+    "label": "Support words",
+    "text": "because, so, therefore, moreover → the blank agrees with the other half"
+   },
+   {
+    "label": "Name the link first",
+    "text": "Contrast, reason, result or condition: decide it, then pick the joining word"
+   }
+  ],
+  "example": {
+   "question": "The app was free and easy to use; ______, very few people downloaded it. (however / therefore)",
+   "steps": [
+    "A free and easy app should get many users.",
+    "“Very few people” is a surprise, so the link is a contrast.",
+    "“However” shows a contrast. “Therefore” shows a result."
+   ],
+   "answer": "however",
+   "rules": [
+    "Contrast words",
+    "Name the link first"
+   ]
+  },
+  "questions": [
+   {
+    "question": "The new office is small, ______ it is bright and comfortable.",
+    "options": [
+     "but",
+     "so",
+     "because",
+     "unless"
+    ],
+    "answer": 0,
+    "why": "Small is a weak point and bright is a good point, so we need a contrast word. “So” would mean that it is bright because it is small.",
+    "rules": [
+     "Contrast words"
+    ]
+   },
+   {
+    "question": "______ the lift was out of order, we used the stairs.",
+    "options": [
+     "Although",
+     "Since",
+     "Unless",
+     "Despite"
+    ],
+    "answer": 1,
+    "why": "The broken lift is the reason for using the stairs, and “since” can mean “because”. “Although” would show a surprise, but there is none.",
+    "rules": [
+     "Support words"
+    ]
+   },
+   {
+    "question": "Despite the heavy traffic, Nisha reached the interview ______.",
+    "options": [
+     "on time",
+     "an hour late",
+     "after it ended",
+     "very late"
+    ],
+    "answer": 0,
+    "why": "“Despite” needs a surprise. Heavy traffic usually makes people late, so the surprise is that she was on time.",
+    "rules": [
+     "Contrast words"
+    ]
+   },
+   {
+    "question": "The printer had no paper; ______, the report could not be printed.",
+    "options": [
+     "similarly",
+     "otherwise",
+     "therefore",
+     "nevertheless"
+    ],
+    "answer": 2,
+    "why": "No paper is the cause and no printed report is the result. “Therefore” shows a result.",
+    "rules": [
+     "Support words"
+    ]
+   },
+   {
+    "question": "The city added bus lanes, lowered fares and now runs buses until midnight. ______, many office workers have stopped driving to work.",
+    "options": [
+     "In spite of this",
+     "For example",
+     "As a result",
+     "On the contrary"
+    ],
+    "answer": 2,
+    "why": "Better buses are the reason that people leave their cars at home, so the second sentence is a result. “In spite of this” would need a surprise.",
+    "level": "exam",
+    "rules": [
+     "Support words",
+     "Name the link first"
+    ]
+   },
+   {
+    "question": "The hostel does not let students in after 10 pm ______ they carry a signed letter from the warden.",
+    "options": [
+     "so that",
+     "if",
+     "because",
+     "unless"
+    ],
+    "answer": 3,
+    "why": "The letter is the one thing that lets a late student in, so “unless” (if they do not) is right. “If” would mean that the letter keeps them out.",
+    "level": "exam",
+    "rules": [
+     "Name the link first"
+    ]
+   },
+   {
+    "question": "Kavya’s flight was delayed by three hours, she had lost her notes, and the projector failed ten minutes before she was due to speak; ______, her presentation was the best of the day.",
+    "options": [
+     "as a result",
+     "even so",
+     "in other words",
+     "for that reason"
+    ],
+    "answer": 1,
+    "why": "Three bad things happened, but the end was good. That is a contrast, and “even so” means “in spite of that”.",
+    "level": "exam",
+    "rules": [
+     "Contrast words",
+     "Name the link first"
+    ]
+   },
+   {
+    "question": "Arjun’s old laptop takes four minutes to start, and its battery lasts barely an hour. His parents offered to buy him a new one for Diwali, and the shop near his college even had a ₹5,000 discount. He refused, ______, because he wanted to pay for it from his first salary.",
+    "options": [
+     "therefore",
+     "likewise",
+     "moreover",
+     "however"
+    ],
+    "answer": 3,
+    "why": "Everything pointed to saying yes, but he said no. “However” marks that turn. The “because” after it gives his reason, so “therefore” is not needed and is wrong.",
+    "level": "exam",
+    "rules": [
+     "Contrast words",
+     "Name the link first"
+    ]
+   },
+   {
+    "question": "______ the server room is cooled day and night, the machines still become hot in May.",
+    "options": [
+     "Because",
+     "Since",
+     "As long as",
+     "Although"
+    ],
+    "answer": 3,
+    "why": "The word “still” shows that the heat is a surprise after so much cooling. So we need “although”, not a reason word such as “because”.",
+    "level": "exam",
+    "rules": [
+     "Contrast words"
+    ]
+   },
+   {
+    "question": "The training was cancelled, not because the trainer was ill, ______ because only two people had signed up.",
+    "options": [
+     "unless",
+     "but",
+     "so",
+     "than"
+    ],
+    "answer": 1,
+    "why": "“Not because X, but because Y” removes the wrong reason and gives the real one. “Than” needs a comparison such as “rather than”.",
+    "level": "exam",
+    "rules": [
+     "Name the link first"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "sentence-completion",
+  "slug": "vocabulary",
+  "title": "Choosing the exact word",
+  "formulas": [
+   {
+    "label": "Tone",
+    "text": "Decide whether the blank is positive or negative before looking at options"
+   },
+   {
+    "label": "Find the clue",
+    "text": "Another part of the sentence explains the blank: find it and underline it"
+   },
+   {
+    "label": "Words that go together",
+    "text": "make a decision, meet a deadline, process a request, fasten a seat belt"
+   }
+  ],
+  "example": {
+   "question": "Ajay is a ______ worker: he once left a job half done because he was bored. (careless / loyal)",
+   "steps": [
+    "The clue comes after the colon: “left a job half done”.",
+    "That is bad, so the blank needs a negative word.",
+    "“Careless” is negative. “Loyal” is positive."
+   ],
+   "answer": "careless",
+   "rules": [
+    "Tone",
+    "Find the clue"
+   ]
+  },
+  "questions": [
+   {
+    "question": "This desert is so ______ that hardly any plants grow there.",
+    "options": [
+     "dry",
+     "fertile",
+     "humid",
+     "green"
+    ],
+    "answer": 0,
+    "why": "Plants need water, so “hardly any plants” tells us that the place is dry. “Fertile” land would be full of plants.",
+    "rules": [
+     "Find the clue"
+    ]
+   },
+   {
+    "question": "Meena is very ______; she never arrives even a minute late.",
+    "options": [
+     "generous",
+     "punctual",
+     "talented",
+     "polite"
+    ],
+    "answer": 1,
+    "why": "The clue is “never arrives late”. A person who is always on time is punctual.",
+    "rules": [
+     "Find the clue"
+    ]
+   },
+   {
+    "question": "The instructions were so ______ that nobody could understand them.",
+    "options": [
+     "clear",
+     "confusing",
+     "simple",
+     "helpful"
+    ],
+    "answer": 1,
+    "why": "“Nobody could understand them” needs a negative word. The other three words are positive.",
+    "rules": [
+     "Tone"
+    ]
+   },
+   {
+    "question": "The team had to ______ a difficult decision before noon.",
+    "options": [
+     "create",
+     "build",
+     "do",
+     "make"
+    ],
+    "answer": 3,
+    "why": "The usual partner of “decision” is “make”. We do not “do” or “create” a decision.",
+    "rules": [
+     "Words that go together"
+    ]
+   },
+   {
+    "question": "The doctor said that the wound was only ______ and would heal without stitches.",
+    "options": [
+     "severe",
+     "superficial",
+     "infectious",
+     "permanent"
+    ],
+    "answer": 1,
+    "why": "“Superficial” means on the surface, not deep. “Only” and “without stitches” show that the wound was not serious, so “severe” is wrong.",
+    "level": "exam",
+    "rules": [
+     "Find the clue",
+     "Tone"
+    ]
+   },
+   {
+    "question": "Rohan checks every figure twice, keeps a copy of each bill and once spent a whole evening looking for a missing ₹10. His colleagues sometimes laugh at him, but when the auditors came in March, his was the only department without a single mistake. The manager later praised him for being so ______.",
+    "options": [
+     "sociable",
+     "meticulous",
+     "impulsive",
+     "stubborn"
+    ],
+    "answer": 1,
+    "why": "“Meticulous” means very careful about small details, and that is what the story shows. “Praised” needs a positive word, so “impulsive” and “stubborn” are wrong. Nothing shows that he is sociable.",
+    "level": "exam",
+    "rules": [
+     "Find the clue",
+     "Tone"
+    ]
+   },
+   {
+    "question": "The two witnesses gave ______ accounts of the accident: one said that the car was speeding, while the other said that it was parked.",
+    "options": [
+     "identical",
+     "unanimous",
+     "contradictory",
+     "complementary"
+    ],
+    "answer": 2,
+    "why": "A car cannot be speeding and parked, so the two stories fight each other. “Complementary” is a trap: it means that two things complete each other.",
+    "level": "exam",
+    "rules": [
+     "Find the clue"
+    ]
+   },
+   {
+    "question": "The payroll team had lost two days to a power cut, and the manager had already offered them another week. Sunita, who does not like to ask for favours, said that they would still ______ the original deadline.",
+    "options": [
+     "extend",
+     "ignore",
+     "catch",
+     "meet"
+    ],
+    "answer": 3,
+    "why": "We “meet” a deadline when we finish on time. She did not want extra time, so “extend” goes against the story. “Catch a deadline” is not English.",
+    "level": "exam",
+    "rules": [
+     "Words that go together",
+     "Find the clue"
+    ]
+   },
+   {
+    "question": "Far from being ______, the new recruit asked questions in every meeting and volunteered for extra work.",
+    "options": [
+     "curious",
+     "passive",
+     "active",
+     "eager"
+    ],
+    "answer": 1,
+    "why": "“Far from being” means “not at all”. The recruit was active, so the blank needs the opposite: passive (doing nothing). “Eager” would fit only without “far from”.",
+    "level": "exam",
+    "rules": [
+     "Tone",
+     "Find the clue"
+    ]
+   },
+   {
+    "question": "The bank will not ______ your request until you send a copy of your identity card.",
+    "options": [
+     "proceed",
+     "possess",
+     "precede",
+     "process"
+    ],
+    "answer": 3,
+    "why": "To “process” a request is to deal with it. “Proceed” means go ahead and cannot take an object: we “proceed with” a request.",
+    "level": "exam",
+    "rules": [
+     "Words that go together"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "sentence-completion",
+  "slug": "fixed-phrases",
+  "title": "Prepositions and fixed phrases",
+  "formulas": [
+   {
+    "label": "Fixed pairs",
+    "text": "capable of, depend on, comply with, prior to, insist on, abide by"
+   },
+   {
+    "label": "One word, two partners",
+    "text": "agree with a person, agree to do something; differ from a rival, differ in size"
+   },
+   {
+    "label": "Use -ing after some to-phrases",
+    "text": "look forward to meeting, be used to working, in addition to teaching"
+   },
+   {
+    "label": "Whole phrases",
+    "text": "on behalf of, because of, come into force, in accordance with"
+   }
+  ],
+  "example": {
+   "question": "We object to ______ extra for parking. (pay / paying)",
+   "steps": [
+    "“We object to it” sounds right, so “to” is a preposition.",
+    "After a preposition, the verb takes -ing."
+   ],
+   "answer": "paying",
+   "rules": [
+    "Use -ing after some to-phrases"
+   ]
+  },
+  "questions": [
+   {
+    "question": "Priya is responsible ______ checking the attendance every morning.",
+    "options": [
+     "with",
+     "to",
+     "for",
+     "of"
+    ],
+    "answer": 2,
+    "why": "The pair is “responsible for” a job. We say “responsible to” only for a person, such as a boss.",
+    "rules": [
+     "Fixed pairs"
+    ]
+   },
+   {
+    "question": "My brother is very good ______ solving puzzles.",
+    "options": [
+     "at",
+     "on",
+     "in",
+     "of"
+    ],
+    "answer": 0,
+    "why": "The pair is “good at” doing something. “Good in solving” is a common mistake.",
+    "rules": [
+     "Fixed pairs"
+    ]
+   },
+   {
+    "question": "The match was stopped because ______ the heavy rain.",
+    "options": [
+     "for",
+     "from",
+     "of",
+     "by"
+    ],
+    "answer": 2,
+    "why": "“Because of” comes before a noun, here “the heavy rain”.",
+    "rules": [
+     "Whole phrases"
+    ]
+   },
+   {
+    "question": "We are looking forward to ______ you at the campus drive.",
+    "options": [
+     "met",
+     "meeting",
+     "meet",
+     "have met"
+    ],
+    "answer": 1,
+    "why": "In “look forward to”, the word “to” is a preposition, so the verb takes -ing.",
+    "rules": [
+     "Use -ing after some to-phrases"
+    ]
+   },
+   {
+    "question": "At the closing ceremony, Nandini went up to the stage with a small gift and said, “On ______ of the whole batch, I would like to thank our trainers for their patience.”",
+    "options": [
+     "side",
+     "behalf",
+     "part",
+     "favour"
+    ],
+    "answer": 1,
+    "why": "“On behalf of” means speaking for other people. “On the part of” needs “the” and has a different meaning.",
+    "level": "exam",
+    "rules": [
+     "Whole phrases"
+    ]
+   },
+   {
+    "question": "Farhan had booked his tickets, packed his bags and even asked a neighbour to water his plants. Two days before the trip, his manager requested him to stay for an audit. He was not happy, but in the end he agreed ______ his leave by a week.",
+    "options": [
+     "postponing",
+     "to postponed",
+     "to postpone",
+     "for postponing"
+    ],
+    "answer": 2,
+    "why": "“Agree” takes “to” and the plain verb: agree to postpone. “Postponing” alone fits after “avoid” or “suggest”, not after “agree”.",
+    "level": "exam",
+    "rules": [
+     "One word, two partners"
+    ]
+   },
+   {
+    "question": "The new parking rules will come into ______ on 1 July.",
+    "options": [
+     "start",
+     "force",
+     "law",
+     "power"
+    ],
+    "answer": 1,
+    "why": "Rules “come into force”, which means they start to apply. “Come to power” is used for a government or a leader.",
+    "level": "exam",
+    "rules": [
+     "Whole phrases"
+    ]
+   },
+   {
+    "question": "Vikram was accused ______ sharing the question paper, but the committee found no proof.",
+    "options": [
+     "with",
+     "for",
+     "about",
+     "of"
+    ],
+    "answer": 3,
+    "why": "The pair is “accused of”. The tempting ones belong to other verbs: “blamed for” and “charged with”.",
+    "level": "exam",
+    "rules": [
+     "Fixed pairs"
+    ]
+   },
+   {
+    "question": "Ramesh has lived beside the railway line for years, so he is used to ______ through the noise of passing trains.",
+    "options": [
+     "sleep",
+     "slept",
+     "sleeping",
+     "have slept"
+    ],
+    "answer": 2,
+    "why": "“Is used to” means “is comfortable with”, and it takes -ing. “Used to sleep”, without “is”, would tell about an old habit.",
+    "level": "exam",
+    "rules": [
+     "Use -ing after some to-phrases"
+    ]
+   },
+   {
+    "question": "The two departments differ ______ size, but both report to the same director.",
+    "options": [
+     "from",
+     "in",
+     "with",
+     "to"
+    ],
+    "answer": 1,
+    "why": "Things differ “in” a quality, such as size or price. “Differ from” must be followed by the other thing, not by a quality.",
+    "level": "exam",
+    "rules": [
+     "One word, two partners"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "sentence-completion",
+  "slug": "two-blanks",
+  "title": "Two blanks",
+  "formulas": [
+   {
+    "label": "Easier blank first",
+    "text": "Fill the blank you are sure of, cross out options, then test the other blank"
+   },
+   {
+    "label": "Both words must fit",
+    "text": "One good word and one bad word make a wrong option"
+   },
+   {
+    "label": "Link the two blanks",
+    "text": "so, and → same direction. but, yet, although → opposite directions"
+   }
+  ],
+  "example": {
+   "question": "The hotel looked ______ from outside, but the rooms were ______. (grand … dirty / grand … lovely / ugly … dirty)",
+   "steps": [
+    "“But” means that the two words must be opposite.",
+    "“Grand … lovely” and “ugly … dirty” go in the same direction.",
+    "“Grand” is good and “dirty” is bad, so they are opposite."
+   ],
+   "answer": "grand … dirty",
+   "rules": [
+    "Link the two blanks",
+    "Both words must fit"
+   ]
+  },
+  "questions": [
+   {
+    "question": "The bag was ______, so it was easy to ______.",
+    "options": [
+     "light … carry",
+     "heavy … lift",
+     "full … lift",
+     "heavy … carry"
+    ],
+    "answer": 0,
+    "why": "Only a light bag is easy to carry. A heavy or full bag is hard to carry or lift.",
+    "rules": [
+     "Link the two blanks"
+    ]
+   },
+   {
+    "question": "______ it was raining, the players did not ______ the match.",
+    "options": [
+     "Unless … continue",
+     "Because … stop",
+     "Although … continue",
+     "Although … stop"
+    ],
+    "answer": 3,
+    "why": "Rain usually stops a match, so “although” and “did not stop” show the surprise. “Because … stop” would say that rain made them play on.",
+    "rules": [
+     "Link the two blanks",
+     "Both words must fit"
+    ]
+   },
+   {
+    "question": "Anil ______ his wallet at home, so he had to ______ money from a friend.",
+    "options": [
+     "kept … lend",
+     "brought … borrow",
+     "left … borrow",
+     "left … lend"
+    ],
+    "answer": 2,
+    "why": "We borrow from someone and lend to someone. “From a friend” needs “borrow”, and only a wallet that was left at home explains it.",
+    "rules": [
+     "Easier blank first"
+    ]
+   },
+   {
+    "question": "The tea shop is not only ______ but also ______, so students love it.",
+    "options": [
+     "cheap … dirty",
+     "costly … far",
+     "cheap … close",
+     "costly … close"
+    ],
+    "answer": 2,
+    "why": "“Not only … but also” joins two points of the same kind, and “students love it” shows that both must be good.",
+    "rules": [
+     "Link the two blanks",
+     "Both words must fit"
+    ]
+   },
+   {
+    "question": "The film was ______ by the critics, yet it ______ at the box office.",
+    "options": [
+     "criticised … failed",
+     "praised … failed",
+     "ignored … failed",
+     "praised … succeeded"
+    ],
+    "answer": 1,
+    "why": "“Yet” needs opposite directions. Praise is good and failure is bad. In the other pairs, both words go the same way.",
+    "level": "exam",
+    "rules": [
+     "Link the two blanks"
+    ]
+   },
+   {
+    "question": "The medicine gives quick ______, but doctors warn that it only hides the pain and does not ______ the cause.",
+    "options": [
+     "relief … create",
+     "trouble … treat",
+     "harm … remove",
+     "relief … treat"
+    ],
+    "answer": 3,
+    "why": "Before “but” we need a good word, “relief”. A medicine that only hides the pain does not treat the cause. “Create the cause” makes no sense here.",
+    "level": "exam",
+    "rules": [
+     "Easier blank first",
+     "Both words must fit"
+    ]
+   },
+   {
+    "question": "When the company first let its staff choose their own hours, some managers feared ______. A year later, the records told a different story: fewer people resigned, sick leave fell and projects were finished sooner. Even the managers who had once ______ the idea now recommend it to others.",
+    "options": [
+     "success … opposed",
+     "chaos … opposed",
+     "chaos … supported",
+     "progress … supported"
+    ],
+    "answer": 1,
+    "why": "People fear bad things, so the first word is “chaos”. “Even … now recommend” shows that these managers changed their minds, so earlier they opposed the idea.",
+    "level": "exam",
+    "rules": [
+     "Easier blank first",
+     "Link the two blanks"
+    ]
+   },
+   {
+    "question": "As the exam date came ______, Divya became more ______ and stopped sleeping well.",
+    "options": [
+     "closer … anxious",
+     "nearly … relaxed",
+     "closer … relaxed",
+     "nearly … anxious"
+    ],
+    "answer": 0,
+    "why": "A date comes “closer”. “Came nearly” is wrong, because “nearly” means “almost”. A person who stops sleeping well is anxious, not relaxed.",
+    "level": "exam",
+    "rules": [
+     "Easier blank first",
+     "Both words must fit"
+    ]
+   },
+   {
+    "question": "The guide speaks so ______ that even visitors with ______ knowledge of English can follow her.",
+    "options": [
+     "clearly … perfect",
+     "clear … little",
+     "quickly … little",
+     "clearly … little"
+    ],
+    "answer": 3,
+    "why": "“Even” shows that these visitors should find it hard, so they know little English. “Speaks” needs the adverb “clearly”, not “clear”.",
+    "level": "exam",
+    "rules": [
+     "Easier blank first",
+     "Both words must fit"
+    ]
+   },
+   {
+    "question": "Water is ______ in this region, so farmers have learnt to use every drop ______.",
+    "options": [
+     "scarcely … careful",
+     "scarce … carefully",
+     "plentiful … carefully",
+     "scarce … carelessly"
+    ],
+    "answer": 1,
+    "why": "“Scarce” means hard to get, and that is why farmers are careful. “Scarcely” is an adverb that means “hardly”, so it cannot describe water.",
+    "level": "exam",
+    "rules": [
+     "Link the two blanks",
+     "Both words must fit"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "sentence-completion",
+  "slug": "long-sentences",
+  "title": "Long workplace sentences",
+  "formulas": [
+   {
+    "label": "Skip the insert",
+    "text": "Leave out the words between the commas and read what remains"
+   },
+   {
+    "label": "Same shape in a list",
+    "text": "checks, updates and plans: every item in a list has the same form"
+   },
+   {
+    "label": "Who does the action?",
+    "text": "After an opening such as “Having worked …”, the doer comes right after the comma"
+   },
+   {
+    "label": "Word pairs",
+    "text": "so … that, not only … but also, no sooner … than, whether … or"
+   }
+  ],
+  "example": {
+   "question": "The files that the auditor asked for yesterday ______ on your desk. (is / are / being)",
+   "steps": [
+    "Take out “that the auditor asked for yesterday”.",
+    "What remains is “The files ___ on your desk”.",
+    "“Files” is plural, so the verb is “are”. “Being” is not a full verb."
+   ],
+   "answer": "are",
+   "rules": [
+    "Skip the insert"
+   ]
+  },
+  "questions": [
+   {
+    "question": "The intern, who joined only last week, ______ the whole report by herself.",
+    "options": [
+     "to have already finished",
+     "already finishing",
+     "having already finished",
+     "has already finished"
+    ],
+    "answer": 3,
+    "why": "Without the middle part we read “The intern ___ the whole report”. It needs a full verb, and only “has already finished” is one.",
+    "rules": [
+     "Skip the insert"
+    ]
+   },
+   {
+    "question": "Every evening, Ramya checks her mail, updates her task list and ______.",
+    "options": [
+     "plans the next day",
+     "planning the next day",
+     "the next day’s plan",
+     "to plan the next day"
+    ],
+    "answer": 0,
+    "why": "The list is “checks, updates and plans”. All three verbs must have the same form.",
+    "rules": [
+     "Same shape in a list"
+    ]
+   },
+   {
+    "question": "After finishing the test, ______.",
+    "options": [
+     "the students left the hall",
+     "the papers were collected",
+     "the bell rang loudly",
+     "the hall was soon empty"
+    ],
+    "answer": 0,
+    "why": "Who finished the test? The students, so they must come right after the comma. A hall, a bell or a paper cannot finish a test.",
+    "rules": [
+     "Who does the action?"
+    ]
+   },
+   {
+    "question": "The box of old files that I found in the cupboard ______ to the accounts office.",
+    "options": [
+     "belonging",
+     "belongs",
+     "are belonging",
+     "belong"
+    ],
+    "answer": 1,
+    "why": "The subject is “the box”, not “files”. One box belongs.",
+    "rules": [
+     "Skip the insert"
+    ]
+   },
+   {
+    "question": "The customer support team, which handles hundreds of calls a day from users across three states and often works through public holidays, ______ because two of its most experienced members are leaving this month.",
+    "options": [
+     "which needs new staff urgently",
+     "needs new staff urgently",
+     "in need of new staff urgently",
+     "needing new staff urgently"
+    ],
+    "answer": 1,
+    "why": "Take out the “which” part: “The team ___ because two members are leaving”. The main verb is missing, and only “needs” gives it.",
+    "level": "exam",
+    "rules": [
+     "Skip the insert"
+    ]
+   },
+   {
+    "question": "Before the new billing system goes live on Monday, the testers must check that old invoices can still be opened, that taxes are calculated correctly, and ______ within a few seconds.",
+    "options": [
+     "receipts being printed",
+     "that receipts are printed",
+     "the printing of receipts",
+     "to print the receipts"
+    ],
+    "answer": 1,
+    "why": "The testers must check that …, that …, and that …. The third item must also start with “that”.",
+    "level": "exam",
+    "rules": [
+     "Same shape in a list"
+    ]
+   },
+   {
+    "question": "Having worked in the same bank branch for almost thirty years and trained dozens of young clerks, ______ when she finally retired in the last week of December.",
+    "options": [
+     "the farewell for Mrs Kulkarni was warm",
+     "Mrs Kulkarni was given a warm farewell",
+     "there was a warm farewell for Mrs Kulkarni",
+     "a warm farewell was given to Mrs Kulkarni"
+    ],
+    "answer": 1,
+    "why": "Mrs Kulkarni worked and trained clerks, so her name must come right after the comma. In the other options, a farewell worked for thirty years.",
+    "level": "exam",
+    "rules": [
+     "Who does the action?"
+    ]
+   },
+   {
+    "question": "Although the hotel had promised that the rooms would be ready by noon, the guests, most of whom had travelled overnight by train, ______ until nearly four in the afternoon.",
+    "options": [
+     "keeping them waiting in the lobby",
+     "were kept waiting in the lobby",
+     "who were waiting in the lobby",
+     "were given their rooms at noon"
+    ],
+    "answer": 1,
+    "why": "“The guests ___ until nearly four” needs a full verb, so “who were” and “keeping” fail. “At noon” cannot go with “until nearly four”, and “although” tells us that the promise was broken.",
+    "level": "exam",
+    "rules": [
+     "Skip the insert"
+    ]
+   },
+   {
+    "question": "Not only did the new canteen contractor lower the price of a full meal to ₹45, ______, which had been the most common complaint in the student survey last year.",
+    "options": [
+     "but he also ending the long queues",
+     "and so he ended the long queues",
+     "but he also ended the long queues",
+     "so that he also ended the long queues"
+    ],
+    "answer": 2,
+    "why": "“Not only” waits for its partner “but … also”. “But he also ending” has no full verb, and “and so” or “so that” breaks the pair.",
+    "level": "exam",
+    "rules": [
+     "Word pairs"
+    ]
+   },
+   {
+    "question": "So heavy was the rain on the night of the college festival ______ and the main stage, which had taken two days to build, had to be taken down before a single song was performed.",
+    "options": [
+     "because the ground was flooded",
+     "than the ground was flooded",
+     "so the ground was flooded",
+     "that the ground was flooded"
+    ],
+    "answer": 3,
+    "why": "“So heavy” waits for its partner “that”, not for a second “so”. “Because” would make the flood the reason for the rain, and “than” is only for comparing.",
+    "level": "exam",
+    "rules": [
+     "Word pairs"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "reading-comprehension",
+  "slug": "main-idea",
+  "title": "Main idea and purpose",
+  "formulas": [
+   {
+    "label": "Main idea",
+    "text": "Covers the whole passage, not one line"
+   },
+   {
+    "label": "Too narrow or too wide",
+    "text": "A true detail is too narrow; a claim about everything is too wide"
+   },
+   {
+    "label": "What is this line doing?",
+    "text": "Lines give an example, a reason, a contrast or a limit"
+   }
+  ],
+  "example": {
+   "question": "“Tea is grown in Assam. Its leaves are picked by hand, dried and sorted. Then the tea is sold all over the world.” What is this mainly about?",
+   "steps": [
+    "Line 1 is about growing, line 2 about picking and sorting, line 3 about selling.",
+    "“Drying tea leaves” covers only one line, so it is too narrow.",
+    "The journey of tea from the farm to the buyer covers all three lines."
+   ],
+   "answer": "How tea travels from the farm to the buyer",
+   "rules": [
+    "Main idea",
+    "Too narrow or too wide"
+   ]
+  },
+  "questions": [
+   {
+    "question": "What is the passage mainly about?",
+    "options": [
+     "How checklists protect skilled people from small slips",
+     "How pilots are trained to fly a new type of aircraft",
+     "How to write a list that covers every detail",
+     "Why hospitals need more time before operations"
+    ],
+    "answer": 0,
+    "why": "Pilots and hospitals are both examples of one idea: a list guards against small slips. The passage also says that a long list is ignored.",
+    "passage": "A checklist looks almost too simple to be useful. It teaches nothing new, and it asks for no special skill. Yet pilots go through one before every flight, even when they have flown the same aircraft for twenty years. The reason is not that they lack knowledge. It is that busy, experienced people can easily skip a step they know by heart. Many hospitals now use the same idea. Before an operation begins, the team stops for a moment to confirm the patient’s name, the procedure and any allergies. The pause takes very little time. A good list is short, written in plain words and tested by the people who will use it. A long one is soon ignored. No list can replace training or judgement, but it can protect skilled people from the small slips that lead to large problems.",
+    "rules": [
+     "Main idea"
+    ]
+   },
+   {
+    "question": "Which is the best title for the passage?",
+    "options": [
+     "The End of Training",
+     "Why Operations Go Wrong",
+     "A Day in the Life of a Pilot",
+     "Short Lists, Fewer Mistakes"
+    ],
+    "answer": 3,
+    "why": "The title must cover pilots, hospitals and good lists. A pilot’s day is too narrow, and the passage says that training is still needed.",
+    "passage": "A checklist looks almost too simple to be useful. It teaches nothing new, and it asks for no special skill. Yet pilots go through one before every flight, even when they have flown the same aircraft for twenty years. The reason is not that they lack knowledge. It is that busy, experienced people can easily skip a step they know by heart. Many hospitals now use the same idea. Before an operation begins, the team stops for a moment to confirm the patient’s name, the procedure and any allergies. The pause takes very little time. A good list is short, written in plain words and tested by the people who will use it. A long one is soon ignored. No list can replace training or judgement, but it can protect skilled people from the small slips that lead to large problems.",
+    "rules": [
+     "Main idea",
+     "Too narrow or too wide"
+    ]
+   },
+   {
+    "question": "Why does the author mention hospitals?",
+    "options": [
+     "To say that doctors are careless people",
+     "To compare the salaries of two jobs",
+     "To explain how an operation is done",
+     "To show that the idea works in another field"
+    ],
+    "answer": 3,
+    "why": "The line before the example says “use the same idea”. So hospitals are a second example after pilots.",
+    "passage": "A checklist looks almost too simple to be useful. It teaches nothing new, and it asks for no special skill. Yet pilots go through one before every flight, even when they have flown the same aircraft for twenty years. The reason is not that they lack knowledge. It is that busy, experienced people can easily skip a step they know by heart. Many hospitals now use the same idea. Before an operation begins, the team stops for a moment to confirm the patient’s name, the procedure and any allergies. The pause takes very little time. A good list is short, written in plain words and tested by the people who will use it. A long one is soon ignored. No list can replace training or judgement, but it can protect skilled people from the small slips that lead to large problems.",
+    "rules": [
+     "What is this line doing?"
+    ]
+   },
+   {
+    "question": "What does the last sentence of the passage do?",
+    "options": [
+     "It asks the reader to solve a new problem",
+     "It gives a limit and repeats the main point",
+     "It gives one more example from a hospital",
+     "It says that training is no longer needed"
+    ],
+    "answer": 1,
+    "why": "“No list can replace training” is the limit. “It can protect skilled people” is the main point again.",
+    "passage": "A checklist looks almost too simple to be useful. It teaches nothing new, and it asks for no special skill. Yet pilots go through one before every flight, even when they have flown the same aircraft for twenty years. The reason is not that they lack knowledge. It is that busy, experienced people can easily skip a step they know by heart. Many hospitals now use the same idea. Before an operation begins, the team stops for a moment to confirm the patient’s name, the procedure and any allergies. The pause takes very little time. A good list is short, written in plain words and tested by the people who will use it. A long one is soon ignored. No list can replace training or judgement, but it can protect skilled people from the small slips that lead to large problems.",
+    "rules": [
+     "What is this line doing?"
+    ]
+   },
+   {
+    "question": "Which option best states the main idea of the passage?",
+    "options": [
+     "Concrete streets stay warm even after the sun has set",
+     "Trees can cool a city, but only if they are cared for",
+     "Air conditioners should not be allowed in hot cities",
+     "Planting drives are the quickest way to cool a street"
+    ],
+    "answer": 1,
+    "why": "The passage shows how trees cool a street and then why many of them die. The line about warm nights is true, but it is only a detail. The passage never asks for a ban on air conditioners.",
+    "passage": "On a summer afternoon, a street without trees can feel several degrees hotter than a shaded one nearby. Concrete and tar soak up the sun’s heat all day and give it back slowly after dark, so the nights stay warm as well. The usual answer is an air conditioner. It cools the room, but it also pushes hot air into the street and adds to the electricity bill. Trees work differently. Their shade stops the ground from heating up, and water leaving the leaves cools the air around them. They are not a quick solution, however. A sapling planted today needs years of care before it gives useful shade, and many die in the first summer because nobody waters them. This is why planting drives, which make good photographs, often disappoint. Cities that want cooler streets should count the trees that are alive after five years, not the holes dug in one morning.",
+    "level": "exam",
+    "rules": [
+     "Main idea",
+     "Too narrow or too wide"
+    ]
+   },
+   {
+    "question": "Why does the author mention the air conditioner?",
+    "options": [
+     "To explain how the inside of the machine works",
+     "To prove that nothing can cool a room in summer",
+     "To show that the common answer has its own costs",
+     "To advise readers to buy a machine that uses less power"
+    ],
+    "answer": 2,
+    "why": "It is called “the usual answer”, and then two bad effects follow: hot air in the street and a higher bill. The passage says that it does cool the room.",
+    "passage": "On a summer afternoon, a street without trees can feel several degrees hotter than a shaded one nearby. Concrete and tar soak up the sun’s heat all day and give it back slowly after dark, so the nights stay warm as well. The usual answer is an air conditioner. It cools the room, but it also pushes hot air into the street and adds to the electricity bill. Trees work differently. Their shade stops the ground from heating up, and water leaving the leaves cools the air around them. They are not a quick solution, however. A sapling planted today needs years of care before it gives useful shade, and many die in the first summer because nobody waters them. This is why planting drives, which make good photographs, often disappoint. Cities that want cooler streets should count the trees that are alive after five years, not the holes dug in one morning.",
+    "level": "exam",
+    "rules": [
+     "What is this line doing?"
+    ]
+   },
+   {
+    "question": "What is the author’s main purpose?",
+    "options": [
+     "To compare the price of trees and air conditioners",
+     "To persuade cities to look after the trees they plant",
+     "To encourage cities to hold more planting drives",
+     "To describe how a sapling grows into a tall tree"
+    ],
+    "answer": 1,
+    "why": "The last sentence gives the advice: count the trees that are alive after five years. More drives are not the aim, because the author says that they often disappoint.",
+    "passage": "On a summer afternoon, a street without trees can feel several degrees hotter than a shaded one nearby. Concrete and tar soak up the sun’s heat all day and give it back slowly after dark, so the nights stay warm as well. The usual answer is an air conditioner. It cools the room, but it also pushes hot air into the street and adds to the electricity bill. Trees work differently. Their shade stops the ground from heating up, and water leaving the leaves cools the air around them. They are not a quick solution, however. A sapling planted today needs years of care before it gives useful shade, and many die in the first summer because nobody waters them. This is why planting drives, which make good photographs, often disappoint. Cities that want cooler streets should count the trees that are alive after five years, not the holes dug in one morning.",
+    "level": "exam",
+    "rules": [
+     "Main idea",
+     "What is this line doing?"
+    ]
+   },
+   {
+    "question": "Which option best states the main idea of the passage?",
+    "options": [
+     "New goods have become cheaper today because companies glue them shut",
+     "New rules will soon bring back the old repair streets everywhere",
+     "Repair has become rare, and this has costs we do not see at once",
+     "Broken radios and watches were once mended in most Indian towns"
+    ],
+    "answer": 2,
+    "why": "The passage covers the change, its reasons and its hidden costs. The mended radios are only the opening detail, and the passage says that the rules will not bring back the old streets.",
+    "passage": "Until a few decades ago, most Indian towns had a street where almost anything could be mended: radios, watches, umbrellas, pressure cookers. A broken fan was a small problem, not a reason to go shopping. Many of those shops have closed. New goods have become cheaper, while spare parts are harder to find, and some gadgets are glued shut so that they cannot be opened at all. For the buyer, replacing an item often costs little more than fixing it. The real cost appears elsewhere. Old phones and chargers pile up as waste, and useful skills vanish when young people see no living in them. Some governments have begun to ask companies to sell parts and share repair manuals. Such rules will not bring back the old streets, but they may give people a choice that they have slowly lost: to keep the things they own.",
+    "level": "exam",
+    "rules": [
+     "Main idea",
+     "Too narrow or too wide"
+    ]
+   },
+   {
+    "question": "Which is the best title for the passage?",
+    "options": [
+     "The Choice to Repair",
+     "The History of Indian Towns",
+     "Cheaper Goods, Happier Buyers",
+     "How to Mend a Fan"
+    ],
+    "answer": 0,
+    "why": "The passage ends with “a choice that they have slowly lost”. It gives no steps for mending a fan, and a history of towns is much too wide.",
+    "passage": "Until a few decades ago, most Indian towns had a street where almost anything could be mended: radios, watches, umbrellas, pressure cookers. A broken fan was a small problem, not a reason to go shopping. Many of those shops have closed. New goods have become cheaper, while spare parts are harder to find, and some gadgets are glued shut so that they cannot be opened at all. For the buyer, replacing an item often costs little more than fixing it. The real cost appears elsewhere. Old phones and chargers pile up as waste, and useful skills vanish when young people see no living in them. Some governments have begun to ask companies to sell parts and share repair manuals. Such rules will not bring back the old streets, but they may give people a choice that they have slowly lost: to keep the things they own.",
+    "level": "exam",
+    "rules": [
+     "Too narrow or too wide"
+    ]
+   },
+   {
+    "question": "How is the passage organised?",
+    "options": [
+     "Two opposite opinions, followed by a vote for one",
+     "A personal story, followed by a lesson for children",
+     "A change, its reasons, its costs and a possible response",
+     "A problem, followed by two solutions that have failed"
+    ],
+    "answer": 2,
+    "why": "Shops closed (change), goods became cheap and parts rare (reasons), waste and lost skills (costs), and new rules (response). The rules have not failed; they “may” help.",
+    "passage": "Until a few decades ago, most Indian towns had a street where almost anything could be mended: radios, watches, umbrellas, pressure cookers. A broken fan was a small problem, not a reason to go shopping. Many of those shops have closed. New goods have become cheaper, while spare parts are harder to find, and some gadgets are glued shut so that they cannot be opened at all. For the buyer, replacing an item often costs little more than fixing it. The real cost appears elsewhere. Old phones and chargers pile up as waste, and useful skills vanish when young people see no living in them. Some governments have begun to ask companies to sell parts and share repair manuals. Such rules will not bring back the old streets, but they may give people a choice that they have slowly lost: to keep the things they own.",
+    "level": "exam",
+    "rules": [
+     "What is this line doing?"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "reading-comprehension",
+  "slug": "details",
+  "title": "Facts and details",
+  "formulas": [
+   {
+    "label": "Detail",
+    "text": "Can be pointed to in the text"
+   },
+   {
+    "label": "Small words decide",
+    "text": "only, until, except, also, not, once: these words change the answer"
+   },
+   {
+    "label": "NOT questions",
+    "text": "Tick every option that you find in the text; the one left over is the answer"
+   }
+  ],
+  "example": {
+   "question": "“The clinic opens at 9 am and closes at 5 pm, but on Saturdays it closes at noon.” How long is it open on a Saturday?",
+   "steps": [
+    "Opening time is 9 am on every day.",
+    "The word “but” changes the closing time on Saturday to noon.",
+    "From 9 am to 12 noon is three hours."
+   ],
+   "answer": "Three hours",
+   "rules": [
+    "Detail",
+    "Small words decide"
+   ]
+  },
+  "questions": [
+   {
+    "question": "When was the PIN introduced?",
+    "options": [
+     "15 August 1947",
+     "26 January 1972",
+     "26 January 1950",
+     "15 August 1972"
+    ],
+    "answer": 3,
+    "why": "The passage says: “introduced on 15 August 1972”. The wrong dates are famous ones or have only one part right.",
+    "passage": "Before 1972, a letter in India could easily go astray. Many towns had similar names, addresses were written in several languages, and the handwriting was not always clear. A sorter who misread one word might send a letter to the wrong state. The Postal Index Number, or PIN, was introduced on 15 August 1972 to solve this problem. It was the work of Shriram Bhikaji Velankar, then a senior official in the communications ministry. Every PIN has six digits. The first shows the region, the second the sub-region, and the third the sorting district. The last three point to a particular post office. There are nine regions: eight cover parts of the country, and the ninth is kept for the army. The code does not replace the address, since the postman still needs the house and the street. It simply makes sure that the letter reaches the right post office first.",
+    "rules": [
+     "Detail"
+    ]
+   },
+   {
+    "question": "What do the last three digits of a PIN show?",
+    "options": [
+     "The region of the country",
+     "The house and the street",
+     "A particular post office",
+     "The sorting district"
+    ],
+    "answer": 2,
+    "why": "The text says that they “point to a particular post office”. The sorting district is shown by the third digit.",
+    "passage": "Before 1972, a letter in India could easily go astray. Many towns had similar names, addresses were written in several languages, and the handwriting was not always clear. A sorter who misread one word might send a letter to the wrong state. The Postal Index Number, or PIN, was introduced on 15 August 1972 to solve this problem. It was the work of Shriram Bhikaji Velankar, then a senior official in the communications ministry. Every PIN has six digits. The first shows the region, the second the sub-region, and the third the sorting district. The last three point to a particular post office. There are nine regions: eight cover parts of the country, and the ninth is kept for the army. The code does not replace the address, since the postman still needs the house and the street. It simply makes sure that the letter reaches the right post office first.",
+    "rules": [
+     "Detail"
+    ]
+   },
+   {
+    "question": "How many of the regions cover parts of the country?",
+    "options": [
+     "Nine",
+     "Three",
+     "Eight",
+     "Six"
+    ],
+    "answer": 2,
+    "why": "There are nine regions in all, but the ninth is kept for the army. So eight cover parts of the country.",
+    "passage": "Before 1972, a letter in India could easily go astray. Many towns had similar names, addresses were written in several languages, and the handwriting was not always clear. A sorter who misread one word might send a letter to the wrong state. The Postal Index Number, or PIN, was introduced on 15 August 1972 to solve this problem. It was the work of Shriram Bhikaji Velankar, then a senior official in the communications ministry. Every PIN has six digits. The first shows the region, the second the sub-region, and the third the sorting district. The last three point to a particular post office. There are nine regions: eight cover parts of the country, and the ninth is kept for the army. The code does not replace the address, since the postman still needs the house and the street. It simply makes sure that the letter reaches the right post office first.",
+    "rules": [
+     "Detail",
+     "Small words decide"
+    ]
+   },
+   {
+    "question": "Which of these is NOT given as a reason why letters went astray?",
+    "options": [
+     "The handwriting was not always clear",
+     "The postmen did not know the streets",
+     "Several languages were used",
+     "Many towns had similar names"
+    ],
+    "answer": 1,
+    "why": "The second sentence gives the other three reasons. Nothing is said about postmen who did not know the streets.",
+    "passage": "Before 1972, a letter in India could easily go astray. Many towns had similar names, addresses were written in several languages, and the handwriting was not always clear. A sorter who misread one word might send a letter to the wrong state. The Postal Index Number, or PIN, was introduced on 15 August 1972 to solve this problem. It was the work of Shriram Bhikaji Velankar, then a senior official in the communications ministry. Every PIN has six digits. The first shows the region, the second the sub-region, and the third the sorting district. The last three point to a particular post office. There are nine regions: eight cover parts of the country, and the ninth is kept for the army. The code does not replace the address, since the postman still needs the house and the street. It simply makes sure that the letter reaches the right post office first.",
+    "rules": [
+     "NOT questions"
+    ]
+   },
+   {
+    "question": "Why did Dr Mahalanabis decide to use the drink?",
+    "options": [
+     "The relatives were afraid of needles",
+     "The supply of saline was running low",
+     "The saline was making patients worse",
+     "The doctors had asked for a new test"
+    ],
+    "answer": 1,
+    "why": "“The saline began to run out” comes just before his decision. The passage never says that saline did harm or that anyone was afraid.",
+    "passage": "In 1971, millions of people fleeing the war in what is now Bangladesh crossed into India, and cholera spread quickly through the crowded camps. Cholera kills mainly by draining the body of water and salts. The standard treatment then was saline, given through a needle into a vein by trained staff. At a camp hospital in Bangaon, the saline began to run out. Dr Dilip Mahalanabis decided to use something simpler: a drink of water, salt, glucose and baking soda. It was mixed in large drums, and relatives gave it to the patients cup by cup. Doctors had tested such drinks before, but mostly under close watch, and many doubted that untrained people could manage it. The death rate among his patients dropped sharply. The sugar in the drink is not there mainly for energy or taste. It helps the gut absorb salt, and water follows the salt. Packets of a similar mix are now sold in chemists’ shops almost everywhere.",
+    "level": "exam",
+    "rules": [
+     "Detail"
+    ]
+   },
+   {
+    "question": "According to the passage, what is the main job of the sugar in the drink?",
+    "options": [
+     "It kills the germs of cholera",
+     "It helps the gut take in salt",
+     "It gives energy to weak patients",
+     "It hides the taste of the salt"
+    ],
+    "answer": 1,
+    "why": "The text says that it “helps the gut absorb salt”. Energy and taste are named only to say that they are not the main reason.",
+    "passage": "In 1971, millions of people fleeing the war in what is now Bangladesh crossed into India, and cholera spread quickly through the crowded camps. Cholera kills mainly by draining the body of water and salts. The standard treatment then was saline, given through a needle into a vein by trained staff. At a camp hospital in Bangaon, the saline began to run out. Dr Dilip Mahalanabis decided to use something simpler: a drink of water, salt, glucose and baking soda. It was mixed in large drums, and relatives gave it to the patients cup by cup. Doctors had tested such drinks before, but mostly under close watch, and many doubted that untrained people could manage it. The death rate among his patients dropped sharply. The sugar in the drink is not there mainly for energy or taste. It helps the gut absorb salt, and water follows the salt. Packets of a similar mix are now sold in chemists’ shops almost everywhere.",
+    "level": "exam",
+    "rules": [
+     "Detail",
+     "Small words decide"
+    ]
+   },
+   {
+    "question": "Which statement is true according to the passage?",
+    "options": [
+     "The drink was given through a needle into a vein",
+     "Family members gave the drink to the patients",
+     "Most doctors were sure that the plan would work",
+     "No doctor had tested such a drink before 1971"
+    ],
+    "answer": 1,
+    "why": "“Relatives gave it to the patients cup by cup.” Saline, not the drink, went through a needle. Such drinks had been tested before, and many doctors had doubts.",
+    "passage": "In 1971, millions of people fleeing the war in what is now Bangladesh crossed into India, and cholera spread quickly through the crowded camps. Cholera kills mainly by draining the body of water and salts. The standard treatment then was saline, given through a needle into a vein by trained staff. At a camp hospital in Bangaon, the saline began to run out. Dr Dilip Mahalanabis decided to use something simpler: a drink of water, salt, glucose and baking soda. It was mixed in large drums, and relatives gave it to the patients cup by cup. Doctors had tested such drinks before, but mostly under close watch, and many doubted that untrained people could manage it. The death rate among his patients dropped sharply. The sugar in the drink is not there mainly for energy or taste. It helps the gut absorb salt, and water follows the salt. Packets of a similar mix are now sold in chemists’ shops almost everywhere.",
+    "level": "exam",
+    "rules": [
+     "Detail"
+    ]
+   },
+   {
+    "question": "In May, Meera pays ₹320 for a taxi during a work trip. What must she add to her claim for it?",
+    "options": [
+     "Nothing at all",
+     "The taxi bill",
+     "A short note only",
+     "A paper claim form"
+    ],
+    "answer": 1,
+    "why": "A note is enough for amounts up to ₹500, “except for taxis, which always need a bill”. The small amount is the trap.",
+    "passage": "To: All staff\nSubject: Changes to travel claims\nFrom 1 April, travel claims will be made only through the staff app. Paper forms will be accepted until 15 April, but only for trips that ended before 1 April. Claims in the app must be entered within ten working days of the end of a trip, not the start. A photo of the bill is needed for any single expense above ₹500. For smaller amounts, a short note is enough, except for taxis, which always need a bill. Team leads will approve claims up to ₹10,000. Anything higher also needs the approval of the department head, and this can add about three days. Approved claims are paid with the next salary. If a claim is rejected, the app will show the reason, and the claim may be corrected and sent again once. Staff who travel with a client should not claim meals that the client has paid for.",
+    "level": "exam",
+    "rules": [
+     "Small words decide"
+    ]
+   },
+   {
+    "question": "Anand enters a claim of ₹12,500 in the app. Who has to approve it?",
+    "options": [
+     "The accounts team and the department head",
+     "The department head, but not his team lead",
+     "His team lead and the department head",
+     "His team lead, but not the department head"
+    ],
+    "answer": 2,
+    "why": "Above ₹10,000, a claim “also needs” the department head. “Also” means in addition to the team lead, not in place of the team lead.",
+    "passage": "To: All staff\nSubject: Changes to travel claims\nFrom 1 April, travel claims will be made only through the staff app. Paper forms will be accepted until 15 April, but only for trips that ended before 1 April. Claims in the app must be entered within ten working days of the end of a trip, not the start. A photo of the bill is needed for any single expense above ₹500. For smaller amounts, a short note is enough, except for taxis, which always need a bill. Team leads will approve claims up to ₹10,000. Anything higher also needs the approval of the department head, and this can add about three days. Approved claims are paid with the next salary. If a claim is rejected, the app will show the reason, and the claim may be corrected and sent again once. Staff who travel with a client should not claim meals that the client has paid for.",
+    "level": "exam",
+    "rules": [
+     "Small words decide",
+     "Detail"
+    ]
+   },
+   {
+    "question": "Which statement is correct according to the notice?",
+    "options": [
+     "A rejected claim can be sent again one time",
+     "Paper forms for any trip are accepted until 15 April",
+     "The ten days are counted from the start of a trip",
+     "Approved claims are paid within three days"
+    ],
+    "answer": 0,
+    "why": "The claim “may be corrected and sent again once”. The ten days start at the end of a trip, payment comes with the next salary, and paper forms are only for trips that ended before 1 April.",
+    "passage": "To: All staff\nSubject: Changes to travel claims\nFrom 1 April, travel claims will be made only through the staff app. Paper forms will be accepted until 15 April, but only for trips that ended before 1 April. Claims in the app must be entered within ten working days of the end of a trip, not the start. A photo of the bill is needed for any single expense above ₹500. For smaller amounts, a short note is enough, except for taxis, which always need a bill. Team leads will approve claims up to ₹10,000. Anything higher also needs the approval of the department head, and this can add about three days. Approved claims are paid with the next salary. If a claim is rejected, the app will show the reason, and the claim may be corrected and sent again once. Staff who travel with a client should not claim meals that the client has paid for.",
+    "level": "exam",
+    "rules": [
+     "Small words decide"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "reading-comprehension",
+  "slug": "inference",
+  "title": "Inference and tone",
+  "formulas": [
+   {
+    "label": "Inference",
+    "text": "Must follow from the text; “could be true” is not enough"
+   },
+   {
+    "label": "Tone of the author",
+    "text": "Collect the feeling words: do they praise, blame, doubt or make fun?"
+   },
+   {
+    "label": "Why this example?",
+    "text": "An example proves the sentence just before or after it"
+   }
+  ],
+  "example": {
+   "question": "“The clerk looked at the clock, sighed and picked up the next form.” What can we infer about the clerk?",
+   "steps": [
+    "He looks at the clock, so he is thinking about the time.",
+    "A sigh shows that he is tired or bored.",
+    "The text does not say that he is angry or ill, so we stop there."
+   ],
+   "answer": "He wants the working day to end",
+   "rules": [
+    "Inference"
+   ]
+  },
+  "questions": [
+   {
+    "question": "What can be inferred about the textbooks in the online store?",
+    "options": [
+     "They were sold only to schools",
+     "They were older editions",
+     "They cost less than Iqbal’s",
+     "They reached buyers late"
+    ],
+    "answer": 2,
+    "why": "Iqbal “did not try to match the online prices, because he knew that he could not”. So the online prices were lower.",
+    "passage": "When an online store began delivering to the town, everyone expected Iqbal’s bookshop to close. For a few months, it looked as if they were right. Sales of textbooks, which had always paid his rent, fell by half. Iqbal did not try to match the online prices, because he knew that he could not. Instead, he cleared the textbook shelves, put in two long tables and let students read for as long as they liked, free of charge. He also kept a notebook in which visitors wrote the names of books they wanted. By the end of the year, the tables were full every evening, and many of those who came to read went home with a novel. The rent is still paid on time, although it is no longer textbooks that pay it. When the online store’s delivery man has a free hour, he can often be found at the second table, lost in a detective story.",
+    "rules": [
+     "Inference"
+    ]
+   },
+   {
+    "question": "What most likely pays the rent of the bookshop now?",
+    "options": [
+     "Sales of textbooks",
+     "Sales of novels",
+     "Fees for using the tables",
+     "Money from the online store"
+    ],
+    "answer": 1,
+    "why": "Many visitors “went home with a novel”, and “it is no longer textbooks” that pay the rent. Reading at the tables is free of charge.",
+    "passage": "When an online store began delivering to the town, everyone expected Iqbal’s bookshop to close. For a few months, it looked as if they were right. Sales of textbooks, which had always paid his rent, fell by half. Iqbal did not try to match the online prices, because he knew that he could not. Instead, he cleared the textbook shelves, put in two long tables and let students read for as long as they liked, free of charge. He also kept a notebook in which visitors wrote the names of books they wanted. By the end of the year, the tables were full every evening, and many of those who came to read went home with a novel. The rent is still paid on time, although it is no longer textbooks that pay it. When the online store’s delivery man has a free hour, he can often be found at the second table, lost in a detective story.",
+    "rules": [
+     "Inference"
+    ]
+   },
+   {
+    "question": "What does the last sentence suggest?",
+    "options": [
+     "The online store now sells detective stories",
+     "Iqbal has hired the delivery man",
+     "The delivery man has lost his job",
+     "Even the rival’s worker enjoys the shop"
+    ],
+    "answer": 3,
+    "why": "The man still delivers for the online store and comes only in a free hour. He is there to read, so the shop attracts even him.",
+    "passage": "When an online store began delivering to the town, everyone expected Iqbal’s bookshop to close. For a few months, it looked as if they were right. Sales of textbooks, which had always paid his rent, fell by half. Iqbal did not try to match the online prices, because he knew that he could not. Instead, he cleared the textbook shelves, put in two long tables and let students read for as long as they liked, free of charge. He also kept a notebook in which visitors wrote the names of books they wanted. By the end of the year, the tables were full every evening, and many of those who came to read went home with a novel. The rent is still paid on time, although it is no longer textbooks that pay it. When the online store’s delivery man has a free hour, he can often be found at the second table, lost in a detective story.",
+    "rules": [
+     "Inference",
+     "Why this example?"
+    ]
+   },
+   {
+    "question": "What is the author’s tone towards Iqbal?",
+    "options": [
+     "Doubtful",
+     "Admiring",
+     "Critical",
+     "Pitying"
+    ],
+    "answer": 1,
+    "why": "The story shows a man who finds a clever answer and succeeds. “Full every evening” and “paid on time” are words of praise. Pity would fit only if he had failed.",
+    "passage": "When an online store began delivering to the town, everyone expected Iqbal’s bookshop to close. For a few months, it looked as if they were right. Sales of textbooks, which had always paid his rent, fell by half. Iqbal did not try to match the online prices, because he knew that he could not. Instead, he cleared the textbook shelves, put in two long tables and let students read for as long as they liked, free of charge. He also kept a notebook in which visitors wrote the names of books they wanted. By the end of the year, the tables were full every evening, and many of those who came to read went home with a novel. The rent is still paid on time, although it is no longer textbooks that pay it. When the online store’s delivery man has a free hour, he can often be found at the second table, lost in a detective story.",
+    "rules": [
+     "Tone of the author"
+    ]
+   },
+   {
+    "question": "What can be inferred about the sleep readings of most bands?",
+    "options": [
+     "They can be wrong when a person lies awake without moving",
+     "They are correct only for people who walk a lot by day",
+     "They are more exact than the tests that a doctor can do",
+     "They always show less sleep than the person really had"
+    ],
+    "answer": 0,
+    "why": "A person who “lies still and worries” may be told that she slept well, so the reading is wrong in that case. The word “always” is not supported by the text.",
+    "passage": "Fitness bands have become a popular birthday gift. They count steps, measure sleep and buzz when the wearer has been sitting for too long. For some people, this is exactly the push they need. A person who had no idea how little she walked may begin to take the stairs. The trouble starts when the number becomes the goal. A wearer who walks around the bed at midnight to complete a target has gained a tick on a screen and lost half an hour of sleep. Nor are the readings as exact as they look. Most bands estimate sleep from movement and heart rate, so a person who lies still and worries may be told that she has slept well. None of this makes the devices useless. A bathroom scale is not useless because it cannot measure happiness. It only means that the band should be treated as a helpful friend, not as a doctor.",
+    "level": "exam",
+    "rules": [
+     "Inference"
+    ]
+   },
+   {
+    "question": "What does the example of the wearer who walks around the bed at midnight show?",
+    "options": [
+     "Walking at night is better than walking by day",
+     "Half an hour of sleep makes little difference",
+     "Bands should be switched off before bedtime",
+     "Chasing a target can defeat its purpose"
+    ],
+    "answer": 3,
+    "why": "The line before it says: “The trouble starts when the number becomes the goal.” The wearer gains a tick but loses sleep, so her health does not improve.",
+    "passage": "Fitness bands have become a popular birthday gift. They count steps, measure sleep and buzz when the wearer has been sitting for too long. For some people, this is exactly the push they need. A person who had no idea how little she walked may begin to take the stairs. The trouble starts when the number becomes the goal. A wearer who walks around the bed at midnight to complete a target has gained a tick on a screen and lost half an hour of sleep. Nor are the readings as exact as they look. Most bands estimate sleep from movement and heart rate, so a person who lies still and worries may be told that she has slept well. None of this makes the devices useless. A bathroom scale is not useless because it cannot measure happiness. It only means that the band should be treated as a helpful friend, not as a doctor.",
+    "level": "exam",
+    "rules": [
+     "Why this example?"
+    ]
+   },
+   {
+    "question": "Which option best describes the author’s attitude to fitness bands?",
+    "options": [
+     "Indifferent: it does not matter who uses them",
+     "Balanced: they help, but they have limits",
+     "Enthusiastic: everybody should wear one",
+     "Hostile: they are a waste of money"
+    ],
+    "answer": 1,
+    "why": "“Exactly the push they need” is praise, and “not as a doctor” is a limit. The author clearly says that the devices are not useless.",
+    "passage": "Fitness bands have become a popular birthday gift. They count steps, measure sleep and buzz when the wearer has been sitting for too long. For some people, this is exactly the push they need. A person who had no idea how little she walked may begin to take the stairs. The trouble starts when the number becomes the goal. A wearer who walks around the bed at midnight to complete a target has gained a tick on a screen and lost half an hour of sleep. Nor are the readings as exact as they look. Most bands estimate sleep from movement and heart rate, so a person who lies still and worries may be told that she has slept well. None of this makes the devices useless. A bathroom scale is not useless because it cannot measure happiness. It only means that the band should be treated as a helpful friend, not as a doctor.",
+    "level": "exam",
+    "rules": [
+     "Tone of the author"
+    ]
+   },
+   {
+    "question": "Why was a meeting room often booked by one person with a laptop?",
+    "options": [
+     "Clients had started to visit the office every day",
+     "The firm had bought too few desks for its staff",
+     "The network did not work well at the open desks",
+     "People were looking for a quiet place to work"
+    ],
+    "answer": 3,
+    "why": "The passage speaks of noise and headphones just before this. A room with a door is the quiet place that was missing. Desks, clients and the network are never mentioned as problems.",
+    "passage": "Last year, the management of a software firm removed every wall in its office. Open space, the announcement said, would lead to open minds. Ideas would flow from desk to desk. What flowed was mostly noise. Within a month, large headphones had appeared on nearly every head, and people who sat an arm’s length apart were sending each other messages instead of speaking. The three small meeting rooms, which nobody had fought over before, were booked from morning to evening, often by one person with a laptop. The management studied these facts with great care and then announced its solution: a set of tall screens, each about the height of a wall, to be placed between the desks. The staff have welcomed them. The firm’s newsletter describes the screens as a bold new idea.",
+    "level": "exam",
+    "rules": [
+     "Inference"
+    ]
+   },
+   {
+    "question": "What does the passage suggest about the tall screens?",
+    "options": [
+     "They bring back much of what the firm had removed",
+     "They were first suggested by members of the staff",
+     "They will soon be replaced by real walls again",
+     "They have made the office noisier than before"
+    ],
+    "answer": 0,
+    "why": "Each screen is “about the height of a wall” and stands between desks, so it does the work of the old walls. The management, not the staff, announced them.",
+    "passage": "Last year, the management of a software firm removed every wall in its office. Open space, the announcement said, would lead to open minds. Ideas would flow from desk to desk. What flowed was mostly noise. Within a month, large headphones had appeared on nearly every head, and people who sat an arm’s length apart were sending each other messages instead of speaking. The three small meeting rooms, which nobody had fought over before, were booked from morning to evening, often by one person with a laptop. The management studied these facts with great care and then announced its solution: a set of tall screens, each about the height of a wall, to be placed between the desks. The staff have welcomed them. The firm’s newsletter describes the screens as a bold new idea.",
+    "level": "exam",
+    "rules": [
+     "Inference"
+    ]
+   },
+   {
+    "question": "Which word best describes the tone of the passage?",
+    "options": [
+     "Bitterly angry",
+     "Gently mocking",
+     "Openly grateful",
+     "Deeply worried"
+    ],
+    "answer": 1,
+    "why": "The firm removes walls, adds screens as high as walls and calls this “a bold new idea”. The author is smiling at it. No word in the text is strong enough for “bitterly angry”.",
+    "passage": "Last year, the management of a software firm removed every wall in its office. Open space, the announcement said, would lead to open minds. Ideas would flow from desk to desk. What flowed was mostly noise. Within a month, large headphones had appeared on nearly every head, and people who sat an arm’s length apart were sending each other messages instead of speaking. The three small meeting rooms, which nobody had fought over before, were booked from morning to evening, often by one person with a laptop. The management studied these facts with great care and then announced its solution: a set of tall screens, each about the height of a wall, to be placed between the desks. The staff have welcomed them. The firm’s newsletter describes the screens as a bold new idea.",
+    "level": "exam",
+    "rules": [
+     "Tone of the author"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "reading-comprehension",
+  "slug": "words-context",
+  "title": "Words in the passage",
+  "formulas": [
+   {
+    "label": "Word meaning",
+    "text": "Replace the word with each option and reread the sentence"
+   },
+   {
+    "label": "Clues nearby",
+    "text": "The sentence before or after often explains the word"
+   },
+   {
+    "label": "What does it point to?",
+    "text": "Go back to the nearest noun that makes sense, and put it in place of the pronoun"
+   }
+  ],
+  "example": {
+   "question": "“The committee will table the report on Friday, and members can discuss it then.” What does “table” mean here?",
+   "steps": [
+    "“Table” is a verb here, so it is not furniture.",
+    "The members can discuss the report on Friday, so somebody must bring it to them.",
+    "Put “present” in its place: “will present the report”. It fits."
+   ],
+   "answer": "present",
+   "rules": [
+    "Word meaning",
+    "Clues nearby"
+   ]
+  },
+  "questions": [
+   {
+    "question": "In the passage, “let” in “let cheaply to servants” means",
+    "options": [
+     "sold off",
+     "rented out",
+     "allowed",
+     "left empty"
+    ],
+    "answer": 1,
+    "why": "Put it in the sentence: “The top floors were rented out cheaply to servants.” The word “tenants” later shows that people paid rent. “Allowed” is the usual meaning of “let”, but it does not fit here.",
+    "passage": "In the early nineteenth century, the best rooms in a city building were near the ground. Nobody with money wanted to climb six flights of stairs, so the top floors were let cheaply to servants and poor students. Lifts existed, but people did not trust them, because a snapped rope meant a deadly fall. In 1854, an American, Elisha Otis, gave a bold demonstration in New York. He stood on a raised platform and had the rope cut. The platform dropped a few inches and stopped, held by a brake that he had designed. Safe lifts slowly turned the old order upside down. Rich tenants moved up to enjoy the light, the quiet and the view, and the top floor became the most sought-after address in the building. The lift also changed the shape of cities. Without it, there would be little point in building upwards at all.",
+    "rules": [
+     "Word meaning"
+    ]
+   },
+   {
+    "question": "In the passage, “bold” is closest in meaning to",
+    "options": [
+     "rude",
+     "secret",
+     "daring",
+     "careless"
+    ],
+    "answer": 2,
+    "why": "He stood on the platform and had the rope cut, which needs courage. He was not careless, because he had designed a brake first.",
+    "passage": "In the early nineteenth century, the best rooms in a city building were near the ground. Nobody with money wanted to climb six flights of stairs, so the top floors were let cheaply to servants and poor students. Lifts existed, but people did not trust them, because a snapped rope meant a deadly fall. In 1854, an American, Elisha Otis, gave a bold demonstration in New York. He stood on a raised platform and had the rope cut. The platform dropped a few inches and stopped, held by a brake that he had designed. Safe lifts slowly turned the old order upside down. Rich tenants moved up to enjoy the light, the quiet and the view, and the top floor became the most sought-after address in the building. The lift also changed the shape of cities. Without it, there would be little point in building upwards at all.",
+    "rules": [
+     "Clues nearby"
+    ]
+   },
+   {
+    "question": "In the passage, “sought-after” means",
+    "options": [
+     "wanted by many people",
+     "difficult to find",
+     "built most recently",
+     "seen from far away"
+    ],
+    "answer": 0,
+    "why": "Rich tenants moved up for the light, the quiet and the view, so many people wanted the top floor.",
+    "passage": "In the early nineteenth century, the best rooms in a city building were near the ground. Nobody with money wanted to climb six flights of stairs, so the top floors were let cheaply to servants and poor students. Lifts existed, but people did not trust them, because a snapped rope meant a deadly fall. In 1854, an American, Elisha Otis, gave a bold demonstration in New York. He stood on a raised platform and had the rope cut. The platform dropped a few inches and stopped, held by a brake that he had designed. Safe lifts slowly turned the old order upside down. Rich tenants moved up to enjoy the light, the quiet and the view, and the top floor became the most sought-after address in the building. The lift also changed the shape of cities. Without it, there would be little point in building upwards at all.",
+    "rules": [
+     "Clues nearby"
+    ]
+   },
+   {
+    "question": "In the last sentence, “it” refers to",
+    "options": [
+     "the lift",
+     "the view",
+     "the top floor",
+     "the city"
+    ],
+    "answer": 0,
+    "why": "Test it: “Without the lift, there would be little point in building upwards.” The sentence before it is about the lift.",
+    "passage": "In the early nineteenth century, the best rooms in a city building were near the ground. Nobody with money wanted to climb six flights of stairs, so the top floors were let cheaply to servants and poor students. Lifts existed, but people did not trust them, because a snapped rope meant a deadly fall. In 1854, an American, Elisha Otis, gave a bold demonstration in New York. He stood on a raised platform and had the rope cut. The platform dropped a few inches and stopped, held by a brake that he had designed. Safe lifts slowly turned the old order upside down. Rich tenants moved up to enjoy the light, the quiet and the view, and the top floor became the most sought-after address in the building. The lift also changed the shape of cities. Without it, there would be little point in building upwards at all.",
+    "rules": [
+     "What does it point to?"
+    ]
+   },
+   {
+    "question": "In the passage, “spares” is closest in meaning to",
+    "options": [
+     "gives away",
+     "saves up",
+     "charges",
+     "protects"
+    ],
+    "answer": 3,
+    "why": "Makers defend the smaller packet, so they must be saying that it helps poor families: it protects them from a sudden jump in price. We “save up” or “give away” spare money, but that is another meaning.",
+    "passage": "Shoppers notice when a price rises. They are far less likely to notice when a packet shrinks. This is why a maker who faces higher costs may leave the price of a biscuit packet at ₹10 and quietly take out one biscuit. The practice has earned an ugly name, shrinkflation. Makers argue that the label gives the correct weight, and that a smaller packet spares poor families from a sudden jump in price. Critics are not moved by this argument. In their view, a change that is printed only in tiny letters on the back is meant to be missed. A fair company, they say, would announce the new weight on the front as loudly as it once announced free gifts. Until that happens, the best defence is a dull one: ignore the picture, turn the packet over and compare the price of every hundred grams.",
+    "level": "exam",
+    "rules": [
+     "Word meaning"
+    ]
+   },
+   {
+    "question": "In the passage, “not moved by this argument” means that the critics are",
+    "options": [
+     "not aware of it",
+     "not harmed by it",
+     "not persuaded by it",
+     "not slowed down by it"
+    ],
+    "answer": 2,
+    "why": "The next sentence gives their own view, which is against the makers. So they know the argument, but it does not change their minds.",
+    "passage": "Shoppers notice when a price rises. They are far less likely to notice when a packet shrinks. This is why a maker who faces higher costs may leave the price of a biscuit packet at ₹10 and quietly take out one biscuit. The practice has earned an ugly name, shrinkflation. Makers argue that the label gives the correct weight, and that a smaller packet spares poor families from a sudden jump in price. Critics are not moved by this argument. In their view, a change that is printed only in tiny letters on the back is meant to be missed. A fair company, they say, would announce the new weight on the front as loudly as it once announced free gifts. Until that happens, the best defence is a dull one: ignore the picture, turn the packet over and compare the price of every hundred grams.",
+    "level": "exam",
+    "rules": [
+     "Clues nearby"
+    ]
+   },
+   {
+    "question": "The author calls the best defence “a dull one”. Here, “dull” means",
+    "options": [
+     "not exciting",
+     "not clever",
+     "not bright",
+     "not sharp"
+    ],
+    "answer": 0,
+    "why": "Turning a packet over and comparing prices is useful but boring. “Not sharp” is the meaning for a knife, and “not bright” is for a colour.",
+    "passage": "Shoppers notice when a price rises. They are far less likely to notice when a packet shrinks. This is why a maker who faces higher costs may leave the price of a biscuit packet at ₹10 and quietly take out one biscuit. The practice has earned an ugly name, shrinkflation. Makers argue that the label gives the correct weight, and that a smaller packet spares poor families from a sudden jump in price. Critics are not moved by this argument. In their view, a change that is printed only in tiny letters on the back is meant to be missed. A fair company, they say, would announce the new weight on the front as loudly as it once announced free gifts. Until that happens, the best defence is a dull one: ignore the picture, turn the packet over and compare the price of every hundred grams.",
+    "level": "exam",
+    "rules": [
+     "Word meaning",
+     "Clues nearby"
+    ]
+   },
+   {
+    "question": "In “a healthy belt of mangroves”, the word “belt” means a",
+    "options": [
+     "strap",
+     "blow",
+     "strip",
+     "buckle"
+    ],
+    "answer": 2,
+    "why": "Put it in the sentence: “a healthy strip of mangroves” along the shore. A strap or a buckle belongs to the belt that we wear, so it does not fit a forest.",
+    "passage": "Seen from a boat, a mangrove forest looks like a mess: grey mud, crooked trunks and roots that stick up into the air like fingers. For years, planners treated such land as waste and cleared it for ports, shrimp farms and housing. The roots, however, do a job that concrete walls struggle to match. They break the force of the waves, trap mud and so hold the shore together. Behind a healthy belt of mangroves, a storm wave arrives with less power. The forest is also a nursery, where young fish and crabs hide until they are big enough for the open sea. When the trees go, fishing families feel the loss first. Replanting is possible, but it is not a matter of pushing seedlings into any patch of mud. The tide must reach them for the right number of hours, or they will drown or dry out. Protecting what already stands is cheaper than starting afresh.",
+    "level": "exam",
+    "rules": [
+     "Word meaning"
+    ]
+   },
+   {
+    "question": "Why does the author call the forest “a nursery”?",
+    "options": [
+     "Sick fish and crabs are treated there",
+     "Small children are looked after there",
+     "Seedlings are grown there to be sold",
+     "Young sea animals grow there in safety"
+    ],
+    "answer": 3,
+    "why": "The same sentence explains it: young fish and crabs hide there until they are big enough. A shop for young plants is the usual meaning, so it is the trap.",
+    "passage": "Seen from a boat, a mangrove forest looks like a mess: grey mud, crooked trunks and roots that stick up into the air like fingers. For years, planners treated such land as waste and cleared it for ports, shrimp farms and housing. The roots, however, do a job that concrete walls struggle to match. They break the force of the waves, trap mud and so hold the shore together. Behind a healthy belt of mangroves, a storm wave arrives with less power. The forest is also a nursery, where young fish and crabs hide until they are big enough for the open sea. When the trees go, fishing families feel the loss first. Replanting is possible, but it is not a matter of pushing seedlings into any patch of mud. The tide must reach them for the right number of hours, or they will drown or dry out. Protecting what already stands is cheaper than starting afresh.",
+    "level": "exam",
+    "rules": [
+     "Clues nearby"
+    ]
+   },
+   {
+    "question": "In “The tide must reach them”, the word “them” refers to",
+    "options": [
+     "the fish and crabs",
+     "the fishing families",
+     "the patches of mud",
+     "the seedlings"
+    ],
+    "answer": 3,
+    "why": "The sentence before it is about pushing seedlings into the mud, and the same “they” may “drown or dry out”. Mud cannot drown.",
+    "passage": "Seen from a boat, a mangrove forest looks like a mess: grey mud, crooked trunks and roots that stick up into the air like fingers. For years, planners treated such land as waste and cleared it for ports, shrimp farms and housing. The roots, however, do a job that concrete walls struggle to match. They break the force of the waves, trap mud and so hold the shore together. Behind a healthy belt of mangroves, a storm wave arrives with less power. The forest is also a nursery, where young fish and crabs hide until they are big enough for the open sea. When the trees go, fishing families feel the loss first. Replanting is possible, but it is not a matter of pushing seedlings into any patch of mud. The tide must reach them for the right number of hours, or they will drown or dry out. Protecting what already stands is cheaper than starting afresh.",
+    "level": "exam",
+    "rules": [
+     "What does it point to?"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "para-jumbles",
+  "slug": "four-sentences",
+  "title": "Four sentences",
+  "formulas": [
+   {
+    "label": "Opening line",
+    "text": "Introduces a person or idea. No “he”, “this” or “however”"
+   },
+   {
+    "label": "Noun before pronoun",
+    "text": "“Ravi” must come before “he”"
+   },
+   {
+    "label": "A before the",
+    "text": "“A shop” first, “the shop” later"
+   }
+  ],
+  "example": {
+   "question": "P. The coin turned out to be two hundred years old.\nQ. Gopal was digging in his field last week.\nR. He showed it to a teacher in the village.\nS. His spade hit a small silver coin.",
+   "steps": [
+    "Q names Gopal, and the other sentences need him, so Q is first.",
+    "S has “a small silver coin”, so it comes before “it” and “the coin”.",
+    "R shows the coin to a teacher, and P gives the result."
+   ],
+   "answer": "QSRP",
+   "rules": [
+    "Opening line",
+    "Noun before pronoun",
+    "A before the"
+   ]
+  },
+  "questions": [
+   {
+    "question": "Put these sentences in the right order.\nP. He ran back and found it on the counter.\nQ. Imran bought a ticket to Nagpur.\nR. At the gate, he saw that the ticket was missing.\nS. Luckily, the train was five minutes late, and he got in.",
+    "options": [
+     "QRPS",
+     "QRSP",
+     "QPRS",
+     "RQPS"
+    ],
+    "answer": 0,
+    "why": "Q names Imran and “a ticket”, so it is first. The ticket is missing in R, he finds it in P, and he gets into the train in S.",
+    "rules": [
+     "Opening line",
+     "A before the"
+    ]
+   },
+   {
+    "question": "Put these sentences in the right order.\nP. A hungry dog walked into the post office one rainy evening.\nQ. It ate the food quickly and refused to leave.\nR. The dog now sleeps beside his desk every day.\nS. The postmaster gave it some rice from his lunch box.",
+    "options": [
+     "PSRQ",
+     "PQSR",
+     "PSQR",
+     "SPQR"
+    ],
+    "answer": 2,
+    "why": "P has “a dog” for the first time. “The food” in Q is the rice in S, so S comes before Q. “Now” in R closes the story.",
+    "rules": [
+     "A before the",
+     "Noun before pronoun"
+    ]
+   },
+   {
+    "question": "Put these sentences in the right order.\nP. Next, she sent it to three companies.\nQ. Shalini wanted a job in data analysis.\nR. One of them called her for an interview within a week.\nS. So she first wrote a one-page resume.",
+    "options": [
+     "SQPR",
+     "QSPR",
+     "QPSR",
+     "QSRP"
+    ],
+    "answer": 1,
+    "why": "Q names Shalini. “It” in P is the resume in S, and “them” in R means the three companies in P.",
+    "rules": [
+     "Opening line",
+     "Noun before pronoun"
+    ]
+   },
+   {
+    "question": "Put these sentences in the right order.\nP. It blocked both lanes completely.\nQ. Its passengers therefore arrived two hours late.\nR. A tree fell across the highway last night.\nS. Because of this, a night bus to Mysuru had to take a longer road.",
+    "options": [
+     "RPQS",
+     "RPSQ",
+     "PRSQ",
+     "RSPQ"
+    ],
+    "answer": 1,
+    "why": "“It” in P is the tree in R. “Because of this” in S needs the blocked road, and “its passengers” in Q means the passengers of the bus in S.",
+    "rules": [
+     "Opening line",
+     "Noun before pronoun"
+    ]
+   },
+   {
+    "question": "Put these sentences in the right order.\nP. Curious, he looked at one of them under a microscope.\nQ. He spent years copying this idea in cloth, and the result was Velcro.\nR. Its surface was covered with tiny hooks that had caught in the fur.\nS. In 1941, the Swiss engineer George de Mestral came home from a walk with burrs stuck to his dog’s coat.",
+    "options": [
+     "SRPQ",
+     "SPQR",
+     "SPRQ",
+     "PSRQ"
+    ],
+    "answer": 2,
+    "why": "“Them” in P means the burrs in S. “Its surface” in R is the one burr that he looked at in P. “This idea” in Q is the hooks in R.",
+    "level": "exam",
+    "rules": [
+     "Noun before pronoun",
+     "Opening line"
+    ]
+   },
+   {
+    "question": "Put these sentences in the right order.\nP. The manager then listened to some of the recordings to find out why.\nQ. Yet the number of complaints did not fall.\nR. She heard polite voices, but nobody had taught them how to solve a problem.\nS. The bank hired ten more people to answer customer calls.",
+    "options": [
+     "QSPR",
+     "SQPR",
+     "SPQR",
+     "SQRP"
+    ],
+    "answer": 1,
+    "why": "“Yet” in Q goes against the hiring in S. “Why” in P asks about the complaints in Q. “She heard” in R is what the manager in P found.",
+    "level": "exam",
+    "rules": [
+     "Opening line",
+     "Noun before pronoun"
+    ]
+   },
+   {
+    "question": "Put these sentences in the right order.\nP. As a result, the owners run their pumps less often in the dry months.\nQ. The layer shades the ground and slows the loss of water.\nR. Some farmers leave a layer of dry leaves on the field instead of burning them.\nS. This keeps the soil wet for much longer after the rain stops.",
+    "options": [
+     "RQPS",
+     "QRSP",
+     "SRQP",
+     "RQSP"
+    ],
+    "answer": 3,
+    "why": "“A layer” in R comes before “the layer” in Q. The slow loss of water in Q keeps the soil wet in S, and wet soil needs less pumping in P.",
+    "level": "exam",
+    "rules": [
+     "A before the",
+     "Opening line"
+    ]
+   },
+   {
+    "question": "Put these sentences in the right order.\nP. She got her answer last week, when he placed a printed copy in her hands.\nQ. His sister Leela, however, kept asking when it would be finished.\nR. Most of his friends forgot about it within a month.\nS. Naveen began writing a novel in his second year of college.",
+    "options": [
+     "SRPQ",
+     "SRQP",
+     "RSQP",
+     "SQRP"
+    ],
+    "answer": 1,
+    "why": "S names Naveen and the novel. “However” in Q sets Leela against the friends who forgot in R. “She” in P is Leela, so P follows Q.",
+    "level": "exam",
+    "rules": [
+     "Noun before pronoun",
+     "Opening line"
+    ]
+   },
+   {
+    "question": "Put these sentences in the right order.\nP. By August, though, hardly anyone was using it.\nQ. The hostel put a juice machine near the main gate in June.\nR. The reason was a shop across the road that sold the same juice for ₹5 less.\nS. At first, the machine was empty by noon each day.",
+    "options": [
+     "QSPR",
+     "QSRP",
+     "QPSR",
+     "SQPR"
+    ],
+    "answer": 0,
+    "why": "“A juice machine” in Q comes before “the machine” in S. “At first” and “by August, though” make a pair. R explains why people stopped, so it follows P.",
+    "level": "exam",
+    "rules": [
+     "A before the",
+     "Opening line"
+    ]
+   },
+   {
+    "question": "Put these sentences in the right order.\nP. Weeks later, many of them still remember how to do it.\nQ. In one kind of test, the fish learn to press a small lever for food.\nR. Many people believe that goldfish forget everything within a few seconds.\nS. Experiments, however, tell a different story.",
+    "options": [
+     "RSQP",
+     "SRQP",
+     "RQSP",
+     "RSPQ"
+    ],
+    "answer": 0,
+    "why": "R gives the common belief, and “however” in S goes against it. “One kind of test” in Q is an example of the experiments in S. “Do it” in P means pressing the lever.",
+    "level": "exam",
+    "rules": [
+     "Opening line",
+     "Noun before pronoun"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "para-jumbles",
+  "slug": "fixed-ends",
+  "title": "First or last sentence fixed",
+  "formulas": [
+   {
+    "label": "Time and cause",
+    "text": "Follow first → then → finally, and cause → effect"
+   },
+   {
+    "label": "Hook to the fixed line",
+    "text": "Ask what sentence 1 needs next, and what the last sentence points back to"
+   },
+   {
+    "label": "Sure pairs first",
+    "text": "Find two sentences that must stand together, and cross out the options that split them"
+   }
+  ],
+  "example": {
+   "question": "1. Tara found an old radio in the store room.\nP. After an hour, music filled the house.\nQ. She cleaned it and changed one wire.\nR. It was covered with dust and made no sound.\nS. Her grandfather heard it and came running.",
+   "steps": [
+    "Sentence 1 has the radio, and R describes how she found it.",
+    "She repairs it in Q, and then the music starts in P.",
+    "Grandfather hears the music, so S is last."
+   ],
+   "answer": "RQPS",
+   "rules": [
+    "Time and cause",
+    "Hook to the fixed line"
+   ]
+  },
+  "questions": [
+   {
+    "question": "Sentence 1 is in its place. Put P, Q, R and S in order after it.\n1. Deepa wanted to learn swimming.\nP. So she joined a class near her house.\nQ. After a week, she could float without help.\nR. Now she swims twenty lengths every morning.\nS. On the first day, she was afraid to enter the water.",
+    "options": [
+     "PQSR",
+     "PSQR",
+     "SPQR",
+     "PSRQ"
+    ],
+    "answer": 1,
+    "why": "Her wish in sentence 1 leads to “So she joined a class”. Then follow the time: the first day, after a week, now.",
+    "rules": [
+     "Hook to the fixed line",
+     "Time and cause"
+    ]
+   },
+   {
+    "question": "Sentence 1 is in its place. Put P, Q, R and S in order after it.\n1. Our office printer stopped working on Monday.\nP. He found a piece of paper stuck inside.\nQ. The manager called a technician.\nR. After he removed it, the printer worked again.\nS. The technician opened the back cover.",
+    "options": [
+     "SQPR",
+     "QSRP",
+     "QPSR",
+     "QSPR"
+    ],
+    "answer": 3,
+    "why": "“A technician” in Q comes before “the technician” in S. He opens the cover, finds the paper and removes it.",
+    "rules": [
+     "Time and cause",
+     "Sure pairs first"
+    ]
+   },
+   {
+    "question": "Sentence 5 is in its place. Put P, Q, R and S in order before it.\nP. When the group grew to twenty, the principal gave it a proper room.\nQ. They practised in an empty classroom after lunch.\nR. Three students found that they all played the guitar.\nS. Soon, others stopped at the door and asked to join.\n5. That is how our college got its first music club.",
+    "options": [
+     "RSQP",
+     "RQSP",
+     "QRSP",
+     "RQPS"
+    ],
+    "answer": 1,
+    "why": "R introduces the three students, and “they” in Q means them. Others join in S, so the group grows in P. The proper room leads to the club in line 5.",
+    "rules": [
+     "Hook to the fixed line",
+     "Time and cause"
+    ]
+   },
+   {
+    "question": "Sentence 1 is in its place. Put P, Q, R and S in order after it.\n1. Good filter coffee needs some patience.\nP. Then pour hot water over it and put the lid on.\nQ. First, press the coffee powder lightly into the upper cup.\nR. Finally, mix this with hot milk and sugar.\nS. After about fifteen minutes, thick coffee collects in the lower cup.",
+    "options": [
+     "QPRS",
+     "PQSR",
+     "QSPR",
+     "QPSR"
+    ],
+    "answer": 3,
+    "why": "Follow the steps: first the powder, then the water. The coffee collects only after the water goes in, and “this” in R is that coffee.",
+    "rules": [
+     "Time and cause"
+    ]
+   },
+   {
+    "question": "Sentences 1 and 6 are in their places. Put P, Q, R and S in order between them.\n1. In 1928, Alexander Fleming returned to his London laboratory after a holiday.\nP. Around the mould, the bacteria had died.\nQ. One of these dishes now had a patch of mould on it.\nR. He guessed that the mould was making something that killed them.\nS. Before he left, he had put some dishes of bacteria on a bench.\n6. He later named this substance penicillin.",
+    "options": [
+     "SPQR",
+     "QSPR",
+     "SQPR",
+     "SQRP"
+    ],
+    "answer": 2,
+    "why": "“These dishes” in Q are the dishes in S. “The mould” in P comes after “a patch of mould” in Q. “This substance” in line 6 is the “something” in R.",
+    "level": "exam",
+    "rules": [
+     "Hook to the fixed line",
+     "Sure pairs first"
+    ]
+   },
+   {
+    "question": "Sentences 1 and 6 are in their places. Put P, Q, R and S in order between them.\n1. The city closed Lake Road to cars on Sundays.\nP. What happened was the opposite.\nQ. Families came on foot and on cycles, and many of them stopped to buy snacks.\nR. They said that customers would have nowhere to park.\nS. Shopkeepers on the road were angry at first.\n6. The same shopkeepers now want the road closed on Saturdays as well.",
+    "options": [
+     "SRQP",
+     "RSPQ",
+     "SPRQ",
+     "SRPQ"
+    ],
+    "answer": 3,
+    "why": "“They” in R means the shopkeepers in S. P turns the story against their fear in R, and Q shows what “the opposite” was.",
+    "level": "exam",
+    "rules": [
+     "Sure pairs first",
+     "Hook to the fixed line"
+    ]
+   },
+   {
+    "question": "Sentences 1 and 6 are in their places. Put P, Q, R and S in order between them.\n1. A hospital found that many patients were missing their appointments.\nP. For this group, the staff made phone calls instead.\nQ. A survey showed that most of them had simply forgotten the date.\nR. The messages helped, but some older patients did not read them.\nS. So it began to send a text message one day before each visit.\n6. Today, few appointments are missed.",
+    "options": [
+     "QSRP",
+     "QSPR",
+     "SQRP",
+     "QRSP"
+    ],
+    "answer": 0,
+    "why": "They had forgotten the date (Q), so the hospital (“it”) sent messages (S). “The messages” in R follow, and “this group” in P means the older patients.",
+    "level": "exam",
+    "rules": [
+     "Time and cause",
+     "Sure pairs first"
+    ]
+   },
+   {
+    "question": "Sentences 1 and 6 are in their places. Put P, Q, R and S in order between them.\n1. Astronauts grow slightly taller in space.\nP. The spine therefore becomes a little longer.\nQ. The change does not last, however.\nR. On Earth, gravity presses the bones of the spine together.\nS. Without that pull, the soft discs between the bones expand.\n6. Soon after they come home, they return to their normal height.",
+    "options": [
+     "RSQP",
+     "RSPQ",
+     "SRPQ",
+     "RPSQ"
+    ],
+    "answer": 1,
+    "why": "“That pull” in S is the gravity in R. The discs expand, “therefore” the spine is longer in P. “Does not last” in Q leads to the normal height in line 6.",
+    "level": "exam",
+    "rules": [
+     "Time and cause",
+     "Hook to the fixed line"
+    ]
+   },
+   {
+    "question": "Sentences 1 and 6 are in their places. Put P, Q, R and S in order between them.\n1. Ritu’s first month as a team leader went badly.\nP. Her own manager saw this and gave her some advice.\nQ. She checked every line of code and answered every email herself.\nR. “Your job is not to do the work,” he said, “but to help others do it.”\nS. All this extra work soon made her tired and left her team bored.\n6. Ritu still keeps that sentence on a card above her desk.",
+    "options": [
+     "QSRP",
+     "QPRS",
+     "SQPR",
+     "QSPR"
+    ],
+    "answer": 3,
+    "why": "“All this extra work” in S is what she did in Q, so Q comes before S. The manager saw this (P) and spoke (R). “That sentence” in line 6 is his sentence in R.",
+    "level": "exam",
+    "rules": [
+     "Hook to the fixed line",
+     "Time and cause"
+    ]
+   },
+   {
+    "question": "Sentences 1 and 6 are in their places. Put P, Q, R and S in order between them.\n1. Old newspapers seldom go to waste in India.\nP. He weighs the bundles on a hand scale and pays by the kilo.\nQ. The dealer sorts the paper and sends it to a mill.\nR. Many families save them for the kabadiwala, who calls every few weeks.\nS. By evening, his cart is full, and he sells the load to a dealer.\n6. There it is turned into pulp and becomes paper once again.",
+    "options": [
+     "RPSQ",
+     "PRSQ",
+     "RPQS",
+     "RSPQ"
+    ],
+    "answer": 0,
+    "why": "“Them” in R means the newspapers in sentence 1, and “he” in P is the kabadiwala. “A dealer” in S comes before “the dealer” in Q. “There” in line 6 is the mill.",
+    "level": "exam",
+    "rules": [
+     "Hook to the fixed line",
+     "Sure pairs first"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "para-jumbles",
+  "slug": "odd-sentence",
+  "title": "Odd sentence out and next sentence",
+  "formulas": [
+   {
+    "label": "One point, not one subject",
+    "text": "The odd sentence often has the same subject but talks about something else"
+   },
+   {
+    "label": "The next step",
+    "text": "The next sentence adds something new that follows from the last line"
+   },
+   {
+    "label": "Test the joining word",
+    "text": "therefore, however, for example: check that the link is really true"
+   }
+  ],
+  "example": {
+   "question": "P. Cycling to work saves money on petrol.\nQ. The first cycles had wooden wheels.\nR. It also keeps the rider fit.\nS. In heavy traffic, it can even be faster than a car.\nWhich sentence does not belong?",
+   "steps": [
+    "The point is: why cycling to work is good.",
+    "P, R and S each give one good reason.",
+    "Q is about cycles too, but it is about their history."
+   ],
+   "answer": "Sentence Q",
+   "rules": [
+    "One point, not one subject"
+   ]
+  },
+  "questions": [
+   {
+    "question": "Three of these sentences make one short paragraph. Which sentence does not belong?\nP. Honey keeps for a very long time without going bad.\nQ. It has very little water, so germs cannot grow in it easily.\nR. Many children like honey on warm bread.\nS. Its natural acids also help to keep germs away.",
+    "options": [
+     "Sentence P",
+     "Sentence Q",
+     "Sentence R",
+     "Sentence S"
+    ],
+    "answer": 2,
+    "why": "The point is why honey does not go bad. R is about honey too, but it is about taste.",
+    "rules": [
+     "One point, not one subject"
+    ]
+   },
+   {
+    "question": "Three of these sentences make one short paragraph. Which sentence does not belong?\nP. It needs no special equipment.\nQ. The bus stop near my house is always crowded.\nR. Walking is an easy way to stay fit.\nS. People of almost any age can do it.",
+    "options": [
+     "Sentence P",
+     "Sentence Q",
+     "Sentence R",
+     "Sentence S"
+    ],
+    "answer": 1,
+    "why": "R, P and S explain why walking is easy. A crowded bus stop has nothing to do with it.",
+    "rules": [
+     "One point, not one subject"
+    ]
+   },
+   {
+    "question": "Which sentence should come next?\nNikhil forgot to save his work before the power went out. When the lights came back, he opened the file. ______",
+    "options": [
+     "The last two hours of typing were gone.",
+     "The lights had never gone out at all.",
+     "Luckily, he had saved it just in time.",
+     "So he bought a new ceiling fan."
+    ],
+    "answer": 0,
+    "why": "He forgot to save, so the work is lost. The option with “saved it just in time” says the opposite of the first sentence.",
+    "rules": [
+     "The next step"
+    ]
+   },
+   {
+    "question": "Which sentence should come next?\nThe river rises quickly during the monsoon. Last July, it covered the only bridge to our village for three days. ______",
+    "options": [
+     "Nobody could reach the town market.",
+     "That is why the river is dry in July.",
+     "The bridge was painted green in March.",
+     "Therefore, the village has two bridges."
+    ],
+    "answer": 0,
+    "why": "With the only bridge under water, people could not cross. “Two bridges” and “dry in July” go against the text.",
+    "rules": [
+     "The next step",
+     "Test the joining word"
+    ]
+   },
+   {
+    "question": "Three of these sentences make one short paragraph. Which sentence does not belong?\nP. Video calls save companies a great deal of travel.\nQ. A meeting that once needed a flight now takes an hour at a desk.\nR. The saving can be seen in lower costs and fewer lost days.\nS. A camera should be placed at the level of the eyes.",
+    "options": [
+     "Sentence P",
+     "Sentence Q",
+     "Sentence R",
+     "Sentence S"
+    ],
+    "answer": 3,
+    "why": "The point is what companies save. S gives a tip on using a camera, which is a different point, although it also belongs to video calls.",
+    "level": "exam",
+    "rules": [
+     "One point, not one subject"
+    ]
+   },
+   {
+    "question": "Three of these sentences make one short paragraph. Which sentence does not belong?\nP. Modern buildings have few gaps where the birds can nest.\nQ. Sparrows, once a common sight in Indian cities, are now harder to find.\nR. A sparrow builds its nest out of grass, feathers and string.\nS. Pesticides have also killed many of the insects that they feed to their young.",
+    "options": [
+     "Sentence P",
+     "Sentence Q",
+     "Sentence R",
+     "Sentence S"
+    ],
+    "answer": 2,
+    "why": "Q gives the point: sparrows are fewer. P gives one reason and S “also” gives another. R speaks of nests, but it does not explain why the birds are fewer.",
+    "level": "exam",
+    "rules": [
+     "One point, not one subject"
+    ]
+   },
+   {
+    "question": "Three of these sentences make one short paragraph. Which sentence does not belong?\nP. Its canteen serves both north and south Indian food.\nQ. Last year, a software company tried a four-day week for six months.\nR. Work was planned more tightly, and long meetings were cut.\nS. At the end of the trial, output was the same as before.",
+    "options": [
+     "Sentence P",
+     "Sentence Q",
+     "Sentence R",
+     "Sentence S"
+    ],
+    "answer": 0,
+    "why": "Q, R and S tell the story of the trial: the start, the changes and the result. The canteen is in the same company, but it is not part of the trial.",
+    "level": "exam",
+    "rules": [
+     "One point, not one subject"
+    ]
+   },
+   {
+    "question": "Which sentence should come next?\nFor years, the college library was open only from ten to five, which were exactly the hours when students were in class. The librarian was puzzled that so few books were borrowed. Last term, a student suggested a simple change, and the library began to stay open until eight. ______",
+    "options": [
+     "However, the library had always stayed open until eight.",
+     "Within a month, the number of books borrowed had doubled.",
+     "As a result, students no longer had any time to visit it.",
+     "For example, the college also has a large sports ground."
+    ],
+    "answer": 1,
+    "why": "Few books were borrowed because of the old hours, so new hours should bring more readers. “As a result, … no longer had any time” says the opposite, and the sports ground is not an example of anything here.",
+    "level": "exam",
+    "rules": [
+     "The next step",
+     "Test the joining word"
+    ]
+   },
+   {
+    "question": "Which sentence should come next?\nMany people think that they get more done by doing two things together. In fact, the brain does not do two difficult tasks at once. It switches between them, and every switch costs a little time. ______",
+    "options": [
+     "Finishing one task before starting the next is therefore often faster.",
+     "On the other hand, switching between two tasks takes some time.",
+     "This proves that the brain can do any number of tasks at once.",
+     "Therefore, people should do as many tasks together as they can."
+    ],
+    "answer": 0,
+    "why": "If every switch costs time, fewer switches save time. “On the other hand” promises a contrast, but that option only repeats the last line. The other two go against the text.",
+    "level": "exam",
+    "rules": [
+     "The next step",
+     "Test the joining word"
+    ]
+   },
+   {
+    "question": "Which sentence should come next?\nGlass can be melted and used again and again without losing its quality. Most plastic is different. Each time it is melted, it becomes a little weaker. ______",
+    "options": [
+     "In the same way, glass becomes weaker each time that it is melted.",
+     "So old plastic is often made into simpler things, such as pipes or floor mats.",
+     "For this reason, a glass bottle can be melted and used only once.",
+     "So a plastic bottle can be made into a new one for ever, just like glass."
+    ],
+    "answer": 1,
+    "why": "Weaker plastic cannot do the same job again, so it gets a simpler one. The other three say the opposite of what the text says about glass or plastic.",
+    "level": "exam",
+    "rules": [
+     "The next step",
+     "Test the joining word"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "error-spotting",
+  "slug": "subject-verb",
+  "title": "Subject and verb",
+  "formulas": [
+   {
+    "label": "Each, every, either, neither",
+    "text": "Take a singular verb"
+   },
+   {
+    "label": "One of the …",
+    "text": "Plural noun, singular verb: “One of the boys is”"
+   },
+   {
+    "label": "Along with, as well as",
+    "text": "The verb agrees with the first noun"
+   },
+   {
+    "label": "Find the real subject",
+    "text": "“The number of” is singular, “a number of” is plural; with or / nor, the nearest noun decides"
+   }
+  ],
+  "example": {
+   "question": "Find the part with an error: “The box of old files / were kept / under the table.”",
+   "steps": [
+    "Find the subject. What was kept under the table? The box.",
+    "“Of old files” only describes the box, so skip it.",
+    "“Box” is singular, so the verb must be “was kept”."
+   ],
+   "answer": "were kept",
+   "rules": [
+    "Find the real subject"
+   ]
+  },
+  "questions": [
+   {
+    "question": "Find the part with an error: “Every employee / have to wear / an identity card.”",
+    "options": [
+     "Every employee",
+     "have to wear",
+     "an identity card",
+     "No error"
+    ],
+    "answer": 1,
+    "why": "“Every” speaks of one at a time, so the verb is singular: “Every employee has to wear”.",
+    "rules": [
+     "Each, every, either, neither"
+    ]
+   },
+   {
+    "question": "Find the part with an error: “One of the lifts / in our building / are not working.”",
+    "options": [
+     "One of the lifts",
+     "in our building",
+     "are not working",
+     "No error"
+    ],
+    "answer": 2,
+    "why": "The verb goes with “one”, not with “lifts”: “One of the lifts is not working”.",
+    "rules": [
+     "One of the …"
+    ]
+   },
+   {
+    "question": "Find the part with an error: “The number of buses / on this route / have increased.”",
+    "options": [
+     "The number of buses",
+     "on this route",
+     "have increased",
+     "No error"
+    ],
+    "answer": 2,
+    "why": "“The number” is one figure, so it is singular: “The number of buses has increased”.",
+    "rules": [
+     "Find the real subject"
+    ]
+   },
+   {
+    "question": "Fill in the blank: “The bowler, as well as the two batters, ______ selected for the state team.”",
+    "options": [
+     "was",
+     "were",
+     "are",
+     "have been"
+    ],
+    "answer": 0,
+    "why": "Put “as well as the two batters” in brackets. The bowler was selected. “Were” would be right only with “and”.",
+    "rules": [
+     "Along with, as well as"
+    ]
+   },
+   {
+    "question": "Find the part with an error: “Neither the manager nor the team members / was aware / of the change in the deadline.”",
+    "options": [
+     "Neither the manager nor the team members",
+     "was aware",
+     "of the change in the deadline",
+     "No error"
+    ],
+    "answer": 1,
+    "why": "With “neither … nor”, the nearest noun decides. It is “team members”, so the verb is “were aware”.",
+    "level": "exam",
+    "rules": [
+     "Find the real subject"
+    ]
+   },
+   {
+    "question": "Only the last sentence is divided into parts. Find the part with an error: “The canteen at our Pune office was repainted in May, and the old plastic chairs were sold at half price. Most employees like the new look. However, the strong smell of the new curtains / still trouble / the people who sit near the window.”",
+    "options": [
+     "However, the strong smell of the new curtains",
+     "still trouble",
+     "the people who sit near the window",
+     "No error"
+    ],
+    "answer": 1,
+    "why": "What troubles the people? The smell, not the curtains. “Smell” is singular, so it should be “still troubles”.",
+    "level": "exam",
+    "rules": [
+     "Find the real subject"
+    ]
+   },
+   {
+    "question": "Find the part with an error: “A number of candidates / from our college / have cleared the first round.”",
+    "options": [
+     "A number of candidates",
+     "from our college",
+     "have cleared the first round",
+     "No error"
+    ],
+    "answer": 3,
+    "why": "“A number of” means “many”, so the plural verb “have” is right. Only “the number of” takes a singular verb.",
+    "level": "exam",
+    "rules": [
+     "Find the real subject"
+    ]
+   },
+   {
+    "question": "Find the part with an error: “One of the main reason / for the delay in the project / was the heavy rain in July.”",
+    "options": [
+     "One of the main reason",
+     "for the delay in the project",
+     "was the heavy rain in July",
+     "No error"
+    ],
+    "answer": 0,
+    "why": "After “one of the” the noun must be plural: “one of the main reasons”. The verb “was” is right, because it goes with “one”.",
+    "level": "exam",
+    "rules": [
+     "One of the …"
+    ]
+   },
+   {
+    "question": "Choose the correct sentence.",
+    "options": [
+     "The list of the selected interns are on the notice board.",
+     "Every one of the tickets were sold within an hour.",
+     "The number of complaints has fallen since the last update.",
+     "The teachers, along with the principal, was on the stage."
+    ],
+    "answer": 2,
+    "why": "“The number” is singular, so “has” is right. The others should be: the list is, every one was, the teachers were.",
+    "level": "exam",
+    "rules": [
+     "Find the real subject",
+     "Each, every, either, neither",
+     "Along with, as well as"
+    ]
+   },
+   {
+    "question": "Read the notice and fill in the blanks: “Our college fest needs helpers for three days. Last year forty students helped, but many of them have now left the college. The coordinator, together with her two assistants, ______ meeting new volunteers in Room 12 today, and each of the volunteers ______ a free T-shirt.”",
+    "options": [
+     "is, gets",
+     "are, gets",
+     "is, get",
+     "are, get"
+    ],
+    "answer": 0,
+    "why": "The first verb goes with “coordinator”, so “is”. “Each of the volunteers” is also singular, so “gets”. The plural nouns in between are there to mislead you.",
+    "level": "exam",
+    "rules": [
+     "Along with, as well as",
+     "Each, every, either, neither"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "error-spotting",
+  "slug": "tense",
+  "title": "Tense and verb form",
+  "formulas": [
+   {
+    "label": "Since / for",
+    "text": "Point in time / length of time, with the perfect tense"
+   },
+   {
+    "label": "No sooner … than",
+    "text": "And “hardly … when”"
+   },
+   {
+    "label": "Time words fix the tense",
+    "text": "“Yesterday”, “ago” and “last week” need the simple past; an action finished before another past action needs “had”"
+   },
+   {
+    "label": "Helper verbs choose the form",
+    "text": "did, can, must + base verb; has, had + third form; made, let + verb without “to”"
+   }
+  ],
+  "example": {
+   "question": "Find the part with an error: “Two years ago she has moved / to Jaipur / with her family.”",
+   "steps": [
+    "Mark the time words: “two years ago”.",
+    "This time is finished, so the simple past is needed.",
+    "“Has moved” must become “moved”."
+   ],
+   "answer": "Two years ago she has moved",
+   "rules": [
+    "Time words fix the tense"
+   ]
+  },
+  "questions": [
+   {
+    "question": "Find the part with an error: “Last Tuesday we have finished / the survey of all the shops / on the main road.”",
+    "options": [
+     "Last Tuesday we have finished",
+     "the survey of all the shops",
+     "on the main road",
+     "No error"
+    ],
+    "answer": 0,
+    "why": "“Last Tuesday” is a finished time, so use the simple past: “Last Tuesday we finished”.",
+    "rules": [
+     "Time words fix the tense"
+    ]
+   },
+   {
+    "question": "Find the part with an error: “Ravi did not / came to the meeting / on Monday.”",
+    "options": [
+     "Ravi did not",
+     "came to the meeting",
+     "on Monday",
+     "No error"
+    ],
+    "answer": 1,
+    "why": "After “did not” use the base verb: “did not come”. “Did” already shows the past.",
+    "rules": [
+     "Helper verbs choose the form"
+    ]
+   },
+   {
+    "question": "Find the part with an error: “My uncle has lived / in Nagpur / for 2015.”",
+    "options": [
+     "My uncle has lived",
+     "in Nagpur",
+     "for 2015",
+     "No error"
+    ],
+    "answer": 2,
+    "why": "2015 is a starting point, not a length of time, so it needs “since 2015”.",
+    "rules": [
+     "Since / for"
+    ]
+   },
+   {
+    "question": "Find the part with an error: “No sooner had the train stopped / when the passengers / rushed to the doors.”",
+    "options": [
+     "No sooner had the train stopped",
+     "when the passengers",
+     "rushed to the doors",
+     "No error"
+    ],
+    "answer": 1,
+    "why": "“No sooner” always goes with “than”: “than the passengers rushed”. “When” goes with “hardly”.",
+    "rules": [
+     "No sooner … than"
+    ]
+   },
+   {
+    "question": "Find the part with an error: “By the time the doctor arrived, / the patient had already / started to feel better.”",
+    "options": [
+     "By the time the doctor arrived",
+     "the patient had already",
+     "started to feel better",
+     "No error"
+    ],
+    "answer": 3,
+    "why": "The patient felt better first, and the doctor came later. So “had started” and “arrived” are both right.",
+    "level": "exam",
+    "rules": [
+     "Time words fix the tense"
+    ]
+   },
+   {
+    "question": "Find the part with an error: “The trainer made us to repeat / the whole exercise / until there were no mistakes.”",
+    "options": [
+     "The trainer made us to repeat",
+     "the whole exercise",
+     "until there were no mistakes",
+     "No error"
+    ],
+    "answer": 0,
+    "why": "After “made” and a person, use the verb without “to”: “The trainer made us repeat”. With “asked us”, “to” would be right.",
+    "level": "exam",
+    "rules": [
+     "Helper verbs choose the form"
+    ]
+   },
+   {
+    "question": "Only the last sentence is divided into parts. Find the part with an error: “When I joined the bank in 2018, this branch had only six employees and one old printer. Customers had to fill in every form by hand. The branch now has thirty employees, / and we are using online forms / since the beginning of last year.”",
+    "options": [
+     "The branch now has thirty employees",
+     "and we are using online forms",
+     "since the beginning of last year",
+     "No error"
+    ],
+    "answer": 1,
+    "why": "The action started last year and still goes on, so “since” needs the perfect tense: “we have been using online forms”.",
+    "level": "exam",
+    "rules": [
+     "Since / for"
+    ]
+   },
+   {
+    "question": "Choose the correct sentence.",
+    "options": [
+     "Hardly we had sat down when the lights went out.",
+     "Hardly had we sat down than the lights went out.",
+     "Hardly had we sat down when the lights went out.",
+     "Hardly had we sit down when the lights went out."
+    ],
+    "answer": 2,
+    "why": "“Hardly” goes with “when”, and “had” comes before the subject. “Than” belongs to “no sooner”, and “had” needs the third form “sat”.",
+    "level": "exam",
+    "rules": [
+     "No sooner … than",
+     "Helper verbs choose the form"
+    ]
+   },
+   {
+    "question": "Find the part with an error: “It is high time / we replaced these old cables / with new ones.”",
+    "options": [
+     "It is high time",
+     "we replaced these old cables",
+     "with new ones",
+     "No error"
+    ],
+    "answer": 3,
+    "why": "After “it is high time” the past form is right, even though the action is for now. So “we replaced” is correct.",
+    "level": "exam",
+    "rules": [
+     "Time words fix the tense"
+    ]
+   },
+   {
+    "question": "Only the last sentence is divided into parts. Find the part with an error: “Dear Meera, I restarted the server at 11 am and checked it twice after that. The client now says that the page opens quickly. The nightly backup had already ran / before the server stopped, / so no file has been lost.”",
+    "options": [
+     "The nightly backup had already ran",
+     "before the server stopped",
+     "so no file has been lost",
+     "No error"
+    ],
+    "answer": 0,
+    "why": "“Had” needs the third form, and the forms are run, ran, run. So it should be “had already run”.",
+    "level": "exam",
+    "rules": [
+     "Helper verbs choose the form"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "error-spotting",
+  "slug": "pronouns-modifiers",
+  "title": "Pronouns, comparisons and word order",
+  "formulas": [
+   {
+    "label": "Pronoun check",
+    "text": "Does the action: I, he, she. After a verb or preposition: me, him, her. Owner: its"
+   },
+   {
+    "label": "Compare once, like with like",
+    "text": "“Shorter”, not “more shorter”; “prefer … to”; “than that of”"
+   },
+   {
+    "label": "Keep describing words close",
+    "text": "After an opening like “Having finished …,”, name the person who did it"
+   }
+  ],
+  "example": {
+   "question": "Find the part with an error: “The colour of this wall / is brighter / than the next room.”",
+   "steps": [
+    "What is being compared? The colour of a wall.",
+    "“The next room” is a room, not a colour. The two things are not of the same kind.",
+    "It should be “than that of the next room”."
+   ],
+   "answer": "than the next room",
+   "rules": [
+    "Compare once, like with like"
+   ]
+  },
+  "questions": [
+   {
+    "question": "Find the part with an error: “Between you and I, / the second design / looks better.”",
+    "options": [
+     "Between you and I",
+     "the second design",
+     "looks better",
+     "No error"
+    ],
+    "answer": 0,
+    "why": "“Between” is a preposition, so it takes “me”: “Between you and me”.",
+    "rules": [
+     "Pronoun check"
+    ]
+   },
+   {
+    "question": "Find the part with an error: “This is the most easiest / question in / the whole paper.”",
+    "options": [
+     "This is the most easiest",
+     "question in",
+     "the whole paper",
+     "No error"
+    ],
+    "answer": 0,
+    "why": "“Easiest” already means “most easy”. Use only one of them: “This is the easiest”.",
+    "rules": [
+     "Compare once, like with like"
+    ]
+   },
+   {
+    "question": "Find the part with an error: “The company has changed / it’s logo / for the third time.”",
+    "options": [
+     "The company has changed",
+     "it’s logo",
+     "for the third time",
+     "No error"
+    ],
+    "answer": 1,
+    "why": "“It’s” means “it is”. The owner form has no apostrophe: “its logo”.",
+    "rules": [
+     "Pronoun check"
+    ]
+   },
+   {
+    "question": "I was walking home, and I saw a peacock. Which sentence says this correctly?",
+    "options": [
+     "While walking home, a peacock saw me.",
+     "While walking home, a peacock was seen by me.",
+     "While walking home, I saw a peacock.",
+     "While walking home, there was a peacock."
+    ],
+    "answer": 2,
+    "why": "Who was walking? “I”, so “I” must come right after the comma. In the other sentences, the peacock is walking home, or nobody is.",
+    "rules": [
+     "Keep describing words close"
+    ]
+   },
+   {
+    "question": "Find the part with an error: “The roads of our town / are wider / than your town.”",
+    "options": [
+     "The roads of our town",
+     "are wider",
+     "than your town",
+     "No error"
+    ],
+    "answer": 2,
+    "why": "Roads must be compared with roads, not with a town: “than those of your town”.",
+    "level": "exam",
+    "rules": [
+     "Compare once, like with like"
+    ]
+   },
+   {
+    "question": "Only the last sentence is divided into parts. Find the part with an error: “The annual report took us three months. Neha collected the figures from five cities, and I wrote the final text. At the party last Friday, / the director thanked Neha and I / in front of the whole team.”",
+    "options": [
+     "At the party last Friday",
+     "the director thanked Neha and I",
+     "in front of the whole team",
+     "No error"
+    ],
+    "answer": 1,
+    "why": "Take away Neha: the director thanked me, not “thanked I”. So it should be “thanked Neha and me”.",
+    "level": "exam",
+    "rules": [
+     "Pronoun check"
+    ]
+   },
+   {
+    "question": "Find the part with an error: “Of the two laptops, / the silver one / is the lighter.”",
+    "options": [
+     "Of the two laptops",
+     "the silver one",
+     "is the lighter",
+     "No error"
+    ],
+    "answer": 3,
+    "why": "With only two things, use the -er form, and “the lighter of the two” is correct. “The lightest” needs three or more laptops.",
+    "level": "exam",
+    "rules": [
+     "Compare once, like with like"
+    ]
+   },
+   {
+    "question": "Find the part with an error: “Rajasthan is larger / than any state / in India.”",
+    "options": [
+     "Rajasthan is larger",
+     "than any state",
+     "in India",
+     "No error"
+    ],
+    "answer": 1,
+    "why": "Rajasthan is itself a state in India, and it cannot be larger than itself. It should be “than any other state”.",
+    "level": "exam",
+    "rules": [
+     "Compare once, like with like"
+    ]
+   },
+   {
+    "question": "Divya had a coding test from 9 am to 11 am. By the end her laptop was hot, and the battery was almost empty. Her brother was waiting outside with an umbrella. Choose the correct ending: “Having finished the test at 11 am, ______.”",
+    "options": [
+     "the laptop was switched off by Divya",
+     "Divya switched off the laptop",
+     "the laptop was switched off at once",
+     "it was time to switch off the laptop"
+    ],
+    "answer": 1,
+    "why": "Who finished the test? Divya, so her name must come right after the comma. The other endings say that the laptop or “it” finished the test.",
+    "level": "exam",
+    "rules": [
+     "Keep describing words close"
+    ]
+   },
+   {
+    "question": "Find the part with an error: “Most of my colleagues prefer / working from home / than travelling to the office every day.”",
+    "options": [
+     "Most of my colleagues prefer",
+     "working from home",
+     "than travelling to the office every day",
+     "No error"
+    ],
+    "answer": 2,
+    "why": "“Prefer” takes “to”, not “than”: “prefer working from home to travelling to the office”.",
+    "level": "exam",
+    "rules": [
+     "Compare once, like with like"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "error-spotting",
+  "slug": "improvement",
+  "title": "Sentence improvement",
+  "formulas": [
+   {
+    "label": "Never plural",
+    "text": "information, furniture, advice, equipment, luggage"
+   },
+   {
+    "label": "Say it once",
+    "text": "Cut the word that repeats an idea: “return back”, “although … but”"
+   },
+   {
+    "label": "Keep both sides equal",
+    "text": "Words joined by “and”, “nor”, “than” or “but also” must have the same form"
+   }
+  ],
+  "example": {
+   "question": "Improve the part in brackets: “I would rather [walk than to wait] for the bus.”",
+   "steps": [
+    "“Than” joins two actions: walk and wait.",
+    "The first one is “walk”, without “to”.",
+    "So the second one must also be without “to”: wait."
+   ],
+   "answer": "walk than wait",
+   "rules": [
+    "Keep both sides equal"
+   ]
+  },
+  "questions": [
+   {
+    "question": "Improve the part in brackets: “He [entered into the room] and sat down.”",
+    "options": [
+     "entered to the room",
+     "entered the room",
+     "entered in the room",
+     "No improvement needed"
+    ],
+    "answer": 1,
+    "why": "“Enter” already means “go into”, so no preposition is needed for a room.",
+    "rules": [
+     "Say it once"
+    ]
+   },
+   {
+    "question": "Improve the part in brackets: “My father gave me [many good advices].”",
+    "options": [
+     "many good advice",
+     "a good advice",
+     "a lot of good advice",
+     "No improvement needed"
+    ],
+    "answer": 2,
+    "why": "“Advice” has no plural and cannot be counted, so “many” and “a” are wrong too. “A lot of” works with it.",
+    "rules": [
+     "Never plural"
+    ]
+   },
+   {
+    "question": "Improve the part in brackets: “Anita likes [dancing and to sing].”",
+    "options": [
+     "dancing and singing",
+     "to dance and singing",
+     "dancing and sing",
+     "No improvement needed"
+    ],
+    "answer": 0,
+    "why": "“And” joins two equal parts, so both need the same form: dancing and singing.",
+    "rules": [
+     "Keep both sides equal"
+    ]
+   },
+   {
+    "question": "Improve the part in brackets: “Although it was raining, [but we went out].”",
+    "options": [
+     "and we went out",
+     "but we had gone out",
+     "we went out",
+     "No improvement needed"
+    ],
+    "answer": 2,
+    "why": "“Although” already shows the contrast. A second joining word like “but” or “and” is wrong.",
+    "rules": [
+     "Say it once"
+    ]
+   },
+   {
+    "question": "Improve the part in brackets: “Sanjay is good [not only at coding but also at design].”",
+    "options": [
+     "not only at coding but also in design",
+     "not only coding but also at design",
+     "not only at coding but also design",
+     "No improvement needed"
+    ],
+    "answer": 3,
+    "why": "Both halves have the same form: “at coding” and “at design”. The other options mix “at” and “in”, or have “at” in only one half.",
+    "level": "exam",
+    "rules": [
+     "Keep both sides equal"
+    ]
+   },
+   {
+    "question": "Read the hostel notice and improve the part in brackets: “The new hostel block will open on 5 June. Each room has two beds, two study tables and a cupboard. [All furnitures has been checked], and students must report any damage to the office within one week.”",
+    "options": [
+     "All furnitures have been checked",
+     "All the furniture has been checked",
+     "All the furniture have been checked",
+     "No improvement needed"
+    ],
+    "answer": 1,
+    "why": "“Furniture” has no plural, so there is no -s and the verb is singular: “has been checked”.",
+    "level": "exam",
+    "rules": [
+     "Never plural"
+    ]
+   },
+   {
+    "question": "Improve the part in brackets: “The bus to Goa [leaves at 6 am in the morning] from Gate 2.”",
+    "options": [
+     "leaves at 6 am",
+     "leaves on 6 am",
+     "leaves in the 6 am",
+     "No improvement needed"
+    ],
+    "answer": 0,
+    "why": "“Am” already means “in the morning”, so say it once. An exact time takes “at”, not “on” or “in”.",
+    "level": "exam",
+    "rules": [
+     "Say it once"
+    ]
+   },
+   {
+    "question": "Improve the part in brackets: “Nitin [neither called nor he sent] a message.”",
+    "options": [
+     "neither called or sent",
+     "neither called nor sent",
+     "neither called nor did sent",
+     "No improvement needed"
+    ],
+    "answer": 1,
+    "why": "“Neither” goes with “nor”, and both need the same form: called, sent. The extra “he” breaks the balance.",
+    "level": "exam",
+    "rules": [
+     "Keep both sides equal"
+    ]
+   },
+   {
+    "question": "A small software firm in Kochi needs a support engineer. The office is near the metro, and the hours are from 10 am to 6 pm. Improve the part in brackets in its advertisement: “The engineer will answer customer calls, record every problem and [the preparation of a weekly report].”",
+    "options": [
+     "preparing a weekly report",
+     "prepare a weekly report",
+     "to prepare a weekly report",
+     "No improvement needed"
+    ],
+    "answer": 1,
+    "why": "The list follows “will”: answer, record and prepare. “Will preparing” and “will to prepare” are wrong.",
+    "level": "exam",
+    "rules": [
+     "Keep both sides equal"
+    ]
+   },
+   {
+    "question": "Improve the part in brackets: “The divers found [two pieces of luggage] in the lake.”",
+    "options": [
+     "two luggages",
+     "two luggage",
+     "two pieces of luggages",
+     "No improvement needed"
+    ],
+    "answer": 3,
+    "why": "“Luggage” has no plural. To count it, we say “pieces of luggage”, so the sentence is already right.",
+    "level": "exam",
+    "rules": [
+     "Never plural"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "vocabulary",
+  "slug": "synonyms",
+  "title": "Synonyms",
+  "formulas": [
+   {
+    "label": "Often tested",
+    "text": "abundant, candid, concise, diligent, feasible, lucid, mitigate, obsolete, prudent, scarce, tentative, versatile"
+   },
+   {
+    "label": "Use the sentence as a clue",
+    "text": "Put each option in place of the word; the meaning must stay the same"
+   }
+  ],
+  "example": {
+   "question": "Choose the synonym of the word in capitals: “The two brothers had a CORDIAL talk and shook hands.” (friendly / secret / heated)",
+   "steps": [
+    "Look for a clue: they shook hands.",
+    "So the talk was warm and pleasant. “Heated” means angry, so it does not fit.",
+    "“Friendly” has the same meaning as “cordial”."
+   ],
+   "answer": "friendly",
+   "rules": [
+    "Use the sentence as a clue"
+   ]
+  },
+  "questions": [
+   {
+    "question": "Choose the synonym of VERSATILE.",
+    "options": [
+     "Talkative",
+     "Reliable",
+     "Adaptable",
+     "Valuable"
+    ],
+    "answer": 2,
+    "why": "A versatile person or thing can do many different jobs. “Adaptable” is closest. “Reliable” means that you can trust it.",
+    "rules": [
+     "Often tested"
+    ]
+   },
+   {
+    "question": "Choose the synonym of ABUNDANT.",
+    "options": [
+     "Plentiful",
+     "Expensive",
+     "Sudden",
+     "Empty"
+    ],
+    "answer": 0,
+    "why": "Abundant means “in very large amounts”, and so does plentiful.",
+    "rules": [
+     "Often tested"
+    ]
+   },
+   {
+    "question": "Choose the synonym of RELUCTANT.",
+    "options": [
+     "Careless",
+     "Unable",
+     "Relaxed",
+     "Unwilling"
+    ],
+    "answer": 3,
+    "why": "A reluctant person does not want to do something. “Unable” is different: that person cannot do it.",
+    "rules": [
+     "Use the sentence as a clue"
+    ]
+   },
+   {
+    "question": "Choose the synonym of COMMENCE.",
+    "options": [
+     "Finish",
+     "Begin",
+     "Comment",
+     "Arrange"
+    ],
+    "answer": 1,
+    "why": "Commence is a formal word for begin. “Comment” only looks like it.",
+    "rules": [
+     "Use the sentence as a clue"
+    ]
+   },
+   {
+    "question": "Choose the synonym of the word in capitals: “The auditors found several DISCREPANCIES between the bank statement and the company’s own record.”",
+    "options": [
+     "Payments",
+     "Differences",
+     "Signatures",
+     "Similarities"
+    ],
+    "answer": 1,
+    "why": "A discrepancy is a difference between two things that should be the same. “Similarities” is the opposite.",
+    "level": "exam",
+    "rules": [
+     "Use the sentence as a clue"
+    ]
+   },
+   {
+    "question": "Choose the synonym of the word in capitals: “Arjun’s first month at the call centre was hard. Customers shouted at him, two of his friends left the job, and his train was late almost every day. But he was RESILIENT, and by March he was the best agent on his floor.”",
+    "options": [
+     "Easy to frighten",
+     "Ready to argue",
+     "Able to recover",
+     "Slow to learn"
+    ],
+    "answer": 2,
+    "why": "After many problems he still became the best agent. Resilient means able to become strong again after trouble. Nothing says that he argued.",
+    "level": "exam",
+    "rules": [
+     "Use the sentence as a clue"
+    ]
+   },
+   {
+    "question": "Choose the synonym of the word in capitals: “The manager gave a TERSE reply and went back to her screen.”",
+    "options": [
+     "Tense",
+     "Brief",
+     "Detailed",
+     "Cheerful"
+    ],
+    "answer": 1,
+    "why": "Terse means “using very few words”. “Tense” looks almost the same, but it means worried or tight.",
+    "level": "exam",
+    "rules": [
+     "Use the sentence as a clue"
+    ]
+   },
+   {
+    "question": "Choose the synonym of the word in capitals: “The new flyover will ALLEVIATE the traffic problem near the school.”",
+    "options": [
+     "Raise",
+     "Study",
+     "Ease",
+     "Hide"
+    ],
+    "answer": 2,
+    "why": "To alleviate a problem is to make it less severe, that is, to ease it. “Raise” is the meaning of “elevate”, which only looks similar.",
+    "level": "exam",
+    "rules": [
+     "Use the sentence as a clue"
+    ]
+   },
+   {
+    "question": "Choose the synonym of the word in capitals: “At the staff meeting, the CEO spoke for almost an hour. She thanked the night-shift team and showed two short films. When a trainee asked whether the Nashik office would close, she gave an AMBIGUOUS answer, and people left the hall with different ideas about it.”",
+    "options": [
+     "Honest",
+     "Unclear",
+     "Lengthy",
+     "Rude"
+    ],
+    "answer": 1,
+    "why": "People understood the answer in different ways, so it was unclear. The hour was the length of the whole speech, not of the answer.",
+    "level": "exam",
+    "rules": [
+     "Use the sentence as a clue"
+    ]
+   },
+   {
+    "question": "Choose the synonym of the word in capitals: “The final-year students found a NOVEL way to save water in the hostel.”",
+    "options": [
+     "Literary",
+     "Noble",
+     "New",
+     "Costly"
+    ],
+    "answer": 2,
+    "why": "Here “novel” is an adjective and means new and unusual. It has nothing to do with a book, so “literary” is a trap.",
+    "level": "exam",
+    "rules": [
+     "Use the sentence as a clue"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "vocabulary",
+  "slug": "antonyms",
+  "title": "Antonyms",
+  "formulas": [
+   {
+    "label": "Prefixes",
+    "text": "bene- good, mal- bad, ambi- both, anti- against, omni- all"
+   },
+   {
+    "label": "Meaning first, then flip",
+    "text": "Say the meaning in your own words, then look for its opposite"
+   }
+  ],
+  "example": {
+   "question": "Choose the antonym of the word in capitals: “The old bridge is quite FRAGILE.” (weak / sturdy / narrow)",
+   "steps": [
+    "Fragile means easy to break.",
+    "The opposite is strong. “Weak” is a synonym, so it is the trap.",
+    "“Sturdy” means strong."
+   ],
+   "answer": "sturdy",
+   "rules": [
+    "Meaning first, then flip"
+   ]
+  },
+  "questions": [
+   {
+    "question": "Choose the antonym of EXPAND.",
+    "options": [
+     "Shrink",
+     "Extend",
+     "Explain",
+     "Repair"
+    ],
+    "answer": 0,
+    "why": "Expand means to become bigger. The opposite is to become smaller: shrink. “Extend” is close to the same meaning.",
+    "rules": [
+     "Meaning first, then flip"
+    ]
+   },
+   {
+    "question": "Choose the antonym of BENEVOLENT.",
+    "options": [
+     "Generous",
+     "Wealthy",
+     "Cruel",
+     "Elderly"
+    ],
+    "answer": 2,
+    "why": "“Bene-” means good, and a benevolent person is kind. The opposite is cruel. “Generous” is almost a synonym.",
+    "rules": [
+     "Prefixes"
+    ]
+   },
+   {
+    "question": "Choose the antonym of TRANSPARENT.",
+    "options": [
+     "Clear",
+     "Opaque",
+     "Fragile",
+     "Smooth"
+    ],
+    "answer": 1,
+    "why": "You can see through a transparent thing. You cannot see through an opaque one. “Clear” is a synonym.",
+    "rules": [
+     "Meaning first, then flip"
+    ]
+   },
+   {
+    "question": "Choose the antonym of HUMBLE.",
+    "options": [
+     "Modest",
+     "Honest",
+     "Shy",
+     "Arrogant"
+    ],
+    "answer": 3,
+    "why": "A humble person does not think that he is better than others. An arrogant person does. “Modest” is a synonym.",
+    "rules": [
+     "Meaning first, then flip"
+    ]
+   },
+   {
+    "question": "Choose the antonym of the word in capitals: “After the strike, relations between the two unions became HOSTILE.”",
+    "options": [
+     "Aggressive",
+     "Friendly",
+     "Official",
+     "Complex"
+    ],
+    "answer": 1,
+    "why": "Hostile means unfriendly and ready to fight, so the opposite is friendly. “Aggressive” is close to a synonym.",
+    "level": "exam",
+    "rules": [
+     "Meaning first, then flip"
+    ]
+   },
+   {
+    "question": "Choose the antonym of the word in capitals: “The landlord’s letter said that the rent would go up in April. Several tenants complained, and three of them moved out in the same week. In his second letter, he called the new rent PROVISIONAL and promised to discuss it with everyone in May.”",
+    "options": [
+     "Temporary",
+     "Excessive",
+     "Permanent",
+     "Affordable"
+    ],
+    "answer": 2,
+    "why": "The rent could still change after the talk in May, so provisional means “only for now”. The opposite is permanent. “Temporary” is the synonym.",
+    "level": "exam",
+    "rules": [
+     "Meaning first, then flip"
+    ]
+   },
+   {
+    "question": "Choose the antonym of the word in capitals: “Our trainer was quite LENIENT about late homework.”",
+    "options": [
+     "Mild",
+     "Strict",
+     "Forgetful",
+     "Curious"
+    ],
+    "answer": 1,
+    "why": "A lenient person does not punish much. The opposite is strict. “Mild” is close to the same meaning.",
+    "level": "exam",
+    "rules": [
+     "Meaning first, then flip"
+    ]
+   },
+   {
+    "question": "Choose the antonym of the word in capitals: “The doctor noticed a GRADUAL change in his eyesight.”",
+    "options": [
+     "Slow",
+     "Slight",
+     "Sudden",
+     "Serious"
+    ],
+    "answer": 2,
+    "why": "Gradual means happening little by little. The opposite is sudden, all at once. “Slight” is about size, not about speed.",
+    "level": "exam",
+    "rules": [
+     "Meaning first, then flip"
+    ]
+   },
+   {
+    "question": "Choose the antonym of the word in capitals: “Rekha received a file from an unknown sender. It had a bank’s logo and a funny picture on the first page, so two of her friends opened it at once. The IT desk checked the file later and told everyone that it was MALICIOUS.”",
+    "options": [
+     "Harmful",
+     "Humorous",
+     "Harmless",
+     "Hidden"
+    ],
+    "answer": 2,
+    "why": "“Mal-” means bad: a malicious file is made to do damage. The opposite is harmless. “Harmful” is the synonym.",
+    "level": "exam",
+    "rules": [
+     "Prefixes",
+     "Meaning first, then flip"
+    ]
+   },
+   {
+    "question": "Choose the antonym of the word in capitals: “Attendance at the Saturday revision class is VOLUNTARY.”",
+    "options": [
+     "Optional",
+     "Compulsory",
+     "Regular",
+     "Useful"
+    ],
+    "answer": 1,
+    "why": "Voluntary means that you may choose. The opposite is compulsory: you must attend. “Optional” is the synonym.",
+    "level": "exam",
+    "rules": [
+     "Meaning first, then flip"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "vocabulary",
+  "slug": "confused-words",
+  "title": "Words that look alike",
+  "formulas": [
+   {
+    "label": "Often confused",
+    "text": "affect/effect, principal/principle, complement/compliment, adverse/averse"
+   },
+   {
+    "label": "Decide the job first",
+    "text": "Is it a noun or a verb? advice / advise, loss / lose, effect / affect"
+   }
+  ],
+  "example": {
+   "question": "Fill in the blanks: “The ______ of our college never breaks a ______.” (principal / principle)",
+   "steps": [
+    "The first blank is a person who leads a college: principal.",
+    "The second blank is a rule that a person follows: principle.",
+    "So the order is principal, principle."
+   ],
+   "answer": "principal, principle",
+   "rules": [
+    "Often confused"
+   ]
+  },
+  "questions": [
+   {
+    "question": "Fill in the blank: “Honesty is the first ______ of our company.”",
+    "options": [
+     "principal",
+     "principle",
+     "principals",
+     "principality"
+    ],
+    "answer": 1,
+    "why": "A principle is a rule that you live by. A principal is the head of a school or college.",
+    "rules": [
+     "Often confused"
+    ]
+   },
+   {
+    "question": "Fill in the blank: “Can you ______ me your calculator for an hour?”",
+    "options": [
+     "borrow",
+     "owe",
+     "lend",
+     "lent"
+    ],
+    "answer": 2,
+    "why": "The person who gives, lends. The person who takes, borrows. After “can you”, use the base verb “lend”.",
+    "rules": [
+     "Often confused"
+    ]
+   },
+   {
+    "question": "Fill in the blank: “The doctor gave me good ______ about my diet.”",
+    "options": [
+     "advise",
+     "advices",
+     "advised",
+     "advice"
+    ],
+    "answer": 3,
+    "why": "After “good” we need a noun: advice, with a “c”. “Advise” is the verb, and “advices” does not exist.",
+    "rules": [
+     "Decide the job first"
+    ]
+   },
+   {
+    "question": "Fill in the blank: “Do not ______ your ticket. You will need it at the gate.”",
+    "options": [
+     "lose",
+     "loose",
+     "loss",
+     "lost"
+    ],
+    "answer": 0,
+    "why": "After “do not” we need a verb: lose. “Loose” means “not tight”, and “loss” is the noun.",
+    "rules": [
+     "Decide the job first"
+    ]
+   },
+   {
+    "question": "Fill in the blanks: “The red scarf ______ her white dress perfectly, and her aunt paid her a ______.”",
+    "options": [
+     "complimented, complement",
+     "complemented, compliment",
+     "complemented, complement",
+     "complimented, compliment"
+    ],
+    "answer": 1,
+    "why": "To complement is to go well with something. A compliment is a kind remark. A scarf cannot say kind words to a dress.",
+    "level": "exam",
+    "rules": [
+     "Often confused"
+    ]
+   },
+   {
+    "question": "Fill in the blanks: “The new metro line opened in March. Shopkeepers near the stations are happy, but parking has become harder. A team from the city college studied the area for six weeks. Its report shows how the metro has ______ small shops and describes its ______ on road traffic.”",
+    "options": [
+     "effected, affect",
+     "affected, affect",
+     "effected, effect",
+     "affected, effect"
+    ],
+    "answer": 3,
+    "why": "After “has” we need the verb “affect” (to change something). After “its” we need the noun “effect” (a result).",
+    "level": "exam",
+    "rules": [
+     "Often confused",
+     "Decide the job first"
+    ]
+   },
+   {
+    "question": "Fill in the blank: “The truck hit a ______ car that was waiting at the signal.”",
+    "options": [
+     "stationary",
+     "stationery",
+     "stationer",
+     "stations"
+    ],
+    "answer": 0,
+    "why": "The car was waiting, so it was not moving: stationary, with “a”. Stationery, with “e”, means pens and paper.",
+    "level": "exam",
+    "rules": [
+     "Often confused"
+    ]
+   },
+   {
+    "question": "Fill in the blank: “Rahul is ______ to working at night, so he turned the offer down.”",
+    "options": [
+     "adverse",
+     "aversion",
+     "averse",
+     "avert"
+    ],
+    "answer": 2,
+    "why": "A person who dislikes something is averse to it. “Adverse” describes things that cause harm, such as adverse weather.",
+    "level": "exam",
+    "rules": [
+     "Often confused"
+    ]
+   },
+   {
+    "question": "Fill in the blank: “The library will be painted from 10 to 14 August. Books that are due in that week may be returned on the 16th without a fine. All the rooms on the ground floor will stay open ______ the computer room, which will be locked.”",
+    "options": [
+     "accept",
+     "expect",
+     "excerpt",
+     "except"
+    ],
+    "answer": 3,
+    "why": "The computer room is left out, so the word is “except”. “Accept” means to take, and “expect” means to think that something will happen.",
+    "level": "exam",
+    "rules": [
+     "Often confused"
+    ]
+   },
+   {
+    "question": "In which sentence is the word in capitals used correctly?",
+    "options": [
+     "Please ask him WEATHER he is coming.",
+     "The shop was QUITE crowded today.",
+     "This is only my PERSONNEL opinion.",
+     "Of tea and coffee, I prefer the LATER."
+    ],
+    "answer": 1,
+    "why": "“Quite” means “fairly” or “very”, so it fits. The others should be whether, personal and latter.",
+    "level": "exam",
+    "rules": [
+     "Often confused"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "vocabulary",
+  "slug": "word-forms",
+  "title": "Right form of the word",
+  "formulas": [
+   {
+    "label": "Look at the place of the blank",
+    "text": "Before a noun: adjective. With an action: adverb. After “the” or “his”: a noun"
+   },
+   {
+    "label": "Endings show the job",
+    "text": "-tion, -ness, -ment: noun; -ful, -ous, -ive: adjective; -ly: usually adverb"
+   },
+   {
+    "label": "-ed feels, -ing causes",
+    "text": "A boring talk makes people bored"
+   }
+  ],
+  "example": {
+   "question": "Fill in the blank: “The nurse spoke to the child with great ______.” (gentle / gently / gentleness)",
+   "steps": [
+    "“Great” is an adjective, so a noun must follow it.",
+    "“Gentle” is an adjective and “gently” is an adverb.",
+    "The ending -ness makes the noun: gentleness."
+   ],
+   "answer": "gentleness",
+   "rules": [
+    "Look at the place of the blank",
+    "Endings show the job"
+   ]
+  },
+  "questions": [
+   {
+    "question": "Fill in the blank: “She spoke ______ to the angry customer.”",
+    "options": [
+     "calm",
+     "calmness",
+     "calmly",
+     "calming"
+    ],
+    "answer": 2,
+    "why": "The word tells us how she spoke, so we need an adverb: calmly.",
+    "rules": [
+     "Look at the place of the blank",
+     "Endings show the job"
+    ]
+   },
+   {
+    "question": "Fill in the blank: “The ______ of the new bridge took two years.”",
+    "options": [
+     "construction",
+     "construct",
+     "constructive",
+     "constructed"
+    ],
+    "answer": 0,
+    "why": "“The … of” needs a noun. The ending -tion makes the noun: construction.",
+    "rules": [
+     "Look at the place of the blank",
+     "Endings show the job"
+    ]
+   },
+   {
+    "question": "Fill in the blank: “The film was so ______ that I fell asleep.”",
+    "options": [
+     "bored",
+     "boredom",
+     "bore",
+     "boring"
+    ],
+    "answer": 3,
+    "why": "The film caused the feeling, so it was boring. The person who watched it was bored.",
+    "rules": [
+     "-ed feels, -ing causes"
+    ]
+   },
+   {
+    "question": "Fill in the blank: “This is a very ______ tool for beginners.”",
+    "options": [
+     "use",
+     "usefully",
+     "useful",
+     "usefulness"
+    ],
+    "answer": 2,
+    "why": "The blank stands before the noun “tool”, so we need an adjective: useful.",
+    "rules": [
+     "Look at the place of the blank"
+    ]
+   },
+   {
+    "question": "Fill in the blank: “The committee was deeply ______ with the quality of the food, so it changed the supplier.”",
+    "options": [
+     "dissatisfying",
+     "dissatisfied",
+     "dissatisfaction",
+     "dissatisfy"
+    ],
+    "answer": 1,
+    "why": "The committee had the feeling, so use the -ed form: dissatisfied with. The food was dissatisfying.",
+    "level": "exam",
+    "rules": [
+     "-ed feels, -ing causes"
+    ]
+   },
+   {
+    "question": "Fill in the blanks: “Our college started a second-hand book shop last year. Students give their old books, and the money goes to the sports club. The idea has been a great ______, and the shop is now ______ visited by students from three other colleges.”",
+    "options": [
+     "succeed, regular",
+     "successful, regularly",
+     "success, regularly",
+     "success, regular"
+    ],
+    "answer": 2,
+    "why": "After “a great” we need a noun: success. “Visited” is an action, so it needs an adverb: regularly.",
+    "level": "exam",
+    "rules": [
+     "Look at the place of the blank",
+     "Endings show the job"
+    ]
+   },
+   {
+    "question": "Fill in the blank: “Manoj works very ______, so he is always tired on Fridays.”",
+    "options": [
+     "hardly",
+     "hard",
+     "hardness",
+     "hardship"
+    ],
+    "answer": 1,
+    "why": "“Hard” is also the adverb: he works hard. “Hardly” means “almost not”, and a person who hardly works is not tired.",
+    "level": "exam",
+    "rules": [
+     "Endings show the job"
+    ]
+   },
+   {
+    "question": "Fill in the blank: “In spite of his ______, the new clerk handled the cash on his first day without a single mistake.”",
+    "options": [
+     "experience",
+     "inexperienced",
+     "experienced",
+     "inexperience"
+    ],
+    "answer": 3,
+    "why": "After “his” we need a noun. “In spite of” shows a surprise, so the clerk was new to the work: inexperience. “Experience” would not be a surprise.",
+    "level": "exam",
+    "rules": [
+     "Look at the place of the blank",
+     "Endings show the job"
+    ]
+   },
+   {
+    "question": "Fill in the blank: “Dear Sir, I bought a washing machine from your Indore showroom on 3 May. The delivery was on time, and the two workers were polite. The machine, however, makes a loud noise and stops every few minutes. I would be ______ if you could replace it.”",
+    "options": [
+     "gratitude",
+     "grateful",
+     "gratefully",
+     "gratify"
+    ],
+    "answer": 1,
+    "why": "After “be” we need an adjective that describes “I”: grateful. “Gratitude” is the noun, and “gratefully” is the adverb.",
+    "level": "exam",
+    "rules": [
+     "Look at the place of the blank",
+     "Endings show the job"
+    ]
+   },
+   {
+    "question": "Fill in the blank: “The new model is cheaper, but it is ______ less reliable than the old one.”",
+    "options": [
+     "considerable",
+     "considerate",
+     "considerably",
+     "consideration"
+    ],
+    "answer": 2,
+    "why": "The word tells us how much less, so we need an adverb: considerably. “Considerate” means kind to others.",
+    "level": "exam",
+    "rules": [
+     "Look at the place of the blank",
+     "Endings show the job"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "grammar",
+  "slug": "articles",
+  "title": "Articles and quantity words",
+  "formulas": [
+   {
+    "label": "A or an",
+    "text": "By sound, not spelling: an hour, a university, an MBA"
+   },
+   {
+    "label": "When to use the",
+    "text": "For the one we both know: the sun, the first, the only, the phone I told you about"
+   },
+   {
+    "label": "Few, little, many, much",
+    "text": "Things you can count: few, many. Things you cannot count: little, much"
+   }
+  ],
+  "example": {
+   "question": "Fill in the blanks: “There is ______ old temple near my house. ______ temple is open every day.”",
+   "steps": [
+    "We hear of the temple for the first time, and “old” starts with a vowel sound: an.",
+    "In the second sentence we both know which temple it is: The."
+   ],
+   "answer": "an, The",
+   "rules": [
+    "A or an",
+    "When to use the"
+   ]
+  },
+  "questions": [
+   {
+    "question": "Fill in the blanks: “Rina bought ______ umbrella and ______ uniform for her son.”",
+    "options": [
+     "a, an",
+     "an, an",
+     "a, a",
+     "an, a"
+    ],
+    "answer": 3,
+    "why": "“Umbrella” starts with a vowel sound: an. “Uniform” starts with a “yoo” sound, like “you”: a.",
+    "rules": [
+     "A or an"
+    ]
+   },
+   {
+    "question": "Fill in the blanks: “______ sun rises in ______ east.”",
+    "options": [
+     "A, the",
+     "The, the",
+     "The, an",
+     "A, an"
+    ],
+    "answer": 1,
+    "why": "There is only one sun and only one east, so both take “the”.",
+    "rules": [
+     "When to use the"
+    ]
+   },
+   {
+    "question": "Fill in the blank: “How ______ sugar do you take in your tea?”",
+    "options": [
+     "much",
+     "many",
+     "few",
+     "lots"
+    ],
+    "answer": 0,
+    "why": "Sugar cannot be counted, so ask “how much”. “How many” would need a plural, such as spoons.",
+    "rules": [
+     "Few, little, many, much"
+    ]
+   },
+   {
+    "question": "Fill in the blank: “There are ______ mistakes in this letter, so please check it again.”",
+    "options": [
+     "a little",
+     "much",
+     "a few",
+     "little"
+    ],
+    "answer": 2,
+    "why": "Mistakes can be counted, so use “a few”. The other three go only with things that cannot be counted.",
+    "rules": [
+     "Few, little, many, much"
+    ]
+   },
+   {
+    "question": "Fill in the blanks: “Mr Iyer is ______ NRI, and he is ______ only person in our family who lives in Canada.”",
+    "options": [
+     "a, the",
+     "an, the",
+     "an, an",
+     "a, an"
+    ],
+    "answer": 1,
+    "why": "We say “en-ar-eye”, which starts with a vowel sound: an NRI. Before “only”, use “the”.",
+    "level": "exam",
+    "rules": [
+     "A or an",
+     "When to use the"
+    ]
+   },
+   {
+    "question": "Fill in the blanks: “The canteen opens at 8 am and serves idli, dosa and coffee. On Monday the delivery van broke down near Salem, and the cook had to wait for new supplies. By 9 am there was ______ milk left, and only ______ students got their coffee.”",
+    "options": [
+     "few, a few",
+     "little, a little",
+     "few, a little",
+     "little, a few"
+    ],
+    "answer": 3,
+    "why": "Milk cannot be counted, so “little” (almost none). Students can be counted, so “only a few”.",
+    "level": "exam",
+    "rules": [
+     "Few, little, many, much"
+    ]
+   },
+   {
+    "question": "Choose the correct sentence.",
+    "options": [
+     "Meera plays the violin very well.",
+     "Meera plays the cricket on Sundays.",
+     "Meera believes that the honesty is best.",
+     "Meera speaks the Tamil at home."
+    ],
+    "answer": 0,
+    "why": "Musical instruments take “the”. Games, languages and general ideas do not: play cricket, speak Tamil, honesty.",
+    "level": "exam",
+    "rules": [
+     "When to use the"
+    ]
+   },
+   {
+    "question": "Fill in the blanks: “The teacher said that ______ of the homework was correct, but ______ answers were too short.”",
+    "options": [
+     "many, much",
+     "many, many",
+     "much, many",
+     "much, much"
+    ],
+    "answer": 2,
+    "why": "“Homework” cannot be counted: much. “Answers” is a plural that can be counted: many.",
+    "level": "exam",
+    "rules": [
+     "Few, little, many, much"
+    ]
+   },
+   {
+    "question": "Fill in the blanks: “I saw ______ advertisement for a flat in Andheri last week. ______ flat had two bedrooms and a small balcony, and the rent was ₹28,000 a month. When I called ______ owner, she said that it was already taken.”",
+    "options": [
+     "an, A, the",
+     "the, A, an",
+     "an, The, the",
+     "a, The, the"
+    ],
+    "answer": 2,
+    "why": "The advertisement is new to us and starts with a vowel sound: an. We already know the flat, and it has one owner, so both take “the”.",
+    "level": "exam",
+    "rules": [
+     "A or an",
+     "When to use the"
+    ]
+   },
+   {
+    "question": "Kabir has some friends in Delhi, so he feels at home there. Which sentence says the same about his friends?",
+    "options": [
+     "Kabir has few friends in Delhi.",
+     "Kabir has a few friends in Delhi.",
+     "Kabir has hardly any friends in Delhi.",
+     "Kabir has very few friends in Delhi."
+    ],
+    "answer": 1,
+    "why": "“A few” means some. “Few”, “very few” and “hardly any” all mean almost none, so he would feel alone.",
+    "level": "exam",
+    "rules": [
+     "Few, little, many, much"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "grammar",
+  "slug": "prepositions",
+  "title": "Prepositions",
+  "formulas": [
+   {
+    "label": "In, on, at",
+    "text": "in a month or city, on a day or date, at a time or exact place"
+   },
+   {
+    "label": "Learn the pair",
+    "text": "depend on, accused of, married to, charge for"
+   },
+   {
+    "label": "By, until, between",
+    "text": "by: not later than; until: all the time up to; between: in the middle of two"
+   }
+  ],
+  "example": {
+   "question": "Fill in the blanks: “Ravi lives ______ Nagpur. He gets up ______ 6 am.” (in / on / at)",
+   "steps": [
+    "Nagpur is a city: in.",
+    "6 am is an exact time: at."
+   ],
+   "answer": "in, at",
+   "rules": [
+    "In, on, at"
+   ]
+  },
+  "questions": [
+   {
+    "question": "Fill in the blank: “My sister was born ______ August.”",
+    "options": [
+     "on",
+     "at",
+     "in",
+     "for"
+    ],
+    "answer": 2,
+    "why": "Use “in” for a month. “On” is for a day or a date, such as “on 5 August”.",
+    "rules": [
+     "In, on, at"
+    ]
+   },
+   {
+    "question": "Fill in the blank: “The success of the plan depends ______ the weather.”",
+    "options": [
+     "on",
+     "of",
+     "from",
+     "with"
+    ],
+    "answer": 0,
+    "why": "The fixed pair is “depend on”.",
+    "rules": [
+     "Learn the pair"
+    ]
+   },
+   {
+    "question": "Fill in the blank: “Please send the form ______ Friday. We cannot take it after that.”",
+    "options": [
+     "until",
+     "by",
+     "since",
+     "in"
+    ],
+    "answer": 1,
+    "why": "Sending happens once, and Friday is the last day: by Friday. “Until” is for an action that goes on.",
+    "rules": [
+     "By, until, between"
+    ]
+   },
+   {
+    "question": "Fill in the blank: “The river flows ______ the two villages.”",
+    "options": [
+     "among",
+     "besides",
+     "between",
+     "during"
+    ],
+    "answer": 2,
+    "why": "There are two villages, so use “between”. “Among” is for three or more, and “besides” means “in addition to”.",
+    "rules": [
+     "By, until, between"
+    ]
+   },
+   {
+    "question": "Fill in the blanks: “Nobody was surprised when he was accused ______ copying and removed ______ the team.”",
+    "options": [
+     "for, from",
+     "of, off",
+     "with, of",
+     "of, from"
+    ],
+    "answer": 3,
+    "why": "The pairs are “accused of” and “removed from”. “Blamed” takes “for”, but “accused” does not.",
+    "level": "exam",
+    "rules": [
+     "Learn the pair"
+    ]
+   },
+   {
+    "question": "Fill in the blanks: “The workshop on data safety has been moved, because the old room is being painted. It will now be held ______ Monday morning ______ the training hall ______ the second floor. Tea will be served at 10:30, and laptops are not needed.”",
+    "options": [
+     "in, in, on",
+     "on, in, on",
+     "on, at, in",
+     "in, at, on"
+    ],
+    "answer": 1,
+    "why": "A day takes “on”, even with “morning”: on Monday morning. We sit in a hall, and a hall is on a floor.",
+    "level": "exam",
+    "rules": [
+     "In, on, at"
+    ]
+   },
+   {
+    "question": "Fill in the blank: “Kiran has been married ______ a pilot for six years.”",
+    "options": [
+     "with",
+     "by",
+     "to",
+     "for"
+    ],
+    "answer": 2,
+    "why": "In English a person is married to someone. “Married with” is a common mistake.",
+    "level": "exam",
+    "rules": [
+     "Learn the pair"
+    ]
+   },
+   {
+    "question": "Fill in the blank: “The shop will stay open ______ 10 pm tonight, so there is no need to hurry.”",
+    "options": [
+     "by",
+     "until",
+     "since",
+     "in"
+    ],
+    "answer": 1,
+    "why": "Staying open goes on for some time, so use “until”. “By” is for something that happens once.",
+    "level": "exam",
+    "rules": [
+     "By, until, between"
+    ]
+   },
+   {
+    "question": "Fill in the blanks: “Dear Ms Rao, Thank you for your letter of 4 July. We are sorry for the delay in repairing your scooter. One part had to come from Chennai. Our mechanic will attend ______ the problem tomorrow, and we will not charge you ______ the extra work.”",
+    "options": [
+     "on, for",
+     "to, on",
+     "at, of",
+     "to, for"
+    ],
+    "answer": 3,
+    "why": "“Attend to” means to deal with something. You charge a person for a thing or a service.",
+    "level": "exam",
+    "rules": [
+     "Learn the pair"
+    ]
+   },
+   {
+    "question": "Choose the correct sentence.",
+    "options": [
+     "We discussed about the budget for an hour.",
+     "She ordered for two cups of coffee.",
+     "They reached to the airport very early.",
+     "He resigned from his job last week."
+    ],
+    "answer": 3,
+    "why": "“Resign” takes “from”. The other three verbs need no preposition: discussed the budget, ordered two cups, reached the airport.",
+    "level": "exam",
+    "rules": [
+     "Learn the pair"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "grammar",
+  "slug": "tenses",
+  "title": "Tenses and conditionals",
+  "formulas": [
+   {
+    "label": "First conditional",
+    "text": "If + present, will + verb"
+   },
+   {
+    "label": "Second conditional",
+    "text": "If + past, would + verb"
+   },
+   {
+    "label": "Third conditional",
+    "text": "If + had + past participle, would have + past participle"
+   },
+   {
+    "label": "Tense signals",
+    "text": "every day: goes; now, look: is going; this is the first time: have gone; by then: will have gone"
+   }
+  ],
+  "example": {
+   "question": "Fill in the blank: “If Suresh had saved the file, he ______ his work.” (would not lose / would not have lost)",
+   "steps": [
+    "The “if” part has had + saved, so the chance is in the past.",
+    "The other part needs would have + third form.",
+    "He would not have lost his work."
+   ],
+   "answer": "would not have lost",
+   "rules": [
+    "Third conditional"
+   ]
+  },
+  "questions": [
+   {
+    "question": "Fill in the blank: “If you ______ the last bus, you will have to take a taxi.”",
+    "options": [
+     "miss",
+     "will miss",
+     "would miss",
+     "had missed"
+    ],
+    "answer": 0,
+    "why": "The other half has “will”, so the “if” half takes the present: miss. Do not use “will” after “if” here.",
+    "rules": [
+     "First conditional"
+    ]
+   },
+   {
+    "question": "Fill in the blank: “If I ______ more free time, I would learn Japanese.”",
+    "options": [
+     "have",
+     "will have",
+     "had",
+     "would have"
+    ],
+    "answer": 2,
+    "why": "“Would learn” shows an imagined case, so the “if” half takes the past form: had.",
+    "rules": [
+     "Second conditional"
+    ]
+   },
+   {
+    "question": "Fill in the blank: “Look! The baby ______ towards the stairs.”",
+    "options": [
+     "crawls",
+     "crawled",
+     "had crawled",
+     "is crawling"
+    ],
+    "answer": 3,
+    "why": "“Look!” shows that it is happening now, so use is + -ing.",
+    "rules": [
+     "Tense signals"
+    ]
+   },
+   {
+    "question": "Fill in the blank: “My father ______ to the gym every morning before work.”",
+    "options": [
+     "go",
+     "goes",
+     "going",
+     "gone"
+    ],
+    "answer": 1,
+    "why": "“Every morning” shows a habit, so use the present simple. “My father” is singular: goes.",
+    "rules": [
+     "Tense signals"
+    ]
+   },
+   {
+    "question": "Fill in the blank: “If the courier had come before noon, I ______ the papers the same day.”",
+    "options": [
+     "will sign",
+     "would have signed",
+     "had signed",
+     "would sign"
+    ],
+    "answer": 1,
+    "why": "“If … had come” is a past that did not happen, so the other half needs would have + third form.",
+    "level": "exam",
+    "rules": [
+     "Third conditional"
+    ]
+   },
+   {
+    "question": "Fill in the blank: “Vikram joined a small firm in Surat as a data clerk. He now leads a team of nine and trains the new staff. Next April he will move to the Mumbai office, where he will manage two projects. By then, he ______ for the firm for five years.”",
+    "options": [
+     "will have worked",
+     "has worked",
+     "will be working",
+     "had worked"
+    ],
+    "answer": 0,
+    "why": "“By then” points to a time in the future, and the five years will be complete at that time. So use will have + third form.",
+    "level": "exam",
+    "rules": [
+     "Tense signals"
+    ]
+   },
+   {
+    "question": "Fill in the blank: “Hold my hand, please. This is the first time I ______ in an aeroplane.”",
+    "options": [
+     "am travelling",
+     "travelled",
+     "have travelled",
+     "travel"
+    ],
+    "answer": 2,
+    "why": "After “this is the first time”, English uses the present perfect: have travelled. “Am travelling” is a very common mistake.",
+    "level": "exam",
+    "rules": [
+     "Tense signals"
+    ]
+   },
+   {
+    "question": "Fill in the blank: “The manager is on leave. If she ______ here now, she would know what to do.”",
+    "options": [
+     "is",
+     "will be",
+     "had been",
+     "were"
+    ],
+    "answer": 3,
+    "why": "She is not here, so it is imagined. With “now” and “would know”, use the past form, which is “were” in formal English.",
+    "level": "exam",
+    "rules": [
+     "Second conditional"
+    ]
+   },
+   {
+    "question": "Asha had a flight to Kolkata at 7:10 pm. She left the office at 4 pm, but a lorry had broken down on the highway. She reached the airport at 6:50 pm and was told that the gate was closed. Which sentence about her is correct?",
+    "options": [
+     "If she had left earlier, she would catch the flight.",
+     "If she would have left earlier, she had caught the flight.",
+     "If she had left earlier, she would have caught the flight.",
+     "If she left earlier, she would have been caught the flight."
+    ],
+    "answer": 2,
+    "why": "Both actions are in the past and cannot change. So use if + had left, and would have caught. “Would” never stands in the “if” half here.",
+    "level": "exam",
+    "rules": [
+     "Third conditional"
+    ]
+   },
+   {
+    "question": "Fill in the blank: “We will start the meeting as soon as the client ______.”",
+    "options": [
+     "will arrive",
+     "arrives",
+     "arrived",
+     "would arrive"
+    ],
+    "answer": 1,
+    "why": "After “as soon as”, use the present for a future action. “Will” stands only in the main half: we will start.",
+    "level": "exam",
+    "rules": [
+     "Tense signals"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "idioms-voice-speech",
+  "slug": "idioms",
+  "title": "Idioms and phrasal verbs",
+  "formulas": [
+   {
+    "label": "Not word by word",
+    "text": "An idiom has its own meaning: “cost an arm and a leg” = was very expensive"
+   },
+   {
+    "label": "Small word, new meaning",
+    "text": "look after = take care of; look into = check; look down on = think less of"
+   }
+  ],
+  "example": {
+   "question": "What does the idiom mean? “The new shop is losing money, so the owner is burning the candle at both ends.” (wasting power / working too much / closing early)",
+   "steps": [
+    "The words are about a candle, but the sentence is about a shop owner in trouble.",
+    "A candle that burns at both ends is finished soon, like a person who works day and night.",
+    "It means “working too much”."
+   ],
+   "answer": "working too much",
+   "rules": [
+    "Not word by word"
+   ]
+  },
+  "questions": [
+   {
+    "question": "What does “a piece of cake” mean in “The first test was a piece of cake”?",
+    "options": [
+     "Very short",
+     "Very easy",
+     "Very sweet",
+     "Very costly"
+    ],
+    "answer": 1,
+    "why": "A piece of cake is something that you can do without any trouble. It has nothing to do with sweets here.",
+    "rules": [
+     "Not word by word"
+    ]
+   },
+   {
+    "question": "What does “to break the ice” mean?",
+    "options": [
+     "To end a long friendship",
+     "To make a costly mistake",
+     "To get strangers talking",
+     "To cool down after a fight"
+    ],
+    "answer": 2,
+    "why": "People who do not know each other are “cold” at first. To break the ice is to help them start talking.",
+    "rules": [
+     "Not word by word"
+    ]
+   },
+   {
+    "question": "What does “put off” mean in “The match was put off because of rain”?",
+    "options": [
+     "Cancelled",
+     "Shortened",
+     "Continued",
+     "Postponed"
+    ],
+    "answer": 3,
+    "why": "To put off is to move something to a later time. “Called off” is the one that means cancelled.",
+    "rules": [
+     "Small word, new meaning"
+    ]
+   },
+   {
+    "question": "What does “under the weather” mean in “I am feeling a little under the weather today”?",
+    "options": [
+     "Slightly ill",
+     "Very worried",
+     "Wet and cold",
+     "Short of money"
+    ],
+    "answer": 0,
+    "why": "A person who is under the weather does not feel well. It is not about rain or cold.",
+    "rules": [
+     "Not word by word"
+    ]
+   },
+   {
+    "question": "What does the idiom mean? “Nobody wanted to tell the director about the loss, but Leela decided to bite the bullet.”",
+    "options": [
+     "Hide the bad news from him",
+     "Blame another person for it",
+     "Do the unpleasant job bravely",
+     "Wait for a much better time"
+    ],
+    "answer": 2,
+    "why": "To bite the bullet is to do something hard or unpleasant that must be done. “But” shows that Leela did what the others avoided.",
+    "level": "exam",
+    "rules": [
+     "Not word by word"
+    ]
+   },
+   {
+    "question": "What does “called off” mean here? “The sales team had planned a trip to Ooty for weeks. They booked a van, chose a hotel and even bought matching caps. On Thursday evening the manager told them about an urgent order, and the trip was called off.”",
+    "options": [
+     "Postponed",
+     "Cancelled",
+     "Announced",
+     "Shortened"
+    ],
+    "answer": 1,
+    "why": "“Call off” means cancel. For “postponed” we say “put off”. The van, the hotel and the caps are extra details.",
+    "level": "exam",
+    "rules": [
+     "Small word, new meaning"
+    ]
+   },
+   {
+    "question": "Fill in the blank: “I cannot put ______ this noise any longer. I am moving to a quieter room.”",
+    "options": [
+     "off with",
+     "out with",
+     "up for",
+     "up with"
+    ],
+    "answer": 3,
+    "why": "“Put up with” means to bear something unpleasant. “Put off” is to delay, and “put out” is to stop a fire.",
+    "level": "exam",
+    "rules": [
+     "Small word, new meaning"
+    ]
+   },
+   {
+    "question": "What does the idiom mean? “Your marks have dropped this term, so you must pull your socks up.”",
+    "options": [
+     "Dress in a smarter way",
+     "Try harder to improve",
+     "Change your subjects",
+     "Take a short rest"
+    ],
+    "answer": 1,
+    "why": "The marks have dropped, so the student must make a better effort. The idiom is not about clothes.",
+    "level": "exam",
+    "rules": [
+     "Not word by word"
+    ]
+   },
+   {
+    "question": "What does “make ends meet” mean here? “Raghav ran a bakery with his cousin. When the cousin left, Raghav had to pay the whole rent alone, and the price of flour went up in the same month. He sold his scooter and took a second job, but he could still barely make ends meet.”",
+    "options": [
+     "Get enough money for his needs",
+     "Finish all his work on time",
+     "Bring his family together again",
+     "Find a new partner for the shop"
+    ],
+    "answer": 0,
+    "why": "Rent, flour and a second job are all about money. To make ends meet is to have just enough money to live on.",
+    "level": "exam",
+    "rules": [
+     "Not word by word"
+    ]
+   },
+   {
+    "question": "In which sentence is the idiom used correctly?",
+    "options": [
+     "He spilled the beans, so the surprise stayed a secret.",
+     "She turned a deaf ear and followed every word of my advice.",
+     "The task was a tall order, so we finished it in a minute.",
+     "You hit the nail on the head: the cable was the real problem."
+    ],
+    "answer": 3,
+    "why": "To hit the nail on the head is to say exactly the right thing. To spill the beans is to tell a secret, to turn a deaf ear is to refuse to listen, and a tall order is a hard task.",
+    "level": "exam",
+    "rules": [
+     "Not word by word"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "idioms-voice-speech",
+  "slug": "voice",
+  "title": "Active and passive",
+  "formulas": [
+   {
+    "label": "Passive",
+    "text": "Object + form of be + past participle (+ by subject)"
+   },
+   {
+    "label": "Match the form of be",
+    "text": "grows: is grown; is growing: is being grown; has grown: has been grown; will grow: will be grown"
+   },
+   {
+    "label": "Orders, questions and small words",
+    "text": "Order: “Let it be shut.” Question with “who”: “By whom was it done?” Keep small words such as “after” and “at”"
+   }
+  ],
+  "example": {
+   "question": "Change into the passive: “The mechanic has repaired both bikes.”",
+   "steps": [
+    "The object is “both bikes”, so it moves to the front.",
+    "“Has repaired” is the present perfect. “Both bikes” is plural: have been repaired.",
+    "Add “by the mechanic”."
+   ],
+   "answer": "Both bikes have been repaired by the mechanic.",
+   "rules": [
+    "Passive",
+    "Match the form of be"
+   ]
+  },
+  "questions": [
+   {
+    "question": "Choose the passive form: “Farmers grow rice in this district.”",
+    "options": [
+     "Rice was grown by farmers in this district.",
+     "Rice is grown by farmers in this district.",
+     "Rice is being grown by farmers in this district.",
+     "Rice has grown by farmers in this district."
+    ],
+    "answer": 1,
+    "why": "“Grow” is the present simple, so use “is” and the third form: is grown. “Is being grown” would need “are growing”.",
+    "rules": [
+     "Passive",
+     "Match the form of be"
+    ]
+   },
+   {
+    "question": "Choose the passive form: “The police arrested two men.”",
+    "options": [
+     "Two men was arrested by the police.",
+     "Two men are arrested by the police.",
+     "Two men had arrested the police.",
+     "Two men were arrested by the police."
+    ],
+    "answer": 3,
+    "why": "“Arrested” is past and “two men” is plural, so use “were arrested”.",
+    "rules": [
+     "Passive"
+    ]
+   },
+   {
+    "question": "Choose the passive form: “She will write the report.”",
+    "options": [
+     "The report will be written by her.",
+     "The report will be wrote by her.",
+     "The report would be written by her.",
+     "The report will written by her."
+    ],
+    "answer": 0,
+    "why": "“Will write” becomes will + be + third form: will be written. “Wrote” is the second form.",
+    "rules": [
+     "Passive",
+     "Match the form of be"
+    ]
+   },
+   {
+    "question": "Choose the passive form: “You must lock the gate.”",
+    "options": [
+     "The gate must locked by you.",
+     "The gate must have locked by you.",
+     "The gate must be locked by you.",
+     "The gate must be lock by you."
+    ],
+    "answer": 2,
+    "why": "After must, can and should, use be + third form: must be locked.",
+    "rules": [
+     "Passive",
+     "Match the form of be"
+    ]
+   },
+   {
+    "question": "Choose the passive form: “They have sent the invitations.”",
+    "options": [
+     "The invitations has been sent by them.",
+     "The invitations have sent by them.",
+     "The invitations are being sent by them.",
+     "The invitations have been sent by them."
+    ],
+    "answer": 3,
+    "why": "“Have sent” is the present perfect, so use “have been sent”. “Invitations” is plural, so “has” is wrong.",
+    "level": "exam",
+    "rules": [
+     "Match the form of be"
+    ]
+   },
+   {
+    "question": "The water pump in our building stopped on Sunday night, and all the tanks were empty by morning. The secretary phoned a plumber from Andheri. When I left for work at 9 am, the plumber was repairing the pump. Choose the passive form of the words “the plumber was repairing the pump”.",
+    "options": [
+     "the pump was repaired by the plumber",
+     "the pump was being repaired by the plumber",
+     "the pump had been repaired by the plumber",
+     "the pump is being repaired by the plumber"
+    ],
+    "answer": 1,
+    "why": "“Was repairing” is the past continuous: the work was going on. So use “was being repaired”. “Was repaired” would mean that the work was complete.",
+    "level": "exam",
+    "rules": [
+     "Match the form of be"
+    ]
+   },
+   {
+    "question": "Choose the passive form: “Switch off the lights.”",
+    "options": [
+     "Let the lights be switched off.",
+     "Let the lights to be switched off.",
+     "The lights are being switched off.",
+     "Let the lights switched off."
+    ],
+    "answer": 0,
+    "why": "An order becomes Let + object + be + third form. There is no “to” after “let”. “The lights are being switched off” is a fact, not an order.",
+    "level": "exam",
+    "rules": [
+     "Orders, questions and small words"
+    ]
+   },
+   {
+    "question": "Choose the passive form: “The nurse looked after the old man.”",
+    "options": [
+     "The old man was looked by the nurse.",
+     "The old man was looked after the nurse.",
+     "The old man was looked after by the nurse.",
+     "The old man is looked after by the nurse."
+    ],
+    "answer": 2,
+    "why": "“Looked after” is one unit, so keep “after” and then add “by”. “Is looked after” changes the time.",
+    "level": "exam",
+    "rules": [
+     "Orders, questions and small words"
+    ]
+   },
+   {
+    "question": "Choose the passive form: “Who wrote this code?”",
+    "options": [
+     "By whom this code was written?",
+     "By whom was this code wrote?",
+     "By whom is this code written?",
+     "By whom was this code written?"
+    ],
+    "answer": 3,
+    "why": "“Wrote” is past, so use “was” before the subject and then the third form “written”.",
+    "level": "exam",
+    "rules": [
+     "Orders, questions and small words",
+     "Match the form of be"
+    ]
+   },
+   {
+    "question": "Read the email from the accounts team: “The finance head has approved your claim of ₹4,500. The money will reach your account by Friday. Please keep the bills for one year, because the auditors may ask for them.” Which sentence gives the first line of the email in the passive?",
+    "options": [
+     "Your claim of ₹4,500 is being approved by the finance head.",
+     "Your claim of ₹4,500 has been approved by the finance head.",
+     "Your claim of ₹4,500 will be approved by the finance head.",
+     "Your claim of ₹4,500 has approved the finance head."
+    ],
+    "answer": 1,
+    "why": "“Has approved” becomes “has been approved”. The approval is complete, so “is being” and “will be” change the meaning.",
+    "level": "exam",
+    "rules": [
+     "Passive",
+     "Match the form of be"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "idioms-voice-speech",
+  "slug": "speech",
+  "title": "Direct and reported speech",
+  "formulas": [
+   {
+    "label": "Reported speech",
+    "text": "Present → past, will → would, tomorrow → the next day"
+   },
+   {
+    "label": "Questions in reported speech",
+    "text": "Yes/no question: use “if”. Other questions: keep “where”, “what” … Then subject before verb"
+   },
+   {
+    "label": "Orders: told … to",
+    "text": "told + person + to do, or told + person + not to do"
+   }
+  ],
+  "example": {
+   "question": "Change into reported speech: Anu said to Joel, “I like your painting.”",
+   "steps": [
+    "“I” is Anu, so it becomes “she”. “Your” is about Joel, so it becomes “his”.",
+    "“Like” steps back to “liked”.",
+    "“Said to Joel” becomes “told Joel”."
+   ],
+   "answer": "Anu told Joel that she liked his painting.",
+   "rules": [
+    "Reported speech"
+   ]
+  },
+  "questions": [
+   {
+    "question": "Ravi said, “I am tired.” In reported speech:",
+    "options": [
+     "Ravi said that I was tired.",
+     "Ravi told that he was tired.",
+     "Ravi said that he was tired.",
+     "Ravi said that he had tired."
+    ],
+    "answer": 2,
+    "why": "“I” is Ravi, so it becomes “he”, and “am” becomes “was”. “Told” needs a person after it.",
+    "rules": [
+     "Reported speech"
+    ]
+   },
+   {
+    "question": "The teacher said to us, “Open your books.” In reported speech:",
+    "options": [
+     "The teacher told us to open our books.",
+     "The teacher told us open our books.",
+     "The teacher said us to open our books.",
+     "The teacher told us that open our books."
+    ],
+    "answer": 0,
+    "why": "An order becomes told + person + to + verb. “Said us” is never right.",
+    "rules": [
+     "Orders: told … to"
+    ]
+   },
+   {
+    "question": "Mina asked me, “Where do you live?” In reported speech:",
+    "options": [
+     "Mina asked me where did I live.",
+     "Mina asked me where I lived.",
+     "Mina asked me where do I live.",
+     "Mina asked me that where I lived."
+    ],
+    "answer": 1,
+    "why": "In a reported question the subject comes before the verb, and “do” goes away. “That” is not used before “where”.",
+    "rules": [
+     "Questions in reported speech"
+    ]
+   },
+   {
+    "question": "Sita said, “I have finished.” In reported speech:",
+    "options": [
+     "Sita said that I had finished.",
+     "Sita told that she had finished.",
+     "Sita said that she have finished.",
+     "Sita said that she had finished."
+    ],
+    "answer": 3,
+    "why": "“Have finished” goes one step back to “had finished”, and “I” becomes “she”.",
+    "rules": [
+     "Reported speech"
+    ]
+   },
+   {
+    "question": "The guard asked us, “Have you shown your passes?” In reported speech:",
+    "options": [
+     "The guard asked us if had we shown our passes.",
+     "The guard asked us that we had shown our passes.",
+     "The guard asked us if we had shown our passes.",
+     "The guard asked us if you had shown your passes."
+    ],
+    "answer": 2,
+    "why": "A yes/no question takes “if”, and then the subject comes first: we had shown. “You” and “your” become “we” and “our”.",
+    "level": "exam",
+    "rules": [
+     "Questions in reported speech"
+    ]
+   },
+   {
+    "question": "On 5 May, the training head met the new batch in the main hall. She spoke about leave rules and the dress code. Then she told the batch, “You will get your ID cards tomorrow.” How should Kunal report her last sentence on 20 May?",
+    "options": [
+     "She told the batch that they would get their ID cards the next day.",
+     "She told the batch that they will get their ID cards tomorrow.",
+     "She told the batch that they would get their ID cards tomorrow.",
+     "She told the batch that you would get your ID cards the next day."
+    ],
+    "answer": 0,
+    "why": "“Will” becomes “would”. Her “tomorrow” was 6 May, so on 20 May Kunal must say “the next day”. “You” is the batch, so it becomes “they”.",
+    "level": "exam",
+    "rules": [
+     "Reported speech"
+    ]
+   },
+   {
+    "question": "Nisha said that she had lost her purse the day before. What were her exact words?",
+    "options": [
+     "“I have lost my purse yesterday.”",
+     "“I lost my purse yesterday.”",
+     "“I lose my purse yesterday.”",
+     "“I lost my purse the next day.”"
+    ],
+    "answer": 1,
+    "why": "Go backwards: “she” becomes “I”, and “the day before” becomes “yesterday”. “Yesterday” needs the simple past, so “have lost” is wrong.",
+    "level": "exam",
+    "rules": [
+     "Reported speech"
+    ]
+   },
+   {
+    "question": "The doctor said to Imran, “Do not eat oily food.” In reported speech:",
+    "options": [
+     "The doctor told Imran do not eat oily food.",
+     "The doctor said Imran not to eat oily food.",
+     "The doctor told Imran that not eat oily food.",
+     "The doctor told Imran not to eat oily food."
+    ],
+    "answer": 3,
+    "why": "A negative order becomes told + person + not to + verb. “Said Imran” is wrong, because “say” cannot take the person directly.",
+    "level": "exam",
+    "rules": [
+     "Orders: told … to"
+    ]
+   },
+   {
+    "question": "Fatima was at the ticket counter in Bhopal with two heavy bags. The clerk looked at her form, stamped it twice and gave it back. Then he asked her, “Are you travelling alone?” Which sentence reports his question correctly?",
+    "options": [
+     "He asked her if she was travelling alone.",
+     "He asked her that she was travelling alone.",
+     "He asked her was she travelling alone.",
+     "He asked her if you were travelling alone."
+    ],
+    "answer": 0,
+    "why": "It is a yes/no question, so use “if” and put the subject first: she was travelling. “That” is not used with a question.",
+    "level": "exam",
+    "rules": [
+     "Questions in reported speech"
+    ]
+   },
+   {
+    "question": "Deepak said to me, “I saw your brother there.” In reported speech:",
+    "options": [
+     "Deepak told me that he had seen your brother there.",
+     "Deepak told me that I had seen my brother there.",
+     "Deepak told me that he had seen my brother there.",
+     "Deepak told to me that he had seen my brother there."
+    ],
+    "answer": 2,
+    "why": "“I” is Deepak: he. “Your” is about me: my. “Saw” steps back to “had seen”, and “told” takes no “to” before the person.",
+    "level": "exam",
+    "rules": [
+     "Reported speech"
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "idioms-voice-speech",
+  "slug": "one-word",
+  "title": "One word for many",
+  "formulas": [
+   {
+    "label": "One-word",
+    "text": "ambidextrous, anonymous, bilingual, illegible, inevitable, unanimous"
+   },
+   {
+    "label": "Word parts that help",
+    "text": "auto- self, bio- life, -graphy writing, -phobia fear, -vore eater, in- / ir- not"
+   }
+  ],
+  "example": {
+   "question": "One word for a thing that cannot be seen? (inaudible / invisible / inedible)",
+   "steps": [
+    "“In-” means not in all three words.",
+    "“Aud” is about hearing, “vis” is about seeing, and “edible” is about eating.",
+    "The word for “cannot be seen” is invisible."
+   ],
+   "answer": "invisible",
+   "rules": [
+    "Word parts that help"
+   ]
+  },
+  "questions": [
+   {
+    "question": "A person who can speak two languages well is",
+    "options": [
+     "bilateral",
+     "biannual",
+     "bilingual",
+     "biological"
+    ],
+    "answer": 2,
+    "why": "“Bi-” is two and “lingual” is about language. “Bilateral” means between two sides, such as two countries.",
+    "rules": [
+     "One-word"
+    ]
+   },
+   {
+    "question": "A letter that does not show the name of its writer is",
+    "options": [
+     "anonymous",
+     "unanimous",
+     "autonomous",
+     "famous"
+    ],
+    "answer": 0,
+    "why": "Anonymous means “without a name”. “Unanimous” is a decision that everyone agrees with.",
+    "rules": [
+     "One-word"
+    ]
+   },
+   {
+    "question": "An animal that eats only plants is",
+    "options": [
+     "a carnivore",
+     "an omnivore",
+     "a predator",
+     "a herbivore"
+    ],
+    "answer": 3,
+    "why": "“Herbi-” is about plants and “-vore” is an eater. An omnivore eats both plants and meat.",
+    "rules": [
+     "Word parts that help"
+    ]
+   },
+   {
+    "question": "A doctor who treats children is",
+    "options": [
+     "a cardiologist",
+     "a paediatrician",
+     "a dermatologist",
+     "an optician"
+    ],
+    "answer": 1,
+    "why": "A paediatrician treats children. A cardiologist treats the heart, and a dermatologist treats the skin.",
+    "rules": [
+     "One-word"
+    ]
+   },
+   {
+    "question": "Choose one word for Varun: “His team has lost three matches, but Varun always expects good results. He is sure that they will win the next one.”",
+    "options": [
+     "Pessimist",
+     "Opponent",
+     "Novice",
+     "Optimist"
+    ],
+    "answer": 3,
+    "why": "An optimist always expects good things. A pessimist expects bad things, so it is the opposite.",
+    "level": "exam",
+    "rules": [
+     "One-word"
+    ]
+   },
+   {
+    "question": "Which words can replace “could not be repaired”? “The flood damaged the only bridge to the village. Two engineers came from Patna, measured every crack and took photographs for the state office. In their report they wrote that the damage could not be repaired and that a new bridge was needed.”",
+    "options": [
+     "was irrelevant",
+     "was irreparable",
+     "was irregular",
+     "was irresponsible"
+    ],
+    "answer": 1,
+    "why": "“Ir-” means not, and “reparable” means “can be repaired”. “Irrelevant” means “not connected with the subject”.",
+    "level": "exam",
+    "rules": [
+     "Word parts that help"
+    ]
+   },
+   {
+    "question": "Choose one word for “certain and could not be avoided”: “With so much rain and no drains, a flood was certain and could not be avoided.”",
+    "options": [
+     "inevitable",
+     "inaudible",
+     "invaluable",
+     "inedible"
+    ],
+    "answer": 0,
+    "why": "Inevitable means sure to happen. “Invaluable” means very useful, “inaudible” cannot be heard, and “inedible” cannot be eaten.",
+    "level": "exam",
+    "rules": [
+     "One-word",
+     "Word parts that help"
+    ]
+   },
+   {
+    "question": "Tara walks up to the sixth floor every day. She is not afraid of heights, but she has a strong fear of small, closed spaces such as a lift. She suffers from",
+    "options": [
+     "acrophobia",
+     "hydrophobia",
+     "claustrophobia",
+     "xenophobia"
+    ],
+    "answer": 2,
+    "why": "Claustrophobia is the fear of closed spaces. Acrophobia is the fear of heights, and the question says that she does not have it.",
+    "level": "exam",
+    "rules": [
+     "Word parts that help"
+    ]
+   },
+   {
+    "question": "Mr Thomas worked for the railways for thirty-five years. After he retired, he began to write the story of his own life. The first part is about his school days in Kottayam, and a publisher in Kochi has already asked to read it. What kind of book is he writing?",
+    "options": [
+     "A biography",
+     "An anthology",
+     "A bibliography",
+     "An autobiography"
+    ],
+    "answer": 3,
+    "why": "“Auto-” means self: it is the story of his own life. A biography is the story of another person’s life.",
+    "level": "exam",
+    "rules": [
+     "Word parts that help"
+    ]
+   },
+   {
+    "question": "The chief guest did not come, so Latha had to speak in his place without any preparation. Choose one word for her speech.",
+    "options": [
+     "Improper",
+     "Impromptu",
+     "Impartial",
+     "Important"
+    ],
+    "answer": 1,
+    "why": "Impromptu means done without preparation. “Impartial” means fair to both sides.",
+    "level": "exam",
+    "rules": [
+     "One-word"
+    ]
+   }
+  ]
+ }
+]

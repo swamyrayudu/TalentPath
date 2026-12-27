@@ -1,9 +1,11 @@
+import type { PaperExam } from '@/components/tcs-nqt/paper-runner';
+
 /**
  * Exam facts for the TCS NQT hub. TCS changes the test between drives and
  * publishes few numbers, so everything here carries its source and the date it
  * was checked. Update `CHECKED_ON` when you review it.
  */
-export const CHECKED_ON = '22 December 2026';
+export const CHECKED_ON = '26 December 2026';
 
 export interface PatternRow {
   part: 1 | 2;
@@ -20,7 +22,7 @@ export interface PatternRow {
 export const PATTERN: PatternRow[] = [
   { part: 1, slug: 'numerical', section: 'Numerical ability', short: 'Maths', count: '20 questions', minutes: 25, plain: 'School maths: percentages, averages, speed, profit and loss.' },
   { part: 1, slug: 'verbal', section: 'Verbal ability', short: 'English', count: '25 questions', minutes: 25, plain: 'English: fill the blank, find the mistake, read and write.' },
-  { part: 1, slug: 'reasoning', section: 'Reasoning ability', short: 'Puzzles', count: '20 questions', minutes: 25, plain: 'Puzzles: number series, codes, directions, family trees.' },
+  { part: 1, slug: 'reasoning', section: 'Reasoning ability', short: 'Puzzles', count: '20 questions', minutes: 25, plain: 'Puzzles: number series, codes, seating, family trees and pictures.' },
   { part: 2, slug: 'advanced', section: 'Advanced maths and reasoning', short: 'Harder mix', count: 'About 15 questions', minutes: 25, plain: 'The same ideas, but each question takes more steps.' },
   { part: 2, slug: 'coding', section: 'Coding', short: 'Coding', count: '2 programs', minutes: 90, plain: 'Two story problems to solve in code, one easier and one harder.' },
 ];
@@ -29,6 +31,24 @@ export const PARTS = [
   { part: 1, name: 'Foundation', about: 'The basics. Everyone needs this part.' },
   { part: 2, name: 'Advanced', about: 'The harder part. It opens the better-paid jobs.' },
 ] as const;
+
+/**
+ * Name of an attempt in the browser. The 2 marks the second set of papers, so
+ * an attempt at the older questions is not shown with the new ones.
+ */
+export const attemptSlug = (paper: string, section?: string) => [paper, 'v2', section].filter(Boolean).join('-');
+
+export const ONE_SECTION: PaperExam = {
+  intro: 'One section with its own clock, as in the full paper.',
+  rules: [
+    'You cannot go back to an earlier question.',
+    'The test ends by itself when the time is over.',
+    'There is no negative marking, so answer everything.',
+    'If you close the page, the clock keeps running.',
+  ],
+  programBase: '',
+  keyPrefix: '',
+};
 
 export const TOTAL_MINUTES = PATTERN.reduce((n, r) => n + r.minutes, 0);
 
@@ -60,9 +80,9 @@ export const TWO_TESTS = {
 
 export const PLAN: { when: string; focus: string; tasks: string[] }[] = [
   { when: 'Week 1', focus: 'Arithmetic base', tasks: ['Number system, percentages, averages, ratio', 'Profit and loss, interest, mixtures', 'Series, coding, blood relations', 'Three Question 1 problems a day from the coding sheet'] },
-  { when: 'Week 2', focus: 'Speed and verbal', tasks: ['Time and work, pipes, speed, boats', 'Directions, ranking, syllogism, data sufficiency', 'Sentence completion daily, one passage recall', 'Finish Question 1 on the coding sheet'] },
-  { when: 'Week 3', focus: 'Advanced section', tasks: ['Permutation, probability, data interpretation', 'Arrangements, one set a day', 'Three Question 2 problems a day from the coding sheet', 'Two practice emails'] },
-  { when: 'Week 4', focus: 'Full papers', tasks: ['Paper 1, then fix the two weakest topics', 'Paper 2, then the previous-year programs', 'Paper 3 three days before the exam', 'Last two days: formulas only'] },
+  { when: 'Week 2', focus: 'Speed and verbal', tasks: ['Time and work, pipes, speed, boats', 'Directions, ranking, syllogism, data sufficiency', 'One verbal subtopic daily, one passage recall', 'Finish Question 1 on the coding sheet'] },
+  { when: 'Week 3', focus: 'Advanced section', tasks: ['Permutation, probability, data interpretation', 'Arrangements, one set a day', 'Three Question 2 problems a day from the coding sheet', 'One section test a day from Papers 1 to 3'] },
+  { when: 'Week 4', focus: 'Full papers', tasks: ['One full paper every other day, from Paper 4 on', 'The day after: your report, your mistakes and the weakest topics', 'Previous-year programs, two a day', 'Last two days: formulas and rules only'] },
 ];
 
 /** Where the reported question types on the coding sheet come from. */

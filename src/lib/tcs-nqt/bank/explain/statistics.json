@@ -1,0 +1,832 @@
+{
+ "statistics-centre-1": {
+  "answer": "16",
+  "ask": "We find the middle value of 16, 9, 14, 25, 11, 21 and 17.",
+  "steps": [
+   "The median is the middle number after putting them in order.",
+   "In order: 9, 11, 14, 16, 17, 21, 25.",
+   "There are 7 numbers, so the middle is the 4th.",
+   "The 4th number is 16."
+  ],
+  "wrong": {
+   "25": "25 is the middle of the list as written, without sorting.",
+   "17": "17 is the 5th number in order, one step too far.",
+   "14": "14 is the 3rd number, one step early."
+  },
+  "tip": "Always sort first.",
+  "words": [
+   [
+    "median",
+    "the middle value"
+   ]
+  ]
+ },
+ "statistics-centre-2": {
+  "answer": "8",
+  "ask": "Ten shoe sizes are listed. We find the size sold most often.",
+  "steps": [
+   "The mode is the value that appears most.",
+   "Count each size: size 6 once, size 7 three times.",
+   "Size 8 four times, size 9 once and size 10 once.",
+   "Size 8 comes most, so the mode is 8."
+  ],
+  "wrong": {
+   "4": "4 is how many times 8 was sold, not the size.",
+   "7": "7 was sold only 3 times.",
+   "7.8": "7.8 is the mean of the sizes, not the mode."
+  },
+  "tip": "Make tally marks next to each size.",
+  "words": [
+   [
+    "mode",
+    "the most common value"
+   ]
+  ]
+ },
+ "statistics-centre-3": {
+  "answer": "20",
+  "ask": "We find the median of 12, 30, 18, 24, 15 and 22.",
+  "steps": [
+   "Sort them: 12, 15, 18, 22, 24, 30.",
+   "There are 6 numbers, an even count.",
+   "So take the two middle ones, the 3rd and 4th: 18 and 22.",
+   "(18 + 22) ÷ 2 = 20."
+  ],
+  "wrong": {
+   "21": "21 is (18 + 24) ÷ 2, using the middle of the unsorted list.",
+   "18": "18 takes only one of the two middle numbers.",
+   "22": "22 takes only the other middle number."
+  },
+  "tip": "Even count: average the two middle values.",
+  "words": [
+   [
+    "even",
+    "can be divided by 2"
+   ]
+  ]
+ },
+ "statistics-centre-4": {
+  "answer": "30",
+  "ask": "Mean is 24 and median is 26. We find the mode from the usual link between them.",
+  "steps": [
+   "Rule: mode = 3 × median − 2 × mean.",
+   "3 × 26 = 78.",
+   "2 × 24 = 48.",
+   "78 − 48 = 30."
+  ],
+  "wrong": {
+   "20": "20 swaps them: 3 × 24 − 2 × 26.",
+   "28": "28 is 26 + 2. It only adds the gap once.",
+   "25": "25 is the average of 24 and 26."
+  },
+  "tip": "Remember 3 median minus 2 mean.",
+  "words": [
+   [
+    "empirical relation",
+    "a rule found from real data"
+   ]
+  ]
+ },
+ "statistics-centre-5": {
+  "answer": "1.5",
+  "ask": "The table shows leave days of 30 workers. We find the median.",
+  "steps": [
+   "The median of 30 values is the average of the 15th and 16th.",
+   "Count from 0 days: 6 people have 0.",
+   "The next 9 have 1 day, so people 7 to 15 have 1.",
+   "The 16th person has 2 days.",
+   "Median = (1 + 2) ÷ 2 = 1.5."
+  ],
+  "wrong": {
+   "2.5": "2.5 is the middle of the day values 0 to 5, ignoring how many workers have each.",
+   "1": "1 takes only the 15th value.",
+   "2": "2 takes only the 16th value."
+  },
+  "tip": "Add the counts one by one until you pass the middle.",
+  "words": [
+   [
+    "leave",
+    "a day off work"
+   ]
+  ]
+ },
+ "statistics-centre-6": {
+  "answer": "0.93",
+  "ask": "Using the same leave table, we find how much the mean is above the mode.",
+  "steps": [
+   "Total days = 6 × 0 + 9 × 1 + 5 × 2 + 4 × 3 + 3 × 4 + 3 × 5.",
+   "This is 0 + 9 + 10 + 12 + 12 + 15 = 58.",
+   "Mean = 58 ÷ 30 = 1.93.",
+   "The mode is 1, because 9 people (the most) took 1 day.",
+   "Difference = 1.93 − 1 = 0.93."
+  ],
+  "wrong": {
+   "1.93": "1.93 is the mean itself, not the difference.",
+   "0.43": "0.43 is mean minus median (1.5).",
+   "1.50": "1.50 is the median, not the gap."
+  },
+  "tip": "Mode is the column with the biggest number of people, not the biggest day value.",
+  "words": [
+   [
+    "mean",
+    "the average"
+   ]
+  ]
+ },
+ "statistics-centre-7": {
+  "answer": "The median, ₹21,500",
+  "ask": "Eight people’s pay is given, with one very high owner salary. We choose the number that best shows a usual person’s pay.",
+  "steps": [
+   "The very big 140 pulls the mean up.",
+   "Total = 288 thousand, so mean = 288 ÷ 8 = 36 thousand.",
+   "No worker earns near that.",
+   "The median is the middle: the 4th and 5th values, 21 and 22.",
+   "Median = 21.5 thousand. So the best is The median, ₹21,500."
+  ],
+  "wrong": {
+   "The mean, ₹36,000": "The mean, ₹36,000, is higher than everyone except the owner.",
+   "The range, ₹1,22,000": "The range, ₹1,22,000, shows only the gap between highest and lowest.",
+   "The largest value, ₹1,40,000": "The largest value, ₹1,40,000, is the owner alone."
+  },
+  "tip": "With one very large value, choose the median.",
+  "words": [
+   [
+    "firm",
+    "company; usual = normal"
+   ]
+  ]
+ },
+ "statistics-centre-8": {
+  "answer": "19",
+  "ask": "A sorted list has two unknown values, and its median is 18. We find the mean.",
+  "steps": [
+   "There are 8 numbers, so the median is the average of the 4th and 5th.",
+   "These are x and x + 4.",
+   "(x + x + 4) ÷ 2 = x + 2 = 18, so x = 16.",
+   "The list is 8, 11, 12, 16, 20, 26, 27, 32 with sum 152.",
+   "Mean = 152 ÷ 8 = 19."
+  ],
+  "wrong": {
+   "18": "18 is the median, not the mean.",
+   "16": "16 is the value of x.",
+   "20": "20 is the value of x + 4."
+  },
+  "tip": "Find x from the median first, then add everything.",
+  "words": [
+   [
+    "rising order",
+    "from small to big"
+   ]
+  ]
+ },
+ "statistics-centre-9": {
+  "answer": "21",
+  "ask": "Five whole numbers have mean 12, median 11 and only mode 8. We find the biggest possible number.",
+  "steps": [
+   "The sum = 5 × 12 = 60.",
+   "The middle (3rd) number is 11.",
+   "The mode 8 must appear twice, below 11. So we have 8, 8, 11, p, q.",
+   "p + q = 60 − 27 = 33.",
+   "p cannot be 11, or there would be two modes. So p is at least 12.",
+   "Then q = 33 − 12 = 21."
+  ],
+  "wrong": {
+   "22": "22 needs p = 11, which makes 11 a second mode.",
+   "20": "20 is possible but not the largest, since p = 12 gives 21.",
+   "25": "25 needs p = 8, which is below the median 11."
+  },
+  "tip": "To make one number big, make the others as small as allowed.",
+  "words": [
+   [
+    "only mode",
+    "one value repeats most"
+   ]
+  ]
+ },
+ "statistics-centre-10": {
+  "answer": "7",
+  "ask": "Seven scores include an unknown x, and 9 is the only mode. We find the median.",
+  "steps": [
+   "Known: 9 comes twice and 4 comes twice.",
+   "For 9 to be the only mode, it must come more than 4.",
+   "So x = 9.",
+   "In order: 4, 4, 6, 7, 9, 9, 9.",
+   "The 4th value is the middle: 7."
+  ],
+  "wrong": {
+   "6": "6 is the 3rd value, one step early.",
+   "9": "9 is the mode, not the median.",
+   "6.5": "6.5 averages 6 and 7, used only for an even count."
+  },
+  "tip": "Use the mode clue to find x first.",
+  "words": [
+   [
+    "scores",
+    "marks or points"
+   ]
+  ]
+ },
+ "statistics-changes-1": {
+  "answer": "37 and 4",
+  "ask": "All students get 5 extra marks. We find the new mean and standard deviation.",
+  "steps": [
+   "Old mean = 32 and old standard deviation = 4.",
+   "Adding 5 to everyone raises the mean by 5: 37.",
+   "Standard deviation measures the gaps between marks.",
+   "The gaps do not change, so it stays 4.",
+   "So the new values are 37 and 4."
+  ],
+  "wrong": {
+   "37 and 9": "37 and 9 adds 5 to the standard deviation too.",
+   "32 and 4": "32 and 4 forgets to raise the mean.",
+   "32 and 9": "32 and 9 changes the wrong one."
+  },
+  "tip": "Adding a number moves the centre but not the spread.",
+  "words": [
+   [
+    "grace marks",
+    "free extra marks; standard deviation = how spread out the values are"
+   ]
+  ]
+ },
+ "statistics-changes-2": {
+  "answer": "36",
+  "ask": "Variance is 4 and every number is multiplied by 3. We find the new variance.",
+  "steps": [
+   "Every gap from the mean becomes 3 times as big.",
+   "Variance uses the squares of the gaps.",
+   "So it grows by 3² = 9 times.",
+   "4 × 9 = 36."
+  ],
+  "wrong": {
+   "12": "12 is 4 × 3. It forgets to square the 3.",
+   "4": "4 thinks multiplying does not change spread.",
+   "7": "7 is 4 + 3. Nothing is added here."
+  },
+  "tip": "Multiply by k: standard deviation × k, variance × k².",
+  "words": [
+   [
+    "variance",
+    "average of squared gaps"
+   ]
+  ]
+ },
+ "statistics-changes-3": {
+  "answer": "40",
+  "ask": "Nine different numbers have median 40. The largest changes from 75 to 99. We find the new median.",
+  "steps": [
+   "The median of 9 numbers is the 5th one in order.",
+   "The largest number is at the 9th place.",
+   "Making it bigger keeps it at the 9th place.",
+   "The 5th number does not change, so the median is 40."
+  ],
+  "wrong": {
+   "64": "64 is 40 + 24. It adds the whole change to the median.",
+   "42.7": "42.7 is 40 + 24 ÷ 9. That is how a mean changes, not a median.",
+   "52": "52 adds half of 24, but the middle number never moved."
+  },
+  "tip": "A change at the end of the list does not move the middle.",
+  "words": [
+   [
+    "median",
+    "middle value"
+   ]
+  ]
+ },
+ "statistics-changes-4": {
+  "answer": "27",
+  "ask": "Mean of 8 numbers is 25, but one 35 was written as 19. We find the true mean.",
+  "steps": [
+   "The difference is 35 − 19 = 16.",
+   "The sum was 16 too small.",
+   "Each of 8 numbers shares it: 16 ÷ 8 = 2.",
+   "Correct mean = 25 + 2 = 27."
+  ],
+  "wrong": {
+   "41": "41 is 25 + 16. It does not divide by 8.",
+   "23": "23 takes away 2. The sum was too small, so we add.",
+   "26": "26 adds only 1, which would need a difference of 8."
+  },
+  "tip": "Change in mean = change in one value ÷ count.",
+  "words": [
+   [
+    "wrongly",
+    "by mistake"
+   ]
+  ]
+ },
+ "statistics-changes-5": {
+  "answer": "9",
+  "ask": "Temperatures are changed to Fahrenheit with F = 1.8 × C + 32. We find the new standard deviation. The mean is not needed.",
+  "steps": [
+   "Old standard deviation = 5.",
+   "Adding 32 moves all values equally, so spread stays.",
+   "Multiplying by 1.8 makes every gap 1.8 times as big.",
+   "New standard deviation = 5 × 1.8 = 9."
+  ],
+  "wrong": {
+   "41": "41 is 9 + 32. The 32 must not be added.",
+   "37": "37 is 5 + 32. It adds 32 and forgets 1.8.",
+   "5": "5 is the old value, ignoring the multiplying."
+  },
+  "tip": "Spread reacts only to multiplying.",
+  "words": [
+   [
+    "reading",
+    "one measured value"
+   ]
+  ]
+ },
+ "statistics-changes-6": {
+  "answer": "₹3,300",
+  "ask": "Everyone gets 10% more, then ₹500 more. We find the new standard deviation.",
+  "steps": [
+   "Old standard deviation = 3,000.",
+   "A 10% rise multiplies every pay by 1.1.",
+   "So the gaps become 1.1 times as big: 3,000 × 1.1 = 3,300.",
+   "The ₹500 is the same for all, so gaps do not change.",
+   "New value = ₹3,300."
+  ],
+  "wrong": {
+   "₹3,800": "₹3,800 adds the ₹500 to the spread.",
+   "₹3,500": "₹3,500 adds only 500 and forgets the 10%.",
+   "₹3,000": "₹3,000 ignores the 10% rise."
+  },
+  "tip": "Multiply changes spread. Adding does not.",
+  "words": [
+   [
+    "allowance",
+    "extra money for a purpose"
+   ]
+  ]
+ },
+ "statistics-changes-7": {
+  "answer": "1",
+  "ask": "Seven scores are given and the 41 is removed. We find how much the median drops.",
+  "steps": [
+   "In order: 12, 15, 18, 20, 22, 26, 41.",
+   "The 4th value is the median: 20.",
+   "Remove 41: 12, 15, 18, 20, 22, 26.",
+   "New median = (18 + 20) ÷ 2 = 19.",
+   "It falls by 20 − 19 = 1."
+  ],
+  "wrong": {
+   "2": "2 is 20 − 18. It takes only one middle value.",
+   "0": "0 thinks removing the biggest cannot move the middle, but the count changed.",
+   "3.2": "3.2 is about how much the mean falls, not the median."
+  },
+  "tip": "Sort, find the middle, remove, find again.",
+  "words": [
+   [
+    "cancelled",
+    "removed, not counted"
+   ]
+  ]
+ },
+ "statistics-changes-8": {
+  "answer": "The mean stays the same and the standard deviation falls",
+  "ask": "A new number equal to the mean is added to five unequal numbers. We see what happens to the mean and the spread.",
+  "steps": [
+   "Adding a value equal to the mean keeps the mean the same.",
+   "Its gap from the mean is 0.",
+   "So the total of squared gaps stays the same.",
+   "But we now divide it by 6, not 5.",
+   "So the mean stays the same and the standard deviation falls."
+  ],
+  "wrong": {
+   "The mean stays the same and the standard deviation rises": "A rise in spread would need a value far from the mean, but this one is exactly on it.",
+   "The mean and the standard deviation both stay the same": "Both the same forgets that the divisor grows from 5 to 6.",
+   "The mean rises and the standard deviation stays the same": "A rise in mean needs a value above the mean."
+  },
+  "tip": "A value at the centre makes the data tighter.",
+  "words": [
+   [
+    "falls",
+    "becomes smaller"
+   ]
+  ]
+ },
+ "statistics-changes-9": {
+  "answer": "44",
+  "ask": "Farida’s average of 20 calls has one wrong time and two missing calls. We find the correct average of 22 calls.",
+  "steps": [
+   "Old sum = 20 × 45 = 900.",
+   "One call was 36, written as 63. Take away 63 − 36 = 27: sum = 873.",
+   "Add the two missing calls: 40 + 55 = 95. Sum = 968.",
+   "New count = 22.",
+   "Mean = 968 ÷ 22 = 44."
+  ],
+  "wrong": {
+   "43.65": "43.65 is 873 ÷ 20. It corrects the mistake but leaves out the two calls.",
+   "48.4": "48.4 is 968 ÷ 20. It adds the calls but does not raise the count.",
+   "46.45": "46.45 is 1,022 ÷ 22. It adds 27 instead of taking it away."
+  },
+  "tip": "Fix the total first, then fix the count.",
+  "words": [
+   [
+    "left out",
+    "not included"
+   ]
+  ]
+ },
+ "statistics-changes-10": {
+  "answer": "6",
+  "ask": "Each x becomes 10 − 2x, and the old standard deviation is 3. We find the new one.",
+  "steps": [
+   "Adding 10 only shifts all values. It does not change spread.",
+   "Multiplying by −2 makes each gap 2 times as big.",
+   "The minus sign only flips the order.",
+   "New standard deviation = 2 × 3 = 6."
+  ],
+  "wrong": {
+   "−6": "−6 is not possible, since spread is never negative.",
+   "4": "4 is 10 − 2 × 3. It puts the deviation into the formula like a value.",
+   "16": "16 is 10 + 2 × 3. The 10 does not change spread."
+  },
+  "tip": "For a × x + b, the standard deviation is multiplied by the size of a only.",
+  "words": [
+   [
+    "replaced",
+    "changed for"
+   ]
+  ]
+ },
+ "statistics-spread-1": {
+  "answer": "15°C",
+  "ask": "Five night temperatures are given. We find the range.",
+  "steps": [
+   "Range = largest value − smallest value.",
+   "The largest is 7°C.",
+   "The smallest is −8°C.",
+   "7 − (−8) = 7 + 8 = 15°C."
+  ],
+  "wrong": {
+   "1°C": "1°C comes from 8 − 7, which drops the minus sign.",
+   "10°C": "10°C is 7 − (−3). It takes −3 as the lowest.",
+   "13°C": "13°C is 5 − (−8). It takes 5 as the highest."
+  },
+  "tip": "Minus a minus becomes plus.",
+  "words": [
+   [
+    "range",
+    "the gap between highest and lowest"
+   ]
+  ]
+ },
+ "statistics-spread-2": {
+  "answer": "8",
+  "ask": "We find the variance of 2, 4, 6, 8 and 10, dividing by the count 5.",
+  "steps": [
+   "Mean = 30 ÷ 5 = 6.",
+   "Gaps from the mean: −4, −2, 0, 2, 4.",
+   "Squares: 16, 4, 0, 4, 16.",
+   "Sum = 40.",
+   "Variance = 40 ÷ 5 = 8."
+  ],
+  "wrong": {
+   "10": "10 is 40 ÷ 4. That divides by n − 1.",
+   "40": "40 is the sum of squares. It still has to be divided.",
+   "2.8": "2.8 is about √8, which is the standard deviation."
+  },
+  "tip": "For 5 equally spaced values with step d, the variance is 2d². Here 2 × 4.",
+  "words": [
+   [
+    "population",
+    "the whole group"
+   ]
+  ]
+ },
+ "statistics-spread-3": {
+  "answer": "3",
+  "ask": "The mean is 11 and the mean of the squares is 130. We find the standard deviation.",
+  "steps": [
+   "Variance = mean of squares − square of mean.",
+   "Square of mean = 121.",
+   "Variance = 130 − 121 = 9.",
+   "Standard deviation = √9 = 3."
+  ],
+  "wrong": {
+   "9": "9 is the variance. Take its square root.",
+   "119": "119 is 130 − 11. The mean must be squared first.",
+   "10.9": "10.9 is about √119, which uses the unsquared mean."
+  },
+  "tip": "Variance first, then root.",
+  "words": [
+   [
+    "squares",
+    "numbers times themselves"
+   ]
+  ]
+ },
+ "statistics-spread-4": {
+  "answer": "360",
+  "ask": "Ten numbers have standard deviation 6. We find the total of their squared gaps.",
+  "steps": [
+   "Variance = 6² = 36.",
+   "Variance = total of squared gaps ÷ 10.",
+   "So total = 36 × 10.",
+   "The total is 360."
+  ],
+  "wrong": {
+   "60": "60 is 6 × 10. It forgets to square the deviation.",
+   "36": "36 is the variance, the average and not the total.",
+   "324": "324 is 36 × 9. It multiplies by n − 1."
+  },
+  "tip": "Total = n × standard deviation².",
+  "words": [
+   [
+    "gap",
+    "distance from the mean"
+   ]
+  ]
+ },
+ "statistics-spread-5": {
+  "answer": "Bala, because his is 15%",
+  "ask": "We compare two batters by the coefficient of variation to find the steadier one. The sixes are not needed.",
+  "steps": [
+   "CV = standard deviation ÷ mean × 100.",
+   "Arun: 10 ÷ 50 × 100 = 20%.",
+   "Bala: 6 ÷ 40 × 100 = 15%.",
+   "A lower CV means more steady scoring.",
+   "So choose Bala, because his is 15%."
+  ],
+  "wrong": {
+   "Arun, because his is 20%": "Arun at 20% has more variation, so he is less steady.",
+   "Bala, because his is 6%": "Bala at 6% takes the deviation alone and forgets to divide by the mean.",
+   "Arun, because his is 10%": "Arun at 10% is his deviation, not his CV."
+  },
+  "tip": "Lower CV = more consistent.",
+  "words": [
+   [
+    "consistent",
+    "steady, not changing much"
+   ]
+  ]
+ },
+ "statistics-spread-6": {
+  "answer": "2 cm",
+  "ask": "For 12 rods we have the sum of lengths and the sum of squares. We find the standard deviation.",
+  "steps": [
+   "Mean = 60 ÷ 12 = 5 cm.",
+   "Mean of squares = 348 ÷ 12 = 29.",
+   "Variance = 29 − 5² = 29 − 25 = 4.",
+   "Standard deviation = √4 = 2 cm."
+  ],
+  "wrong": {
+   "4 cm": "4 cm is the variance. Take the root.",
+   "5.4 cm": "5.4 cm is about √29. It does not subtract the square of the mean.",
+   "24 cm": "24 cm is 29 − 5. The mean must be squared."
+  },
+  "tip": "Variance = average of squares − square of average.",
+  "words": [
+   [
+    "rods",
+    "thin straight bars"
+   ]
+  ]
+ },
+ "statistics-spread-7": {
+  "answer": "30",
+  "ask": "The range of 14, 9, x, 21 and 17 is 16. x can be one of two values. We add them.",
+  "steps": [
+   "Without x, the range is 21 − 9 = 12.",
+   "To get 16, x must be outside 9 to 21.",
+   "If x is the largest: x − 9 = 16, so x = 25.",
+   "If x is the smallest: 21 − x = 16, so x = 5.",
+   "Sum = 25 + 5 = 30."
+  ],
+  "wrong": {
+   "25": "25 is only one of the two values.",
+   "20": "20 does not fit: it lies between 9 and 21, so the range stays 12.",
+   "34": "34 is 25 + 9, adding the old smallest value instead of 5."
+  },
+  "tip": "Check both ends: above the maximum and below the minimum.",
+  "words": [
+   [
+    "possible",
+    "can happen"
+   ]
+  ]
+ },
+ "statistics-spread-8": {
+  "answer": "5, 5, 15, 15",
+  "ask": "Four sets all have mean 10. We find the one spread out the most.",
+  "steps": [
+   "Add the squared gaps from 10 for each set.",
+   "5, 5, 15, 15: 25 × 4 = 100.",
+   "4, 10, 10, 16: 36 + 36 = 72.",
+   "8, 9, 11, 12: 4 + 1 + 1 + 4 = 10, and all tens give 0.",
+   "The biggest is 5, 5, 15, 15."
+  ],
+  "wrong": {
+   "10, 10, 10, 10": "10, 10, 10, 10 has no spread at all.",
+   "8, 9, 11, 12": "8, 9, 11, 12 stays very close to 10.",
+   "4, 10, 10, 16": "4, 10, 10, 16 has the biggest range, but two values sit on the mean."
+  },
+  "tip": "Look at how far most values are, not just the ends.",
+  "words": [
+   [
+    "spread",
+    "how far values are from the middle"
+   ]
+  ]
+ },
+ "statistics-spread-9": {
+  "answer": "7",
+  "ask": "Two batches have the same mean 50 but different variances and sizes. We find the variance of all 25 together.",
+  "steps": [
+   "Both means are 50, so the joint mean is 50 and no gaps change.",
+   "Batch 1 squared gaps = 10 × 4 = 40.",
+   "Batch 2 squared gaps = 15 × 9 = 135.",
+   "Total = 175.",
+   "Variance = 175 ÷ 25 = 7."
+  ],
+  "wrong": {
+   "6.5": "6.5 is (4 + 9) ÷ 2. It ignores the batch sizes.",
+   "13": "13 is 4 + 9. Variances are not just added.",
+   "2.6": "2.6 is about √7, a standard deviation, not the variance."
+  },
+  "tip": "When means match, take the weighted average of variances.",
+  "words": [
+   [
+    "batch",
+    "a group of students"
+   ]
+  ]
+ },
+ "statistics-spread-10": {
+  "answer": "9.2",
+  "ask": "Four parcel weights are given as gaps from the mean, and the fifth is lost. We find the variance.",
+  "steps": [
+   "All gaps from the mean add to 0.",
+   "−3 + 1 + 4 − 4 = −2.",
+   "So the fifth gap = +2.",
+   "Squares: 9, 1, 16, 16, 4, total 46.",
+   "Variance = 46 ÷ 5 = 9.2."
+  ],
+  "wrong": {
+   "8.4": "8.4 is 42 ÷ 5. It leaves out the fifth gap.",
+   "10.5": "10.5 is 42 ÷ 4. It uses only four parcels.",
+   "11.5": "11.5 is 46 ÷ 4. It divides by n − 1."
+  },
+  "tip": "The gaps always add to zero. Use this to find a missing one.",
+  "words": [
+   [
+    "parcels",
+    "packets"
+   ]
+  ]
+ },
+ "statistics-1": {
+  "answer": "14",
+  "ask": "We find the median of 14, 9, 21, 5 and 17.",
+  "steps": [
+   "Sort the numbers: 5, 9, 14, 17, 21.",
+   "There are 5 numbers.",
+   "The middle one is the 3rd.",
+   "So the median is 14."
+  ],
+  "wrong": {
+   "21": "21 is the middle number of the unsorted list.",
+   "13.2": "13.2 is the mean, 66 ÷ 5.",
+   "9": "9 is the 2nd value, not the middle."
+  },
+  "tip": "Sort first, then count to the middle.",
+  "words": [
+   [
+    "median",
+    "the middle value"
+   ]
+  ],
+  "rules": [
+   "statistics/centre/median"
+  ]
+ },
+ "statistics-2": {
+  "answer": "6",
+  "ask": "We find the number that appears most often in 6, 3, 6, 8, 3, 6, 9.",
+  "steps": [
+   "Count each number.",
+   "6 appears 3 times.",
+   "3 appears 2 times.",
+   "8 and 9 appear once each.",
+   "So the mode is 6."
+  ],
+  "wrong": {
+   "3": "3 appears only twice.",
+   "8": "8 appears only once.",
+   "9": "9 is the largest number, but it comes only once."
+  },
+  "tip": "Mode means most often, not biggest.",
+  "words": [
+   [
+    "mode",
+    "the most common value"
+   ]
+  ],
+  "rules": [
+   "statistics/centre/mode"
+  ]
+ },
+ "statistics-3": {
+  "answer": "38",
+  "ask": "We find the range of 42, 17, 38, 55 and 29.",
+  "steps": [
+   "Range = largest − smallest.",
+   "The largest number is 55.",
+   "The smallest number is 17.",
+   "55 − 17 = 38."
+  ],
+  "wrong": {
+   "13": "13 is 42 − 29, the first minus the last.",
+   "55": "55 is only the largest number.",
+   "36.2": "36.2 is the mean, 181 ÷ 5."
+  },
+  "tip": "Pick the biggest and smallest first, wherever they are.",
+  "words": [
+   [
+    "range",
+    "the gap between highest and lowest"
+   ]
+  ],
+  "rules": [
+   "statistics/spread/range"
+  ]
+ },
+ "statistics-4": {
+  "answer": "It stays the same",
+  "ask": "All 20 workers get the same ₹3,000 bonus. We see what happens to the spread of their pay.",
+  "steps": [
+   "Standard deviation shows how far pays are from the mean.",
+   "Every pay rises by ₹3,000.",
+   "The mean also rises by ₹3,000.",
+   "So each gap from the mean stays the same.",
+   "So it stays the same."
+  ],
+  "wrong": {
+   "It rises by ₹3,000": "A rise of ₹3,000 happens to the mean, not to the spread.",
+   "It rises by ₹150": "A rise of ₹150 is 3,000 ÷ 20, but the bonus is not shared.",
+   "It becomes zero": "Zero spread would need all pays to be equal."
+  },
+  "tip": "Adding the same number never changes spread.",
+  "words": [
+   [
+    "bonus",
+    "extra pay"
+   ]
+  ],
+  "rules": [
+   "statistics/changes/add-the-same-number"
+  ]
+ },
+ "statistics-5": {
+  "answer": "54.25",
+  "ask": "The mean of 8 marks is 52, but 64 was typed as 46. We find the correct mean.",
+  "steps": [
+   "The mistake is 64 − 46 = 18 marks.",
+   "The total was 18 too small.",
+   "The mean changes by 18 ÷ 8 = 2.25.",
+   "Correct mean = 52 + 2.25 = 54.25."
+  ],
+  "wrong": {
+   "49.75": "49.75 is 52 − 2.25. It takes away instead of adding.",
+   "54": "54 is 52 + 2, which would need a mistake of only 16.",
+   "58": "58 is 52 + 6, which would need a mistake of 48."
+  },
+  "tip": "Only the change matters. Divide it by the count.",
+  "words": [
+   [
+    "typed",
+    "entered on a keyboard"
+   ]
+  ],
+  "rules": [
+   "statistics/changes/one-value-changes"
+  ]
+ },
+ "statistics-6": {
+  "answer": "21",
+  "ask": "The mean is 30 and the median is 27. We use the given rule to find the mode.",
+  "steps": [
+   "Rule: mode = 3 × median − 2 × mean.",
+   "3 × 27 = 81.",
+   "2 × 30 = 60.",
+   "81 − 60 = 21."
+  ],
+  "wrong": {
+   "24": "24 is 27 − 3. It takes the gap only once, but the rule takes it twice from the median.",
+   "33": "33 is 2 × 30 − 27, which is the wrong rule.",
+   "36": "36 is 3 × 30 − 2 × 27. Mean and median are swapped."
+  },
+  "tip": "Mode sits on the far side of the median from the mean.",
+  "words": [
+   [
+    "median",
+    "middle value; mode = most common value"
+   ]
+  ],
+  "rules": [
+   "statistics/centre/mode-from-mean-and-median"
+  ]
+ }
+}

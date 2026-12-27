@@ -1,0 +1,1253 @@
+{
+ "data-interpretation-tables-1": {
+  "answer": "1,230",
+  "ask": "The table shows laptops sold by three branches. We must add the 2023 numbers only.",
+  "steps": [
+   "Look at the column headed 2023.",
+   "Pune 480, Delhi 450, Kochi 300.",
+   "Add: 480 + 450 + 300 = 1,230."
+  ],
+  "wrong": {
+   "1,150": "1,150 is the 2022 total, 400 + 500 + 250.",
+   "1,290": "1,290 does not match the column. It may come from mixing one value from another year, such as 540 in place of 480.",
+   "1,500": "1,500 is the 2024 total."
+  },
+  "tip": "Put your finger on the year column before adding.",
+  "words": [
+   [
+    "branch",
+    "one office or shop of a company"
+   ]
+  ]
+ },
+ "data-interpretation-tables-2": {
+  "answer": "40%",
+  "ask": "We must find what part of the 2024 sales came from Pune, as a percent.",
+  "steps": [
+   "In the 2024 column: Pune 600, Delhi 540, Kochi 360.",
+   "Total = 600 + 540 + 360 = 1,500.",
+   "Share = Pune ÷ total × 100.",
+   "600 ÷ 1,500 × 100 = 40%."
+  ],
+  "wrong": {
+   "36%": "36% is Delhi’s share, 540 ÷ 1,500.",
+   "45%": "45% is more than 600 out of 1,500. It would need 675 laptops.",
+   "50%": "50% would need 750 laptops from Pune."
+  },
+  "tip": "Divide by the total of the same year.",
+  "words": [
+   [
+    "share",
+    "the part of the total"
+   ]
+  ]
+ },
+ "data-interpretation-tables-3": {
+  "answer": "Delhi",
+  "ask": "We add each branch over three years and find the biggest.",
+  "steps": [
+   "Pune: 400 + 480 + 600 = 1,480.",
+   "Delhi: 500 + 450 + 540 = 1,490.",
+   "Kochi: 250 + 300 + 360 = 910.",
+   "The largest is Delhi."
+  ],
+  "wrong": {
+   "Pune": "Pune has 1,480, which is 10 less than Delhi.",
+   "Kochi": "Kochi has the smallest total, 910.",
+   "Delhi and Pune are equal": "Delhi and Pune are not equal, 1,490 against 1,480."
+  },
+  "tip": "Close totals need exact adding. Do not judge by looking.",
+  "words": [
+   [
+    "over the three years",
+    "all three years added"
+   ]
+  ]
+ },
+ "data-interpretation-tables-4": {
+  "answer": "580",
+  "ask": "We must find how many more laptops Delhi sold than Kochi in three years.",
+  "steps": [
+   "Delhi total: 500 + 450 + 540 = 1,490.",
+   "Kochi total: 250 + 300 + 360 = 910.",
+   "“How many more” means subtract.",
+   "1,490 − 910 = 580."
+  ],
+  "wrong": {
+   "570": "570 is Pune minus Kochi (1,480 − 910), not Delhi minus Kochi.",
+   "540": "540 is only Delhi’s 2024 value.",
+   "610": "610 does not match 1,490 − 910. It is a slip in adding."
+  },
+  "tip": "Subtract year by year: 250 + 150 + 180 = 580.",
+  "words": [
+   [
+    "how many more",
+    "the difference"
+   ]
+  ]
+ },
+ "data-interpretation-tables-5": {
+  "answer": "Kolkata",
+  "ask": "We must find which city had the best pass percentage in 2023. Use the “Took 2023” and “Passed 2023” columns.",
+  "steps": [
+   "Pass percent = passed ÷ took × 100.",
+   "Pune: 480 ÷ 800 = 60%.",
+   "Chennai: 780 ÷ 1,200 = 65%.",
+   "Kolkata: 350 ÷ 500 = 70%.",
+   "Jaipur: 450 ÷ 900 = 50%. The highest is Kolkata."
+  ],
+  "wrong": {
+   "Chennai": "Chennai has the most passes, but its percent is only 65%.",
+   "Pune": "Pune has 60%, below Kolkata.",
+   "Jaipur": "Jaipur has the lowest rate, 50%."
+  },
+  "tip": "A big number of passes is not a high percentage. Divide first.",
+  "words": [
+   [
+    "pass percentage",
+    "passed out of every 100"
+   ]
+  ]
+ },
+ "data-interpretation-tables-6": {
+  "answer": "64.62%",
+  "ask": "We must find the pass percent of all four cities together in 2024.",
+  "steps": [
+   "Add the passes: 650 + 900 + 450 + 520 = 2,520.",
+   "Add those who took it: 1,000 + 1,500 + 600 + 800 = 3,900.",
+   "Percent = 2,520 ÷ 3,900 × 100.",
+   "This is 64.62%."
+  ],
+  "wrong": {
+   "66.25%": "66.25% is the simple average of 65, 60, 75 and 65. Cities have different sizes, so this is not fair.",
+   "65%": "65% is the percent of Pune or Jaipur only.",
+   "62%": "62% does not match 2,520 ÷ 3,900, which is more than 64%."
+  },
+  "tip": "Never average percentages. Add the numbers, then divide.",
+  "words": [
+   [
+    "overall",
+    "all together"
+   ]
+  ]
+ },
+ "data-interpretation-tables-7": {
+  "answer": "Chennai",
+  "ask": "We must find the city where the pass percent went down from 2023 to 2024.",
+  "steps": [
+   "2023 percents: Pune 60, Chennai 65, Kolkata 70, Jaipur 50.",
+   "2024 percents: Pune 65, Chennai 60, Kolkata 75, Jaipur 65.",
+   "Compare each pair.",
+   "Only Chennai goes down, from 65% to 60%. So the answer is Chennai."
+  ],
+  "wrong": {
+   "Pune": "Pune rose from 60% to 65%.",
+   "Kolkata": "Kolkata rose from 70% to 75%.",
+   "Jaipur": "Jaipur had fewer test takers but its percent rose from 50% to 65%."
+  },
+  "tip": "Look at percent, not at the number of people.",
+  "words": [
+   [
+    "fall",
+    "go down"
+   ]
+  ]
+ },
+ "data-interpretation-tables-8": {
+  "answer": "1,340",
+  "ask": "We must find how many people failed in 2023 in all four cities.",
+  "steps": [
+   "Failed = took − passed.",
+   "Took: 800 + 1,200 + 500 + 900 = 3,400.",
+   "Passed: 480 + 780 + 350 + 450 = 2,060.",
+   "Failed = 3,400 − 2,060 = 1,340."
+  ],
+  "wrong": {
+   "1,380": "1,380 is the number who failed in 2024.",
+   "2,060": "2,060 is the number who passed, not failed.",
+   "1,440": "1,440 does not match 3,400 − 2,060. It is a slip of 100 in adding."
+  },
+  "tip": "Subtract the two totals once, not city by city.",
+  "words": [
+   [
+    "failed",
+    "did not pass"
+   ]
+  ]
+ },
+ "data-interpretation-tables-9": {
+  "answer": "16 : 15",
+  "ask": "We compare Pune passes in 2023 with Kolkata passes in 2024.",
+  "steps": [
+   "Pune passed in 2023 = 480.",
+   "Kolkata passed in 2024 = 450.",
+   "Ratio = 480 : 450.",
+   "Divide both by 30: 16 : 15."
+  ],
+  "wrong": {
+   "48 : 35": "48 : 35 compares 480 with 350, which is Kolkata in 2023.",
+   "13 : 9": "13 : 9 compares 650 with 450, which is Pune in 2024.",
+   "15 : 16": "15 : 16 is the order turned around."
+  },
+  "tip": "Keep the order of the words: Pune first, Kolkata second.",
+  "words": [
+   [
+    "ratio",
+    "how two numbers compare"
+   ]
+  ]
+ },
+ "data-interpretation-tables-10": {
+  "answer": "1,353",
+  "ask": "In 2024, women are 40% of those who passed and 25% of those who failed. We must find all women who took the test.",
+  "steps": [
+   "Passed in 2024 = 2,520 and took = 3,900.",
+   "Failed = 3,900 − 2,520 = 1,380.",
+   "Women who passed = 40% of 2,520 = 1,008.",
+   "Women who failed = 25% of 1,380 = 345.",
+   "Total women = 1,008 + 345 = 1,353."
+  ],
+  "wrong": {
+   "1,008": "1,008 counts only the women who passed.",
+   "1,268": "1,268 does not fit. It comes from adding 1,008 to a wrong failed number of 260.",
+   "1,560": "1,560 is 40% of all 3,900. The 40% is only for those who passed."
+  },
+  "tip": "Each percent has its own base. Work them apart, then add.",
+  "words": [
+   [
+    "women",
+    "female candidates"
+   ]
+  ]
+ },
+ "data-interpretation-growth-1": {
+  "answer": "50%",
+  "ask": "We must find how much revenue grew in percent from 2020 to 2022.",
+  "steps": [
+   "Revenue in 2020 = 200 and in 2022 = 300.",
+   "Growth = 300 − 200 = 100.",
+   "Divide by the old value: 100 ÷ 200.",
+   "Times 100 gives 50%."
+  ],
+  "wrong": {
+   "33%": "33% is 100 ÷ 300. It divides by the new value.",
+   "40%": "40% is 100 ÷ 250. It divides by the 2021 value.",
+   "100%": "100% takes the change of 100 as a percent."
+  },
+  "tip": "Always divide by the starting year.",
+  "words": [
+   [
+    "revenue",
+    "money earned from sales"
+   ]
+  ]
+ },
+ "data-interpretation-growth-2": {
+  "answer": "2021",
+  "ask": "We must find the year with the biggest percent rise in revenue over the year before.",
+  "steps": [
+   "2021: 200 to 250, rise 50 ÷ 200 = 25%.",
+   "2022: 250 to 300, rise 50 ÷ 250 = 20%.",
+   "2023: 300 to 270, this is a fall.",
+   "2024: 270 to 324, rise 54 ÷ 270 = 20%.",
+   "The highest is 2021."
+  ],
+  "wrong": {
+   "2022": "2022 rose by 20%, less than 25%.",
+   "2023": "2023 had a fall, not a growth.",
+   "2024": "2024 rose by 54 crore, the biggest amount, but only 20%."
+  },
+  "tip": "Biggest rise in rupees is not always the biggest percent.",
+  "words": [
+   [
+    "growth",
+    "rise"
+   ]
+  ]
+ },
+ "data-interpretation-growth-3": {
+  "answer": "10%",
+  "ask": "We must find the percent fall in revenue from 2022 to 2023.",
+  "steps": [
+   "2022 revenue = 300 and 2023 = 270.",
+   "Fall = 300 − 270 = 30.",
+   "Divide by the old value 300.",
+   "30 ÷ 300 × 100 = 10%."
+  ],
+  "wrong": {
+   "9%": "9% does not match 30 out of 300.",
+   "12%": "12% would mean a fall of 36, not 30.",
+   "30%": "30% takes the change of 30 crore as a percent."
+  },
+  "tip": "Old value goes at the bottom.",
+  "words": [
+   [
+    "fall",
+    "drop"
+   ]
+  ]
+ },
+ "data-interpretation-growth-4": {
+  "answer": "25%",
+  "ask": "Profit = revenue − expenses. We must find profit as a percent of 2024 revenue.",
+  "steps": [
+   "2024 revenue = 324 and expenses = 243.",
+   "Profit = 324 − 243 = 81.",
+   "Percent of revenue = 81 ÷ 324 × 100.",
+   "This is 25%."
+  ],
+  "wrong": {
+   "20%": "20% does not fit, because 20% of 324 is 64.8.",
+   "30%": "30% would be a profit of about 97.",
+   "33%": "33% is 81 ÷ 243. It divides by expenses, not revenue."
+  },
+  "tip": "81 is one quarter of 324.",
+  "words": [
+   [
+    "expenses",
+    "money spent"
+   ]
+  ]
+ },
+ "data-interpretation-growth-5": {
+  "answer": "2024",
+  "ask": "We must find the year with the highest percent growth for Company A.",
+  "steps": [
+   "2021: 40 to 50 = 10 ÷ 40 = 25%.",
+   "2022: 50 to 60 = 20%.",
+   "2023: 60 to 54, a fall.",
+   "2024: 54 to 81 = 27 ÷ 54 = 50%.",
+   "The highest is 2024."
+  ],
+  "wrong": {
+   "2021": "2021 grew 25%, only half of the 2024 rate.",
+   "2022": "2022 grew only 20%.",
+   "2023": "2023 sales went down."
+  },
+  "tip": "On a line chart look for the steepest rise, then check it with the old value.",
+  "words": [
+   [
+    "highest",
+    "biggest"
+   ]
+  ]
+ },
+ "data-interpretation-growth-6": {
+  "answer": "3",
+  "ask": "We compare yearly percent changes of A and B and count the years A did better.",
+  "steps": [
+   "2021: A rose 25%, B rose 5% (80 to 84). A is better.",
+   "2022: A rose 20%, B fell 25%. A is better.",
+   "2023: A fell 10%, B rose 33.33%. B is better.",
+   "2024: A rose 50%, B rose 25%. A is better.",
+   "So A was better in 3 years."
+  ],
+  "wrong": {
+   "1": "1 counts too few. A wins in 2021, 2022 and 2024.",
+   "2": "2 misses one of the three winning years.",
+   "4": "4 counts 2023, but A had a fall that year."
+  },
+  "tip": "A rise is always better than a fall. No need to work those exactly.",
+  "words": [
+   [
+    "percentage change",
+    "rise or fall out of 100"
+   ]
+  ]
+ },
+ "data-interpretation-growth-7": {
+  "answer": "55%",
+  "ask": "We add both companies for 2020 and 2024 and find the percent growth of the total.",
+  "steps": [
+   "2020 total = 40 + 80 = 120.",
+   "2024 total = 81 + 105 = 186.",
+   "Growth = 186 − 120 = 66.",
+   "66 ÷ 120 × 100 = 55%."
+  ],
+  "wrong": {
+   "66%": "66% takes the change of 66 thousand as a percent.",
+   "45%": "45% does not match 66 out of 120.",
+   "67%": "67% is a guess near 66. The right division is by 120."
+  },
+  "tip": "Add first, then find one percent change.",
+  "words": [
+   [
+    "total",
+    "both added"
+   ]
+  ]
+ },
+ "data-interpretation-growth-8": {
+  "answer": "121.5 thousand",
+  "ask": "Company A grows in 2025 by the same percent as in 2024. We must find 2025 sales.",
+  "steps": [
+   "In 2023 A sold 54 and in 2024 it sold 81.",
+   "Growth = 27 ÷ 54 = 50%.",
+   "2025 sales = 81 × 1.5.",
+   "This is 121.5 thousand."
+  ],
+  "wrong": {
+   "108 thousand": "108 thousand is 81 + 27. It adds the same number, not the same percent.",
+   "105.3 thousand": "105.3 thousand is 81 × 1.3. It uses 30%, not 50%.",
+   "131 thousand": "131 thousand is 81 + 50. It adds 50 as a number, not 50%."
+  },
+  "tip": "Same percent means multiply, not add.",
+  "words": [
+   [
+    "same percentage",
+    "the same rate of growth"
+   ]
+  ]
+ },
+ "data-interpretation-growth-9": {
+  "answer": "25%",
+  "ask": "We compare B’s 2022 sales with the average of its 2021 and 2023 sales.",
+  "steps": [
+   "B in 2021 = 84 and in 2023 = 84.",
+   "Their average = 84.",
+   "2022 sales = 63.",
+   "Less by 84 − 63 = 21.",
+   "21 ÷ 84 × 100 = 25%."
+  ],
+  "wrong": {
+   "21%": "21% takes the 21 thousand as a percent.",
+   "20%": "20% is 21 out of about 105, the 2024 value, which is the wrong base.",
+   "33%": "33% is 21 ÷ 63. It divides by the smaller number."
+  },
+  "tip": "“What percent less than X” means divide by X.",
+  "words": [
+   [
+    "average",
+    "total divided by the count"
+   ]
+  ]
+ },
+ "data-interpretation-growth-10": {
+  "answer": "2022",
+  "ask": "We find in which year A had the largest part of both companies’ sales.",
+  "steps": [
+   "Share of A = A ÷ (A + B) × 100.",
+   "2021: 50 ÷ 134 is about 37%.",
+   "2022: 60 ÷ 123 is about 49%.",
+   "2023: 54 ÷ 138 is about 39%, and 2024: 81 ÷ 186 is about 44%.",
+   "The highest is 2022."
+  ],
+  "wrong": {
+   "2024": "2024 has the biggest sales of A, but B was big too, so the share is about 44%.",
+   "2023": "2023 share is about 39%.",
+   "2021": "2021 share is about 37%."
+  },
+  "tip": "Compare A with B. A’s share is big when A is large compared with B. In 2022 it was 60 against 63.",
+  "words": [
+   [
+    "share",
+    "the part of the total"
+   ]
+  ]
+ },
+ "data-interpretation-pie-1": {
+  "answer": "₹15,000",
+  "ask": "A pie chart shows spending as angles. Income is ₹60,000. We must find the rent.",
+  "steps": [
+   "A full circle is 360° and stands for ₹60,000.",
+   "Rent angle = 90°.",
+   "90 ÷ 360 = 1/4.",
+   "1/4 × 60,000 = ₹15,000."
+  ],
+  "wrong": {
+   "₹12,000": "₹12,000 is the savings amount, 72°.",
+   "₹18,000": "₹18,000 is the food amount, 108°.",
+   "₹20,000": "₹20,000 is one third, an angle of 120°."
+  },
+  "tip": "Each 1° is ₹60,000 ÷ 360, so 90° is a quarter.",
+  "words": [
+   [
+    "budget",
+    "a plan of how money is spent"
+   ]
+  ]
+ },
+ "data-interpretation-pie-2": {
+  "answer": "30%",
+  "ask": "We must change the food angle of 108° into a percent.",
+  "steps": [
+   "The whole circle 360° is 100%.",
+   "So 1% = 3.6°.",
+   "Food = 108 ÷ 3.6.",
+   "This is 30%."
+  ],
+  "wrong": {
+   "25%": "25% is 90°, which is rent.",
+   "27%": "27% does not match. 27% would be about 97°.",
+   "36%": "36% takes 108 ÷ 3, not ÷ 3.6."
+  },
+  "tip": "Divide the angle by 3.6 to get the percent.",
+  "words": [
+   [
+    "percent",
+    "out of 100"
+   ]
+  ]
+ },
+ "data-interpretation-pie-3": {
+  "answer": "₹3,000",
+  "ask": "We must find how much more money is saved than spent on travel.",
+  "steps": [
+   "Savings angle 72° and travel angle 54°.",
+   "Difference = 18°.",
+   "18 ÷ 360 = 1/20.",
+   "1/20 × 60,000 = ₹3,000."
+  ],
+  "wrong": {
+   "₹1,800": "₹1,800 takes 18 × 100. Each degree is not ₹100.",
+   "₹4,000": "₹4,000 is 24° of the circle.",
+   "₹5,000": "₹5,000 is 30° of the circle."
+  },
+  "tip": "Subtract the angles first, then change once.",
+  "words": [
+   [
+    "saved",
+    "money kept"
+   ]
+  ]
+ },
+ "data-interpretation-pie-4": {
+  "answer": "5 : 6",
+  "ask": "We must find the ratio of rent to food.",
+  "steps": [
+   "Rent angle = 90° and food angle = 108°.",
+   "Ratio = 90 : 108.",
+   "Divide both by 18.",
+   "The ratio is 5 : 6."
+  ],
+  "wrong": {
+   "3 : 4": "3 : 4 is 54 : 72, which is travel to savings.",
+   "6 : 5": "6 : 5 is food to rent, the order turned around.",
+   "4 : 5": "4 : 5 is 72 : 90, which is savings to rent."
+  },
+  "tip": "Ratios of angles equal ratios of money.",
+  "words": [
+   [
+    "ratio",
+    "how two amounts compare"
+   ]
+  ]
+ },
+ "data-interpretation-pie-5": {
+  "answer": "960",
+  "ask": "Use the pie chart for the Sales people and the table for the share of women in Sales.",
+  "steps": [
+   "Sales angle = 120°.",
+   "Sales people = 7,200 × 120 ÷ 360 = 2,400.",
+   "The table says 40% of Sales are women.",
+   "Women = 40% of 2,400 = 960."
+  ],
+  "wrong": {
+   "2,400": "2,400 is all Sales people, men and women.",
+   "1,440": "1,440 is the number of men in Sales, 60%.",
+   "864": "864 is 40% of 2,160, which uses an angle of 108°. The Sales angle is 120°."
+  },
+  "tip": "120° is one third, so Sales is 2,400.",
+  "words": [
+   [
+    "department",
+    "a part of a company"
+   ]
+  ]
+ },
+ "data-interpretation-pie-6": {
+  "answer": "2,730",
+  "ask": "We must find the women in all five departments together.",
+  "steps": [
+   "Each degree = 7,200 ÷ 360 = 20 people.",
+   "People: HR 800, Sales 2,400, IT 1,800, Finance 1,000, Operations 1,200.",
+   "Women: 60% of 800 = 480 and 40% of 2,400 = 960.",
+   "30% of 1,800 = 540, 45% of 1,000 = 450, 25% of 1,200 = 300.",
+   "Total = 480 + 960 + 540 + 450 + 300 = 2,730."
+  ],
+  "wrong": {
+   "2,880": "2,880 is 40% of 7,200, the simple average of the five percents.",
+   "2,700": "2,700 is 37.5% of 7,200, a rough guess. It does not use each department size.",
+   "4,470": "4,470 is 7,200 − 2,730, the number of men."
+  },
+  "tip": "Never average the percentages when the sizes differ.",
+  "words": [
+   [
+    "employees",
+    "people who work there"
+   ]
+  ]
+ },
+ "data-interpretation-pie-7": {
+  "answer": "180",
+  "ask": "We must find how many more men are in Sales than in IT.",
+  "steps": [
+   "Sales people = 2,400, women = 960, so men = 1,440.",
+   "IT people = 1,800, because 90° is one quarter of 7,200.",
+   "IT women = 30% of 1,800 = 540, so IT men = 1,260.",
+   "Difference = 1,440 − 1,260 = 180."
+  ],
+  "wrong": {
+   "600": "600 is the difference of all people, 2,400 − 1,800.",
+   "420": "420 is the difference of women, 960 − 540.",
+   "240": "240 does not match 1,440 − 1,260. It is a slip in one of the parts."
+  },
+  "tip": "Men share = 100% − women share. So 60% of 2,400 and 70% of 1,800.",
+  "words": [
+   [
+    "more than",
+    "the difference"
+   ]
+  ]
+ },
+ "data-interpretation-pie-8": {
+  "answer": "120°",
+  "ask": "900 people join IT only. We must find the new angle of IT.",
+  "steps": [
+   "Old IT people = 1,800.",
+   "New IT = 1,800 + 900 = 2,700.",
+   "The total also grows: 7,200 + 900 = 8,100.",
+   "New angle = 2,700 ÷ 8,100 × 360.",
+   "That is one third of 360, which is 120°."
+  ],
+  "wrong": {
+   "135°": "135° is 2,700 ÷ 7,200 × 360. It forgets that the total grows.",
+   "100°": "100° does not fit 2,700 out of 8,100, which is one third.",
+   "105°": "105° is not one third of the circle. It comes from no correct base."
+  },
+  "tip": "When new people join, change both the part and the total.",
+  "words": [
+   [
+    "join",
+    "become members"
+   ]
+  ]
+ },
+ "data-interpretation-pie-9": {
+  "answer": "83.33%",
+  "ask": "We compare the size of Finance with that of Operations as a percent.",
+  "steps": [
+   "Finance angle = 50° and Operations = 60°.",
+   "People are in the same ratio as the angles.",
+   "Percent = 50 ÷ 60 × 100.",
+   "This is 83.33%."
+  ],
+  "wrong": {
+   "120%": "120% is Operations as a percent of Finance, the wrong way round.",
+   "16.67%": "16.67% is the difference. The question asks for the whole Finance part.",
+   "75%": "75% would be 45° out of 60°."
+  },
+  "tip": "The number after “of” goes at the bottom.",
+  "words": [
+   [
+    "what percent of",
+    "part divided by the number named after “of”"
+   ]
+  ]
+ },
+ "data-interpretation-pie-10": {
+  "answer": "8 : 5",
+  "ask": "We must compare the number of women in HR with women in Operations.",
+  "steps": [
+   "HR has 40°, so 800 people. 60% are women = 480.",
+   "Operations has 60°, so 1,200 people.",
+   "25% of 1,200 = 300 women.",
+   "Ratio = 480 : 300.",
+   "Divide both by 60: 8 : 5."
+  ],
+  "wrong": {
+   "12 : 5": "12 : 5 is 60 : 25, the percents only. It ignores the department size.",
+   "2 : 3": "2 : 3 is 800 : 1,200, the ratio of all people.",
+   "5 : 8": "5 : 8 is the order turned around."
+  },
+  "tip": "Find the real numbers first. Percents of different sizes cannot be compared directly.",
+  "words": [
+   [
+    "ratio",
+    "how two numbers compare"
+   ]
+  ]
+ },
+ "data-interpretation-average-ratio-1": {
+  "answer": "67.78",
+  "ask": "We must find the average mark of sections A and B joined together. Look at the Students and Average marks columns.",
+  "steps": [
+   "Total marks = students × average.",
+   "Section A = 40 × 65 = 2,600.",
+   "Section B = 50 × 70 = 3,500.",
+   "Both together = 6,100 marks and 90 students.",
+   "Average = 6,100 ÷ 90 = 67.78."
+  ],
+  "wrong": {
+   "67.5": "67.5 is just (65 + 70) ÷ 2. It ignores that B has more students.",
+   "68": "68 is a rough rounding. The exact value is 67.78.",
+   "66.5": "66.5 is nearer to 65. The bigger group B pulls the average up, not down."
+  },
+  "tip": "The answer lies between 65 and 70, closer to the bigger group.",
+  "words": [
+   [
+    "together",
+    "joined as one group"
+   ]
+  ]
+ },
+ "data-interpretation-average-ratio-2": {
+  "answer": "2 : 3",
+  "ask": "We compare the number of students in A with the number in C.",
+  "steps": [
+   "A has 40 students and C has 60.",
+   "Ratio = 40 : 60.",
+   "Divide both numbers by 20.",
+   "The ratio is 2 : 3."
+  ],
+  "wrong": {
+   "4 : 5": "4 : 5 is 40 : 50, which is A to B.",
+   "3 : 2": "3 : 2 is C to A. The order is turned around.",
+   "5 : 6": "5 : 6 is 50 : 60, which is B to C."
+  },
+  "tip": "Keep the same order as in the question.",
+  "words": [
+   [
+    "ratio",
+    "how two numbers compare"
+   ]
+  ]
+ },
+ "data-interpretation-average-ratio-3": {
+  "answer": "4,500",
+  "ask": "We must find all marks of section C added together.",
+  "steps": [
+   "Total = number of students × average marks.",
+   "Section C has 60 students with average 75.",
+   "60 × 75 = 4,500."
+  ],
+  "wrong": {
+   "4,200": "4,200 is 60 × 70. It uses B’s average.",
+   "4,000": "4,000 does not equal 60 × 75. It would give an average of only 66.67.",
+   "5,250": "5,250 is 70 × 75. It uses a wrong number of students."
+  },
+  "tip": "Total = average × count. Use the C row only.",
+  "words": [
+   [
+    "total marks",
+    "all marks added"
+   ]
+  ]
+ },
+ "data-interpretation-average-ratio-4": {
+  "answer": "70.67",
+  "ask": "We must find the average mark of all 150 students.",
+  "steps": [
+   "Totals: A = 40 × 65 = 2,600 and B = 50 × 70 = 3,500.",
+   "C = 60 × 75 = 4,500.",
+   "All marks = 2,600 + 3,500 + 4,500 = 10,600.",
+   "Students = 40 + 50 + 60 = 150.",
+   "Average = 10,600 ÷ 150 = 70.67."
+  ],
+  "wrong": {
+   "70": "70 is (65 + 70 + 75) ÷ 3. It ignores the different class sizes.",
+   "70.5": "70.5 is a close guess, but 10,600 ÷ 150 is 70.67.",
+   "71.5": "71.5 is too high. It would need 10,725 marks."
+  },
+  "tip": "C has the most students, so the average is a little above 70.",
+  "words": [
+   [
+    "all",
+    "every section together"
+   ]
+  ]
+ },
+ "data-interpretation-average-ratio-5": {
+  "answer": "₹564",
+  "ask": "We must find the average daily wage of all workers in the four shops.",
+  "steps": [
+   "Total pay of a shop = workers × average wage.",
+   "P = 10,000 and Q = 18,000. R = 22,500 and S = 20,000.",
+   "Total pay = 70,500.",
+   "Workers = 20 + 30 + 50 + 25 = 125.",
+   "Average = 70,500 ÷ 125 = ₹564."
+  ],
+  "wrong": {
+   "₹587.5": "₹587.5 is the simple average of 500, 600, 450 and 800. It ignores the worker numbers.",
+   "₹550": "₹550 does not match 70,500 ÷ 125. It would need a total of 68,750.",
+   "₹600": "₹600 would need a total of 75,000, but it is 70,500."
+  },
+  "tip": "Never average the averages when group sizes differ.",
+  "words": [
+   [
+    "daily wage",
+    "money paid for one day"
+   ]
+  ]
+ },
+ "data-interpretation-average-ratio-6": {
+  "answer": "₹500",
+  "ask": "10 workers paid ₹750 join shop R. We find the new average in shop R only.",
+  "steps": [
+   "Old pay in R = 50 × 450 = 22,500.",
+   "New workers add 10 × 750 = 7,500.",
+   "New total = 30,000.",
+   "New number = 50 + 10 = 60.",
+   "Average = 30,000 ÷ 60 = ₹500."
+  ],
+  "wrong": {
+   "₹600": "₹600 is (450 + 750) ÷ 2. It treats both groups as equal in size.",
+   "₹525": "₹525 would need a total of 31,500 for 60 workers, but the total is only 30,000.",
+   "₹510": "₹510 does not match the total. It would need 30,600."
+  },
+  "tip": "The extra ₹300 of each of 10 workers is shared by 60: 3,000 ÷ 60 = 50. So 450 + 50.",
+  "words": [
+   [
+    "join",
+    "come into the shop"
+   ]
+  ]
+ },
+ "data-interpretation-average-ratio-7": {
+  "answer": "4 : 5",
+  "ask": "We compare the whole daily pay of shop Q with that of shop R.",
+  "steps": [
+   "Shop Q total = 30 × 600 = 18,000.",
+   "Shop R total = 50 × 450 = 22,500.",
+   "Ratio = 18,000 : 22,500.",
+   "Divide both by 4,500: 4 : 5."
+  ],
+  "wrong": {
+   "4 : 3": "4 : 3 is 600 : 450, the averages only. The question asks for totals.",
+   "3 : 5": "3 : 5 is 30 : 50, the worker numbers only.",
+   "5 : 4": "5 : 4 is the order turned around, R to Q."
+  },
+  "tip": "Total wages = workers × average. Both matter.",
+  "words": [
+   [
+    "wages",
+    "pay for work"
+   ]
+  ]
+ },
+ "data-interpretation-average-ratio-8": {
+  "answer": "30",
+  "ask": "Workers paid ₹500 join Q until Q’s average becomes ₹550. We must find how many.",
+  "steps": [
+   "Q now has 30 workers at ₹600.",
+   "Each of them is 600 − 550 = 50 above the target.",
+   "Each new worker is 550 − 500 = 50 below the target.",
+   "Extra above = 30 × 50 = 1,500.",
+   "Workers needed = 1,500 ÷ 50 = 30."
+  ],
+  "wrong": {
+   "10": "10 gives (18,000 + 5,000) ÷ 40 = 575, not 550.",
+   "15": "15 gives 25,500 ÷ 45, about 567.",
+   "25": "25 gives 30,500 ÷ 55, about 555."
+  },
+  "tip": "If the target is exactly in the middle of the two wages, the two groups are equal.",
+  "words": [
+   [
+    "bring down",
+    "make lower"
+   ]
+  ]
+ },
+ "data-interpretation-average-ratio-9": {
+  "answer": "Rises by ₹1,250",
+  "ask": "Shop R raises pay by 10% and shop S cuts pay by 5%. We find the change in their total pay.",
+  "steps": [
+   "R total = 22,500. A 10% rise adds 2,250.",
+   "S total = 25 × 800 = 20,000.",
+   "A 5% cut removes 1,000.",
+   "Net change = 2,250 − 1,000 = 1,250 up."
+  ],
+  "wrong": {
+   "Rises by ₹2,125": "Rises by ₹2,125 is 5% of 42,500. It takes 10 − 5 = 5 on the combined total.",
+   "Rises by ₹3,250": "Rises by ₹3,250 adds 2,250 and 1,000. The cut must be subtracted.",
+   "Rises by ₹1,000": "Rises by ₹1,000 counts only the size of the S cut."
+  },
+  "tip": "Work each shop separately, then add with signs.",
+  "words": [
+   [
+    "bill",
+    "total pay"
+   ]
+  ]
+ },
+ "data-interpretation-average-ratio-10": {
+  "answer": "₹505",
+  "ask": "Shop S closes. We find the average wage of the other three shops.",
+  "steps": [
+   "All four shops paid 70,500 to 125 workers.",
+   "Remove S: 20,000 pay and 25 workers.",
+   "Left: 50,500 pay and 100 workers.",
+   "Average = 50,500 ÷ 100 = ₹505."
+  ],
+  "wrong": {
+   "₹516.67": "₹516.67 is (500 + 600 + 450) ÷ 3. It ignores shop sizes.",
+   "₹500": "₹500 is P’s wage, not the average of three.",
+   "₹564": "₹564 is the average with shop S still there."
+  },
+  "tip": "Subtract S from the totals instead of adding three again.",
+  "words": [
+   [
+    "closes",
+    "stops working"
+   ]
+  ]
+ },
+ "data-interpretation-caselets-1": {
+  "answer": "62",
+  "ask": "There are 200 staff. Some men and women work from home, and we must count them.",
+  "steps": [
+   "Men = 60% of 200 = 120.",
+   "Women = 200 − 120 = 80.",
+   "Men from home = 25% of 120 = 30.",
+   "Women from home = 40% of 80 = 32.",
+   "Total = 30 + 32 = 62."
+  ],
+  "wrong": {
+   "50": "50 is 25% of 200. It uses one percent on all staff.",
+   "65": "65 is the average of 25% and 40% applied to 200. Men and women are not equal in number.",
+   "130": "130 is 25% plus 40% of 200. The percents belong to smaller groups."
+  },
+  "tip": "Each percent works only on its own group.",
+  "words": [
+   [
+    "staff",
+    "people who work in an office"
+   ]
+  ]
+ },
+ "data-interpretation-caselets-2": {
+  "answer": "15",
+  "ask": "120 students study subjects. We must find how many take neither maths nor physics.",
+  "steps": [
+   "Add maths and physics: 70 + 60 = 130.",
+   "The 25 who take both were counted twice.",
+   "At least one = 130 − 25 = 105.",
+   "Neither = 120 − 105 = 15."
+  ],
+  "wrong": {
+   "10": "10 is 130 − 120. It does not use the 25 in “both”.",
+   "20": "20 does not fit: it would mean 100 take at least one, but the count is 105.",
+   "25": "25 is the number who take both, not neither."
+  },
+  "tip": "Neither = total − (A + B − both).",
+  "words": [
+   [
+    "neither",
+    "not one and not the other"
+   ]
+  ]
+ },
+ "data-interpretation-caselets-3": {
+  "answer": "120",
+  "ask": "240 books were sold. Some were novels and some comics. We find the rest.",
+  "steps": [
+   "Novels = 1/3 of 240 = 80.",
+   "The rest = 240 − 80 = 160.",
+   "Comics = 1/4 of the rest = 1/4 × 160 = 40.",
+   "Neither = 160 − 40 = 120."
+  ],
+  "wrong": {
+   "100": "100 is 240 − 80 − 60. It takes 1/4 of all 240 for comics.",
+   "140": "140 does not fit: 80 + 40 + 140 = 260, more than 240.",
+   "160": "160 is what remains after novels only. Comics must also be removed."
+  },
+  "tip": "“Of the rest” means use what is left, not the total.",
+  "words": [
+   [
+    "novels",
+    "long story books"
+   ]
+  ]
+ },
+ "data-interpretation-caselets-4": {
+  "answer": "30",
+  "ask": "80 people like tea, coffee or both. We find those who like only tea.",
+  "steps": [
+   "Tea 45 + coffee 50 = 95.",
+   "But there are only 80 people.",
+   "So 95 − 80 = 15 like both.",
+   "Only tea = 45 − 15 = 30."
+  ],
+  "wrong": {
+   "15": "15 is the number who like both.",
+   "35": "35 is only coffee, 50 − 15.",
+   "45": "45 is everyone who likes tea, including those who also like coffee."
+  },
+  "tip": "Only tea = total − coffee = 80 − 50 = 30.",
+  "words": [
+   [
+    "at least one",
+    "one or both"
+   ]
+  ]
+ },
+ "data-interpretation-caselets-5": {
+  "answer": "328",
+  "ask": "From the passage, find how many students live in the hostel.",
+  "steps": [
+   "Girls = 45% of 600 = 270.",
+   "Boys = 600 − 270 = 330.",
+   "Hostel boys = 2/3 of 330 = 220.",
+   "Hostel girls = 40% of 270 = 108.",
+   "Total = 220 + 108 = 328."
+  ],
+  "wrong": {
+   "320": "320 does not fit 220 + 108. It may come from a rough average of the two shares.",
+   "340": "340 does not match either group count. 220 + 108 is 328.",
+   "272": "272 is the number who live at home, 600 − 328."
+  },
+  "tip": "Make a small table of boys and girls first. Sports is not needed here.",
+  "words": [
+   [
+    "hostel",
+    "a house where students stay"
+   ]
+  ]
+ },
+ "data-interpretation-caselets-6": {
+  "answer": "81 : 55",
+  "ask": "We compare girls living at home with boys living at home.",
+  "steps": [
+   "Girls = 270 and hostel girls = 108, so home girls = 162.",
+   "Boys = 330 and hostel boys = 220, so home boys = 110.",
+   "Ratio = 162 : 110.",
+   "Divide both by 2: 81 : 55."
+  ],
+  "wrong": {
+   "27 : 55": "27 : 55 is 108 : 220, the hostel girls to hostel boys.",
+   "55 : 81": "55 : 81 is boys to girls, the order turned around.",
+   "27 : 11": "27 : 11 is 270 : 110, all girls against home boys."
+  },
+  "tip": "Keep the order: girls first, then boys.",
+  "words": [
+   [
+    "at home",
+    "not in the hostel"
+   ]
+  ]
+ },
+ "data-interpretation-caselets-7": {
+  "answer": "219",
+  "ask": "We find hostel students who do not play a sport.",
+  "steps": [
+   "Hostel students = 220 boys + 108 girls = 328.",
+   "A quarter of hostel boys play: 220 ÷ 4 = 55.",
+   "Half of hostel girls play: 108 ÷ 2 = 54.",
+   "Players = 55 + 54 = 109.",
+   "Do not play = 328 − 109 = 219."
+  ],
+  "wrong": {
+   "109": "109 is the number who play.",
+   "246": "246 is 328 − 82, which takes a quarter of all 328 as players.",
+   "165": "165 counts only boys who do not play, 220 − 55."
+  },
+  "tip": "Boys and girls have different fractions, so work them apart.",
+  "words": [
+   [
+    "a quarter",
+    "one fourth"
+   ]
+  ]
+ },
+ "data-interpretation-caselets-8": {
+  "answer": "20",
+  "ask": "200 people read three papers in different mixes. We find how many read none.",
+  "steps": [
+   "Add all three: 110 + 90 + 70 = 270.",
+   "People in two papers were counted twice: take away 40 + 30 + 35 = 105.",
+   "Now the 15 who read all three were removed fully, so add them back.",
+   "At least one = 270 − 105 + 15 = 180.",
+   "None = 200 − 180 = 20."
+  ],
+  "wrong": {
+   "35": "35 is 200 − 165. It forgets to add back the 15.",
+   "5": "5 is 200 − 195, adding back 15 twice.",
+   "15": "15 is the number who read all three."
+  },
+  "tip": "Add singles, subtract pairs, add the triple.",
+  "words": [
+   [
+    "none",
+    "not even one"
+   ]
+  ]
+ },
+ "data-interpretation-caselets-9": {
+  "answer": "105",
+  "ask": "We find how many read only one paper.",
+  "steps": [
+   "Only A = 110 − 40 − 35 + 15 = 50.",
+   "We add 15 back because it was removed two times.",
+   "Only B = 90 − 40 − 30 + 15 = 35.",
+   "Only C = 70 − 30 − 35 + 15 = 20.",
+   "Exactly one = 50 + 35 + 20 = 105."
+  ],
+  "wrong": {
+   "75": "75 is the number who read at least two.",
+   "165": "165 is 270 − 105. It removes each pair only once.",
+   "60": "60 is those who read exactly two, 25 + 15 + 20."
+  },
+  "tip": "Exactly one = at least one (180) − at least two (75).",
+  "words": [
+   [
+    "exactly one",
+    "one and no more"
+   ]
+  ]
+ },
+ "data-interpretation-caselets-10": {
+  "answer": "75",
+  "ask": "We find how many read two or three papers.",
+  "steps": [
+   "Pairs given are 40, 30 and 35, total 105.",
+   "Each of these counts includes the 15 who read all three.",
+   "So those 15 are counted three times.",
+   "We want them once, so take away 2 × 15.",
+   "105 − 30 = 75."
+  ],
+  "wrong": {
+   "105": "105 counts the 15 people three times. It is also the answer for exactly one.",
+   "60": "60 is 105 − 45. It removes the 15 three times, leaving exactly two.",
+   "90": "90 is 105 − 15. It removes them only once."
+  },
+  "tip": "At least two = pairs added − 2 × all three.",
+  "words": [
+   [
+    "at least two",
+    "two or three"
+   ]
+  ]
+ },
+ "data-interpretation-1": {
+  "answer": "50%",
+  "ask": "We find how much CSE offers grew from 2022 to 2024.",
+  "steps": [
+   "In the CSE column, 2022 = 120 and 2024 = 180.",
+   "Growth = 180 − 120 = 60.",
+   "Divide by the old value: 60 ÷ 120.",
+   "Times 100 gives 50%."
+  ],
+  "wrong": {
+   "33.3%": "33.3% is 60 ÷ 180. It divides by the new value.",
+   "40%": "40% is 60 ÷ 150. It divides by the 2023 value.",
+   "60%": "60% takes the change of 60 offers as a percent."
+  },
+  "tip": "Growth percent always divides by the starting value.",
+  "words": [
+   [
+    "offers",
+    "job offers"
+   ]
+  ]
+ },
+ "data-interpretation-2": {
+  "answer": "29.4%",
+  "ask": "We find what part of all 2024 offers went to ECE.",
+  "steps": [
+   "Row for 2024: CSE 180, ECE 100, MECH 60.",
+   "Total = 340.",
+   "Share = 100 ÷ 340 × 100.",
+   "This is 29.4%."
+  ],
+  "wrong": {
+   "27.6%": "27.6% does not match 100 ÷ 340. It would need a total of about 362.",
+   "31.0%": "31.0% would need a total of about 323, not 340.",
+   "33.3%": "33.3% is one third. It assumes the three branches are equal."
+  },
+  "tip": "100 ÷ 340 = 10 ÷ 34, a bit under 30%.",
+  "words": [
+   [
+    "share",
+    "the part of the total"
+   ]
+  ]
+ },
+ "data-interpretation-3": {
+  "answer": "5 : 6",
+  "ask": "We compare shop A’s yearly sales with shop C’s.",
+  "steps": [
+   "A = 20 + 25 + 30 + 25 = 100.",
+   "C = 30 + 20 + 25 + 45 = 120.",
+   "Ratio = 100 : 120.",
+   "Divide both by 20: 5 : 6."
+  ],
+  "wrong": {
+   "4 : 5": "4 : 5 is 80 : 100, which is B (80) to A (100).",
+   "5 : 4": "5 : 4 is A to B, 100 : 80.",
+   "2 : 3": "2 : 3 is 80 : 120, which is B to C."
+  },
+  "tip": "Check the shop names before picking the ratio.",
+  "words": [
+   [
+    "quarterly",
+    "every three months"
+   ]
+  ]
+ },
+ "data-interpretation-4": {
+  "answer": "46.2%",
+  "ask": "We add all shops for Q1 and for Q4 and find the percent rise.",
+  "steps": [
+   "Q1 = 20 + 15 + 30 = 65.",
+   "Q4 = 25 + 25 + 45 = 95.",
+   "Rise = 30.",
+   "30 ÷ 65 × 100 = 46.2%."
+  ],
+  "wrong": {
+   "31.6%": "31.6% is 30 ÷ 95. It divides by the Q4 total.",
+   "40.0%": "40.0% does not fit 30 over 65. It would need a base of 75.",
+   "50.0%": "50.0% would need a base of 60."
+  },
+  "tip": "“Higher than Q1” means Q1 goes at the bottom.",
+  "words": [
+   [
+    "combined",
+    "added together"
+   ]
+  ]
+ },
+ "data-interpretation-5": {
+  "answer": "₹9,000",
+  "ask": "The family spends shares of ₹60,000. We find how much more goes to food than transport.",
+  "steps": [
+   "Food = 25% and transport = 10%.",
+   "The gap is 25 − 10 = 15%.",
+   "15% of 60,000 = 15 ÷ 100 × 60,000.",
+   "This is ₹9,000."
+  ],
+  "wrong": {
+   "₹6,000": "₹6,000 is the transport amount itself, 10%.",
+   "₹10,000": "₹10,000 does not equal 15% of 60,000. It is about 16.7%.",
+   "₹15,000": "₹15,000 is the food amount itself, 25%."
+  },
+  "tip": "Subtract the percents first, then change to rupees once.",
+  "words": [
+   [
+    "earning",
+    "getting as income"
+   ]
+  ]
+ },
+ "data-interpretation-6": {
+  "answer": "₹10,200",
+  "ask": "Rent rises by 10% and savings pay the extra. We find new savings.",
+  "steps": [
+   "Rent = 30% of 60,000 = 18,000.",
+   "A 10% rise in rent = 1,800.",
+   "Savings = 20% of 60,000 = 12,000.",
+   "New savings = 12,000 − 1,800 = ₹10,200."
+  ],
+  "wrong": {
+   "₹10,800": "₹10,800 is 12,000 − 1,200. It takes 10% of the savings.",
+   "₹6,000": "₹6,000 takes 10% of 60,000 away. The rise is 10% of rent only.",
+   "₹9,600": "₹9,600 is 12,000 − 2,400, which is not 10% of rent."
+  },
+  "tip": "“Rent goes up by 10%” means 10% of the rent.",
+  "words": [
+   [
+    "comes out of",
+    "is taken from"
+   ]
+  ]
+ }
+}

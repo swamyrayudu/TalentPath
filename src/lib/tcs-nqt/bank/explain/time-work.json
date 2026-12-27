@@ -1,0 +1,1342 @@
+{
+ "time-work-together-1": {
+  "answer": "12 days",
+  "ask": "A can do a job in 20 days and B in 30 days. We must find the days when both work.",
+  "steps": [
+   "Take total work as 60 units, because 60 divides by 20 and 30.",
+   "A does 60 ÷ 20 = 3 units a day.",
+   "B does 60 ÷ 30 = 2 units a day.",
+   "Together they do 5 units a day.",
+   "Days = 60 ÷ 5 = 12."
+  ],
+  "wrong": {
+   "10 days": "10 days needs 6 units a day, but they do only 5.",
+   "15 days": "15 days is half of 30. It ignores A’s speed.",
+   "25 days": "25 days is the average of 20 and 30. Two people together must be faster than A alone."
+  },
+  "tip": "Two people: a × b ÷ (a + b) = 600 ÷ 50 = 12.",
+  "words": [
+   [
+    "together",
+    "at the same time"
+   ]
+  ]
+ },
+ "time-work-together-2": {
+  "answer": "4 days",
+  "ask": "A takes 10 days, B 12 days and C 15 days. We must find the time for all three together.",
+  "steps": [
+   "Take total work as 60 units.",
+   "A does 6 a day, B does 5 and C does 4.",
+   "Together they do 6 + 5 + 4 = 15 units a day.",
+   "Days = 60 ÷ 15 = 4."
+  ],
+  "wrong": {
+   "3 days": "3 days needs 20 units a day.",
+   "5 days": "5 days means only 12 units a day, which leaves out part of their work.",
+   "6 days": "6 days means only 10 units a day."
+  },
+  "tip": "Use the LCM of the days as total work.",
+  "words": [
+   [
+    "LCM",
+    "smallest number that all the days divide into"
+   ]
+  ]
+ },
+ "time-work-together-3": {
+  "answer": "30 days",
+  "ask": "A and B together take 12 days. A alone takes 20. We must find B alone.",
+  "steps": [
+   "Take work as 60 units.",
+   "Together they do 60 ÷ 12 = 5 units a day.",
+   "A does 60 ÷ 20 = 3 units a day.",
+   "So B does 5 − 3 = 2 units a day.",
+   "B takes 60 ÷ 2 = 30 days."
+  ],
+  "wrong": {
+   "24 days": "24 days means B does 2.5 a day, so together 5.5.",
+   "32 days": "32 is 12 + 20. Days cannot just be added.",
+   "28 days": "28 does not give a whole share of 2 units a day. It gives about 2.14."
+  },
+  "tip": "Subtract rates, not days.",
+  "words": [
+   [
+    "alone",
+    "by himself"
+   ]
+  ]
+ },
+ "time-work-together-4": {
+  "answer": "10 days",
+  "ask": "A and B take 12 days, B and C 15, A and C 20. We must find all three together.",
+  "steps": [
+   "Take work as 60 units.",
+   "A + B = 5 a day, B + C = 4 and A + C = 3.",
+   "Adding gives 12 a day, with each person counted twice.",
+   "All three together do 12 ÷ 2 = 6 units a day.",
+   "Days = 60 ÷ 6 = 10."
+  ],
+  "wrong": {
+   "5 days": "5 days is 60 ÷ 12. It forgets that each person was counted twice.",
+   "8 days": "8 days means 7.5 units a day, more than they can do.",
+   "12 days": "12 days is the time for A and B only. With C they must be faster."
+  },
+  "tip": "Add the three pair rates, then halve.",
+  "words": [
+   [
+    "pair",
+    "two together"
+   ]
+  ]
+ },
+ "time-work-together-5": {
+  "answer": "21",
+  "ask": "Anu types 75 pages in 25 hours. Anu with Binod type 135 pages in 27 hours. We must find Binod’s time for 42 pages.",
+  "steps": [
+   "Anu types 75 ÷ 25 = 3 pages an hour.",
+   "Together they type 135 ÷ 27 = 5 pages an hour.",
+   "Binod types 5 − 3 = 2 pages an hour.",
+   "Time for 42 pages = 42 ÷ 2 = 21 hours."
+  ],
+  "wrong": {
+   "14": "14 hours is 42 ÷ 3, which uses Anu’s speed.",
+   "18": "18 hours does not match 2 pages an hour, which gives 36 pages.",
+   "24": "24 hours would give 48 pages at Binod’s speed."
+  },
+  "tip": "Turn every statement into pages per hour.",
+  "words": [
+   [
+    "type",
+    "write using a keyboard"
+   ]
+  ]
+ },
+ "time-work-together-6": {
+  "answer": "9 3/8",
+  "ask": "A does 1/3 of a job in 5 days. B does 2/5 of it in 10 days. We must find the time for both together.",
+  "steps": [
+   "A’s full job = 5 × 3 = 15 days.",
+   "B’s full job = 10 × 5 ÷ 2 = 25 days.",
+   "Take work as 75 units.",
+   "A does 5 a day and B does 3 a day.",
+   "Together 8 a day, so days = 75 ÷ 8 = 9 3/8."
+  ],
+  "wrong": {
+   "7 1/2": "7 1/2 is half of 15. It takes B to be as fast as A.",
+   "10": "10 would need 7.5 units a day.",
+   "12 1/2": "12 1/2 is half of 25. It takes A to be as slow as B."
+  },
+  "tip": "First find each person’s time for the whole job.",
+  "words": [
+   [
+    "whole",
+    "all of it"
+   ]
+  ]
+ },
+ "time-work-together-7": {
+  "answer": "25",
+  "ask": "A does as much as B and C together. A and B take 10 days, C alone takes 50. We must find B alone.",
+  "steps": [
+   "A + B do 1/10 a day. C does 1/50 a day.",
+   "All three do 1/10 + 1/50 = 6/50 a day.",
+   "A equals B + C, so A is half of all three: 3/50.",
+   "B = (A + B) − A = 5/50 − 3/50 = 2/50 = 1/25.",
+   "B takes 25 days."
+  ],
+  "wrong": {
+   "20": "20 days means B does 1/20, leaving A only 1/20, but A is 3/50.",
+   "30": "30 days means B does 1/30, so A does 1/15. Then A is not equal to B + C.",
+   "40": "40 days means B does 1/40, so A does 3/40, which is more than B + C."
+  },
+  "tip": "When one equals the other two, he is half of the total.",
+  "words": [
+   [
+    "as much as",
+    "the same amount as"
+   ]
+  ]
+ },
+ "time-work-together-8": {
+  "answer": "6",
+  "ask": "A alone needs 8 hours more than both together. B alone needs 4 1/2 hours more than both together. We must find the time together.",
+  "steps": [
+   "Let the time together be t. A takes t + 8 and B takes t + 4.5.",
+   "There is a short rule: t = √(8 × 4.5).",
+   "8 × 4.5 = 36.",
+   "√36 = 6 hours.",
+   "Check: 1/14 + 1/10.5 = 1/6. It works."
+  ],
+  "wrong": {
+   "5": "5 hours gives 1/13 + 1/9.5, about 0.182, not 0.2.",
+   "4": "4 hours gives 1/12 + 1/8.5, about 0.20, not 0.25.",
+   "12": "12 hours gives 1/20 + 1/16.5, about 0.11, not 0.083."
+  },
+  "tip": "Time together = √(x × y), where x and y are the extra hours.",
+  "words": [
+   [
+    "alone",
+    "by himself"
+   ]
+  ]
+ },
+ "time-work-together-9": {
+  "answer": "50",
+  "ask": "P fills 40 bottles in 5 minutes and Q fills 45 in 3 minutes. We must find the time for 1,150 bottles with both.",
+  "steps": [
+   "P fills 40 ÷ 5 = 8 bottles a minute.",
+   "Q fills 45 ÷ 3 = 15 bottles a minute.",
+   "Together 8 + 15 = 23 bottles a minute.",
+   "Time = 1,150 ÷ 23 = 50 minutes."
+  ],
+  "wrong": {
+   "46": "46 minutes fills 1,058 bottles only.",
+   "54": "54 minutes fills 1,242, more than the order.",
+   "108": "108 does not match 23 a minute, which would fill 2,484 bottles."
+  },
+  "tip": "Change both machines to bottles per minute.",
+  "words": [
+   [
+    "order",
+    "the amount a buyer asks for"
+   ]
+  ]
+ },
+ "time-work-together-10": {
+  "answer": "3",
+  "ask": "A needs 7 days of 9 hours. B needs 6 days of 7 hours. Both work 8 hours 24 minutes a day. We must find the days.",
+  "steps": [
+   "A’s total = 7 × 9 = 63 hours.",
+   "B’s total = 6 × 7 = 42 hours.",
+   "Take work as 126 units. A does 2 per hour, B does 3 per hour.",
+   "Together 5 per hour, so hours = 126 ÷ 5 = 25.2.",
+   "8 hours 24 minutes = 8.4 hours.",
+   "Days = 25.2 ÷ 8.4 = 3."
+  ],
+  "wrong": {
+   "4": "4 days gives 33.6 hours, more than needed.",
+   "5": "5 days gives 42 hours, which is B’s time alone.",
+   "6": "6 days is B’s own number of days. Together they must be faster."
+  },
+  "tip": "Change days into hours first. 24 minutes = 0.4 hour.",
+  "words": [
+   [
+    "finish",
+    "complete"
+   ]
+  ]
+ },
+ "time-work-efficiency-1": {
+  "answer": "9 days",
+  "ask": "A is 3 times as fast as B and takes 24 days less. We must find the time together.",
+  "steps": [
+   "Three times faster means A takes 1 part of time and B takes 3 parts.",
+   "The gap is 2 parts = 24 days, so 1 part = 12.",
+   "A takes 12 days and B takes 36 days.",
+   "Work = 36 units. A does 3 a day, B does 1.",
+   "Together 4 a day, so 36 ÷ 4 = 9 days."
+  ],
+  "wrong": {
+   "8 days": "8 days needs 4.5 units a day.",
+   "12 days": "12 days is A alone. With B they must finish sooner.",
+   "18 days": "18 days is half of 36 and ignores A."
+  },
+  "tip": "Speed 3 : 1 means time 1 : 3.",
+  "words": [
+   [
+    "less",
+    "fewer"
+   ]
+  ]
+ },
+ "time-work-efficiency-2": {
+  "answer": "12 days",
+  "ask": "A is 50% more efficient than B. B takes 18 days. We must find A’s time.",
+  "steps": [
+   "Efficiency means work done per day.",
+   "A : B = 150 : 100 = 3 : 2.",
+   "Time is the reverse: 2 : 3.",
+   "B’s 3 parts are 18 days, so one part is 6.",
+   "A takes 2 × 6 = 12 days."
+  ],
+  "wrong": {
+   "9 days": "9 days is half of 18. That needs A to be 100% better.",
+   "10 days": "10 days does not give speed 3 : 2 with 18.",
+   "15 days": "15 days would make A only 20% faster than B, because 18 ÷ 15 = 1.2. We need 50% faster."
+  },
+  "tip": "Divide the days by 1.5.",
+  "words": [
+   [
+    "efficient",
+    "does work faster"
+   ]
+  ]
+ },
+ "time-work-efficiency-3": {
+  "answer": "25 days",
+  "ask": "A is 25% more efficient than B and takes 20 days. We must find B’s days.",
+  "steps": [
+   "A : B work per day = 125 : 100 = 5 : 4.",
+   "Time is the reverse, 4 : 5.",
+   "A’s 4 parts are 20 days, so one part is 5.",
+   "B takes 5 × 5 = 25 days."
+  ],
+  "wrong": {
+   "15 days": "15 days is less than A’s time, but B is slower.",
+   "16 days": "16 days is also less than 20. It goes the wrong way.",
+   "24 days": "24 days does not give 4 : 5 with 20."
+  },
+  "tip": "The slower person takes more days: 20 × 1.25 = 25."
+ },
+ "time-work-efficiency-4": {
+  "answer": "30 days",
+  "ask": "A does half as much as B in 3/4 of B’s time. Together they take 18 days. We must find B alone.",
+  "steps": [
+   "A does 1/2 the work in 3/4 of the time.",
+   "So A’s speed = 1/2 ÷ 3/4 = 2/3 of B’s speed.",
+   "Let B = 3 units a day, then A = 2.",
+   "Together 5 units a day for 18 days = 90 units.",
+   "B takes 90 ÷ 3 = 30 days."
+  ],
+  "wrong": {
+   "24 days": "24 days means speeds with A = B ÷ 3, not 2/3.",
+   "40 days": "40 days does not match 3 units a day for 90 units.",
+   "45 days": "45 days is A’s own time, 90 ÷ 2."
+  },
+  "tip": "Speed = work ÷ time, for each person.",
+  "words": [
+   [
+    "efficiency",
+    "speed of doing work"
+   ]
+  ]
+ },
+ "time-work-efficiency-5": {
+  "answer": "28",
+  "ask": "A is 2 times as fast as B, and B is 2 times as fast as C. All together take 4 days. We must find C alone.",
+  "steps": [
+   "Let C do 1 unit a day.",
+   "B does 2 and A does 4.",
+   "Together 7 units a day.",
+   "Total work = 7 × 4 = 28 units.",
+   "C alone takes 28 ÷ 1 = 28 days."
+  ],
+  "wrong": {
+   "16": "16 is 4 × 4. It treats C’s share as one quarter.",
+   "20": "20 would need the total speed to be 5.",
+   "24": "24 would need the total speed to be 6."
+  },
+  "tip": "Start from the slowest worker as 1.",
+  "words": [
+   [
+    "twice",
+    "two times"
+   ]
+  ]
+ },
+ "time-work-efficiency-6": {
+  "answer": "10",
+  "ask": "A is 30% more efficient than B. B alone needs 23 days. We must find the days together.",
+  "steps": [
+   "Let B do 1 unit a day, then A does 1.3 units.",
+   "Total work = 23 × 1 = 23 units.",
+   "Together they do 2.3 units a day.",
+   "Days = 23 ÷ 2.3 = 10."
+  ],
+  "wrong": {
+   "11": "11 days needs about 2.09 units a day.",
+   "13": "13 days at 2.3 units a day would do about 30 units, but the job has only 23.",
+   "9": "9 days would need about 2.56 units a day."
+  },
+  "tip": "23 ÷ 2.3 is exactly 10."
+ },
+ "time-work-efficiency-7": {
+  "answer": "4 2/7",
+  "ask": "A skilled worker does in 6 hours what a trainee does in 9 hours. The skilled one needs 10 days for an order. Two trainees join him. We must find the days.",
+  "steps": [
+   "Speed skilled : trainee = 9 : 6 = 3 : 2.",
+   "Total work = 10 days × 3 = 30 units.",
+   "One skilled and two trainees do 3 + 2 + 2 = 7 units a day.",
+   "Days = 30 ÷ 7 = 4 2/7."
+  ],
+  "wrong": {
+   "3 3/4": "3 3/4 is 30 ÷ 8. It treats a trainee as fast as 2.5 units.",
+   "5": "5 days is 30 ÷ 6. It does not count one of the workers fully.",
+   "6": "6 days is 30 ÷ 5, only one trainee added."
+  },
+  "tip": "Speed is the reverse of time.",
+  "words": [
+   [
+    "trainee",
+    "a person still learning the job"
+   ]
+  ]
+ },
+ "time-work-efficiency-8": {
+  "answer": "10",
+  "ask": "A, B, C have speeds 3 : 4 : 5. C alone takes 24 days. We must find all three together.",
+  "steps": [
+   "C does 5 units a day.",
+   "Total work = 24 × 5 = 120 units.",
+   "Together they do 3 + 4 + 5 = 12 units a day.",
+   "Days = 120 ÷ 12 = 10."
+  ],
+  "wrong": {
+   "8": "8 days needs 15 units a day.",
+   "12": "12 days means only 10 units a day.",
+   "14": "14 days means about 8.6 units a day, less than 12."
+  },
+  "tip": "Total work = speed × days of the one you know.",
+  "words": [
+   [
+    "ratio",
+    "comparison of numbers"
+   ]
+  ]
+ },
+ "time-work-efficiency-9": {
+  "answer": "6",
+  "ask": "A takes 2 times as long as B and 3 times as long as C. All three take 2 days. We must find B alone.",
+  "steps": [
+   "Let A take 6 parts of time. Then B takes 3 and C takes 2.",
+   "Speeds are the reverse: A = 1, B = 2, C = 3 units a day.",
+   "Together 6 units a day.",
+   "Total work = 6 × 2 = 12 units.",
+   "B takes 12 ÷ 2 = 6 days."
+  ],
+  "wrong": {
+   "4": "4 days is C’s time, 12 ÷ 3.",
+   "12": "12 days is A’s time, 12 ÷ 1.",
+   "8": "8 days does not match 2 units a day for 12 units."
+  },
+  "tip": "Slower means fewer units a day.",
+  "words": [
+   [
+    "twice as long",
+    "2 times the time"
+   ]
+  ]
+ },
+ "time-work-efficiency-10": {
+  "answer": "Day 4",
+  "ask": "A mason lays 100 bricks on day 1 and 10 fewer each next day. We must find the day he completes 340 bricks.",
+  "steps": [
+   "Day 1: 100 bricks, total 100.",
+   "Day 2: 90, total 190.",
+   "Day 3: 80, total 270.",
+   "Day 4: 70, total 340.",
+   "The wall is finished on Day 4."
+  ],
+  "wrong": {
+   "Day 3": "Day 3 gives only 270 bricks.",
+   "Day 5": "Day 5 would give 400 bricks, more than needed, since 340 is reached earlier.",
+   "Day 6": "Day 6 gives 450 bricks, far past 340."
+  },
+  "tip": "Just add day by day. It is the fastest way.",
+  "words": [
+   [
+    "mason",
+    "a worker who builds with bricks"
+   ]
+  ]
+ },
+ "time-work-leaving-1": {
+  "answer": "9 days",
+  "ask": "A can do a job in 15 days and B in 10. B works 4 days alone and goes. We must find A’s days for the rest.",
+  "steps": [
+   "Take work as 30 units.",
+   "A does 30 ÷ 15 = 2 a day, and B does 30 ÷ 10 = 3 a day.",
+   "B does 4 × 3 = 12 units.",
+   "Left = 30 − 12 = 18 units.",
+   "A needs 18 ÷ 2 = 9 days."
+  ],
+  "wrong": {
+   "6 days": "6 days is 18 ÷ 3. That uses B’s speed, but B has left.",
+   "8 days": "8 days does only 16 units, leaving 2.",
+   "10 days": "10 days does 20 units, more than the 18 left."
+  },
+  "tip": "Subtract the work done, then divide by the worker who stays.",
+  "words": [
+   [
+    "finish",
+    "complete"
+   ]
+  ]
+ },
+ "time-work-leaving-2": {
+  "answer": "10 days",
+  "ask": "A takes 12 days and B 24. They start together, but A leaves 3 days before the end. We must find the total days.",
+  "steps": [
+   "Take work as 24 units. A does 2 a day and B does 1.",
+   "Pretend A stayed to the end. In 3 extra days A would do 3 × 2 = 6 units.",
+   "Then the total work would be 24 + 6 = 30 units.",
+   "Both do 3 a day, so days = 30 ÷ 3 = 10."
+  ],
+  "wrong": {
+   "8 days": "8 days is 24 ÷ 3, as if A never left.",
+   "9 days": "9 days means A works 6 days (12) and B 9 days (9), only 21 units.",
+   "12 days": "12 days means A works 9 days (18) and B 12 (12), 30 units, which is too much."
+  },
+  "tip": "Add the missing person’s work to the total, then divide by both.",
+  "words": [
+   [
+    "before the end",
+    "earlier than the finish"
+   ]
+  ]
+ },
+ "time-work-leaving-3": {
+  "answer": "20 days",
+  "ask": "A takes 40 days alone. He works 10 days, then B joins and both finish in 10 more days. We must find B alone.",
+  "steps": [
+   "A works 10 + 10 = 20 days in total.",
+   "A does 20 ÷ 40 = half the job.",
+   "So B does the other half.",
+   "B does this half in 10 days.",
+   "The whole job takes B 10 × 2 = 20 days."
+  ],
+  "wrong": {
+   "15 days": "15 days means B does 10/15 in 10 days, so the total is more than one job.",
+   "25 days": "25 days means B does only 10/25, leaving part unfinished.",
+   "30 days": "30 days means B does only one third, but half is left."
+  },
+  "tip": "Count how long each person really worked."
+ },
+ "time-work-leaving-4": {
+  "answer": "6/7 days",
+  "ask": "A, B, C take 6, 8 and 12 days. All start, C leaves after 2 days. We must find how many more days A and B need.",
+  "steps": [
+   "Take work as 24 units. A = 4, B = 3 and C = 2 units a day.",
+   "All three do 9 a day.",
+   "In 2 days they do 18 units.",
+   "Left = 24 − 18 = 6 units.",
+   "A and B do 7 a day, so days = 6 ÷ 7 = 6/7."
+  ],
+  "wrong": {
+   "1 1/7 days": "1 1/7 days would do 8 units, more than the 6 left.",
+   "2 days": "2 days does 14 units, far more than left.",
+   "1 5/7 days": "1 5/7 days does 12 units, which is double the work left."
+  },
+  "tip": "After C goes, use only A and B’s speed."
+ },
+ "time-work-leaving-5": {
+  "answer": "9",
+  "ask": "A takes 45 days and B 40. Both start, A leaves after some days, and B does the rest in 23 days. We must find when A left.",
+  "steps": [
+   "B’s last 23 days do 23/40 of the job.",
+   "So work done together = 1 − 23/40 = 17/40.",
+   "Together per day = 1/45 + 1/40 = 8/360 + 9/360 = 17/360.",
+   "Days together = 17/40 ÷ 17/360.",
+   "That is 360 ÷ 40 = 9 days."
+  ],
+  "wrong": {
+   "8": "8 days together gives 136/360, which is less than 17/40.",
+   "11": "11 days together gives 187/360, more than 17/40.",
+   "17": "17 is the top number of 17/40, not a count of days."
+  },
+  "tip": "Find the work the single worker did first, then the rest was joint work.",
+  "words": [
+   [
+    "rest",
+    "what is left"
+   ]
+  ]
+ },
+ "time-work-leaving-6": {
+  "answer": "5",
+  "ask": "100 men should build a road in 40 days. After 35 days 100 more men join and it ends on time. We must find how late it would be without them.",
+  "steps": [
+   "First 35 days: 100 × 35 = 3,500 man-days.",
+   "Last 5 days: 200 × 5 = 1,000 man-days.",
+   "Whole road = 4,500 man-days.",
+   "With 100 men only, days = 4,500 ÷ 100 = 45.",
+   "Late = 45 − 40 = 5 days."
+  ],
+  "wrong": {
+   "4": "4 does not match the extra 500 man-days, which need 5 days of 100 men.",
+   "10": "10 is the days 100 men need for the last 1,000 man-days, not the delay.",
+   "45": "45 is the total days, not how late."
+  },
+  "tip": "The extra 100 men did 5 days of work that 100 men would do later.",
+  "words": [
+   [
+    "man-days",
+    "one man working one day"
+   ],
+   [
+    "contractor",
+    "a person who takes a building job"
+   ]
+  ]
+ },
+ "time-work-leaving-7": {
+  "answer": "2 1/11",
+  "ask": "P, Q, R need 8, 10, 12 hours alone. All start, P breaks after 2 hours. We must find the extra hours for Q and R.",
+  "steps": [
+   "Take order as 120 units. P = 15, Q = 12, R = 10 units an hour.",
+   "In 2 hours all do 2 × 37 = 74 units.",
+   "Left = 120 − 74 = 46.",
+   "Q and R do 12 + 10 = 22 an hour.",
+   "Time = 46 ÷ 22 = 2 1/11 hours."
+  ],
+  "wrong": {
+   "2 3/10": "2 3/10 is 46 ÷ 20. It treats Q and R as giving 20 units an hour.",
+   "2": "2 hours makes only 44 units, leaving 2 undone.",
+   "3 4/11": "3 4/11 is 74 ÷ 22. It takes the work already done as the work left."
+  },
+  "tip": "Work left ÷ speed of those still working.",
+  "words": [
+   [
+    "breaks down",
+    "stops working"
+   ]
+  ]
+ },
+ "time-work-leaving-8": {
+  "answer": "11 1/3",
+  "ask": "A, B, C take 20, 30, 60 days. A starts, B joins after 2 days, C after 2 more days. We must find the total days.",
+  "steps": [
+   "Take job as 60 units. A = 3, B = 2, C = 1.",
+   "Days 1 and 2: A alone does 6.",
+   "Days 3 and 4: A and B do 10. Total done = 16.",
+   "Left = 60 − 16 = 44, and all three do 6 a day.",
+   "44 ÷ 6 = 7 1/3 days.",
+   "Total = 4 + 7 1/3 = 11 1/3."
+  ],
+  "wrong": {
+   "10": "10 is 60 ÷ 6, as if all three started on day 1.",
+   "12 2/3": "12 2/3 days is too long. By day 12 the work done is 16 + 8 × 6 = 64.",
+   "12": "12 also goes past the end, since 16 + 48 = 64."
+  },
+  "tip": "Work stage by stage and add the days.",
+  "words": [
+   [
+    "joins",
+    "comes to help"
+   ]
+  ]
+ },
+ "time-work-leaving-9": {
+  "answer": "15",
+  "ask": "A takes 20 days, B 30, C 60. A works daily, and B and C help every third day. We must find the total days.",
+  "steps": [
+   "Take job as 60 units. A = 3, B = 2, C = 1.",
+   "Days 1 and 2: only A, 3 + 3 = 6.",
+   "Day 3: all three, 6 units.",
+   "One round of 3 days = 12 units.",
+   "Rounds = 60 ÷ 12 = 5.",
+   "Days = 5 × 3 = 15."
+  ],
+  "wrong": {
+   "10": "10 days is 60 ÷ 6, as if all three work every day.",
+   "12": "12 days gives 4 rounds, only 48 units.",
+   "18": "18 days gives 72 units, more than the job."
+  },
+  "tip": "Find the work in one 3-day round."
+ },
+ "time-work-leaving-10": {
+  "answer": "15",
+  "ask": "A and B do half a job in 5 days. A leaves and B does the rest in 15 days. We must find A alone.",
+  "steps": [
+   "Together, 5 days = half, so the whole job takes 10 days together.",
+   "B does the other half in 15 days, so B alone needs 30 days.",
+   "A’s one day = 1/10 − 1/30.",
+   "That is 3/30 − 1/30 = 1/15.",
+   "A needs 15 days."
+  ],
+  "wrong": {
+   "10": "10 days is the time for A and B together.",
+   "20": "20 days gives A + B = 1/20 + 1/30 = 1/12, not 1/10.",
+   "30": "30 days is B’s own time, not A’s."
+  },
+  "tip": "Double each half to get full times.",
+  "words": [
+   [
+    "half",
+    "one of two equal parts"
+   ]
+  ]
+ },
+ "time-work-alternate-1": {
+  "answer": "6 days",
+  "ask": "A takes 12 days and B 4. They work one day each in turn, A first. We must find the days.",
+  "steps": [
+   "Take work as 12 units. A does 1 a day and B does 3.",
+   "Two days (A then B) do 4 units.",
+   "12 ÷ 4 = 3 rounds.",
+   "Days = 3 × 2 = 6 days."
+  ],
+  "wrong": {
+   "5 days": "5 days give 1 + 3 + 1 + 3 + 1 = 9 units only.",
+   "7 days": "7 days goes past the end, as 12 units are done on day 6.",
+   "8 days": "8 days would do 16 units, more than the job."
+  },
+  "tip": "One round is A’s day plus B’s day.",
+  "words": [
+   [
+    "alternate days",
+    "one day one, next day the other"
+   ]
+  ]
+ },
+ "time-work-alternate-2": {
+  "answer": "24 days",
+  "ask": "A takes 20 days, B 30. They work on alternate days, A first. We must find the days.",
+  "steps": [
+   "Take work as 60 units. A = 3, B = 2.",
+   "One round of 2 days does 5 units.",
+   "Rounds = 60 ÷ 5 = 12.",
+   "Days = 12 × 2 = 24 days."
+  ],
+  "wrong": {
+   "12 days": "12 days is the number of rounds, and each round has 2 days.",
+   "25 days": "25 days would mean 63 units, past the job.",
+   "26 days": "26 days would mean 65 units."
+  },
+  "tip": "Multiply rounds by 2."
+ },
+ "time-work-alternate-3": {
+  "answer": "10 1/4 days",
+  "ask": "A takes 9 days, B 12. They alternate, A first. We must find the total days.",
+  "steps": [
+   "Take work as 36 units. A = 4 and B = 3.",
+   "One round of 2 days does 7.",
+   "5 rounds = 10 days do 35 units.",
+   "1 unit is left, and it is A’s turn.",
+   "A needs 1 ÷ 4 = 1/4 day.",
+   "Total = 10 1/4 days."
+  ],
+  "wrong": {
+   "10 days": "10 days does only 35 units, one short.",
+   "10 1/2 days": "10 1/2 days would let A do 2 units, but only 1 is left.",
+   "11 days": "11 days counts A’s full last day, though the job ends after a quarter of it."
+  },
+  "tip": "Do full rounds, then the small rest with the next worker."
+ },
+ "time-work-alternate-4": {
+  "answer": "13 2/3 days",
+  "ask": "A takes 16 days, B 12. They alternate, B first. We must find the days.",
+  "steps": [
+   "Take work as 48 units. A = 3 and B = 4.",
+   "One round of 2 days does 7.",
+   "6 rounds = 12 days do 42 units.",
+   "Day 13 is B’s turn: 4 more, total 46.",
+   "2 units left are for A: 2 ÷ 3 = 2/3 day.",
+   "Total = 13 2/3 days."
+  ],
+  "wrong": {
+   "14 days": "14 days counts A’s full last day, though only 2 of 3 units are needed.",
+   "13 3/4 days": "13 3/4 days would mean A does only 3/4 × 3 units on the last day, which is 2.25 and not the 2 units left.",
+   "13 1/2 days": "13 1/2 days gives A half a day, only 1.5 units."
+  },
+  "tip": "Note who starts. It changes the fraction at the end."
+ },
+ "time-work-alternate-5": {
+  "answer": "12",
+  "ask": "A, B, C take 10, 12, 15 days. They work one day each in turn. We must find the days.",
+  "steps": [
+   "Take job as 60 units. A = 6, B = 5, C = 4.",
+   "3 days do 6 + 5 + 4 = 15 units.",
+   "Rounds = 60 ÷ 15 = 4.",
+   "Days = 4 × 3 = 12."
+  ],
+  "wrong": {
+   "4": "4 is the number of rounds, not days.",
+   "11": "11 days give only 56 units, one day short.",
+   "13": "13 days goes past the end, which was reached on day 12."
+  },
+  "tip": "Work in blocks of 3 days.",
+  "words": [
+   [
+    "in turn",
+    "one after another"
+   ]
+  ]
+ },
+ "time-work-alternate-6": {
+  "answer": "8",
+  "ask": "A takes 11 days, B 20, C 55. A works every day, with B on day 1, C on day 2, and so on. We must find the days.",
+  "steps": [
+   "Take job as 220 units. A = 20, B = 11 and C = 4 units a day.",
+   "Day 1: A + B = 31.",
+   "Day 2: A + C = 24.",
+   "Two days = 55 units.",
+   "Rounds = 220 ÷ 55 = 4, so days = 8."
+  ],
+  "wrong": {
+   "7": "7 days give 3 rounds (165) + 31 = 196 units only.",
+   "9": "9 days is one day more than needed.",
+   "10": "10 days would give 5 rounds, 275 units."
+  },
+  "tip": "Take 220, the LCM of 11, 20 and 55."
+ },
+ "time-work-alternate-7": {
+  "answer": "6:30 pm",
+  "ask": "Two women need 8 and 12 hours alone. They work one hour each in turn, faster first, from 9:00 am. We must find the finish time.",
+  "steps": [
+   "Take field as 24 units. Fast = 3, slow = 2 an hour.",
+   "Two hours do 5 units.",
+   "4 rounds = 8 hours do 20 units.",
+   "Hour 9 is the fast woman: 3 more, total 23.",
+   "1 unit left for the slow one: half an hour.",
+   "Total 9.5 hours. 9:00 am + 9 1/2 hours = 6:30 pm."
+  ],
+  "wrong": {
+   "6:00 pm": "6:00 pm is 9 hours, when only 23 units are done.",
+   "7:00 pm": "7:00 pm is 10 hours, adding a full last hour.",
+   "5:30 pm": "5:30 pm is 8.5 hours, when only 20 + 1.5 units are done."
+  },
+  "tip": "The last bit is done by the person whose turn it is.",
+  "words": [
+   [
+    "sow",
+    "put seeds in the ground"
+   ]
+  ]
+ },
+ "time-work-alternate-8": {
+  "answer": "9 3/5",
+  "ask": "A, B, C take 8, 10, 12 days. They work one day each in turn. We must find the days.",
+  "steps": [
+   "Take job as 120 units. A = 15, B = 12, C = 10.",
+   "One round of 3 days does 37.",
+   "3 rounds = 9 days do 111.",
+   "Left = 9 units, and it is A’s turn.",
+   "A needs 9 ÷ 15 = 3/5 day.",
+   "Total = 9 3/5 days."
+  ],
+  "wrong": {
+   "9": "9 days does only 111 units.",
+   "9 1/3": "9 1/3 days gives A one third of a day, only 5 units.",
+   "10": "10 days counts a full day for A, though only 9 units are needed."
+  },
+  "tip": "Find who works next before working out the fraction."
+ },
+ "time-work-alternate-9": {
+  "answer": "Day 55",
+  "ask": "A can build a wall in 10 days. B can pull it down in 15. They work in turns, A first. We must find the day the wall is first full.",
+  "steps": [
+   "Take wall as 30 units. A adds 3, B removes 2.",
+   "Every 2 days the wall grows by 1.",
+   "Before the last A day we need 27 units.",
+   "That takes 27 rounds = 54 days.",
+   "On day 55, A adds 3 and the wall reaches 30."
+  ],
+  "wrong": {
+   "Day 60": "Day 60 is 30 rounds of 1 unit. It forgets the wall is full earlier.",
+   "Day 54": "Day 54 is when the wall has only 27 units.",
+   "Day 57": "Day 57 is after the wall is already full."
+  },
+  "tip": "Stop counting rounds before the final forward step.",
+  "words": [
+   [
+    "pull down",
+    "break"
+   ]
+  ]
+ },
+ "time-work-alternate-10": {
+  "answer": "Day 28",
+  "ask": "A frog in a 30 m well climbs 3 m by day and slips 2 m at night. We must find the day it gets out.",
+  "steps": [
+   "In one full day and night it gains 3 − 2 = 1 m.",
+   "After 27 days and nights it is at 27 m.",
+   "On day 28 it climbs 3 m and reaches 30 m.",
+   "It is out before it can slip, so Day 28."
+  ],
+  "wrong": {
+   "Day 30": "Day 30 assumes 1 m a day until the very end and forgets the final jump.",
+   "Day 27": "Day 27 it reaches only 29 m in the day, then slips back.",
+   "Day 29": "Day 29 is too late. It is already out on day 28."
+  },
+  "tip": "Answer = (height − day climb) ÷ net gain + 1.",
+  "words": [
+   [
+    "well",
+    "a deep hole for water"
+   ],
+   [
+    "slips",
+    "slides down"
+   ]
+  ]
+ },
+ "time-work-men-days-1": {
+  "answer": "30",
+  "ask": "20 men build a wall in 18 days. We must find the men needed for 12 days.",
+  "steps": [
+   "Total work = 20 × 18 = 360 man-days.",
+   "In 12 days, men needed = 360 ÷ 12.",
+   "That is 30 men."
+  ],
+  "wrong": {
+   "24": "24 men would take 15 days.",
+   "28": "28 men do only 336 man-days in 12 days.",
+   "36": "36 men would finish in 10 days."
+  },
+  "tip": "Fewer days need more men. Men × days stays the same."
+ },
+ "time-work-men-days-2": {
+  "answer": "160",
+  "ask": "10 workers make 50 chairs in 5 days. We must find the chairs from 16 workers in 10 days.",
+  "steps": [
+   "Man-days = 10 × 5 = 50 for 50 chairs.",
+   "So 1 worker makes 1 chair a day.",
+   "16 workers in 10 days make 16 × 10 × 1.",
+   "That is 160 chairs."
+  ],
+  "wrong": {
+   "80": "80 is 16 × 5. It forgets the days became 10.",
+   "120": "120 is 12 × 10, which counts only 12 workers, but there are 16.",
+   "200": "200 is 4 × 50, which would need 20 workers for 10 days."
+  },
+  "tip": "Find what 1 worker does in 1 day."
+ },
+ "time-work-men-days-3": {
+  "answer": "16 days",
+  "ask": "Food lasts 40 people 30 days. After 10 days 10 more come. We must find how many more days the food lasts.",
+  "steps": [
+   "After 10 days, days of food left = 20 for 40 people.",
+   "Food left = 40 × 20 = 800 person-days.",
+   "People now = 50.",
+   "Days = 800 ÷ 50 = 16."
+  ],
+  "wrong": {
+   "15 days": "15 days gives 750 person-days, leaving food over.",
+   "18 days": "18 days needs 900 person-days, more than there is.",
+   "20 days": "20 days is what 40 people would get. There are now 50."
+  },
+  "tip": "More people, so fewer days than 20.",
+  "words": [
+   [
+    "lasts",
+    "is enough for"
+   ]
+  ]
+ },
+ "time-work-men-days-4": {
+  "answer": "6 days",
+  "ask": "4 men or 6 women finish a job in 20 days. We must find the time for 6 men and 11 women.",
+  "steps": [
+   "“Or” means 4 men = 6 women in work.",
+   "So 1 man = 1.5 women.",
+   "6 men = 9 women. Add 11 women: 20 women.",
+   "Work = 6 × 20 = 120 woman-days.",
+   "Days = 120 ÷ 20 = 6."
+  ],
+  "wrong": {
+   "5 days": "5 days would need 24 women.",
+   "8 days": "8 days would need only 15 women.",
+   "10 days": "10 days would need 12 women, which ignores part of the team."
+  },
+  "tip": "Turn everyone into one kind of worker."
+ },
+ "time-work-men-days-5": {
+  "answer": "13",
+  "ask": "39 workers repair a road in 12 days of 5 hours. We must find the days for 30 workers of 6 hours.",
+  "steps": [
+   "Total worker-hours = 39 × 12 × 5 = 2,340.",
+   "New team gives 30 × 6 = 180 worker-hours a day.",
+   "Days = 2,340 ÷ 180 = 13."
+  ],
+  "wrong": {
+   "10": "10 days gives 1,800 worker-hours, too few.",
+   "14": "14 days gives 2,520, more than needed.",
+   "15": "15 days gives 2,700, far more than needed."
+  },
+  "tip": "Multiply men × days × hours on both sides."
+ },
+ "time-work-men-days-6": {
+  "answer": "1,900",
+  "ask": "Food for 2,000 soldiers is for 54 days. After 15 days more come and the food lasts 20 days. We must find the new soldiers.",
+  "steps": [
+   "Days left after 15 = 54 − 15 = 39.",
+   "Food left = 2,000 × 39 = 78,000 soldier-days.",
+   "It now lasts 20 days, so soldiers = 78,000 ÷ 20 = 3,900.",
+   "New arrivals = 3,900 − 2,000 = 1,900."
+  ],
+  "wrong": {
+   "3,900": "3,900 is the total now, not the new ones.",
+   "1,500": "1,500 gives 3,500 soldiers who would last about 22 days.",
+   "2,050": "2,050 gives 4,050 soldiers, lasting less than 20 days."
+  },
+  "tip": "The question asks only for the arrivals. Subtract at the end.",
+  "words": [
+   [
+    "fort",
+    "a strong building for soldiers"
+   ],
+   [
+    "arrive",
+    "come in"
+   ]
+  ]
+ },
+ "time-work-men-days-7": {
+  "answer": "100",
+  "ask": "10 km road in 200 days with 100 men. After 80 days only 2.5 km is done. We must find the extra men.",
+  "steps": [
+   "2.5 km took 100 × 80 = 8,000 man-days.",
+   "Left = 7.5 km, which is 3 times as much, so 24,000 man-days.",
+   "Days left = 200 − 80 = 120.",
+   "Men needed = 24,000 ÷ 120 = 200.",
+   "Extra = 200 − 100 = 100."
+  ],
+  "wrong": {
+   "200": "200 is the total men needed, not the extra.",
+   "50": "50 gives 150 men, doing 18,000 man-days, too few.",
+   "150": "150 gives 250 men, doing 30,000, more than needed."
+  },
+  "tip": "Compare km done with km left.",
+  "words": [
+   [
+    "employs",
+    "gives work to"
+   ]
+  ]
+ },
+ "time-work-men-days-8": {
+  "answer": "4",
+  "ask": "6 men and 8 boys take 10 days. We must find the days for 15 men and 20 boys. The other group is extra detail here.",
+  "steps": [
+   "15 men = 6 men × 2.5.",
+   "20 boys = 8 boys × 2.5.",
+   "The new team is 2.5 times the first team.",
+   "Days = 10 ÷ 2.5 = 4."
+  ],
+  "wrong": {
+   "3": "3 days would need a team over 3 times as big.",
+   "5": "5 days means only twice the first team.",
+   "6": "6 days means a team only 1.67 times as big."
+  },
+  "tip": "Look for a simple multiple before solving equations."
+ },
+ "time-work-men-days-9": {
+  "answer": "5",
+  "ask": "5 machines make 5 parts in 5 minutes. We must find the time for 100 machines to make 100 parts.",
+  "steps": [
+   "Each machine makes 1 part in 5 minutes.",
+   "100 machines work at the same time.",
+   "In 5 minutes they make 100 parts.",
+   "The time is 5 minutes."
+  ],
+  "wrong": {
+   "100": "100 copies the pattern 5, 5, 5. But all machines work together.",
+   "1": "1 minute is too fast, since one part takes 5 minutes.",
+   "20": "20 is 100 ÷ 5 and has no link to the time."
+  },
+  "tip": "Ask what one machine does in the time.",
+  "words": [
+   [
+    "part",
+    "a piece of a machine"
+   ]
+  ]
+ },
+ "time-work-men-days-10": {
+  "answer": "32",
+  "ask": "Workers promised 20 days. 12 did not come and the rest took 32 days. We must find the first number.",
+  "steps": [
+   "Let the number be n. Work = 20n man-days.",
+   "Actual team = n − 12, working 32 days.",
+   "So 20n = 32 × (n − 12).",
+   "20n = 32n − 384, so 12n = 384.",
+   "n = 32."
+  ],
+  "wrong": {
+   "20": "20 gives 400 man-days against 8 × 32 = 256.",
+   "24": "24 gives 480 against 12 × 32 = 384.",
+   "44": "44 gives 880 against 32 × 32 = 1,024."
+  },
+  "tip": "Test options: n − 12 workers for 32 days must equal n for 20.",
+  "words": [
+   [
+    "promised",
+    "said they would"
+   ]
+  ]
+ },
+ "time-work-wages-1": {
+  "answer": "₹1,200",
+  "ask": "A takes 10 days, B 15. They work together for ₹3,000. We must find B’s share.",
+  "steps": [
+   "Pay follows the work each does in a day.",
+   "A : B speed = 1/10 : 1/15 = 3 : 2.",
+   "Total parts = 5.",
+   "B’s share = 2/5 × 3,000 = ₹1,200."
+  ],
+  "wrong": {
+   "₹1,000": "₹1,000 is one third, but B has 2 of 5 parts.",
+   "₹1,500": "₹1,500 is an equal split, but A is faster.",
+   "₹1,800": "₹1,800 is A’s share."
+  },
+  "tip": "The slower worker gets the smaller share.",
+  "words": [
+   [
+    "wages",
+    "money paid for work"
+   ]
+  ]
+ },
+ "time-work-wages-2": {
+  "answer": "₹200",
+  "ask": "A, B, C take 6, 8 and 24 days. They earn ₹1,600. We must find C’s share.",
+  "steps": [
+   "Take work as 24 units. A = 4, B = 3, C = 1 a day.",
+   "Total = 8 parts.",
+   "C gets 1 part = 1,600 ÷ 8 = ₹200."
+  ],
+  "wrong": {
+   "₹400": "₹400 is 2 parts, but C has only 1.",
+   "₹300": "₹300 is not a whole number of ₹200 parts.",
+   "₹240": "₹240 does not match 1 part of 8."
+  },
+  "tip": "The slowest worker does the least, so gets the least."
+ },
+ "time-work-wages-3": {
+  "answer": "₹400",
+  "ask": "A takes 6 days, B 8. With C they finish in 3 days for ₹3,200. We must find C’s share.",
+  "steps": [
+   "In 3 days A does 3/6 = 1/2.",
+   "B does 3/8.",
+   "C does 1 − 1/2 − 3/8 = 1/8.",
+   "C’s share = 3,200 × 1/8 = ₹400."
+  ],
+  "wrong": {
+   "₹300": "₹300 is less than 1/8 of 3,200.",
+   "₹600": "₹600 does not match one eighth, which is 400.",
+   "₹800": "₹800 is one quarter, more than C did."
+  },
+  "tip": "C did what the others left.",
+  "words": [
+   [
+    "help",
+    "work together"
+   ]
+  ]
+ },
+ "time-work-wages-4": {
+  "answer": "₹1,500",
+  "ask": "A works 5 days and B 4 days at the same speed. They earn ₹2,700. We must find A’s share.",
+  "steps": [
+   "Work is in the ratio 5 : 4.",
+   "Total parts = 9.",
+   "One part = 2,700 ÷ 9 = 300.",
+   "A = 5 × 300 = ₹1,500."
+  ],
+  "wrong": {
+   "₹1,200": "₹1,200 is B’s share.",
+   "₹1,350": "₹1,350 is half, but A worked one day more.",
+   "₹1,800": "₹1,800 is 6 parts, but A has 5."
+  },
+  "tip": "Same speed means pay follows days."
+ },
+ "time-work-wages-5": {
+  "answer": "10",
+  "ask": "3 men and 4 boys earn ₹7,560 in 7 days. 11 men and 13 boys earn ₹30,080 in 8 days. We must find the days for 7 men and 9 boys to earn ₹24,800.",
+  "steps": [
+   "Per day, first group earns 7,560 ÷ 7 = 1,080.",
+   "Per day, second group earns 30,080 ÷ 8 = 3,760.",
+   "So 3m + 4b = 1,080 and 11m + 13b = 3,760. Solving gives m = 200 and b = 120.",
+   "7 men and 9 boys earn 1,400 + 1,080 = 2,480 a day.",
+   "Days = 24,800 ÷ 2,480 = 10."
+  ],
+  "wrong": {
+   "8": "8 days gives 19,840 only.",
+   "9": "9 days gives 22,320 only.",
+   "12": "12 days gives 29,760, too much."
+  },
+  "tip": "Always turn pay into pay per day first.",
+  "words": [
+   [
+    "earn",
+    "get money for work"
+   ]
+  ]
+ },
+ "time-work-wages-6": {
+  "answer": "₹3,450",
+  "ask": "A, B, C get ₹5,290. A with B did 19/23 and B with C did 8/23. We must find A’s pay.",
+  "steps": [
+   "The whole job is 23/23.",
+   "B and C did 8/23.",
+   "So A alone did 23/23 − 8/23 = 15/23.",
+   "A’s pay = 5,290 × 15/23.",
+   "5,290 ÷ 23 = 230, and 230 × 15 = ₹3,450."
+  ],
+  "wrong": {
+   "₹4,370": "₹4,370 is 19/23 of the pay, for A and B together.",
+   "₹1,840": "₹1,840 is 8/23, for B and C together.",
+   "₹3,220": "₹3,220 is 14/23 and does not match A’s 15/23."
+  },
+  "tip": "A = whole − (B + C). You do not need B."
+ },
+ "time-work-wages-7": {
+  "answer": "₹2,000",
+  "ask": "A takes 20 days, B 30. A works 8 days, then B finishes. They get ₹5,000. We must find A’s pay. B’s days are not needed.",
+  "steps": [
+   "A does 1/20 of the job each day.",
+   "In 8 days, A does 8/20 = 2/5.",
+   "A’s pay = 2/5 × 5,000.",
+   "That is ₹2,000."
+  ],
+  "wrong": {
+   "₹3,000": "₹3,000 is B’s pay.",
+   "₹2,500": "₹2,500 is an equal split, but A did less than half.",
+   "₹1,538": "₹1,538 is 8/26 of 5,000. It uses days instead of the work done."
+  },
+  "tip": "Pay follows work done, not days spent."
+ },
+ "time-work-wages-8": {
+  "answer": "₹1,62,000",
+  "ask": "24 men, 8 hours a day for 15 days earn ₹1,44,000. We must find the pay for 18 men, 9 hours a day for 20 days.",
+  "steps": [
+   "First group hours = 24 × 8 × 15 = 2,880.",
+   "Pay per hour = 1,44,000 ÷ 2,880 = ₹50.",
+   "Second group hours = 18 × 9 × 20 = 3,240.",
+   "Pay = 3,240 × 50 = ₹1,62,000."
+  ],
+  "wrong": {
+   "₹1,44,000": "₹1,44,000 is the first group’s pay. The new group works more hours.",
+   "₹1,28,000": "₹1,28,000 is lower, but the new group works more.",
+   "₹1,82,250": "₹1,82,250 is 1,44,000 × 3,240 ÷ 2,560. It uses the wrong hours for the first group."
+  },
+  "tip": "Find the pay for one man-hour.",
+  "words": [
+   [
+    "hourly rate",
+    "pay for one hour"
+   ]
+  ]
+ },
+ "time-work-wages-9": {
+  "answer": "₹8,100",
+  "ask": "Daily wages of three workers are 1/3 : 1/4 : 1/6. They work 5, 6, 8 days. The skilled one gets ₹3,000. We must find the total.",
+  "steps": [
+   "Total pay = daily wage × days.",
+   "Shares = 5 × 1/3 : 6 × 1/4 : 8 × 1/6 = 5/3 : 3/2 : 4/3.",
+   "Multiply by 6: 10 : 9 : 8.",
+   "Skilled has 10 parts = 3,000, so 1 part = 300.",
+   "Total = 27 parts = 27 × 300 = ₹8,100."
+  ],
+  "wrong": {
+   "₹6,750": "₹6,750 is 22.5 parts of ₹300, but the three shares add to 10 + 9 + 8 = 27 parts.",
+   "₹7,600": "₹7,600 is not a multiple of 300, so it cannot be 27 parts.",
+   "₹9,000": "₹9,000 is 3 × 3,000, as if all three earned the same as the skilled one."
+  },
+  "tip": "Multiply wage by days before comparing.",
+  "words": [
+   [
+    "skilled",
+    "trained for the job"
+   ]
+  ]
+ },
+ "time-work-wages-10": {
+  "answer": "10",
+  "ask": "A worker gets ₹250 per day worked and loses ₹50 per day absent. In 60 days he gets ₹12,000. We must find the absent days.",
+  "steps": [
+   "With no absence he would get 60 × 250 = 15,000.",
+   "He got less by 15,000 − 12,000 = 3,000.",
+   "Each absent day costs 250 lost pay + 50 fine = 300.",
+   "Absent days = 3,000 ÷ 300 = 10."
+  ],
+  "wrong": {
+   "12": "12 absent days give 48 × 250 − 600 = 11,400.",
+   "15": "15 days give 45 × 250 − 750 = 10,500.",
+   "8": "8 days give 52 × 250 − 400 = 12,600."
+  },
+  "tip": "The loss per absent day is pay plus fine.",
+  "words": [
+   [
+    "fined",
+    "made to pay money as punishment"
+   ],
+   [
+    "absent",
+    "not present"
+   ]
+  ]
+ },
+ "time-work-1": {
+  "answer": "7.2 days",
+  "ask": "A takes 12 days and B 18. We must find the time together.",
+  "steps": [
+   "Take work as 36 units.",
+   "A does 3 a day and B does 2.",
+   "Together 5 a day.",
+   "Days = 36 ÷ 5 = 7.2 days."
+  ],
+  "wrong": {
+   "7.5 days": "7.5 is half of 15, the average of the days.",
+   "8 days": "8 days needs only 4.5 units a day.",
+   "6.4 days": "6.4 days needs about 5.6 units a day, more than they can do."
+  },
+  "tip": "Two people: 12 × 18 ÷ (12 + 18) = 7.2."
+ },
+ "time-work-2": {
+  "answer": "24 days",
+  "ask": "A and B take 8 days together. A alone takes 12. We must find B alone.",
+  "steps": [
+   "Together one day = 1/8.",
+   "A’s one day = 1/12.",
+   "B’s one day = 1/8 − 1/12 = 3/24 − 2/24 = 1/24.",
+   "So B needs 24 days."
+  ],
+  "wrong": {
+   "16 days": "16 days gives 1/12 + 1/16 = 7/48, faster than 1/8.",
+   "20 days": "20 days is 12 + 8. Days cannot be added.",
+   "30 days": "30 days gives 1/12 + 1/30, which is slower than 1/8."
+  },
+  "tip": "Subtract rates, not days."
+ },
+ "time-work-3": {
+  "answer": "9 days",
+  "ask": "12 men or 18 women do a job in 14 days. We must find the time for 8 men and 16 women.",
+  "steps": [
+   "12 men = 18 women, so 2 men = 3 women.",
+   "8 men = 12 women.",
+   "New team = 12 + 16 = 28 women.",
+   "Work = 18 × 14 = 252 woman-days.",
+   "Days = 252 ÷ 28 = 9 days."
+  ],
+  "wrong": {
+   "8 days": "8 days needs about 31.5 women.",
+   "10 days": "10 days needs only about 25 women.",
+   "12 days": "12 days needs only 21 women."
+  },
+  "tip": "Change men into women first."
+ },
+ "time-work-4": {
+  "answer": "15 days",
+  "ask": "A takes 20 days, B 30. A leaves 5 days before the end. We must find the total days.",
+  "steps": [
+   "Take work as 60 units. A = 3, B = 2.",
+   "Pretend A stayed. A would add 5 × 3 = 15 units.",
+   "Total work = 60 + 15 = 75.",
+   "Together 5 a day, so days = 75 ÷ 5 = 15."
+  ],
+  "wrong": {
+   "12 days": "12 days is the time if A never left.",
+   "14 days": "14 days means A works 9 days and B 14, giving 55 units, short.",
+   "16 days": "16 days means A works 11 days and B 16, giving 65 units, too much."
+  },
+  "tip": "Add A’s missing work to the total."
+ },
+ "time-work-5": {
+  "answer": "20",
+  "ask": "15 workers at 8 hours a day need 21 days. We must find the days for 14 workers at 9 hours.",
+  "steps": [
+   "Total worker-hours = 15 × 8 × 21 = 2,520.",
+   "New team gives 14 × 9 = 126 a day.",
+   "Days = 2,520 ÷ 126 = 20."
+  ],
+  "wrong": {
+   "18": "18 days gives 2,268 worker-hours, too few.",
+   "22": "22 days gives 2,772, more than needed.",
+   "24": "24 days gives 3,024, far more than needed."
+  },
+  "tip": "Men × hours × days is fixed."
+ }
+}

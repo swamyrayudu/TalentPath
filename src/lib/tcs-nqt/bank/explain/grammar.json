@@ -1,0 +1,922 @@
+{
+ "grammar-articles-1": {
+  "answer": "an, a",
+  "ask": "We must fill two blanks with “a” or “an” before “umbrella” and “uniform”.",
+  "steps": [
+   "The rule: use “an” before a vowel sound and “a” before a consonant sound. The sound matters, not the letter.",
+   "“Umbrella” starts with the sound “um”, a vowel sound. So it takes “an”.",
+   "“Uniform” starts with the sound “yoo”, as in “you”. That is a consonant sound, so it takes “a”.",
+   "Full sentence: “Rina bought an umbrella and a uniform for her son.”",
+   "The answer is an, a."
+  ],
+  "wrong": {
+   "a, an": "a, an swaps the two. It would read “a umbrella” and “an uniform”.",
+   "an, an": "an, an is right for the umbrella but wrong for the “yoo” sound of uniform.",
+   "a, a": "a, a is right for the uniform, but “a umbrella” breaks the vowel sound rule."
+  },
+  "tip": "Say the word aloud. “Yoo” words such as uniform, university and unit take “a”.",
+  "words": [
+   [
+    "vowel sound",
+    "an open sound like a, e, i, o, u"
+   ]
+  ]
+ },
+ "grammar-articles-2": {
+  "answer": "The, the",
+  "ask": "We must fill two blanks in “______ sun rises in ______ east.”",
+  "steps": [
+   "The rule: use “the” for things that are only one of their kind, which everyone knows.",
+   "There is only one sun in our sky, so we say “the sun”.",
+   "There is one east direction, so we say “the east”.",
+   "Full sentence: “The sun rises in the east.”",
+   "The answer is The, the."
+  ],
+  "wrong": {
+   "A, the": "A, the says “a sun”, as if there were many suns to choose from.",
+   "The, an": "The, an puts “an” before east. “An” means one of many, but there is only one east.",
+   "A, an": "A, an treats both the sun and the east as one of many."
+  },
+  "tip": "Sun, moon, sky, earth and directions like the east normally take “the”.",
+  "words": [
+   [
+    "rises",
+    "comes up"
+   ]
+  ]
+ },
+ "grammar-articles-3": {
+  "answer": "much",
+  "ask": "We must fill the blank in “How ______ sugar do you take in your tea?”",
+  "steps": [
+   "Check if we can count the noun. We cannot say “one sugar, two sugars” for loose sugar.",
+   "The rule: use “much” with things we cannot count and “many” with things we can count.",
+   "So the question is “How much sugar”.",
+   "Full sentence: “How much sugar do you take in your tea?”",
+   "The answer is much."
+  ],
+  "wrong": {
+   "many": "many goes with plural things we can count, such as “How many spoons”.",
+   "few": "few means a small number of countable things. “How few sugar” is not English.",
+   "lots": "lots is used as “lots of”. “How lots sugar” is not a correct pattern."
+  },
+  "tip": "Ask “Can I count it with numbers?” No means “much”.",
+  "words": [
+   [
+    "count",
+    "find the number of"
+   ]
+  ]
+ },
+ "grammar-articles-4": {
+  "answer": "a few",
+  "ask": "We must fill the blank in “There are ______ mistakes in this letter, so please check it again.”",
+  "steps": [
+   "“Mistakes” can be counted: one mistake, two mistakes.",
+   "The verb “are” also shows that the noun is plural.",
+   "The rule: “a few” means some, and it goes with plural countable nouns.",
+   "Full sentence: “There are a few mistakes in this letter, so please check it again.”",
+   "The answer is a few."
+  ],
+  "wrong": {
+   "a little": "a little goes with things we cannot count, such as “a little water”.",
+   "much": "much also goes only with uncountable things, such as “much work”.",
+   "little": "little means almost none of an uncountable thing, so it cannot go with “mistakes”."
+  },
+  "tip": "A plural noun ending in “s” takes “few” or “many”, never “little” or “much”.",
+  "words": [
+   [
+    "check",
+    "look again for errors"
+   ]
+  ]
+ },
+ "grammar-articles-5": {
+  "answer": "an, the",
+  "ask": "We must fill two blanks about Mr Iyer: before “NRI” and before “only person”.",
+  "steps": [
+   "The rule: choose “a” or “an” by the first sound.",
+   "We say the letters “en-ar-eye”. The first sound “en” is a vowel sound, so it is “an NRI”.",
+   "“Only” here means the one and only such person. The rule: use “the” before “only” with this meaning.",
+   "Full sentence: “Mr Iyer is an NRI, and he is the only person in our family who lives in Canada.”",
+   "The answer is an, the."
+  ],
+  "wrong": {
+   "a, the": "a, the goes by the letter N, but the sound is “en”, so “a NRI” is wrong.",
+   "an, an": "an, an gets NRI right but gives “an only person”. He is the one such person, so we need “the only person”.",
+   "a, an": "a, an gets both blanks wrong: it ignores the “en” sound and the word “only”."
+  },
+  "tip": "For short forms, say the first letter aloud. F, H, L, M, N, R, S and X start with vowel sounds.",
+  "words": [
+   [
+    "NRI",
+    "an Indian who lives in another country"
+   ]
+  ]
+ },
+ "grammar-articles-6": {
+  "answer": "little, a few",
+  "ask": "A canteen ran short of milk. We must fill the blanks before “milk” and “students”. The last two sentences matter.",
+  "steps": [
+   "Milk cannot be counted, so use “little” or “a little”.",
+   "The van broke down, so there was almost no milk. “Little” means hardly any.",
+   "Students can be counted, so use “few” or “a few”.",
+   "“Only a few” means a small number, and some did get coffee.",
+   "Full sentence: “By 9 am there was little milk left, and only a few students got their coffee.”",
+   "The answer is little, a few."
+  ],
+  "wrong": {
+   "few, a few": "few, a few uses “few” for milk, which cannot be counted.",
+   "little, a little": "little, a little is right for milk, but “a little students” is wrong for a countable noun.",
+   "few, a little": "few, a little swaps the two types, so both blanks break the rule."
+  },
+  "tip": "Countable takes few, uncountable takes little. Check each blank separately.",
+  "words": [
+   [
+    "canteen",
+    "a place to eat in a college or office"
+   ]
+  ]
+ },
+ "grammar-articles-7": {
+  "answer": "Meera plays the violin very well.",
+  "ask": "We must find the one sentence that uses “the” correctly.",
+  "steps": [
+   "The rule: use “the” with musical instruments: the violin, the piano.",
+   "No “the” is used with games, languages or general ideas.",
+   "“Meera plays the violin very well” follows the rule.",
+   "So the correct sentence is “Meera plays the violin very well.”"
+  ],
+  "wrong": {
+   "Meera plays the cricket on Sundays.": "“plays the cricket” puts “the” before a game. It should be “plays cricket”.",
+   "Meera believes that the honesty is best.": "“the honesty is best” puts “the” before a general idea. It should be “honesty is best”.",
+   "Meera speaks the Tamil at home.": "“speaks the Tamil” puts “the” before a language. It should be “speaks Tamil”."
+  },
+  "tip": "Instrument: add “the”. Game or language: no “the”.",
+  "words": [
+   [
+    "violin",
+    "a musical instrument with strings"
+   ],
+   [
+    "honesty",
+    "being truthful"
+   ]
+  ]
+ },
+ "grammar-articles-8": {
+  "answer": "much, many",
+  "ask": "We must fill blanks before “of the homework” and before “answers”.",
+  "steps": [
+   "“Homework” cannot be counted. We never say “two homeworks”.",
+   "The rule: uncountable things take “much”. So “much of the homework”.",
+   "“Answers” is plural and can be counted.",
+   "Countable plurals take “many”. So “many answers”.",
+   "Full sentence: “The teacher said that much of the homework was correct, but many answers were too short.”",
+   "The answer is much, many."
+  ],
+  "wrong": {
+   "many, much": "many, much gives the countable word to homework and the uncountable word to answers.",
+   "many, many": "many, many is right for answers, but “many of the homework was” does not work.",
+   "much, much": "much, much is right for homework, but “much answers” is wrong."
+  },
+  "tip": "Homework, information, furniture and advice are uncountable. Use “much”.",
+  "words": [
+   [
+    "homework",
+    "school work done at home"
+   ]
+  ]
+ },
+ "grammar-articles-9": {
+  "answer": "an, The, the",
+  "ask": "A person saw an advertisement for a flat and called the owner. We must fill three blanks with “a”, “an” or “the”.",
+  "steps": [
+   "The first time we speak of a thing, we use “a” or “an”. “Advertisement” starts with a vowel sound, so “an”.",
+   "The flat was mentioned already (“a flat in Andheri”). So now it is “The flat”.",
+   "The flat has one owner, and we know which one. So “the owner”.",
+   "Full sentence: “I saw an advertisement... The flat had two bedrooms... When I called the owner...”",
+   "The answer is an, The, the."
+  ],
+  "wrong": {
+   "an, A, the": "an, A, the gets the first and third blanks right, but “A flat” treats the flat as new when we already know it.",
+   "the, A, an": "the, A, an ends with “an owner”, and also says “A flat” when we already know it.",
+   "a, The, the": "a, The, the says “a advertisement”, which ignores the vowel sound."
+  },
+  "tip": "New thing: a or an. Same thing again: the.",
+  "words": [
+   [
+    "advertisement",
+    "a notice that sells something"
+   ]
+  ]
+ },
+ "grammar-articles-10": {
+  "answer": "Kabir has a few friends in Delhi.",
+  "ask": "Kabir has some friends in Delhi and feels at home. We must choose the sentence with the same meaning.",
+  "steps": [
+   "“He feels at home” shows that he has enough friends.",
+   "The rule: “a few” means some, a positive idea.",
+   "“Few” without “a” means almost none, a negative idea.",
+   "So the sentence is “Kabir has a few friends in Delhi.”"
+  ],
+  "wrong": {
+   "Kabir has few friends in Delhi.": "“few friends” means almost no friends, so he would feel lonely.",
+   "Kabir has hardly any friends in Delhi.": "“hardly any friends” also means almost none.",
+   "Kabir has very few friends in Delhi.": "“very few friends” makes the lack even stronger."
+  },
+  "tip": "The small word “a” changes the meaning. “A few” is good news, “few” is bad news.",
+  "words": [
+   [
+    "feels at home",
+    "feels comfortable"
+   ],
+   [
+    "hardly any",
+    "almost none"
+   ]
+  ]
+ },
+ "grammar-prepositions-1": {
+  "answer": "in",
+  "ask": "We must fill the blank in “My sister was born ______ August.”",
+  "steps": [
+   "The rule: use “in” for months, years and cities.",
+   "Use “on” for a day or a date. Use “at” for a clock time.",
+   "August is a month.",
+   "Full sentence: “My sister was born in August.”",
+   "The answer is in."
+  ],
+  "wrong": {
+   "on": "on is used for a day or date, such as “on Monday” or “on 5 August”.",
+   "at": "at is used for an exact time, such as “at 6 pm”.",
+   "for": "for shows how long something lasts, such as “for two weeks”. Birth is not a length of time."
+  },
+  "tip": "Big time takes “in”, a day takes “on”, a clock time takes “at”.",
+  "words": [
+   [
+    "born",
+    "came into life"
+   ]
+  ]
+ },
+ "grammar-prepositions-2": {
+  "answer": "on",
+  "ask": "We must fill the blank in “The success of the plan depends ______ the weather.”",
+  "steps": [
+   "Some verbs always go with one fixed preposition. We must learn the pair.",
+   "The verb “depend” goes with “on”.",
+   "It means the result is decided by something else.",
+   "Full sentence: “The success of the plan depends on the weather.”",
+   "The answer is on."
+  ],
+  "wrong": {
+   "of": "of does not follow “depends”. This comes from mixing it with “consists of”.",
+   "from": "from is often used by mistake, because things “come from” a cause, but the pair is not “depend from”.",
+   "with": "with does not follow “depend”. We say “agree with”, not “depend with”."
+  },
+  "tip": "Remember “depend on” and “rely on” together.",
+  "words": [
+   [
+    "depend",
+    "be decided by"
+   ]
+  ]
+ },
+ "grammar-prepositions-3": {
+  "answer": "by",
+  "ask": "We must fill the blank in “Please send the form ______ Friday. We cannot take it after that.”",
+  "steps": [
+   "Sending the form happens one time.",
+   "The second sentence shows that Friday is the last day.",
+   "The rule: “by” means not later than a given time.",
+   "Full sentence: “Please send the form by Friday.”",
+   "The answer is by."
+  ],
+  "wrong": {
+   "until": "until means an action continues up to that time. You do not keep sending a form all week.",
+   "since": "since marks a starting point in the past, as in “since Monday”.",
+   "in": "in goes with a length of time or a month, not with a day as a deadline."
+  },
+  "tip": "Deadline means “by”. Continuing action means “until”.",
+  "words": [
+   [
+    "form",
+    "a paper to fill in"
+   ]
+  ]
+ },
+ "grammar-prepositions-4": {
+  "answer": "between",
+  "ask": "We must fill the blank in “The river flows ______ the two villages.”",
+  "steps": [
+   "The word “two” is the clue.",
+   "The rule: “between” is used for two things.",
+   "“Among” is used for three or more things in a group.",
+   "Full sentence: “The river flows between the two villages.”",
+   "The answer is between."
+  ],
+  "wrong": {
+   "among": "among is for three or more, but there are only two villages.",
+   "besides": "besides means “in addition to”. It does not show a place.",
+   "during": "during is used with time, such as “during the night”, not with places."
+  },
+  "tip": "Two things take “between”. Watch out for “beside” (next to) and “besides” (also).",
+  "words": [
+   [
+    "flows",
+    "moves like water"
+   ]
+  ]
+ },
+ "grammar-prepositions-5": {
+  "answer": "of, from",
+  "ask": "We must fill two blanks: after “accused” and after “removed”.",
+  "steps": [
+   "Each verb has a fixed partner.",
+   "We say a person is “accused of” a wrong act.",
+   "We say a person is “removed from” a group or place.",
+   "Full sentence: “Nobody was surprised when he was accused of copying and removed from the team.”",
+   "The answer is of, from."
+  ],
+  "wrong": {
+   "for, from": "for, from uses “accused for”. That pattern belongs to “blamed for”.",
+   "of, off": "of, off is right first, but “removed off the team” is not standard English.",
+   "with, of": "with, of uses “accused with”. That belongs to “charged with”, and “removed of” is wrong."
+  },
+  "tip": "Accused of, charged with, blamed for. Learn the three as a set.",
+  "words": [
+   [
+    "accused",
+    "said to have done wrong"
+   ]
+  ]
+ },
+ "grammar-prepositions-6": {
+  "answer": "on, in, on",
+  "ask": "A workshop has moved. We must fill three blanks for the day, the room and the floor.",
+  "steps": [
+   "A day takes “on”, even when “morning” follows: “on Monday morning”.",
+   "A room or hall is a place we are inside: “in the training hall”.",
+   "A floor is a level, like a surface: “on the second floor”.",
+   "Full sentence: “It will now be held on Monday morning in the training hall on the second floor.”",
+   "The answer is on, in, on."
+  ],
+  "wrong": {
+   "in, in, on": "in, in, on uses “in Monday morning”. “In the morning” is right only without a day name.",
+   "on, at, in": "on, at, in gets the day right, but “in the second floor” is wrong.",
+   "in, at, on": "in, at, on also says “in Monday morning”."
+  },
+  "tip": "Monday morning takes “on”. The morning alone takes “in”.",
+  "words": [
+   [
+    "workshop",
+    "a training meeting"
+   ]
+  ]
+ },
+ "grammar-prepositions-7": {
+  "answer": "to",
+  "ask": "We must fill the blank in “Kiran has been married ______ a pilot for six years.”",
+  "steps": [
+   "“Married” has a fixed partner word.",
+   "In English we say “married to” a person.",
+   "“For six years” later in the sentence tells how long.",
+   "Full sentence: “Kiran has been married to a pilot for six years.”",
+   "The answer is to."
+  ],
+  "wrong": {
+   "with": "with comes from how some Indian languages say it. In English “married with a pilot” is a mistake.",
+   "by": "by would mean the pilot performed the wedding ceremony, not that the pilot is the partner.",
+   "for": "for is used later for the time. “Married for a pilot” has no meaning here."
+  },
+  "tip": "Say “married to” and “engaged to”. Both take “to”.",
+  "words": [
+   [
+    "pilot",
+    "a person who flies a plane"
+   ]
+  ]
+ },
+ "grammar-prepositions-8": {
+  "answer": "until",
+  "ask": "We must fill the blank in “The shop will stay open ______ 10 pm tonight, so there is no need to hurry.”",
+  "steps": [
+   "“Stay open” is an action that continues for some time.",
+   "The rule: “until” means all the time up to a point.",
+   "The shop is open the whole evening, up to 10 pm.",
+   "Full sentence: “The shop will stay open until 10 pm tonight.”",
+   "The answer is until."
+  ],
+  "wrong": {
+   "by": "by is for one action that happens before a deadline, such as “return it by 10 pm”.",
+   "since": "since marks a starting time in the past, but this is a future closing time.",
+   "in": "in shows how long from now, such as “in an hour”. It cannot go before a clock time."
+  },
+  "tip": "Words like stay, wait and work go with “until”.",
+  "words": [
+   [
+    "hurry",
+    "move fast"
+   ]
+  ]
+ },
+ "grammar-prepositions-9": {
+  "answer": "to, for",
+  "ask": "A company writes to Ms Rao about her scooter. We must fill the blanks after “attend” and after “charge you”.",
+  "steps": [
+   "“Attend to” means to give care to a problem and deal with it.",
+   "“Attend” without “to” means to be present at a meeting, which is a different meaning.",
+   "We “charge” a person “for” a service or thing.",
+   "Full sentence: “Our mechanic will attend to the problem tomorrow, and we will not charge you for the extra work.”",
+   "The answer is to, for."
+  ],
+  "wrong": {
+   "on, for": "on, for uses “attend on”, which means to serve a person, not to fix a problem.",
+   "to, on": "to, on is right first, but “charge you on the work” is not the pair.",
+   "at, of": "at, of uses “attend at” and “charge of”, which do not fit these verbs."
+  },
+  "tip": "Charge for a service. Attend to a problem.",
+  "words": [
+   [
+    "mechanic",
+    "a person who repairs machines"
+   ]
+  ]
+ },
+ "grammar-prepositions-10": {
+  "answer": "He resigned from his job last week.",
+  "ask": "We must find the sentence that uses prepositions correctly.",
+  "steps": [
+   "Some verbs take a preposition and some do not.",
+   "“Resign” takes “from” before a job or post.",
+   "So “He resigned from his job last week” is right.",
+   "The other three sentences add a word that is not needed.",
+   "The correct sentence is “He resigned from his job last week.”"
+  ],
+  "wrong": {
+   "We discussed about the budget for an hour.": "“discussed about the budget” adds “about”. It should be “discussed the budget”.",
+   "She ordered for two cups of coffee.": "“ordered for two cups” adds “for”. It should be “ordered two cups of coffee”.",
+   "They reached to the airport very early.": "“reached to the airport” adds “to”. It should be “reached the airport”."
+  },
+  "tip": "Discuss, order and reach take their object directly.",
+  "words": [
+   [
+    "resigned",
+    "left a job by choice"
+   ],
+   [
+    "budget",
+    "a money plan"
+   ]
+  ]
+ },
+ "grammar-tenses-1": {
+  "answer": "miss",
+  "ask": "We must fill the blank in “If you ______ the last bus, you will have to take a taxi.”",
+  "steps": [
+   "This is a real possibility about the future.",
+   "The rule (first conditional): If + present tense, then “will” + verb.",
+   "The second half already has “will have to”.",
+   "So the “if” half takes the present: “miss”.",
+   "Full sentence: “If you miss the last bus, you will have to take a taxi.” The answer is miss."
+  ],
+  "wrong": {
+   "will miss": "will miss puts “will” in the “if” half, which this rule does not allow.",
+   "would miss": "would miss belongs to imagined cases and does not stand after “if” here.",
+   "had missed": "had missed is for a past that did not happen. It needs “would have” in the other half."
+  },
+  "tip": "No “will” after “if” in ordinary future conditions.",
+  "words": [
+   [
+    "taxi",
+    "a hired car"
+   ]
+  ]
+ },
+ "grammar-tenses-2": {
+  "answer": "had",
+  "ask": "We must fill the blank in “If I ______ more free time, I would learn Japanese.”",
+  "steps": [
+   "“Would learn” shows that this is only a dream or an imagined case.",
+   "The rule (second conditional): If + past tense, then “would” + verb.",
+   "The past of “have” is “had”.",
+   "Full sentence: “If I had more free time, I would learn Japanese.”",
+   "The answer is had."
+  ],
+  "wrong": {
+   "have": "have is used with “will” for real chances, not with “would”.",
+   "will have": "will have puts “will” in the “if” half, which is not allowed.",
+   "would have": "would have puts “would” in the “if” half. “Would” stays in the other half."
+  },
+  "tip": "Spot “would + verb”, then choose the past form after “if”.",
+  "words": [
+   [
+    "free time",
+    "time with no work"
+   ]
+  ]
+ },
+ "grammar-tenses-3": {
+  "answer": "is crawling",
+  "ask": "We must fill the blank in “Look! The baby ______ towards the stairs.”",
+  "steps": [
+   "“Look!” asks someone to see something that is happening at this moment.",
+   "The rule: actions happening now take the present continuous: is + verb with “ing”.",
+   "“The baby” is one, so we use “is”.",
+   "Full sentence: “Look! The baby is crawling towards the stairs.”",
+   "The answer is is crawling."
+  ],
+  "wrong": {
+   "crawls": "crawls describes a habit, such as something the baby does every day.",
+   "crawled": "crawled describes a finished past action, but the baby is moving now.",
+   "had crawled": "had crawled is for an action before another past action."
+  },
+  "tip": "Look, listen and now point to “is + ing”.",
+  "words": [
+   [
+    "crawling",
+    "moving on hands and knees"
+   ]
+  ]
+ },
+ "grammar-tenses-4": {
+  "answer": "goes",
+  "ask": "We must fill the blank in “My father ______ to the gym every morning before work.”",
+  "steps": [
+   "“Every morning” shows a habit that repeats.",
+   "The rule: habits take the simple present.",
+   "“My father” is one person, like “he”. So the verb takes “es”: “goes”.",
+   "Full sentence: “My father goes to the gym every morning before work.”",
+   "The answer is goes."
+  ],
+  "wrong": {
+   "go": "go is used with I, you, we and they, not with one person like “my father”.",
+   "going": "going needs a helping verb, such as “is going”.",
+   "gone": "gone needs a helping verb, such as “has gone”."
+  },
+  "tip": "He, she, it and one person take “s” or “es” in the simple present.",
+  "words": [
+   [
+    "gym",
+    "a place for exercise"
+   ]
+  ]
+ },
+ "grammar-tenses-5": {
+  "answer": "would have signed",
+  "ask": "We must fill the blank in “If the courier had come before noon, I ______ the papers the same day.”",
+  "steps": [
+   "“Had come” shows a past event that did not really happen. The courier was late or did not come.",
+   "The rule (third conditional): If + had + third form, then would have + third form.",
+   "So the second half needs “would have signed”.",
+   "Full sentence: “If the courier had come before noon, I would have signed the papers the same day.”",
+   "The answer is would have signed."
+  ],
+  "wrong": {
+   "will sign": "will sign talks about the future, but this story is in the past.",
+   "had signed": "had signed repeats the “if” half pattern in the result half, where “would have” is needed.",
+   "would sign": "would sign is for imagined present or future results, not a past one."
+  },
+  "tip": "“If had” goes with “would have”. Learn them as a pair.",
+  "words": [
+   [
+    "courier",
+    "a person who delivers letters or parcels"
+   ]
+  ]
+ },
+ "grammar-tenses-6": {
+  "answer": "will have worked",
+  "ask": "Vikram will move to Mumbai next April. We must fill “By then, he ______ for the firm for five years.” Look at the last sentence.",
+  "steps": [
+   "“By then” means before or up to a time in the future, next April.",
+   "We measure a period, “for five years”, that will be complete at that time.",
+   "The rule: an action completed by a future time uses will have + third form.",
+   "Full sentence: “By then, he will have worked for the firm for five years.”",
+   "The answer is will have worked."
+  ],
+  "wrong": {
+   "has worked": "has worked measures time up to now, not up to a future April.",
+   "will be working": "will be working shows he will be busy at that time, but it does not count the five completed years well.",
+   "had worked": "had worked is for time up to a past point."
+  },
+  "tip": "When an action will be complete by a future time, such as “by then”, use “will have” + third form.",
+  "words": [
+   [
+    "firm",
+    "a company"
+   ]
+  ]
+ },
+ "grammar-tenses-7": {
+  "answer": "have travelled",
+  "ask": "A person on a plane asks someone to hold their hand. We must fill “This is the first time I ______ in an aeroplane.”",
+  "steps": [
+   "The rule: after “This is the first time”, use the present perfect: have + third form.",
+   "It looks at all the life up to now and finds this first experience.",
+   "With “I”, it is “have travelled”.",
+   "Full sentence: “This is the first time I have travelled in an aeroplane.”",
+   "The answer is have travelled."
+  ],
+  "wrong": {
+   "am travelling": "am travelling feels right because it is happening now, but this pattern needs “have”.",
+   "travelled": "travelled is the simple past, for a finished time such as “last year”.",
+   "travel": "travel describes a habit, which a first time cannot be."
+  },
+  "tip": "“First time” or “second time” after “This is” means “have + third form”.",
+  "words": [
+   [
+    "aeroplane",
+    "a flying machine that carries people"
+   ]
+  ]
+ },
+ "grammar-tenses-8": {
+  "answer": "were",
+  "ask": "The manager is absent. We must fill “If she ______ here now, she would know what to do.”",
+  "steps": [
+   "She is on leave, so “being here” is not real. It is imagined.",
+   "“Would know” shows the second conditional: If + past, would + verb.",
+   "In formal English, the past of “be” in imagined cases is “were” for all persons.",
+   "Full sentence: “If she were here now, she would know what to do.”",
+   "The answer is were."
+  ],
+  "wrong": {
+   "is": "is would treat her being here as a real possibility, which does not match “would”.",
+   "will be": "will be puts “will” in the “if” half, which is not allowed.",
+   "had been": "had been talks about the past, but the sentence says “now”."
+  },
+  "tip": "“If I were” and “If she were” are the formal way for imagined cases.",
+  "words": [
+   [
+    "on leave",
+    "away from work"
+   ]
+  ]
+ },
+ "grammar-tenses-9": {
+  "answer": "If she had left earlier, she would have caught the flight.",
+  "ask": "Asha left late and missed her flight because of a broken lorry. We must choose the correct sentence about the past.",
+  "steps": [
+   "She reached late, so she did not catch the flight. It is a past that cannot be changed.",
+   "The rule (third conditional): If + had + third form, would have + third form.",
+   "“If she had left earlier” and “she would have caught the flight” follow this.",
+   "So the answer is “If she had left earlier, she would have caught the flight.”"
+  ],
+  "wrong": {
+   "If she had left earlier, she would catch the flight.": "“she would catch the flight” talks about now or the future, but the flight has gone.",
+   "If she would have left earlier, she had caught the flight.": "“would have left” puts “would” in the “if” half, and “had caught” is in the wrong half.",
+   "If she left earlier, she would have been caught the flight.": "“would have been caught the flight” wrongly means that the flight caught her, and “left” should be “had left”."
+  },
+  "tip": "Never put “would” right after “if” in this pattern.",
+  "words": [
+   [
+    "lorry",
+    "a large truck"
+   ]
+  ]
+ },
+ "grammar-tenses-10": {
+  "answer": "arrives",
+  "ask": "We must fill the blank in “We will start the meeting as soon as the client ______.”",
+  "steps": [
+   "“As soon as” begins a time clause, a part that tells when.",
+   "The rule: after time words like as soon as, when, before and until, use the present for the future.",
+   "The main part already has “will start”.",
+   "“The client” is one, so use “arrives”.",
+   "Full sentence: “We will start the meeting as soon as the client arrives.” The answer is arrives."
+  ],
+  "wrong": {
+   "will arrive": "will arrive puts “will” after “as soon as”, which the rule does not allow.",
+   "arrived": "arrived is past, but the meeting has not started yet.",
+   "would arrive": "would arrive is for imagined cases, not for a planned meeting."
+  },
+  "tip": "In this kind of sentence, “will” goes in the main part, not after the time word.",
+  "words": [
+   [
+    "client",
+    "a customer of a business"
+   ]
+  ]
+ },
+ "grammar-1": {
+  "answer": "an, a",
+  "ask": "We must fill blanks before “MBA graduate” and before “university”.",
+  "steps": [
+   "The rule: choose “a” or “an” by the first sound.",
+   "“MBA” is said “em-bee-ay”. It starts with a vowel sound, so “an”.",
+   "“University” is said “yoo-niversity”. It starts with a consonant sound, so “a”.",
+   "Full sentence: “He is an MBA graduate from a university in Pune.”",
+   "The answer is an, a."
+  ],
+  "wrong": {
+   "a, an": "a, an goes by the letters M and u, not by the sounds.",
+   "an, an": "an, an is right for MBA, but “an university” ignores the “yoo” sound.",
+   "a, a": "a, a is right for university, but “a MBA” ignores the “em” sound."
+  },
+  "tip": "Say the words aloud before choosing.",
+  "words": [
+   [
+    "graduate",
+    "a person with a degree"
+   ]
+  ]
+ },
+ "grammar-2": {
+  "answer": "on, at",
+  "ask": "We must fill blanks before a date “12 March” and a time “10 am”.",
+  "steps": [
+   "The rule: “on” goes with a day or date.",
+   "“At” goes with a clock time.",
+   "“12 March” is a date, so “on”. “10 am” is a time, so “at”.",
+   "Full sentence: “The interview is scheduled on 12 March at 10 am.”",
+   "The answer is on, at."
+  ],
+  "wrong": {
+   "in, at": "in, at uses “in” for a date. “In” is for a month alone, as in “in March”.",
+   "at, on": "at, on swaps the two rules.",
+   "on, in": "on, in is right for the date, but “in 10 am” is wrong for a clock time."
+  },
+  "tip": "Date takes “on”, time takes “at”, month takes “in”.",
+  "words": [
+   [
+    "scheduled",
+    "planned for a time"
+   ]
+  ]
+ },
+ "grammar-3": {
+  "answer": "had left",
+  "ask": "We must fill the blank in “By the time we reached the station, the train ______.”",
+  "steps": [
+   "There are two past actions: the train leaving and our reaching.",
+   "The train left first. We reached later.",
+   "The rule: the earlier of two past actions takes “had” + third form.",
+   "Full sentence: “By the time we reached the station, the train had left.”",
+   "The answer is had left."
+  ],
+  "wrong": {
+   "left": "left does not show clearly that the train went before we arrived.",
+   "has left": "has left connects to the present, but “reached” is in the past.",
+   "leaves": "leaves is present tense, for timetables and habits, and does not match “reached”."
+  },
+  "tip": "“By the time” plus a past verb usually takes “had” in the other half.",
+  "words": [
+   [
+    "station",
+    "the place where trains stop"
+   ]
+  ],
+  "rules": [
+   "grammar/tenses/tense-signals"
+  ]
+ },
+ "grammar-4": {
+  "answer": "will cancel",
+  "ask": "We must fill the blank in “If it rains tomorrow, we ______ the match.”",
+  "steps": [
+   "“Tomorrow” shows a real possibility in the future.",
+   "The rule (first conditional): If + present, will + verb.",
+   "“Rains” is present, so the other half takes “will cancel”.",
+   "Full sentence: “If it rains tomorrow, we will cancel the match.”",
+   "The answer is will cancel."
+  ],
+  "wrong": {
+   "would cancel": "would cancel is for imagined cases, where the “if” half would say “rained”.",
+   "cancelled": "cancelled is past, but the rain is tomorrow.",
+   "had cancelled": "had cancelled is for something that happened before another past event."
+  },
+  "tip": "Present after “if” means “will” in the other half.",
+  "words": [
+   [
+    "cancel",
+    "call off"
+   ]
+  ]
+ },
+ "grammar-5": {
+  "answer": "at, in",
+  "ask": "We must fill the blanks in “She is good ______ mathematics but weak ______ English.”",
+  "steps": [
+   "These are fixed phrases that we must learn.",
+   "We say “good at” a subject or skill.",
+   "We say “weak in” a subject.",
+   "Full sentence: “She is good at mathematics but weak in English.”",
+   "The answer is at, in."
+  ],
+  "wrong": {
+   "in, at": "in, at swaps the two phrases.",
+   "on, in": "on, in uses “good on”, which is not used for skill in a subject.",
+   "at, on": "at, on gets the first right, but we do not say “weak on” a subject in exam English."
+  },
+  "tip": "Good at, bad at, weak in. Say them as one unit.",
+  "words": [
+   [
+    "weak",
+    "not strong"
+   ]
+  ],
+  "rules": [
+   "grammar/prepositions/learn-the-pair"
+  ]
+ },
+ "grammar-6": {
+  "answer": "submitted",
+  "ask": "We must fill the blank in “They ______ the report yesterday.”",
+  "steps": [
+   "“Yesterday” is a finished time in the past.",
+   "The rule: a finished past time takes the simple past.",
+   "The simple past of “submit” is “submitted”.",
+   "Full sentence: “They submitted the report yesterday.”",
+   "The answer is submitted."
+  ],
+  "wrong": {
+   "have submitted": "have submitted links to now and cannot be used with “yesterday”.",
+   "had been submitting": "had been submitting describes a long action before another past action, which is not here.",
+   "submit": "submit is present tense and does not fit a past day."
+  },
+  "tip": "With “yesterday”, “last week” and “ago”, use a past form of the verb, not “have” or “has”.",
+  "words": [
+   [
+    "submitted",
+    "handed in"
+   ]
+  ],
+  "rules": [
+   "grammar/tenses/tense-signals"
+  ]
+ },
+ "grammar-7": {
+  "answer": "waking",
+  "ask": "We must fill the blank in “I am not used to ______ up so early.”",
+  "steps": [
+   "“Am used to” means am familiar with something.",
+   "Here “to” is a preposition, not part of the verb.",
+   "The rule: after a preposition, use the “ing” form.",
+   "Full sentence: “I am not used to waking up so early.”",
+   "The answer is waking."
+  ],
+  "wrong": {
+   "wake": "wake is what follows the other “used to”, as in “I used to wake up early”, a past habit without “am”.",
+   "woke": "woke is the past form and cannot follow “to”.",
+   "have woken": "have woken is a perfect form, which does not fit this phrase."
+  },
+  "tip": "“Be used to” takes “ing”. “Used to” alone takes the plain verb.",
+  "words": [
+   [
+    "used to",
+    "familiar with"
+   ]
+  ]
+ },
+ "grammar-8": {
+  "answer": "since",
+  "ask": "We must fill the blank in “He has been working on this module ______ January.”",
+  "steps": [
+   "“Has been working” shows an action that started earlier and still goes on.",
+   "“January” is a starting point in time.",
+   "The rule: “since” goes with a starting point, and “for” goes with a length of time.",
+   "Full sentence: “He has been working on this module since January.”",
+   "The answer is since."
+  ],
+  "wrong": {
+   "for": "for needs a length of time, such as “for three months”.",
+   "from": "from does not show a time that goes on up to now with “has been working”. We use it in phrases like “from January to March”.",
+   "by": "by shows a deadline, not a start."
+  },
+  "tip": "Since January, for three months. Point against length.",
+  "words": [
+   [
+    "module",
+    "one part of a larger project"
+   ]
+  ]
+ },
+ "grammar-9": {
+  "answer": "little",
+  "ask": "We must fill the blank in “There is ______ milk left, so we need to buy some.”",
+  "steps": [
+   "Milk cannot be counted.",
+   "The words “we need to buy some” show that there is almost no milk.",
+   "The rule: “little” means hardly any of an uncountable thing.",
+   "Full sentence: “There is little milk left, so we need to buy some.”",
+   "The answer is little."
+  ],
+  "wrong": {
+   "few": "few goes with things we can count, such as “few bottles”.",
+   "a few": "a few also needs a plural countable noun.",
+   "many": "many needs a plural countable noun, and it means a large number."
+  },
+  "tip": "Uncountable and nearly finished means “little”.",
+  "words": [
+   [
+    "left",
+    "remaining"
+   ]
+  ],
+  "rules": [
+   "grammar/articles/few-little-many-much"
+  ]
+ }
+}

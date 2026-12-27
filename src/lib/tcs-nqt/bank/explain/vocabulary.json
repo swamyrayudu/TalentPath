@@ -1,0 +1,1265 @@
+{
+ "vocabulary-synonyms-1": {
+  "answer": "Adaptable",
+  "ask": "We must find the word that means nearly the same as VERSATILE. A synonym is a word with the same meaning.",
+  "steps": [
+   "VERSATILE describes a person who can do many different things, or a thing with many uses.",
+   "Such a person can change easily to suit a new job.",
+   "“Adaptable” means able to change to suit new work or a new place.",
+   "Test it in a sentence: “A versatile player” and “an adaptable player” mean nearly the same.",
+   "So the answer is Adaptable."
+  ],
+  "wrong": {
+   "Talkative": "Talkative means a person who talks a lot. It says nothing about doing many things.",
+   "Reliable": "Reliable means a person you can trust. A trusted person may still do only one job.",
+   "Valuable": "Valuable means worth a lot. A versatile worker may be valuable, but the words do not mean the same."
+  },
+  "tip": "Think of an all-round player in cricket, who bats, bowls and fields. That player is versatile and adaptable.",
+  "words": [
+   [
+    "synonym",
+    "a word with the same meaning"
+   ],
+   [
+    "versatile",
+    "able to do many things"
+   ]
+  ]
+ },
+ "vocabulary-synonyms-2": {
+  "answer": "Plentiful",
+  "ask": "We must find the word that means the same as ABUNDANT.",
+  "steps": [
+   "ABUNDANT means present in very large amounts, more than enough.",
+   "For example, “Water is abundant here” means there is plenty of water.",
+   "“Plentiful” comes from “plenty”, which means a large amount.",
+   "Put it in the same sentence: “Water is plentiful here.” The meaning stays the same.",
+   "So the answer is Plentiful."
+  ],
+  "wrong": {
+   "Expensive": "Expensive means costing a lot of money. Things that are abundant are usually cheap, not costly.",
+   "Sudden": "Sudden means happening quickly without warning. It is about time, not amount.",
+   "Empty": "Empty means having nothing inside. It is close to the opposite idea of having a lot."
+  },
+  "tip": "Abundant and plentiful both mean “a lot”. Remember “plenty” inside “plentiful”.",
+  "words": [
+   [
+    "abundant",
+    "existing in large amounts"
+   ]
+  ]
+ },
+ "vocabulary-synonyms-3": {
+  "answer": "Unwilling",
+  "ask": "We must find the word that means the same as RELUCTANT.",
+  "steps": [
+   "A RELUCTANT person does not want to do something and is slow to agree.",
+   "“Unwilling” is made of “un” (not) and “willing” (ready to do). So it means not ready to do something.",
+   "Test it: “He was reluctant to speak” and “He was unwilling to speak” mean the same.",
+   "So the answer is Unwilling."
+  ],
+  "wrong": {
+   "Careless": "Careless means not paying attention. A reluctant person may be very careful.",
+   "Unable": "Unable means cannot do it. A reluctant person can do it but does not want to.",
+   "Relaxed": "Relaxed means calm and free from worry. It says nothing about wishing to do a task."
+  },
+  "tip": "Keep “cannot” and “will not” apart. Unable is “cannot”. Reluctant is closer to “do not want to”.",
+  "words": [
+   [
+    "reluctant",
+    "not wanting to do something"
+   ],
+   [
+    "willing",
+    "ready to do something"
+   ]
+  ]
+ },
+ "vocabulary-synonyms-4": {
+  "answer": "Begin",
+  "ask": "We must find the word that means the same as COMMENCE.",
+  "steps": [
+   "COMMENCE is a formal word that you see in notices, such as “The exam will commence at 10 a.m.”",
+   "In daily English we say “The exam will begin at 10 a.m.”",
+   "“Begin” keeps the same meaning in the sentence.",
+   "So the answer is Begin."
+  ],
+  "wrong": {
+   "Finish": "Finish means to end. It is the opposite of commence.",
+   "Comment": "Comment means to give an opinion. It looks and sounds a little like commence, so it is a trap.",
+   "Arrange": "Arrange means to plan or put in order. Arranging a programme is not the same as starting it."
+  },
+  "tip": "Do not choose a word only because its first letters match. Think of the meaning in a real sentence, like an exam notice.",
+  "words": [
+   [
+    "commence",
+    "start"
+   ],
+   [
+    "formal",
+    "used in official or polite writing"
+   ]
+  ]
+ },
+ "vocabulary-synonyms-5": {
+  "answer": "Differences",
+  "ask": "The auditors compared a bank statement with the company’s record. We must find the word that means the same as DISCREPANCIES.",
+  "steps": [
+   "Auditors check accounts to see if two records match.",
+   "A DISCREPANCY is a point where two things that should be the same do not match.",
+   "The words “between the bank statement and the company’s own record” show that the two are being compared.",
+   "“Differences” fits: “The auditors found several differences between the bank statement and the company’s own record.”",
+   "So the answer is Differences."
+  ],
+  "wrong": {
+   "Payments": "Payments are money that is given. A bank statement lists payments, but auditors are looking for mismatches.",
+   "Signatures": "Signatures are names written by hand. They are not something found “between” two records.",
+   "Similarities": "Similarities are points that are the same. That is the opposite of discrepancies."
+  },
+  "tip": "The word “between” often goes with “difference”. It is a strong clue here.",
+  "words": [
+   [
+    "auditors",
+    "people who check accounts"
+   ],
+   [
+    "discrepancy",
+    "a difference that should not be there"
+   ]
+  ]
+ },
+ "vocabulary-synonyms-6": {
+  "answer": "Able to recover",
+  "ask": "Arjun had a very hard first month but later became the best agent. We must find the meaning of RESILIENT.",
+  "steps": [
+   "The story lists troubles: shouting customers, friends leaving and a late train.",
+   "The word “But” shows that he did not let these troubles beat him.",
+   "The result was that by March he was the best agent on his floor.",
+   "So RESILIENT means able to become strong again after difficulty.",
+   "The answer is Able to recover."
+  ],
+  "wrong": {
+   "Easy to frighten": "Easy to frighten would mean he gave up in fear. He stayed and became the best.",
+   "Ready to argue": "Ready to argue is not supported. The customers shouted, but the story never says Arjun argued back.",
+   "Slow to learn": "Slow to learn does not fit, because he became the best agent in only a few months."
+  },
+  "tip": "In story questions, the words after “But” and the final result usually give the meaning.",
+  "words": [
+   [
+    "resilient",
+    "able to bounce back after trouble"
+   ],
+   [
+    "recover",
+    "become well or strong again"
+   ]
+  ]
+ },
+ "vocabulary-synonyms-7": {
+  "answer": "Brief",
+  "ask": "A manager gave a TERSE reply and returned to work. We must find the word with the same meaning as TERSE.",
+  "steps": [
+   "TERSE means using very few words, sometimes in a slightly unfriendly way.",
+   "The clue is that she “went back to her screen” at once. She did not stop to talk.",
+   "“Brief” means short. “A brief reply” keeps the meaning of the sentence.",
+   "So the answer is Brief."
+  ],
+  "wrong": {
+   "Tense": "Tense means worried or nervous. It looks like “terse” but has another meaning.",
+   "Detailed": "Detailed means giving many facts. It is the opposite of a terse reply.",
+   "Cheerful": "Cheerful means happy. A terse reply usually does not sound happy."
+  },
+  "tip": "Terse and tense differ by one letter. Read the capital word slowly before you choose.",
+  "words": [
+   [
+    "terse",
+    "short and using few words"
+   ],
+   [
+    "brief",
+    "short"
+   ]
+  ]
+ },
+ "vocabulary-synonyms-8": {
+  "answer": "Ease",
+  "ask": "A new flyover will ALLEVIATE a traffic problem. We must find the word with the same meaning.",
+  "steps": [
+   "A flyover is built to help traffic move, so it makes the problem smaller.",
+   "ALLEVIATE means to make pain or a problem less severe.",
+   "“Ease” also means to make something less difficult.",
+   "Read it: “The new flyover will ease the traffic problem near the school.”",
+   "So the answer is Ease."
+  ],
+  "wrong": {
+   "Raise": "Raise means to lift up or increase. A flyover is not built to increase the traffic problem.",
+   "Study": "Study means to look at carefully. A bridge cannot study a problem.",
+   "Hide": "Hide means to keep from view. A flyover does not cover up the problem, it reduces it."
+  },
+  "tip": "Ask what the thing is meant to do. A flyover is meant to reduce traffic, so look for “reduce” or “ease”.",
+  "words": [
+   [
+    "alleviate",
+    "make less bad"
+   ],
+   [
+    "flyover",
+    "a road bridge over another road"
+   ]
+  ]
+ },
+ "vocabulary-synonyms-9": {
+  "answer": "Unclear",
+  "ask": "A CEO answered a question about closing an office, and people understood it in different ways. We must find the meaning of AMBIGUOUS. The films and thanks are extra details.",
+  "steps": [
+   "Look at the last part: “she gave an AMBIGUOUS answer, and people left the hall with different ideas about it.”",
+   "If people get different ideas, the answer did not say one clear thing.",
+   "AMBIGUOUS means having more than one possible meaning.",
+   "So the answer is Unclear."
+  ],
+  "wrong": {
+   "Honest": "Honest means truthful. The passage does not tell us if she told the truth.",
+   "Lengthy": "Lengthy means long. The speech was almost an hour, but nothing says this one answer was long.",
+   "Rude": "Rude means impolite. She thanked the team, and nothing shows bad manners in her answer."
+  },
+  "tip": "“Ambi” means both, so an ambiguous answer can be read in two ways. Check only the words near the capital word.",
+  "words": [
+   [
+    "ambiguous",
+    "having more than one meaning"
+   ],
+   [
+    "trainee",
+    "a person who is still learning the job"
+   ]
+  ]
+ },
+ "vocabulary-synonyms-10": {
+  "answer": "New",
+  "ask": "Students found a NOVEL way to save water. We must find the meaning of NOVEL in this sentence.",
+  "steps": [
+   "“Novel” can be a noun meaning a long story book. Here it comes before “way”, so it describes the way.",
+   "As a describing word, NOVEL means new and not seen before.",
+   "Read it: “The final-year students found a new way to save water in the hostel.”",
+   "So the answer is New."
+  ],
+  "wrong": {
+   "Literary": "Literary means connected with books and literature. That is a trap from the other meaning of “novel”.",
+   "Noble": "Noble means having high and good character. It only looks a little like “novel”.",
+   "Costly": "Costly means expensive. Nothing in the sentence talks about money."
+  },
+  "tip": "First decide what job the word does in the sentence. Before a noun it describes, so the book meaning cannot work.",
+  "words": [
+   [
+    "novel",
+    "new and different"
+   ],
+   [
+    "hostel",
+    "a building where students live"
+   ]
+  ]
+ },
+ "vocabulary-antonyms-1": {
+  "answer": "Shrink",
+  "ask": "We must find the opposite of EXPAND. An antonym is a word with the opposite meaning.",
+  "steps": [
+   "EXPAND means to become bigger or to make something bigger.",
+   "The opposite of becoming bigger is becoming smaller.",
+   "“Shrink” means to become smaller, as a cotton shirt may do after washing.",
+   "So the answer is Shrink."
+  ],
+  "wrong": {
+   "Extend": "Extend means to make longer or larger. It is close in meaning to expand, not opposite.",
+   "Explain": "Explain means to make an idea clear. It only starts with the same letters.",
+   "Repair": "Repair means to fix something broken. It has nothing to do with size."
+  },
+  "tip": "First say the meaning in easy words, “get bigger”. Then flip it to “get smaller”.",
+  "words": [
+   [
+    "antonym",
+    "a word with the opposite meaning"
+   ],
+   [
+    "expand",
+    "grow bigger"
+   ]
+  ]
+ },
+ "vocabulary-antonyms-2": {
+  "answer": "Cruel",
+  "ask": "We must find the opposite of BENEVOLENT.",
+  "steps": [
+   "The start “bene” means good.",
+   "A BENEVOLENT person wishes good for others and is kind and helpful.",
+   "The opposite is a person who wants to hurt others and feels no pity.",
+   "“Cruel” means causing pain on purpose.",
+   "So the answer is Cruel."
+  ],
+  "wrong": {
+   "Generous": "Generous means ready to give. It is close to benevolent, so it is not the opposite.",
+   "Wealthy": "Wealthy means rich. Money does not decide if a person is kind or unkind.",
+   "Elderly": "Elderly means old. Age has no link with kindness."
+  },
+  "tip": "“Bene” is good and “mal” is bad. If a word starts with “bene”, look for a bad meaning as its opposite.",
+  "words": [
+   [
+    "benevolent",
+    "kind and helpful"
+   ],
+   [
+    "cruel",
+    "happy to hurt others"
+   ]
+  ]
+ },
+ "vocabulary-antonyms-3": {
+  "answer": "Opaque",
+  "ask": "We must find the opposite of TRANSPARENT.",
+  "steps": [
+   "A TRANSPARENT thing lets light pass, so you can see through it, like clean window glass.",
+   "The opposite is a thing you cannot see through.",
+   "“Opaque” means not letting light pass, like a brick wall or a wooden door.",
+   "So the answer is Opaque."
+  ],
+  "wrong": {
+   "Clear": "Clear means easy to see through. It has nearly the same meaning as transparent.",
+   "Fragile": "Fragile means easy to break. Glass can be both transparent and fragile, so this is not an opposite.",
+   "Smooth": "Smooth means not rough. It is about touch, not about seeing through."
+  },
+  "tip": "Think of glass and wood. Glass is transparent and wood is opaque.",
+  "words": [
+   [
+    "transparent",
+    "can be seen through"
+   ],
+   [
+    "opaque",
+    "cannot be seen through"
+   ]
+  ]
+ },
+ "vocabulary-antonyms-4": {
+  "answer": "Arrogant",
+  "ask": "We must find the opposite of HUMBLE.",
+  "steps": [
+   "A HUMBLE person does not think he is more important than others.",
+   "The opposite is a person who thinks he is better than everyone and shows it.",
+   "“Arrogant” means too proud of oneself.",
+   "So the answer is Arrogant."
+  ],
+  "wrong": {
+   "Modest": "Modest means not boasting about oneself. It is close in meaning to humble.",
+   "Honest": "Honest means truthful. A person can be honest and humble or honest and proud.",
+   "Shy": "Shy means nervous with other people. A shy person is not the opposite of a humble one."
+  },
+  "tip": "First remove the word that means the same, here “modest”. Then pick the clear opposite.",
+  "words": [
+   [
+    "humble",
+    "not proud"
+   ],
+   [
+    "arrogant",
+    "too proud and rude about it"
+   ]
+  ]
+ },
+ "vocabulary-antonyms-5": {
+  "answer": "Friendly",
+  "ask": "After a strike, two unions became HOSTILE to each other. We must find the opposite of HOSTILE.",
+  "steps": [
+   "HOSTILE means unfriendly and ready to fight or oppose.",
+   "The word “strike” suggests a time of trouble, which fits this meaning.",
+   "The opposite of unfriendly is friendly.",
+   "Read the opposite: “relations between the two unions became friendly.”",
+   "So the answer is Friendly."
+  ],
+  "wrong": {
+   "Aggressive": "Aggressive means ready to attack. It is close in meaning to hostile, not opposite.",
+   "Official": "Official means done by an authority. It tells nothing about friendship or anger.",
+   "Complex": "Complex means having many parts and hard to understand. It is not the reverse of angry relations."
+  },
+  "tip": "A synonym is often placed as a trap in antonym questions. Read the word “antonym” carefully.",
+  "words": [
+   [
+    "hostile",
+    "unfriendly and against someone"
+   ],
+   [
+    "union",
+    "a group of workers who act together"
+   ]
+  ]
+ },
+ "vocabulary-antonyms-6": {
+  "answer": "Permanent",
+  "ask": "A landlord called the new rent PROVISIONAL and promised to discuss it later. We must find the opposite of PROVISIONAL. The complaints are background.",
+  "steps": [
+   "Look at the promise: he will “discuss it with everyone in May”.",
+   "So the new rent may still change. It is fixed only for now.",
+   "PROVISIONAL means for the present time and likely to be changed.",
+   "The opposite is something that will stay as it is.",
+   "So the answer is Permanent."
+  ],
+  "wrong": {
+   "Temporary": "Temporary means only for a short time. It is the synonym of provisional, not the opposite.",
+   "Excessive": "Excessive means too much. The tenants may think so, but it is about the amount and not about change.",
+   "Affordable": "Affordable means cheap enough to pay. It is also about money, not about whether the rent can change."
+  },
+  "tip": "Do not judge the word by the story’s anger about money. Ask only what the word says about the rent.",
+  "words": [
+   [
+    "provisional",
+    "fixed only for now"
+   ],
+   [
+    "tenants",
+    "people who pay rent to live somewhere"
+   ]
+  ]
+ },
+ "vocabulary-antonyms-7": {
+  "answer": "Strict",
+  "ask": "A trainer was LENIENT about late homework. We must find the opposite of LENIENT.",
+  "steps": [
+   "A LENIENT person does not punish strongly and forgives small faults.",
+   "So a lenient trainer does not mind much when homework is late.",
+   "The opposite is a trainer who follows rules firmly and punishes.",
+   "“Strict” has this meaning.",
+   "So the answer is Strict."
+  ],
+  "wrong": {
+   "Mild": "Mild means gentle. It is close in meaning to lenient.",
+   "Forgetful": "Forgetful means not remembering things. A lenient trainer may remember well but still forgive.",
+   "Curious": "Curious means wanting to know. It has no link with punishment or rules."
+  },
+  "tip": "Lenient and strict are a common pair in exams. Learn them together.",
+  "words": [
+   [
+    "lenient",
+    "not strict"
+   ],
+   [
+    "strict",
+    "firm about rules"
+   ]
+  ]
+ },
+ "vocabulary-antonyms-8": {
+  "answer": "Sudden",
+  "ask": "A doctor saw a GRADUAL change in someone’s eyesight. We must find the opposite of GRADUAL.",
+  "steps": [
+   "GRADUAL means happening slowly, little by little, over a long time.",
+   "The opposite is something that happens all at once.",
+   "“Sudden” means quick and without warning.",
+   "Read the opposite: “The doctor noticed a sudden change in his eyesight.”",
+   "So the answer is Sudden."
+  ],
+  "wrong": {
+   "Slow": "Slow is close in meaning to gradual, so it cannot be its opposite.",
+   "Slight": "Slight means small. It tells the size of a change, not the speed.",
+   "Serious": "Serious means important or dangerous. A slow change can also be serious."
+  },
+  "tip": "Decide what the word measures. Gradual measures speed, so the opposite must also be about speed.",
+  "words": [
+   [
+    "gradual",
+    "slow, step by step"
+   ],
+   [
+    "eyesight",
+    "the power to see"
+   ]
+  ]
+ },
+ "vocabulary-antonyms-9": {
+  "answer": "Harmless",
+  "ask": "A file from a stranger was checked and found to be MALICIOUS. We must find the opposite of MALICIOUS. The logo and picture are only extra details.",
+  "steps": [
+   "The start “mal” means bad.",
+   "A MALICIOUS file is made to damage a computer or steal information.",
+   "The opposite is a file that can do no damage.",
+   "“Harmless” is made of “harm” and “less”, which means without harm.",
+   "So the answer is Harmless."
+  ],
+  "wrong": {
+   "Harmful": "Harmful means causing damage. It is the synonym of malicious.",
+   "Humorous": "Humorous means funny. The file had a funny picture, but that does not show the meaning of malicious.",
+   "Hidden": "Hidden means kept out of sight. A harmful file may be hidden, but hidden is not the opposite."
+  },
+  "tip": "Ignore details like the funny picture. Use “mal” for bad and flip it.",
+  "words": [
+   [
+    "malicious",
+    "meant to cause harm"
+   ],
+   [
+    "sender",
+    "the person who sends something"
+   ]
+  ]
+ },
+ "vocabulary-antonyms-10": {
+  "answer": "Compulsory",
+  "ask": "Attendance at a Saturday class is VOLUNTARY. We must find the opposite of VOLUNTARY.",
+  "steps": [
+   "VOLUNTARY means done by your own choice. Nobody forces you.",
+   "So you may attend the class or stay at home.",
+   "The opposite is that you must attend.",
+   "“Compulsory” means required by a rule.",
+   "So the answer is Compulsory."
+  ],
+  "wrong": {
+   "Optional": "Optional means you can choose. It is the synonym of voluntary.",
+   "Regular": "Regular means happening again and again at fixed times. A voluntary class can also be regular.",
+   "Useful": "Useful means helpful. A class can be useful whether you must attend or not."
+  },
+  "tip": "Voluntary and optional mean “may”. Compulsory means “must”.",
+  "words": [
+   [
+    "voluntary",
+    "by free choice"
+   ],
+   [
+    "compulsory",
+    "must be done"
+   ]
+  ]
+ },
+ "vocabulary-confused-words-1": {
+  "answer": "principle",
+  "ask": "We must fill the blank in “Honesty is the first ______ of our company.” The choices look alike but mean different things.",
+  "steps": [
+   "Honesty is a belief or rule that guides how people act.",
+   "A “principle” is such a rule.",
+   "A “principal” is the head of a school, or it means main.",
+   "We need one rule, because “is” and “the first” talk about one thing.",
+   "Full sentence: “Honesty is the first principle of our company.” The answer is principle."
+  ],
+  "wrong": {
+   "principal": "principal means a school head or main. Honesty is not a person who heads a school.",
+   "principals": "principals means more than one school head, and it does not match the singular “Honesty is”.",
+   "principality": "principality is a small country ruled by a prince. It has no place in this sentence."
+  },
+  "tip": "Principle ends like “rule” with “le”. The principal is your “pal”.",
+  "words": [
+   [
+    "principle",
+    "a basic rule you follow"
+   ],
+   [
+    "honesty",
+    "telling the truth"
+   ]
+  ]
+ },
+ "vocabulary-confused-words-2": {
+  "answer": "lend",
+  "ask": "We must fill the blank in “Can you ______ me your calculator for an hour?” We need the word for giving something for a short time.",
+  "steps": [
+   "“Lend” means to give something that will be returned.",
+   "“Borrow” means to take something that you will return.",
+   "Here “you” is the giver, and “me” receives the calculator. So we need “lend”.",
+   "After “can you” we use the plain form of the verb, not the past form.",
+   "Full sentence: “Can you lend me your calculator for an hour?” The answer is lend."
+  ],
+  "wrong": {
+   "borrow": "borrow is what the taker does. We say “Can I borrow your calculator?”, not “Can you borrow me”.",
+   "owe": "owe means to have to pay back. It does not mean to give for some time.",
+   "lent": "lent is the past form of lend. It cannot follow “can you”."
+  },
+  "tip": "Lend goes out from the owner, borrow comes in to the user. “I borrow from you, you lend to me.”",
+  "words": [
+   [
+    "lend",
+    "give for a time"
+   ],
+   [
+    "borrow",
+    "take for a time"
+   ]
+  ]
+ },
+ "vocabulary-confused-words-3": {
+  "answer": "advice",
+  "ask": "We must fill the blank in “The doctor gave me good ______ about my diet.” We must pick the right form.",
+  "steps": [
+   "The blank comes after the describing word “good”, so we need a noun (a naming word).",
+   "“Advice”, spelt with “c”, is the noun.",
+   "“Advise”, spelt with “s”, is the verb (the action word).",
+   "“Advice” has no plural, so we never add “s”.",
+   "Full sentence: “The doctor gave me good advice about my diet.” The answer is advice."
+  ],
+  "wrong": {
+   "advise": "advise is an action word, and an action word cannot follow “good” here.",
+   "advices": "advices does not exist in standard English, because advice cannot be counted.",
+   "advised": "advised is the past form of the verb. We need a thing that the doctor gave."
+  },
+  "tip": "“Ice” is a noun, so “advice” with “ice” is the noun.",
+  "words": [
+   [
+    "diet",
+    "the food you eat"
+   ]
+  ]
+ },
+ "vocabulary-confused-words-4": {
+  "answer": "lose",
+  "ask": "We must fill the blank in “Do not ______ your ticket.” We need the word for not being able to find something.",
+  "steps": [
+   "After “Do not” we need the plain form of a verb (action word).",
+   "“Lose” is the verb that means to misplace something.",
+   "“Loose”, with two letters o, means not tight.",
+   "The next sentence says you need the ticket at the gate, so you must keep it safely.",
+   "Full sentence: “Do not lose your ticket.” The answer is lose."
+  ],
+  "wrong": {
+   "loose": "loose describes something that is not tight, such as a loose shirt. It does not mean to misplace.",
+   "loss": "loss is a noun, as in “a big loss”. It cannot follow “Do not”.",
+   "lost": "lost is the past form. After “Do not” we need the plain form."
+  },
+  "tip": "“Lose” lost one “o”. “Loose” has room for two, so it is not tight.",
+  "words": [
+   [
+    "ticket",
+    "a paper that lets you enter"
+   ]
+  ]
+ },
+ "vocabulary-confused-words-5": {
+  "answer": "complemented, compliment",
+  "ask": "We must fill two blanks about a scarf and an aunt. “Complement” and “compliment” look alike.",
+  "steps": [
+   "“Complement” means to go well with something and make it better.",
+   "“Compliment” means a kind remark that praises someone.",
+   "The first blank is about the scarf matching the dress. We need the past form “complemented”.",
+   "The second blank is what the aunt “paid her”. We say “pay a compliment”.",
+   "Full sentence: “The red scarf complemented her white dress perfectly, and her aunt paid her a compliment.” The answer is complemented, compliment."
+  ],
+  "wrong": {
+   "complimented, complement": "complimented, complement makes the scarf praise the dress, and makes the aunt pay a matching part.",
+   "complemented, complement": "complemented, complement gets the scarf right, but an aunt does not “pay a complement”.",
+   "complimented, compliment": "complimented, compliment gets the praise right, but a scarf cannot speak kind words to a dress."
+  },
+  "tip": "Complement has “e” as in “complete”. Compliment has “i” as in “I like you”.",
+  "words": [
+   [
+    "remark",
+    "something you say"
+   ]
+  ]
+ },
+ "vocabulary-confused-words-6": {
+  "answer": "affected, effect",
+  "ask": "A report studies a new metro line. We must fill two blanks with forms of “affect” or “effect”. Look at the last sentence of the passage.",
+  "steps": [
+   "“Affect” is usually a verb and means to change something.",
+   "“Effect” is usually a noun and means a result.",
+   "The first blank follows “how the metro has”, so it needs an action word: “affected”.",
+   "The second blank follows “its”, so it needs a naming word: “effect”.",
+   "Full sentence: “Its report shows how the metro has affected small shops and describes its effect on road traffic.” The answer is affected, effect."
+  ],
+  "wrong": {
+   "effected, affect": "effected, affect swaps the two. “Effected” means brought about, which would mean the metro created small shops.",
+   "affected, affect": "affected, affect gets the first right, but after “its” we need the noun, not the verb.",
+   "effected, effect": "effected, effect gets the noun right, but the first blank needs “affected”, meaning changed."
+  },
+  "tip": "Remember RAVEN: Remember, Affect is a Verb, Effect is a Noun.",
+  "words": [
+   [
+    "affect",
+    "to change"
+   ],
+   [
+    "effect",
+    "a result"
+   ]
+  ]
+ },
+ "vocabulary-confused-words-7": {
+  "answer": "stationary",
+  "ask": "We must fill the blank in “The truck hit a ______ car that was waiting at the signal.” We need the word for not moving.",
+  "steps": [
+   "The car “was waiting at the signal”, so it was not moving.",
+   "“Stationary”, with “a”, means standing still.",
+   "“Stationery”, with “e”, means paper, pens and similar things.",
+   "Full sentence: “The truck hit a stationary car that was waiting at the signal.”",
+   "The answer is stationary."
+  ],
+  "wrong": {
+   "stationery": "stationery means writing materials. A car cannot be made of pens and paper.",
+   "stationer": "stationer means a person who sells writing materials. It cannot describe a car.",
+   "stations": "stations means places like railway stations. It does not describe a car."
+  },
+  "tip": "Stationery has “e” as in “envelope”. Stationary has “a” as in “parked”.",
+  "words": [
+   [
+    "signal",
+    "traffic light"
+   ]
+  ]
+ },
+ "vocabulary-confused-words-8": {
+  "answer": "averse",
+  "ask": "We must fill the blank in “Rahul is ______ to working at night, so he turned the offer down.” We need a word for not liking something.",
+  "steps": [
+   "The words “turned the offer down” show that Rahul does not like night work.",
+   "After “is” we need a word that describes Rahul.",
+   "“Averse” means having a strong dislike, and it is used with “to”.",
+   "Full sentence: “Rahul is averse to working at night, so he turned the offer down.”",
+   "The answer is averse."
+  ],
+  "wrong": {
+   "adverse": "adverse describes harmful things or conditions, such as adverse weather. It does not describe a person’s dislike.",
+   "aversion": "aversion is a noun. We say “he has an aversion to”, not “he is aversion to”.",
+   "avert": "avert is a verb that means to stop something bad. It cannot follow “is” here."
+  },
+  "tip": "People are averse. Conditions are adverse.",
+  "words": [
+   [
+    "averse",
+    "not liking something"
+   ],
+   [
+    "turned down",
+    "refused"
+   ]
+  ]
+ },
+ "vocabulary-confused-words-9": {
+  "answer": "except",
+  "ask": "A library notice says the ground floor stays open but one room will be locked. We must fill the blank in the last sentence.",
+  "steps": [
+   "All the rooms stay open, but the computer room “will be locked”.",
+   "So the computer room is left out of the group.",
+   "The word that leaves something out is “except”.",
+   "Full sentence: “All the rooms on the ground floor will stay open except the computer room, which will be locked.”",
+   "The answer is except."
+  ],
+  "wrong": {
+   "accept": "accept means to take or agree to. A room cannot be accepted out of a list.",
+   "expect": "expect means to think that something will happen. It does not leave anything out.",
+   "excerpt": "excerpt means a short part taken from a book or speech. It does not fit here."
+  },
+  "tip": "“Ex” often means out, so “except” keeps something out.",
+  "words": [
+   [
+    "except",
+    "not including"
+   ],
+   [
+    "fine",
+    "money paid for breaking a rule"
+   ]
+  ]
+ },
+ "vocabulary-confused-words-10": {
+  "answer": "The shop was QUITE crowded today.",
+  "ask": "Each of four sentences has one word in capitals. We must find the sentence where that word is the right one.",
+  "steps": [
+   "“WEATHER” means rain, sun and so on. Here we need “whether”, meaning if.",
+   "“QUITE” means fairly or very. “The shop was quite crowded today” makes good sense.",
+   "“PERSONNEL” means the staff. For your own opinion we need “personal”.",
+   "“LATER” means after some time. For the second of two things we need “latter”.",
+   "So the right sentence is “The shop was QUITE crowded today.”"
+  ],
+  "wrong": {
+   "Please ask him WEATHER he is coming.": "“ask him WEATHER” talks about the sky and rain. The meaning needed is “whether he is coming”.",
+   "This is only my PERSONNEL opinion.": "“PERSONNEL opinion” means a workers’ opinion, but the speaker means “personal opinion”.",
+   "Of tea and coffee, I prefer the LATER.": "“I prefer the LATER” mixes up time with order. Of tea and coffee, the second one is the “latter”."
+  },
+  "tip": "Check each pair: weather and whether, quite and quiet, personal and personnel, later and latter.",
+  "words": [
+   [
+    "personnel",
+    "the staff of a company"
+   ],
+   [
+    "latter",
+    "the second of two things"
+   ]
+  ]
+ },
+ "vocabulary-word-forms-1": {
+  "answer": "calmly",
+  "ask": "We must fill the blank in “She spoke ______ to the angry customer.” We must pick the right form of “calm”.",
+  "steps": [
+   "The blank tells how she spoke.",
+   "A word that tells how an action is done is an adverb.",
+   "Many adverbs end in “ly”. “Calmly” is the adverb of “calm”.",
+   "Full sentence: “She spoke calmly to the angry customer.”",
+   "The answer is calmly."
+  ],
+  "wrong": {
+   "calm": "calm is mainly a describing word for a person or thing, as in “a calm voice”. It does not tell how she spoke.",
+   "calmness": "calmness is a naming word for the state of being calm. It cannot follow “spoke” like this.",
+   "calming": "calming means making others calm, as in “a calming song”. The sentence needs the way she spoke."
+  },
+  "tip": "Ask “How did she speak?”. The answer to “how” is usually an “ly” word.",
+  "words": [
+   [
+    "adverb",
+    "a word that tells how an action is done"
+   ]
+  ]
+ },
+ "vocabulary-word-forms-2": {
+  "answer": "construction",
+  "ask": "We must fill the blank in “The ______ of the new bridge took two years.”",
+  "steps": [
+   "The blank is between “The” and “of”. That place needs a noun (a naming word).",
+   "The ending “tion” usually makes a noun.",
+   "“Construction” means the work of building.",
+   "Full sentence: “The construction of the new bridge took two years.”",
+   "The answer is construction."
+  ],
+  "wrong": {
+   "construct": "construct is an action word meaning to build. An action word cannot come after “The” here.",
+   "constructive": "constructive means helpful, as in “constructive advice”. It is a describing word, not a thing.",
+   "constructed": "constructed is the past form of the verb. “The constructed of” makes no sense."
+  },
+  "tip": "A blank in the pattern “the ___ of” almost always needs a noun.",
+  "words": [
+   [
+    "construction",
+    "the act of building"
+   ]
+  ]
+ },
+ "vocabulary-word-forms-3": {
+  "answer": "boring",
+  "ask": "We must fill the blank in “The film was so ______ that I fell asleep.”",
+  "steps": [
+   "The blank describes the film.",
+   "Words ending in “ing” describe the thing that causes a feeling.",
+   "Words ending in “ed” describe the person who has the feeling.",
+   "The film caused the sleepy feeling, so it was “boring”.",
+   "Full sentence: “The film was so boring that I fell asleep.” The answer is boring."
+  ],
+  "wrong": {
+   "bored": "bored would mean the film itself felt tired of something, and a film has no feelings.",
+   "boredom": "boredom is a noun. After “so” we need a describing word.",
+   "bore": "bore is a verb or a dull person. “The film was so bore” is not English."
+  },
+  "tip": "The thing is “boring” and you are “bored”. The same rule works for interesting and interested.",
+  "words": [
+   [
+    "asleep",
+    "sleeping"
+   ]
+  ]
+ },
+ "vocabulary-word-forms-4": {
+  "answer": "useful",
+  "ask": "We must fill the blank in “This is a very ______ tool for beginners.”",
+  "steps": [
+   "The blank comes before the noun “tool”, so it must describe the tool.",
+   "A describing word is called an adjective.",
+   "The ending “ful” often makes an adjective. “Useful” means helpful.",
+   "The word “very” also goes well before an adjective.",
+   "Full sentence: “This is a very useful tool for beginners.” The answer is useful."
+  ],
+  "wrong": {
+   "use": "use is a verb or a noun. It cannot describe a tool after “very”.",
+   "usefully": "usefully is an adverb that tells how something is done. It cannot describe a naming word.",
+   "usefulness": "usefulness is a noun, the quality of being useful. We cannot say “a very usefulness tool”."
+  },
+  "tip": "In the pattern “a very ___ thing”, put an adjective.",
+  "words": [
+   [
+    "beginners",
+    "people who are just starting"
+   ]
+  ]
+ },
+ "vocabulary-word-forms-5": {
+  "answer": "dissatisfied",
+  "ask": "A committee did not like the food quality and changed the supplier. We must choose the right form of “dissatisfy”.",
+  "steps": [
+   "The blank describes how the committee felt.",
+   "A person or group that has a feeling takes the “ed” form.",
+   "“Dissatisfied” means not happy with something, and it is used with “with”.",
+   "The result, “so it changed the supplier”, agrees with this unhappiness.",
+   "Full sentence: “The committee was deeply dissatisfied with the quality of the food.” The answer is dissatisfied."
+  ],
+  "wrong": {
+   "dissatisfying": "dissatisfying describes the thing that causes the unhappy feeling, such as the food, not the committee.",
+   "dissatisfaction": "dissatisfaction is a noun. We cannot say “was deeply dissatisfaction with”.",
+   "dissatisfy": "dissatisfy is the plain verb. It cannot follow “was deeply”."
+  },
+  "tip": "Feelers take “ed” and causes take “ing”.",
+  "words": [
+   [
+    "committee",
+    "a group chosen to do a job"
+   ],
+   [
+    "supplier",
+    "one who provides goods"
+   ]
+  ]
+ },
+ "vocabulary-word-forms-6": {
+  "answer": "success, regularly",
+  "ask": "A college book shop is doing well. We must fill two blanks in the last sentence of the passage.",
+  "steps": [
+   "The first blank follows “a great”. After “a” and a describing word we need a noun.",
+   "The noun of “succeed” is “success”.",
+   "The second blank comes before “visited”, an action word. It tells how often the shop is visited.",
+   "So we need the adverb “regularly”.",
+   "Full sentence: “The idea has been a great success, and the shop is now regularly visited by students.” The answer is success, regularly."
+  ],
+  "wrong": {
+   "succeed, regular": "succeed, regular uses an action word after “a great” and a describing word before “visited”.",
+   "successful, regularly": "successful, regularly has a good second word, but “a great successful” has no noun.",
+   "success, regular": "success, regular has a good first word, but “regular visited” needs an adverb."
+  },
+  "tip": "Solve one blank at a time and cross out every option that fails it.",
+  "words": [
+   [
+    "success",
+    "a good result"
+   ]
+  ]
+ },
+ "vocabulary-word-forms-7": {
+  "answer": "hard",
+  "ask": "We must fill the blank in “Manoj works very ______, so he is always tired on Fridays.”",
+  "steps": [
+   "The blank tells how Manoj works, so we need an adverb.",
+   "“Hard” can be an adverb too. “He works hard” means he puts in much effort.",
+   "“Hardly” looks like the adverb of “hard”, but it means almost not.",
+   "He is tired, so he works with much effort.",
+   "Full sentence: “Manoj works very hard, so he is always tired on Fridays.” The answer is hard."
+  ],
+  "wrong": {
+   "hardly": "hardly means almost not at all. A man who hardly works would not be tired, and “very hardly” is unnatural.",
+   "hardness": "hardness is a noun for how solid a thing is, such as the hardness of a stone.",
+   "hardship": "hardship is a noun meaning a difficult life. It cannot tell how he works."
+  },
+  "tip": "Do not add “ly” to hard, fast or late without thinking. “Hardly” and “lately” have other meanings.",
+  "words": [
+   [
+    "hardly",
+    "almost not"
+   ]
+  ]
+ },
+ "vocabulary-word-forms-8": {
+  "answer": "inexperience",
+  "ask": "A new clerk made no mistake with cash on his first day. We must fill the blank after “In spite of his”.",
+  "steps": [
+   "After “his” we need a noun.",
+   "“In spite of” means even with something that should cause trouble.",
+   "Handling cash with no mistake is surprising if the person is new to the work.",
+   "So the thing that should cause trouble is “inexperience”, which means lack of experience.",
+   "Full sentence: “In spite of his inexperience, the new clerk handled the cash without a single mistake.” The answer is inexperience."
+  ],
+  "wrong": {
+   "experience": "experience is a noun, but it would help him work well. There is no surprise, so “In spite of” does not fit.",
+   "inexperienced": "inexperienced is a describing word. It cannot stand alone after “his”.",
+   "experienced": "experienced is also a describing word, and it gives the opposite idea too."
+  },
+  "tip": "“In spite of” joins two things that do not match. Check the meaning after you check the form.",
+  "words": [
+   [
+    "in spite of",
+    "even with"
+   ],
+   [
+    "inexperience",
+    "lack of practice"
+   ]
+  ]
+ },
+ "vocabulary-word-forms-9": {
+  "answer": "grateful",
+  "ask": "A customer writes about a faulty washing machine and asks for a new one. We must fill the blank in the last sentence, “I would be ______ if you could replace it.”",
+  "steps": [
+   "The blank comes after “be” and describes “I”.",
+   "So we need an adjective (a describing word).",
+   "“Grateful” is the adjective that means thankful.",
+   "“I would be grateful if you could” is a common polite line in formal letters.",
+   "Full sentence: “I would be grateful if you could replace it.” The answer is grateful."
+  ],
+  "wrong": {
+   "gratitude": "gratitude is a noun meaning thanks. We cannot say “I would be gratitude”.",
+   "gratefully": "gratefully is an adverb that tells how an action is done, as in “he gratefully accepted”.",
+   "gratify": "gratify is a verb meaning to please. It cannot follow “be”."
+  },
+  "tip": "Learn the whole line “I would be grateful if” for letter and email questions.",
+  "words": [
+   [
+    "grateful",
+    "thankful"
+   ],
+   [
+    "replace",
+    "give a new one in place of the old"
+   ]
+  ]
+ },
+ "vocabulary-word-forms-10": {
+  "answer": "considerably",
+  "ask": "We must fill the blank in “The new model is cheaper, but it is ______ less reliable than the old one.”",
+  "steps": [
+   "The blank tells how much less reliable the new model is.",
+   "A word that tells “how much” about a describing word is an adverb.",
+   "“Considerably” is an adverb meaning by a large amount.",
+   "Full sentence: “The new model is cheaper, but it is considerably less reliable than the old one.”",
+   "The answer is considerably."
+  ],
+  "wrong": {
+   "considerable": "considerable is a describing word used before nouns, as in “a considerable sum”. It cannot come before “less reliable”.",
+   "considerate": "considerate means kind and thoughtful about others. A model cannot be considerate here.",
+   "consideration": "consideration is a noun meaning careful thought. A noun cannot measure “less”."
+  },
+  "tip": "Before “more” or “less”, we can use an “ly” word such as considerably or slightly. Words like “much” and “far” also work.",
+  "words": [
+   [
+    "reliable",
+    "can be trusted to work"
+   ],
+   [
+    "considerably",
+    "by a lot"
+   ]
+  ]
+ },
+ "vocabulary-1": {
+  "answer": "Frank",
+  "ask": "We must find the word that means the same as CANDID.",
+  "steps": [
+   "A CANDID person says what is true and does not hide his feelings or opinions.",
+   "“Frank” means speaking openly and honestly.",
+   "Test it: “a candid answer” and “a frank answer” mean the same.",
+   "So the answer is Frank."
+  ],
+  "wrong": {
+   "Secretive": "Secretive means hiding things. It is the opposite of candid.",
+   "Sweet": "Sweet may tempt you because “candid” looks a little like “candy”. They have no link.",
+   "Careful": "Careful means taking care to avoid mistakes. A frank person may not be careful with words."
+  },
+  "tip": "Do not trust words that only look alike, such as candid and candy.",
+  "words": [
+   [
+    "candid",
+    "open and honest"
+   ],
+   [
+    "frank",
+    "honest in speaking"
+   ]
+  ]
+ },
+ "vocabulary-2": {
+  "answer": "Abundant",
+  "ask": "We must find the opposite of SCARCE.",
+  "steps": [
+   "SCARCE means there is very little of something, not enough for people’s needs.",
+   "For example, “Water is scarce in summer.”",
+   "The opposite is having plenty of it.",
+   "“Abundant” means in large amounts.",
+   "So the answer is Abundant."
+  ],
+  "wrong": {
+   "Rare": "Rare means not often found. It is close in meaning to scarce.",
+   "Costly": "Costly means expensive. Scarce things are often costly, but that is a result, not an opposite.",
+   "Hidden": "Hidden means kept out of sight. A hidden thing may be plentiful or small in number."
+  },
+  "tip": "Say the meaning first, “very little”, and then flip it to “very much”.",
+  "words": [
+   [
+    "scarce",
+    "in short supply"
+   ],
+   [
+    "abundant",
+    "plentiful"
+   ]
+  ]
+ },
+ "vocabulary-3": {
+  "answer": "Lessen",
+  "ask": "We must find the word that means the same as MITIGATE.",
+  "steps": [
+   "MITIGATE means to make something bad less serious or less painful.",
+   "For example, “Trees help to mitigate the heat.”",
+   "“Lessen” means to make smaller or weaker.",
+   "The same sentence with “lessen” keeps the meaning.",
+   "So the answer is Lessen."
+  ],
+  "wrong": {
+   "Worsen": "Worsen means to make something more bad. It is the opposite.",
+   "Delay": "Delay means to make something happen later. The problem stays just as strong.",
+   "Measure": "Measure means to find the size of something. Measuring a problem does not reduce it."
+  },
+  "tip": "Mitigate almost always goes with bad things such as damage, pain or risk. Look for a word that reduces.",
+  "words": [
+   [
+    "mitigate",
+    "make less serious"
+   ],
+   [
+    "lessen",
+    "make less"
+   ]
+  ]
+ },
+ "vocabulary-4": {
+  "answer": "Current",
+  "ask": "We must find the opposite of OBSOLETE.",
+  "steps": [
+   "OBSOLETE means no longer used because something newer has come.",
+   "For example, old floppy disks are obsolete.",
+   "The opposite is something that is used at the present time.",
+   "“Current” means belonging to the present and in use now.",
+   "So the answer is Current."
+  ],
+  "wrong": {
+   "Ancient": "Ancient means very old. It is close to obsolete and not opposite to it.",
+   "Useless": "Useless means having no use. Obsolete things are often useless, so this is near in meaning.",
+   "Expensive": "Expensive means costing much. Price has nothing to do with being old or new."
+  },
+  "tip": "Obsolete means “out of use”. So look for a word that means “in use now”.",
+  "words": [
+   [
+    "obsolete",
+    "out of date"
+   ],
+   [
+    "current",
+    "of the present time"
+   ]
+  ]
+ },
+ "vocabulary-5": {
+  "answer": "Clear",
+  "ask": "We must find the word that means the same as LUCID.",
+  "steps": [
+   "LUCID is used for speech or writing that is easy to understand.",
+   "For example, “a lucid explanation” means a clear explanation.",
+   "“Clear” keeps the same meaning.",
+   "So the answer is Clear."
+  ],
+  "wrong": {
+   "Lucky": "Lucky means having good fortune. It only looks like lucid.",
+   "Dark": "Dark means without light. Lucid comes from an idea of light, so this goes the wrong way.",
+   "Heavy": "Heavy means weighing a lot, or hard to read in the case of a book. It is not the same as easy to understand."
+  },
+  "tip": "Lucid and clear go together. Do not pick “lucky” only because of the spelling.",
+  "words": [
+   [
+    "lucid",
+    "clear and easy to understand"
+   ]
+  ]
+ },
+ "vocabulary-6": {
+  "answer": "Definite",
+  "ask": "We must find the opposite of TENTATIVE.",
+  "steps": [
+   "TENTATIVE means not yet certain or fixed. It may change.",
+   "For example, “a tentative date” is a date that is not final.",
+   "The opposite is something that is fixed and sure.",
+   "“Definite” means certain and not likely to change.",
+   "So the answer is Definite."
+  ],
+  "wrong": {
+   "Unsure": "Unsure is close in meaning to tentative, so it cannot be the opposite.",
+   "Attentive": "Attentive means paying careful attention. It only looks similar.",
+   "Early": "Early means before the usual time. It does not tell if a plan is sure."
+  },
+  "tip": "A “tentative timetable” may change. A “definite timetable” will not.",
+  "words": [
+   [
+    "tentative",
+    "not final"
+   ],
+   [
+    "definite",
+    "certain"
+   ]
+  ]
+ },
+ "vocabulary-7": {
+  "answer": "Wise",
+  "ask": "We must find the word that means the same as PRUDENT.",
+  "steps": [
+   "A PRUDENT person thinks carefully before acting, especially about money or risk.",
+   "“Wise” means showing good sense and judgement.",
+   "Test it: “a prudent decision” and “a wise decision” mean nearly the same.",
+   "So the answer is Wise."
+  ],
+  "wrong": {
+   "Proud": "Proud means pleased with oneself. It only shares the first letters.",
+   "Reckless": "Reckless means acting without caring about danger. It is the opposite.",
+   "Rude": "Rude means impolite. Manners are not the same as good sense."
+  },
+  "tip": "Prudent is about careful thinking. The careless word is the opposite, so throw it out first.",
+  "words": [
+   [
+    "prudent",
+    "careful and sensible"
+   ],
+   [
+    "reckless",
+    "careless about danger"
+   ]
+  ]
+ },
+ "vocabulary-8": {
+  "answer": "Wordy",
+  "ask": "We must find the opposite of CONCISE.",
+  "steps": [
+   "CONCISE means giving the information in few words.",
+   "The opposite is using more words than are needed.",
+   "“Wordy” means full of too many words.",
+   "So the answer is Wordy."
+  ],
+  "wrong": {
+   "Brief": "Brief means short. It is the synonym of concise.",
+   "Exact": "Exact means fully correct. A writer can be exact in a short text or a long one.",
+   "Clear": "Clear means easy to understand. A concise text is often clear, so it is not the opposite."
+  },
+  "tip": "“Wordy” has “word” inside it: too many words. That is the reverse of concise.",
+  "words": [
+   [
+    "concise",
+    "short and to the point"
+   ],
+   [
+    "wordy",
+    "using too many words"
+   ]
+  ]
+ },
+ "vocabulary-9": {
+  "answer": "Practicable",
+  "ask": "We must find the word that means the same as FEASIBLE.",
+  "steps": [
+   "FEASIBLE means that something can be done.",
+   "For example, “The plan is feasible” means the plan can be carried out.",
+   "“Practicable” means able to be put into practice.",
+   "Both words say that the thing is possible to do.",
+   "So the answer is Practicable."
+  ],
+  "wrong": {
+   "Fearful": "Fearful means full of fear. It only begins with similar sounds.",
+   "Costly": "Costly means expensive. A plan can be possible and cheap.",
+   "Doubtful": "Doubtful means not likely or not sure. It goes against the idea of feasible."
+  },
+  "tip": "“Practicable” holds the word “practice”: it can be practised or done.",
+  "words": [
+   [
+    "feasible",
+    "possible to do"
+   ],
+   [
+    "practicable",
+    "able to be done"
+   ]
+  ]
+ }
+}

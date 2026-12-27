@@ -1,5 +1,5 @@
 import { mc } from './helpers';
-import type { NqtTable, RawSubtopic } from './types';
+import type { NqtChart, NqtTable, RawSubtopic } from './types';
 
 const TABLE_1: NqtTable = {
   caption: 'Laptops sold by branch',
@@ -22,51 +22,53 @@ const TABLE_2: NqtTable = {
   ],
 };
 
-const TABLE_3: NqtTable = {
+const CHART_1: NqtChart = {
+  kind: 'bar',
   caption: 'Company figures (₹ crore)',
-  head: ['Year', 'Revenue', 'Expenses'],
-  rows: [
-    ['2020', '200', '160'],
-    ['2021', '250', '200'],
-    ['2022', '300', '225'],
-    ['2023', '270', '216'],
-    ['2024', '324', '243'],
+  unit: '',
+  labels: ['2020', '2021', '2022', '2023', '2024'],
+  series: [
+    { name: 'Revenue', values: [200, 250, 300, 270, 324] },
+    { name: 'Expenses', values: [160, 200, 225, 216, 243] },
   ],
 };
 
-const TABLE_4: NqtTable = {
+const CHART_2: NqtChart = {
+  kind: 'line',
   caption: 'Phones sold (in thousands)',
-  head: ['Year', 'Company A', 'Company B'],
-  rows: [
-    ['2020', '40', '80'],
-    ['2021', '50', '84'],
-    ['2022', '60', '63'],
-    ['2023', '54', '84'],
-    ['2024', '81', '105'],
+  unit: '',
+  labels: ['2020', '2021', '2022', '2023', '2024'],
+  series: [
+    { name: 'Company A', values: [40, 50, 60, 54, 81] },
+    { name: 'Company B', values: [80, 84, 63, 84, 105] },
   ],
 };
 
-const TABLE_5: NqtTable = {
-  caption: 'Monthly budget as a pie chart (income ₹60,000)',
-  head: ['Item', 'Angle'],
-  rows: [
-    ['Rent', '90°'],
-    ['Food', '108°'],
-    ['Travel', '54°'],
-    ['Savings', '72°'],
-    ['Other', '36°'],
-  ],
+const CHART_3: NqtChart = {
+  kind: 'pie',
+  caption: 'Monthly budget by angle (income ₹60,000)',
+  unit: '°',
+  labels: ['Rent', 'Food', 'Travel', 'Savings', 'Other'],
+  series: [{ name: 'Budget', values: [90, 108, 54, 72, 36] }],
+};
+
+const CHART_4: NqtChart = {
+  kind: 'pie',
+  caption: '7,200 employees by department (angles)',
+  unit: '°',
+  labels: ['HR', 'Sales', 'IT', 'Finance', 'Operations'],
+  series: [{ name: 'Employees', values: [40, 120, 90, 50, 60] }],
 };
 
 const TABLE_6: NqtTable = {
-  caption: '7,200 employees shown as a pie chart, and the share of women in each department',
-  head: ['Department', 'Angle', 'Women'],
+  caption: 'Share of women in each department',
+  head: ['Department', 'Women'],
   rows: [
-    ['HR', '40°', '60%'],
-    ['Sales', '120°', '40%'],
-    ['IT', '90°', '30%'],
-    ['Finance', '50°', '45%'],
-    ['Operations', '60°', '25%'],
+    ['HR', '60%'],
+    ['Sales', '40%'],
+    ['IT', '30%'],
+    ['Finance', '45%'],
+    ['Operations', '25%'],
   ],
 };
 
@@ -7205,7 +7207,7 @@ export const NUMERICAL_SUBTOPICS: Record<string, RawSubtopic[]> = {
         ),
         mc(
           'A large cube is cut into 27 equal small cubes. How many times the surface area of the large cube is the total surface area of the small cubes?',
-          ['3 times', '9 times', '27 times', '1 times'],
+          ['3 times', '9 times', '27 times', '1 time'],
           0,
           'With an edge of 3, the large cube has 6 × 9 = 54. The small ones have 27 × 6 = 162. 162 ÷ 54 = 3.',
           { level: 'exam' }
@@ -7887,70 +7889,70 @@ export const NUMERICAL_SUBTOPICS: Record<string, RawSubtopic[]> = {
           ['50%', '33%', '40%', '100%'],
           0,
           '100 ÷ 200 = 50%.',
-          { table: TABLE_3 }
+          { chart: CHART_1 }
         ),
         mc(
           'In which year did revenue grow by the highest percentage over the year before?',
           ['2021', '2022', '2023', '2024'],
           0,
           '2021: 25%. 2022: 20%. 2023: a fall. 2024: 20%.',
-          { table: TABLE_3 }
+          { chart: CHART_1 }
         ),
         mc(
           'By what percent did revenue fall from 2022 to 2023?',
           ['10%', '9%', '12%', '30%'],
           0,
           '30 ÷ 300 = 10%.',
-          { table: TABLE_3 }
+          { chart: CHART_1 }
         ),
         mc(
           'Profit is revenue minus expenses. What was the profit as a percentage of revenue in 2024?',
           ['25%', '20%', '30%', '33%'],
           0,
           '324 − 243 = 81. 81 ÷ 324 = 25%.',
-          { table: TABLE_3 }
+          { chart: CHART_1 }
         ),
         mc(
           'In which year did Company A have its highest percentage growth over the year before?',
           ['2024', '2021', '2022', '2023'],
           0,
           '2021: 25%. 2022: 20%. 2023: a fall. 2024: 27 ÷ 54 = 50%. The highest was in 2024.',
-          { level: 'exam', table: TABLE_4 }
+          { level: 'exam', chart: CHART_2 }
         ),
         mc(
           'From 2021 to 2024, in how many years did Company A have a better percentage change than Company B?',
           ['3', '1', '2', '4'],
           0,
           '2021: 25% against 5%. 2022: 20% against a fall. 2023: a fall against 33.33%. 2024: 50% against 25%. A was better in 3 years.',
-          { level: 'exam', table: TABLE_4 }
+          { level: 'exam', chart: CHART_2 }
         ),
         mc(
           'By what percent did the total sales of the two companies grow from 2020 to 2024?',
           ['55%', '66%', '45%', '67%'],
           0,
           'The total went from 120 to 186. 66 ÷ 120 = 55%.',
-          { level: 'exam', table: TABLE_4 }
+          { level: 'exam', chart: CHART_2 }
         ),
         mc(
           'If Company A grows in 2025 by the same percentage as in 2024, how many phones will it sell in 2025?',
           ['121.5 thousand', '108 thousand', '105.3 thousand', '131 thousand'],
           0,
           'The growth in 2024 was 50%. 81 × 1.5 = 121.5.',
-          { level: 'exam', table: TABLE_4 }
+          { level: 'exam', chart: CHART_2 }
         ),
         mc(
           'Company B’s sales in 2022 were what percent less than its average sales for 2021 and 2023?',
           ['25%', '21%', '20%', '33%'],
           0,
           'The average of 84 and 84 is 84. 84 − 63 = 21, and 21 ÷ 84 = 25%.',
-          { level: 'exam', table: TABLE_4 }
+          { level: 'exam', chart: CHART_2 }
         ),
         mc(
           'In which year did Company A have its largest share of the total sales of the two companies?',
           ['2022', '2024', '2023', '2021'],
           0,
           'In 2022, 60 ÷ 123 is about 49%. In 2024, 81 ÷ 186 is about 44%. The other years are lower, so it was 2022.',
-          { level: 'exam', table: TABLE_4 }
+          { level: 'exam', chart: CHART_2 }
         ),
       ],
     },
@@ -7976,70 +7978,70 @@ export const NUMERICAL_SUBTOPICS: Record<string, RawSubtopic[]> = {
           ['₹15,000', '₹12,000', '₹18,000', '₹20,000'],
           0,
           '90 ÷ 360 × 60,000 = 15,000.',
-          { table: TABLE_5 }
+          { chart: CHART_3 }
         ),
         mc(
           'What percent of the income is spent on food?',
           ['30%', '25%', '27%', '36%'],
           0,
           '108 ÷ 3.6 = 30%.',
-          { table: TABLE_5 }
+          { chart: CHART_3 }
         ),
         mc(
           'How much more is saved than spent on travel?',
           ['₹3,000', '₹1,800', '₹4,000', '₹5,000'],
           0,
           '18 ÷ 360 × 60,000 = 3,000.',
-          { table: TABLE_5 }
+          { chart: CHART_3 }
         ),
         mc(
           'What is the ratio of rent to food?',
           ['5 : 6', '3 : 4', '6 : 5', '4 : 5'],
           0,
           '90 : 108 = 5 : 6.',
-          { table: TABLE_5 }
+          { chart: CHART_3 }
         ),
         mc(
           'How many women work in Sales?',
           ['960', '2,400', '1,440', '864'],
           0,
           'Sales has 7,200 × 120/360 = 2,400 people. 2,400 × 0.4 = 960.',
-          { level: 'exam', table: TABLE_6 }
+          { level: 'exam', chart: CHART_4, table: TABLE_6 }
         ),
         mc(
           'How many women work in the whole company?',
           ['2,730', '2,880', '2,700', '4,470'],
           0,
           'HR 480, Sales 960, IT 540, Finance 450 and Operations 300. They add up to 2,730. The average of the five percentages would be wrong.',
-          { level: 'exam', table: TABLE_6 }
+          { level: 'exam', chart: CHART_4, table: TABLE_6 }
         ),
         mc(
           'How many more men work in Sales than in IT?',
           ['180', '600', '420', '240'],
           0,
           'Sales: 2,400 − 960 = 1,440 men. IT: 1,800 − 540 = 1,260 men. 1,440 − 1,260 = 180.',
-          { level: 'exam', table: TABLE_6 }
+          { level: 'exam', chart: CHART_4, table: TABLE_6 }
         ),
         mc(
           '900 new people join IT, and no other department changes. What is the angle for IT in the new pie chart?',
           ['120°', '135°', '100°', '105°'],
           0,
           'IT now has 2,700 of 8,100 people. 2,700 ÷ 8,100 × 360 = 120°.',
-          { level: 'exam', table: TABLE_6 }
+          { level: 'exam', chart: CHART_4, table: TABLE_6 }
         ),
         mc(
           'The number of people in Finance is what percent of the number in Operations?',
           ['83.33%', '120%', '16.67%', '75%'],
           0,
           'The angles are enough: 50 ÷ 60 = 83.33%.',
-          { level: 'exam', table: TABLE_6 }
+          { level: 'exam', chart: CHART_4, table: TABLE_6 }
         ),
         mc(
           'What is the ratio of the number of women in HR to the number of women in Operations?',
           ['8 : 5', '12 : 5', '2 : 3', '5 : 8'],
           0,
           'HR: 800 × 0.6 = 480. Operations: 1,200 × 0.25 = 300. 480 : 300 = 8 : 5.',
-          { level: 'exam', table: TABLE_6 }
+          { level: 'exam', chart: CHART_4, table: TABLE_6 }
         ),
       ],
     },

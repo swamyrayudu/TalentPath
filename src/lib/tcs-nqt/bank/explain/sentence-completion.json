@@ -1,0 +1,1714 @@
+{
+ "sentence-completion-logic-words-1": {
+  "answer": "but",
+  "ask": "We have two facts about an office: it is small, and it is bright and comfortable. We must pick the word that joins them.",
+  "steps": [
+   "Read each half and mark it good or bad. “Small” is a weak point.",
+   "“Bright and comfortable” is a good point.",
+   "The two halves pull in opposite directions. So we need a contrast word.",
+   "A contrast word tells the reader that something different is coming. “But” does this job.",
+   "Full sentence: “The new office is small, but it is bright and comfortable.” The answer is “but”."
+  ],
+  "wrong": {
+   "so": "“so” shows a result. It would mean the office is bright because it is small, which makes no sense.",
+   "because": "“because” gives a reason. Being bright is not the reason for being small.",
+   "unless": "“unless” means “if not”. It sets a condition, but the sentence has no condition."
+  },
+  "tip": "If one half is good and the other is bad, look first for “but”, “although” or “yet”.",
+  "words": [
+   [
+    "contrast",
+    "a clear difference"
+   ]
+  ]
+ },
+ "sentence-completion-logic-words-2": {
+  "answer": "Since",
+  "ask": "The lift did not work and we used the stairs. We must pick the first word that shows how these two facts are linked.",
+  "steps": [
+   "Ask why we used the stairs. The answer is that the lift was broken.",
+   "So the first half is the reason for the second half.",
+   "We need a reason word. “Since” often means “because”.",
+   "Here “since” does not talk about time. It means “as” or “because”.",
+   "Full sentence: “Since the lift was out of order, we used the stairs.” The answer is “Since”."
+  ],
+  "wrong": {
+   "Although": "“Although” shows a surprise. Using the stairs when the lift is broken is not a surprise.",
+   "Unless": "“Unless” means “if not”. It would turn a real fact into a condition and break the meaning.",
+   "Despite": "“Despite” shows a surprise too. It also needs a noun after it, such as “despite the broken lift”, not a full sentence."
+  },
+  "tip": "“Despite” and “in spite of” take a noun. “Since”, “because” and “although” take a full sentence.",
+  "words": [
+   [
+    "out of order",
+    "not working"
+   ]
+  ]
+ },
+ "sentence-completion-logic-words-3": {
+  "answer": "on time",
+  "ask": "There was heavy traffic on Nisha’s way to an interview. We must say when she reached it.",
+  "steps": [
+   "The first word is “Despite”. It means “even though there was this problem”.",
+   "After “Despite”, the result must be the opposite of what we expect.",
+   "Heavy traffic usually makes people late.",
+   "The surprise is that she was not late. She was on time.",
+   "Full sentence: “Despite the heavy traffic, Nisha reached the interview on time.” The answer is “on time”."
+  ],
+  "wrong": {
+   "an hour late": "“an hour late” is the normal result of heavy traffic, so there is no surprise for “Despite”.",
+   "after it ended": "“after it ended” also agrees with heavy traffic. It is just a bigger delay.",
+   "very late": "“very late” is what traffic usually causes. It would fit after “Because of”, not after “Despite”."
+  },
+  "tip": "When you see “Despite”, first think of the normal result. Then pick the opposite.",
+  "words": [
+   [
+    "despite",
+    "in spite of, even with"
+   ]
+  ]
+ },
+ "sentence-completion-logic-words-4": {
+  "answer": "therefore",
+  "ask": "The printer had no paper, so no report came out. We must pick the word that joins cause and result.",
+  "steps": [
+   "The first part says the printer had no paper. This is the cause.",
+   "The second part says the report could not be printed. This is the result.",
+   "We need a word that means “for that reason”.",
+   "“Therefore” means exactly that. It goes from a cause to its result.",
+   "Full sentence: “The printer had no paper; therefore, the report could not be printed.” The answer is “therefore”."
+  ],
+  "wrong": {
+   "similarly": "“similarly” adds a second thing that is like the first. These are cause and result, not two similar facts.",
+   "otherwise": "“otherwise” means “if not”. It would say the report could not be printed if the printer had paper.",
+   "nevertheless": "“nevertheless” means “even so”. It needs a surprise, but no printing without paper is expected."
+  },
+  "tip": "Test the link by saying “that is why” in the blank. If it sounds right, choose “therefore”.",
+  "words": [
+   [
+    "nevertheless",
+    "even so"
+   ]
+  ]
+ },
+ "sentence-completion-logic-words-5": {
+  "answer": "As a result",
+  "ask": "A city made its buses better. Then many office workers stopped driving. We must pick the words that join these two facts.",
+  "steps": [
+   "The first sentence lists three changes: bus lanes, lower fares and buses until midnight.",
+   "All three make the bus a better choice.",
+   "The second sentence says people stopped driving. This is what happened because of the changes.",
+   "So the link is cause and result. “As a result” shows this.",
+   "Full reading: “... runs buses until midnight. As a result, many office workers have stopped driving to work.” The answer is “As a result”."
+  ],
+  "wrong": {
+   "In spite of this": "“In spite of this” shows a surprise. Leaving the car at home after buses improve is not a surprise.",
+   "For example": "“For example” gives one case of an earlier idea. Drivers leaving cars is not an example of a bus change.",
+   "On the contrary": "“On the contrary” says the opposite is true. The second sentence agrees with the first."
+  },
+  "tip": "Ask “did the first thing cause the second?” If yes, look for “so”, “therefore” or “as a result”.",
+  "words": [
+   [
+    "fare",
+    "the money paid for a ride"
+   ]
+  ]
+ },
+ "sentence-completion-logic-words-6": {
+  "answer": "unless",
+  "ask": "A hostel does not let students in after 10 pm. A signed letter from the warden changes this. We must pick the joining word.",
+  "steps": [
+   "The rule is: no entry after 10 pm.",
+   "The letter is the one exception. With the letter a student can get in.",
+   "We need a word that means “except if”. That word is “unless”.",
+   "Read it as “does not let students in if they do not carry a signed letter”.",
+   "Full sentence: “The hostel does not let students in after 10 pm unless they carry a signed letter from the warden.” The answer is “unless”."
+  ],
+  "wrong": {
+   "so that": "“so that” shows a purpose. Keeping students out is not done to make them carry a letter.",
+   "if": "“if” would mean students with a letter are kept out. That is the opposite of what a letter is for.",
+   "because": "“because” would say they are stopped for carrying the letter, which makes no sense."
+  },
+  "tip": "“Not ... unless” is a very common pair in rules. Replace “unless” with “if not” to check it.",
+  "words": [
+   [
+    "warden",
+    "the person in charge of a hostel"
+   ]
+  ]
+ },
+ "sentence-completion-logic-words-7": {
+  "answer": "even so",
+  "ask": "Three bad things happened to Kavya before her talk. Still, her talk was the best. We must pick the linking words.",
+  "steps": [
+   "List the problems: a late flight, lost notes and a broken projector.",
+   "After so many problems we expect a poor talk.",
+   "But the second part says it was the best of the day. This is a surprise.",
+   "We need a phrase that means “in spite of all that”. “Even so” means this.",
+   "Full reading: “... the projector failed; even so, her presentation was the best of the day.” The answer is “even so”."
+  ],
+  "wrong": {
+   "as a result": "“as a result” would say the problems made her talk the best. Problems do not cause success.",
+   "in other words": "“in other words” says the same idea again in a new way. The second part is a new and opposite fact.",
+   "for that reason": "“for that reason” also makes the problems the cause of the good talk."
+  },
+  "tip": "A long list of bad things followed by a good ending almost always needs a contrast phrase.",
+  "words": [
+   [
+    "even so",
+    "still, in spite of that"
+   ]
+  ]
+ },
+ "sentence-completion-logic-words-8": {
+  "answer": "however",
+  "ask": "Arjun needs a new laptop and everything supports buying one, but he said no. We must pick the word that shows this turn. The reason after “because” does not fill the blank.",
+  "steps": [
+   "His old laptop is slow and its battery is weak. So he needs a new one.",
+   "His parents offered to pay and the shop had a discount. So saying yes was easy.",
+   "Then we read “He refused”. This goes against everything before it.",
+   "A word that marks such a turn is “however”.",
+   "Full reading: “He refused, however, because he wanted to pay for it from his first salary.” The answer is “however”."
+  ],
+  "wrong": {
+   "therefore": "“therefore” would say he refused as a result of the good offer. A good offer is no reason to refuse.",
+   "likewise": "“likewise” means “in the same way”. Nobody else in the story refused anything.",
+   "moreover": "“moreover” adds one more point on the same side. Refusing is on the opposite side."
+  },
+  "tip": "Do not let “because” pull you to “therefore”. Join the blank to the sentences before it, not after it.",
+  "words": [
+   [
+    "refuse",
+    "say no"
+   ],
+   [
+    "moreover",
+    "also, in addition"
+   ]
+  ]
+ },
+ "sentence-completion-logic-words-9": {
+  "answer": "Although",
+  "ask": "The server room is cooled all the time, yet the machines get hot in May. We must pick the first word.",
+  "steps": [
+   "Cooling day and night should keep the machines from becoming hot.",
+   "But they still become hot. The word “still” tells us this is unexpected.",
+   "So the two halves are opposite to what we expect. We need a contrast word.",
+   "“Although” means “even though”. It fits.",
+   "Full sentence: “Although the server room is cooled day and night, the machines still become hot in May.” The answer is “Although”."
+  ],
+  "wrong": {
+   "Because": "“Because” would say cooling is the reason for the heat. Cooling cannot make machines hot.",
+   "Since": "“Since” here also means “because”, so it gives the same impossible reason.",
+   "As long as": "“As long as” sets a condition. It would mean heat happens only while the room is cooled."
+  },
+  "tip": "“Still” or “yet” in the second half is a strong sign that the first word is “Although”.",
+  "words": [
+   [
+    "server",
+    "a large computer that serves other computers"
+   ]
+  ]
+ },
+ "sentence-completion-logic-words-10": {
+  "answer": "but",
+  "ask": "A training was cancelled. One reason is rejected and another is given. We must pick the word before the true reason.",
+  "steps": [
+   "Look at the pattern at the start: “not because the trainer was ill”.",
+   "This removes the wrong reason.",
+   "English completes the pattern “not X, but Y”. The word “but” brings in the right thing.",
+   "The right reason is that only two people had signed up.",
+   "Full sentence: “The training was cancelled, not because the trainer was ill, but because only two people had signed up.” The answer is “but”."
+  ],
+  "wrong": {
+   "unless": "“unless” means “if not”. It would add a condition and lose the “not this, that” meaning.",
+   "so": "“so” shows a result, but what follows is a reason starting with “because”.",
+   "than": "“than” is used to compare, as in “rather than” or “more than”. There is no such word before it here."
+  },
+  "tip": "Learn “not because ..., but because ...” as one fixed pattern.",
+  "words": [
+   [
+    "sign up",
+    "give your name to join"
+   ]
+  ]
+ },
+ "sentence-completion-vocabulary-1": {
+  "answer": "dry",
+  "ask": "Very few plants grow in this desert. We must pick the word that describes the desert.",
+  "steps": [
+   "Find the clue in the sentence. It is “hardly any plants grow there”.",
+   "“Hardly any” means almost none.",
+   "Plants need water to grow. A place where they cannot grow has very little water.",
+   "A place with very little water is “dry”.",
+   "Full sentence: “This desert is so dry that hardly any plants grow there.” The answer is “dry”."
+  ],
+  "wrong": {
+   "fertile": "“fertile” means good for growing crops. A fertile place would have many plants.",
+   "humid": "“humid” means the air holds a lot of water. That does not stop plants and does not suit a desert.",
+   "green": "“green” means full of plants, which is the opposite of the clue."
+  },
+  "tip": "In “so ... that” sentences, the part after “that” is the result. Use it to choose the word before.",
+  "words": [
+   [
+    "hardly any",
+    "almost no"
+   ],
+   [
+    "fertile",
+    "good for growing plants"
+   ]
+  ]
+ },
+ "sentence-completion-vocabulary-2": {
+  "answer": "punctual",
+  "ask": "Meena is never late, not even by one minute. We must pick the word that describes her.",
+  "steps": [
+   "The part after the semicolon explains the blank.",
+   "It says she never arrives even a minute late.",
+   "So she is always on time.",
+   "The English word for a person who is always on time is “punctual”.",
+   "Full sentence: “Meena is very punctual; she never arrives even a minute late.” The answer is “punctual”."
+  ],
+  "wrong": {
+   "generous": "“generous” means happy to give. The sentence says nothing about giving.",
+   "talented": "“talented” means having a special skill. Arriving on time is a habit, not a talent here.",
+   "polite": "“polite” means having good manners. It is a nice word but it does not name the habit of being on time."
+  },
+  "tip": "Do not pick a word only because it is positive. It must match the exact clue.",
+  "words": [
+   [
+    "punctual",
+    "always on time"
+   ]
+  ]
+ },
+ "sentence-completion-vocabulary-3": {
+  "answer": "confusing",
+  "ask": "Nobody could understand the instructions. We must say what kind of instructions they were.",
+  "steps": [
+   "The clue is “nobody could understand them”.",
+   "This is a complaint. So the blank needs a negative word.",
+   "Check the four words. Only “confusing” is negative.",
+   "“Confusing” means hard to understand, which matches the clue.",
+   "Full sentence: “The instructions were so confusing that nobody could understand them.” The answer is “confusing”."
+  ],
+  "wrong": {
+   "clear": "“clear” means easy to understand. It says the opposite of the clue.",
+   "simple": "“simple” instructions are easy to follow, so people would understand them.",
+   "helpful": "“helpful” instructions help people. Instructions that nobody understands do not help."
+  },
+  "tip": "First decide if the blank is good or bad. Here that one step removes three options.",
+  "words": [
+   [
+    "confusing",
+    "hard to understand"
+   ]
+  ]
+ },
+ "sentence-completion-vocabulary-4": {
+  "answer": "make",
+  "ask": "A team needed to decide something hard before noon. We must pick the verb that goes with “decision”.",
+  "steps": [
+   "In English some words always travel together.",
+   "The usual partner of “decision” is the verb “make”.",
+   "We say “make a decision”, “make a choice” and “make a plan”.",
+   "So the team had to make a difficult decision.",
+   "Full sentence: “The team had to make a difficult decision before noon.” The answer is “make”."
+  ],
+  "wrong": {
+   "create": "“create” is used for new things such as a file or a design. English does not say “create a decision”.",
+   "build": "“build” is used for things like houses or teams, not for decisions.",
+   "do": "“do” goes with work, homework or a job. “Do a decision” is a common learner mistake."
+  },
+  "tip": "Learn verbs as pairs: make a decision, make a mistake, do your homework.",
+  "words": [
+   [
+    "decision",
+    "the choice you make after thinking"
+   ]
+  ]
+ },
+ "sentence-completion-vocabulary-5": {
+  "answer": "superficial",
+  "ask": "A doctor says a wound will heal without stitches. We must pick the word that describes such a wound.",
+  "steps": [
+   "The first clue is “only”. It tells us the news is not serious.",
+   "The second clue is “would heal without stitches”. So the cut is not deep.",
+   "A wound that is only on the surface is called “superficial”.",
+   "“Super” here means above, on the top layer.",
+   "Full sentence: “The doctor said that the wound was only superficial and would heal without stitches.” The answer is “superficial”."
+  ],
+  "wrong": {
+   "severe": "“severe” means very bad. A very bad wound would need stitches, and “only” would not fit.",
+   "infectious": "“infectious” means a disease can pass to others. It says nothing about depth, and an infection is not a small matter.",
+   "permanent": "“permanent” means lasting for ever. A wound that will heal is not permanent."
+  },
+  "tip": "“Only” before a blank means the word is something small or mild.",
+  "words": [
+   [
+    "superficial",
+    "on the surface, not deep"
+   ],
+   [
+    "stitches",
+    "thread used to close a cut"
+   ]
+  ]
+ },
+ "sentence-completion-vocabulary-6": {
+  "answer": "meticulous",
+  "ask": "Rohan is very careful with every figure and bill, and his work had no mistakes. We must pick the word the manager used to praise him. The joke by colleagues and the month of March are only background.",
+  "steps": [
+   "Collect the clues: he checks twice, keeps every bill and hunts for a missing ₹10.",
+   "All of these show great care for small details.",
+   "The manager “praised” him, so the word must be positive.",
+   "The word for very careful about small details is “meticulous”.",
+   "Full reading: “The manager later praised him for being so meticulous.” The answer is “meticulous”."
+  ],
+  "wrong": {
+   "sociable": "“sociable” means friendly and fond of company. Nothing in the story is about making friends.",
+   "impulsive": "“impulsive” means acting without thinking. Checking twice is the opposite of that.",
+   "stubborn": "“stubborn” means not willing to change your mind. It is not praise and the story does not show it."
+  },
+  "tip": "In a long story, look at what the person does again and again. The blank usually names that habit.",
+  "words": [
+   [
+    "meticulous",
+    "very careful about small details"
+   ],
+   [
+    "auditors",
+    "people who check the accounts"
+   ]
+  ]
+ },
+ "sentence-completion-vocabulary-7": {
+  "answer": "contradictory",
+  "ask": "Two witnesses told two very different stories about one accident. We must describe their accounts.",
+  "steps": [
+   "Read after the colon. It explains the blank.",
+   "One witness said the car was speeding.",
+   "The other said it was parked.",
+   "A car cannot be moving fast and standing still at once. So the two stories clash.",
+   "Stories that clash are “contradictory”. Full sentence: “The two witnesses gave contradictory accounts of the accident.” The answer is “contradictory”."
+  ],
+  "wrong": {
+   "identical": "“identical” means exactly the same. The two stories are very different.",
+   "unanimous": "“unanimous” means everyone agrees. These two people do not agree at all.",
+   "complementary": "“complementary” means two parts that complete each other. These stories cannot both be true, so they cannot fit together."
+  },
+  "tip": "“One said ... while the other said ...” often points to disagreement. Check if both can be true.",
+  "words": [
+   [
+    "witness",
+    "a person who saw something happen"
+   ],
+   [
+    "account",
+    "a story of what happened"
+   ]
+  ]
+ },
+ "sentence-completion-vocabulary-8": {
+  "answer": "meet",
+  "ask": "The payroll team lost two days, and the manager offered more time. Sunita said no to that. We must say what the team would still do to the deadline.",
+  "steps": [
+   "The problem: two days were lost in a power cut.",
+   "The offer: one more week.",
+   "Sunita does not like to ask for favours, so she did not take the extra week.",
+   "So the team would still finish by the first date.",
+   "The phrase for finishing on time is “meet a deadline”. Full reading: “they would still meet the original deadline.” The answer is “meet”."
+  ],
+  "wrong": {
+   "extend": "“extend” means make the date later. That is accepting the extra time she did not want.",
+   "ignore": "“ignore” means pay no attention. A worker who refuses favours still cares about the date.",
+   "catch": "“catch” is used for a bus or a train. English does not say “catch a deadline”."
+  },
+  "tip": "Remember the pairs: meet a deadline, miss a deadline, extend a deadline.",
+  "words": [
+   [
+    "deadline",
+    "the last date to finish work"
+   ],
+   [
+    "original",
+    "the first one"
+   ]
+  ]
+ },
+ "sentence-completion-vocabulary-9": {
+  "answer": "passive",
+  "ask": "The new recruit asked many questions and took extra work. We must complete “Far from being ______”.",
+  "steps": [
+   "“Far from being X” means “not X at all”.",
+   "So the blank is the opposite of how the recruit really behaved.",
+   "The recruit asked questions and volunteered. That is very active behaviour.",
+   "The opposite of active is “passive”, which means just sitting and doing little.",
+   "Full sentence: “Far from being passive, the new recruit asked questions in every meeting and volunteered for extra work.” The answer is “passive”."
+  ],
+  "wrong": {
+   "curious": "“curious” describes someone who asks questions. It would say the recruit was not curious, which is false.",
+   "active": "“active” is how the recruit really was, so “far from being active” says the reverse.",
+   "eager": "“eager” means keen to do things. The recruit was eager, so “far from” cannot go with it."
+  },
+  "tip": "When you see “far from”, first find the true description, then flip it.",
+  "words": [
+   [
+    "passive",
+    "not taking action"
+   ],
+   [
+    "volunteer",
+    "offer to do something"
+   ]
+  ]
+ },
+ "sentence-completion-vocabulary-10": {
+  "answer": "process",
+  "ask": "A bank needs a copy of your identity card before it can work on your request. We must pick the right verb.",
+  "steps": [
+   "A request is a thing the bank has to handle.",
+   "The verb for handling a request through its steps is “process”.",
+   "“Process” can take an object directly: process a request, process a form.",
+   "The other words look or sound a bit like it, so check meaning.",
+   "Full sentence: “The bank will not process your request until you send a copy of your identity card.” The answer is “process”."
+  ],
+  "wrong": {
+   "proceed": "“proceed” means go ahead. It needs “with” before the object, as in “proceed with your request”.",
+   "possess": "“possess” means to own something. The bank does not want to own your request.",
+   "precede": "“precede” means come before something. A bank cannot “come before” your request in this sense."
+  },
+  "tip": "Look-alike words are a favourite trap. Check the meaning of each one, not its spelling.",
+  "words": [
+   [
+    "request",
+    "something you ask for"
+   ]
+  ]
+ },
+ "sentence-completion-fixed-phrases-1": {
+  "answer": "for",
+  "ask": "Priya has the duty of checking attendance. We must pick the small word after “responsible”.",
+  "steps": [
+   "The rule is fixed pairs: some words always take the same preposition.",
+   "We say “responsible for” a task or a thing.",
+   "Here the task is “checking the attendance”.",
+   "“Responsible to” is used for a person you report to, such as a manager.",
+   "Full sentence: “Priya is responsible for checking the attendance every morning.” The answer is “for”."
+  ],
+  "wrong": {
+   "with": "“with” does not pair with “responsible”. It goes with words such as “satisfied with”.",
+   "to": "“to” needs a person after it: responsible to the principal. Checking attendance is not a person.",
+   "of": "“of” goes with words such as “in charge of” and “capable of”, not with “responsible”."
+  },
+  "tip": "Responsible for a job, responsible to a boss.",
+  "words": [
+   [
+    "attendance",
+    "the record of who is present"
+   ]
+  ]
+ },
+ "sentence-completion-fixed-phrases-2": {
+  "answer": "at",
+  "ask": "A brother has great skill in puzzles. We must pick the word after “very good”.",
+  "steps": [
+   "“Good” takes a fixed preposition when we talk about a skill.",
+   "The pair is “good at”.",
+   "We say good at maths, good at singing, good at solving puzzles.",
+   "After “at”, the verb takes the -ing form, so “solving” is correct.",
+   "Full sentence: “My brother is very good at solving puzzles.” The answer is “at”."
+  ],
+  "wrong": {
+   "on": "“on” does not show skill. It shows place or topic, such as “a book on puzzles”.",
+   "in": "“in” is a very common mistake. Standard English says “good at” an activity.",
+   "of": "“of” appears in “It is good of you”, which praises kindness, not skill."
+  },
+  "tip": "Skill words take “at”: good at, bad at, clever at, quick at.",
+  "words": [
+   [
+    "puzzle",
+    "a game that tests your thinking"
+   ]
+  ]
+ },
+ "sentence-completion-fixed-phrases-3": {
+  "answer": "of",
+  "ask": "A match stopped and heavy rain was the reason. We must complete “because ______ the heavy rain”.",
+  "steps": [
+   "After the blank we have “the heavy rain”. This is a noun group with no verb.",
+   "To give a reason before a noun, English uses “because of”.",
+   "“Because” alone needs a full sentence after it, such as “because it rained heavily”.",
+   "So we add “of” to “because”.",
+   "Full sentence: “The match was stopped because of the heavy rain.” The answer is “of”."
+  ],
+  "wrong": {
+   "for": "“for” after “because” is not an English phrase.",
+   "from": "“from” can show a source, but “because from” does not exist.",
+   "by": "“by” shows who or what did an action. “Because by” is not used."
+  },
+  "tip": "Because of + noun. Because + subject and verb.",
+  "words": [
+   [
+    "stopped",
+    "brought to an end for a time"
+   ]
+  ]
+ },
+ "sentence-completion-fixed-phrases-4": {
+  "answer": "meeting",
+  "ask": "We are happy that we will see you at the campus drive. We must pick the verb form after “looking forward to”.",
+  "steps": [
+   "“Look forward to” means to wait happily for something.",
+   "In this phrase “to” is a preposition. It is not the “to” of “to meet”.",
+   "After a preposition, a verb takes the -ing form.",
+   "So we write “meeting”.",
+   "Full sentence: “We are looking forward to meeting you at the campus drive.” The answer is “meeting”."
+  ],
+  "wrong": {
+   "met": "“met” is the past form. A past form cannot follow a preposition.",
+   "meet": "“meet” is the plain verb. It feels right because of “to”, but this “to” needs -ing.",
+   "have met": "“have met” is a verb phrase for a finished action. It cannot follow this preposition."
+  },
+  "tip": "Try a noun after “to”: “looking forward to the drive” works, so the verb must be -ing.",
+  "words": [
+   [
+    "campus drive",
+    "job interviews held at a college"
+   ]
+  ]
+ },
+ "sentence-completion-fixed-phrases-5": {
+  "answer": "behalf",
+  "ask": "Nandini thanks the trainers for the whole batch. We must complete “On ______ of the whole batch”. The story about the gift is only background.",
+  "steps": [
+   "She speaks for all the students, not only for herself.",
+   "The fixed phrase for speaking for others is “on behalf of”.",
+   "It has three words in order: on, behalf, of.",
+   "“The batch” means the group of students.",
+   "Full sentence: “On behalf of the whole batch, I would like to thank our trainers for their patience.” The answer is “behalf”."
+  ],
+  "wrong": {
+   "side": "“side” gives “on side of”, which is not a phrase. We say “from our side” in another way.",
+   "part": "“part” belongs to “on the part of”, which needs “the” and means “done by”, often for a fault.",
+   "favour": "“favour” gives “in favour of”, which uses “in” and means supporting something."
+  },
+  "tip": "On behalf of = in place of others. In favour of = supporting.",
+  "words": [
+   [
+    "behalf",
+    "as the speaker for someone"
+   ]
+  ]
+ },
+ "sentence-completion-fixed-phrases-6": {
+  "answer": "to postpone",
+  "ask": "Farhan’s manager asked him to stay for an audit, and he agreed to move his leave. We must pick the form after “agreed”. The tickets and plants only show why he was unhappy.",
+  "steps": [
+   "The blank comes right after the verb “agreed”.",
+   "When we agree to do an action, we use “to” and the plain verb.",
+   "The action is “postpone”, which means move to a later time.",
+   "So we write “to postpone”.",
+   "Full reading: “he agreed to postpone his leave by a week.” The answer is “to postpone”."
+  ],
+  "wrong": {
+   "postponing": "“postponing” follows verbs such as “avoid” or “suggest”. “Agree” does not take -ing directly.",
+   "to postponed": "“to postponed” mixes “to” with a past form. After “to” here we need the plain verb.",
+   "for postponing": "“for postponing” is not used after “agree”. We never say “agree for doing”."
+  },
+  "tip": "Agree, decide, plan, hope and refuse all take “to” + plain verb.",
+  "words": [
+   [
+    "postpone",
+    "move to a later date"
+   ],
+   [
+    "audit",
+    "an official check of accounts"
+   ]
+  ]
+ },
+ "sentence-completion-fixed-phrases-7": {
+  "answer": "force",
+  "ask": "New parking rules will start on 1 July. We must complete the phrase “come into ______”.",
+  "steps": [
+   "A law or rule that starts to apply is said to “come into force”.",
+   "“Force” here does not mean strength of the body. It means legal power to be obeyed.",
+   "The words “come into” must be followed by this fixed noun.",
+   "So the rules will come into force on 1 July.",
+   "Full sentence: “The new parking rules will come into force on 1 July.” The answer is “force”."
+  ],
+  "wrong": {
+   "start": "“start” means the same idea, but “come into start” is not English.",
+   "law": "“law” tempts because rules are like laws, but we say “become law”, not “come into law” for parking rules.",
+   "power": "“power” is used for people, as in a party that “comes to power”."
+  },
+  "tip": "Rules come into force. Leaders come to power.",
+  "words": [
+   [
+    "come into force",
+    "start to apply"
+   ]
+  ]
+ },
+ "sentence-completion-fixed-phrases-8": {
+  "answer": "of",
+  "ask": "People said Vikram shared the question paper, but nothing was proved. We must pick the word after “accused”.",
+  "steps": [
+   "“Accused” takes a fixed preposition.",
+   "The pair is “accused of”, followed by the wrong act.",
+   "The act here is “sharing the question paper”.",
+   "After “of”, the verb takes the -ing form, so “sharing” fits.",
+   "Full sentence: “Vikram was accused of sharing the question paper, but the committee found no proof.” The answer is “of”."
+  ],
+  "wrong": {
+   "with": "“with” goes with “charged with”, a different verb.",
+   "for": "“for” goes with “blamed for” or “punished for”, not with “accused”.",
+   "about": "“about” shows the topic of talk. It does not pair with “accused”."
+  },
+  "tip": "Accused of, charged with, blamed for. Learn the three together.",
+  "words": [
+   [
+    "accuse",
+    "say that someone did wrong"
+   ],
+   [
+    "proof",
+    "facts that show something is true"
+   ]
+  ]
+ },
+ "sentence-completion-fixed-phrases-9": {
+  "answer": "sleeping",
+  "ask": "Ramesh has lived near a railway line for years, so train noise does not disturb his sleep. We must pick the form after “used to”.",
+  "steps": [
+   "Look for the word before “used to”. It is “is”.",
+   "“Is used to” means “has become comfortable with”.",
+   "In this phrase “to” is a preposition.",
+   "After a preposition the verb takes -ing. So we write “sleeping”.",
+   "Full sentence: “he is used to sleeping through the noise of passing trains.” The answer is “sleeping”."
+  ],
+  "wrong": {
+   "sleep": "“sleep” fits “used to sleep” without “is”, which tells about an old habit. Here we have “is used to”.",
+   "slept": "“slept” is a past form and cannot follow a preposition.",
+   "have slept": "“have slept” is a finished action form. It cannot follow “is used to”."
+  },
+  "tip": "He used to sleep = old habit. He is used to sleeping = he is comfortable with it now.",
+  "words": [
+   [
+    "sleep through",
+    "keep sleeping while something happens"
+   ]
+  ]
+ },
+ "sentence-completion-fixed-phrases-10": {
+  "answer": "in",
+  "ask": "Two departments are not the same size, but they have one director. We must pick the word between “differ” and “size”.",
+  "steps": [
+   "“Differ” means to be not the same.",
+   "The word after it depends on what follows.",
+   "When we name the quality that is different, such as size, colour or price, we use “in”.",
+   "Here the quality is “size”.",
+   "Full sentence: “The two departments differ in size, but both report to the same director.” The answer is “in”."
+  ],
+  "wrong": {
+   "from": "“from” is followed by the other thing, as in “A differs from B”. “Size” is not the other department.",
+   "with": "“with” is used with people who disagree, as in “I differ with you”. It does not name a quality.",
+   "to": "“to” does not follow “differ”. It goes with “similar to”."
+  },
+  "tip": "Differ in a quality, differ from another thing.",
+  "words": [
+   [
+    "department",
+    "one section of an office"
+   ]
+  ]
+ },
+ "sentence-completion-two-blanks-1": {
+  "answer": "light … carry",
+  "ask": "A bag had some quality, and so it was easy to do something with it. We must fill both blanks.",
+  "steps": [
+   "The joining word is “so”. It means the second part follows from the first.",
+   "Ask what kind of bag is easy to handle.",
+   "A light bag has little weight, so it is easy to carry.",
+   "Test the pair: light bag, easy to carry. Both fit.",
+   "Full sentence: “The bag was light, so it was easy to carry.” The answer is “light … carry”."
+  ],
+  "wrong": {
+   "heavy … lift": "A heavy bag is hard to lift, so “easy” cannot follow from “heavy”.",
+   "full … lift": "A full bag is usually harder to lift, not easier.",
+   "heavy … carry": "A heavy bag is hard to carry. The result goes against “so”."
+  },
+  "tip": "With “so”, both blanks must agree. Test the pair as one cause and one result.",
+  "words": [
+   [
+    "light",
+    "not heavy"
+   ]
+  ]
+ },
+ "sentence-completion-two-blanks-2": {
+  "answer": "Although … stop",
+  "ask": "It was raining and something happened to the match. We must fill the first word and the verb after “did not”.",
+  "steps": [
+   "Rain normally stops a match.",
+   "If the players did not stop, that is a surprise.",
+   "A surprise needs “Although”.",
+   "So the pair is “Although” and “stop”.",
+   "Full sentence: “Although it was raining, the players did not stop the match.” The answer is “Although … stop”."
+  ],
+  "wrong": {
+   "Unless … continue": "“Unless it was raining, the players did not continue” says they played only in rain, which is silly.",
+   "Because … stop": "“Because” with “stop” says rain was the reason they did not stop. Rain is a reason to stop, not to go on.",
+   "Although … continue": "“Although it was raining, they did not continue” is no surprise. Rain normally stops play."
+  },
+  "tip": "Watch the word “not” before the blank. It turns the meaning of the verb you choose.",
+  "words": [
+   [
+    "continue",
+    "go on"
+   ]
+  ]
+ },
+ "sentence-completion-two-blanks-3": {
+  "answer": "left … borrow",
+  "ask": "Anil did something with his wallet at home, so he needed money from a friend. We must fill both blanks.",
+  "steps": [
+   "Do the second blank first. The money comes “from a friend”.",
+   "You borrow money from someone. You lend money to someone. So the word is “borrow”.",
+   "Why would he need to borrow? Because his wallet was not with him.",
+   "He “left” his wallet at home, which means he did not bring it.",
+   "Full sentence: “Anil left his wallet at home, so he had to borrow money from a friend.” The answer is “left … borrow”."
+  ],
+  "wrong": {
+   "kept … lend": "“lend” means give money to others. You cannot lend money from a friend.",
+   "brought … borrow": "If he brought his wallet, he would not need to borrow.",
+   "left … lend": "“left” is fine, but “lend money from a friend” uses the wrong verb."
+  },
+  "tip": "Borrow = take, and goes with “from”. Lend = give, and goes with “to”.",
+  "words": [
+   [
+    "borrow",
+    "take for a time and return later"
+   ],
+   [
+    "lend",
+    "give for a time"
+   ]
+  ]
+ },
+ "sentence-completion-two-blanks-4": {
+  "answer": "cheap … close",
+  "ask": "Students love a tea shop because of two points. We must fill both points.",
+  "steps": [
+   "“Not only ... but also” adds two points of the same kind.",
+   "“Students love it” tells us both points are good.",
+   "For students, a low price is good, so “cheap” fits.",
+   "A shop that is near is also good, so “close” fits.",
+   "Full sentence: “The tea shop is not only cheap but also close, so students love it.” The answer is “cheap … close”."
+  ],
+  "wrong": {
+   "cheap … dirty": "“dirty” is a bad point, so students would not love the shop for it.",
+   "costly … far": "“costly” and “far” are both bad points.",
+   "costly … close": "“costly” is a bad point, even though “close” is good. One bad word spoils the pair."
+  },
+  "tip": "Look at the last part of the sentence first. It tells you if both words are good or bad.",
+  "words": [
+   [
+    "costly",
+    "expensive"
+   ]
+  ]
+ },
+ "sentence-completion-two-blanks-5": {
+  "answer": "praised … failed",
+  "ask": "Critics had one view of a film, but the ticket sales went another way. We must fill both blanks.",
+  "steps": [
+   "The joining word is “yet”. It means “but”.",
+   "So the two halves must go in opposite directions.",
+   "Try “praised” first. It is good news.",
+   "The opposite at the box office is “failed”, which is bad news.",
+   "Full sentence: “The film was praised by the critics, yet it failed at the box office.” The answer is “praised … failed”."
+  ],
+  "wrong": {
+   "criticised … failed": "“criticised” and “failed” are both bad, so “yet” has nothing to turn.",
+   "ignored … failed": "“ignored” and “failed” are also both bad and go the same way.",
+   "praised … succeeded": "“praised” and “succeeded” are both good. That would need “and”."
+  },
+  "tip": "With “yet” or “but”, cross out every pair where both words are good or both are bad.",
+  "words": [
+   [
+    "critics",
+    "people who judge films for a living"
+   ],
+   [
+    "box office",
+    "money earned from tickets"
+   ]
+  ]
+ },
+ "sentence-completion-two-blanks-6": {
+  "answer": "relief … treat",
+  "ask": "A medicine helps fast, but doctors give a warning about what it does not do. We must fill both blanks.",
+  "steps": [
+   "The part before “but” is the good side. So the first word should be good.",
+   "“Quick relief” means pain goes away fast. It fits.",
+   "The part after “but” is the warning: it only hides the pain.",
+   "Hiding pain is not the same as curing its source. So it does not “treat” the cause.",
+   "Full sentence: “The medicine gives quick relief, but doctors warn that it only hides the pain and does not treat the cause.” The answer is “relief … treat”."
+  ],
+  "wrong": {
+   "relief … create": "A medicine is not expected to “create” the cause of pain, so saying it does not is no warning.",
+   "trouble … treat": "“trouble” does not match a medicine that hides pain. Quick trouble is not the good side.",
+   "harm … remove": "“harm” is bad, but hiding pain shows the medicine does help at first."
+  },
+  "tip": "Fill the blank before “but” with a good word, then check the warning after it.",
+  "words": [
+   [
+    "relief",
+    "feeling better"
+   ],
+   [
+    "treat",
+    "give care to cure"
+   ]
+  ]
+ },
+ "sentence-completion-two-blanks-7": {
+  "answer": "chaos … opposed",
+  "ask": "Staff got free choice of hours. Managers had a fear at first, but results were good. We must fill the fear and their old attitude.",
+  "steps": [
+   "Managers “feared” something, so the first word is bad. “Chaos” means complete disorder.",
+   "A year later the results were good: fewer people left, sick leave fell and work finished sooner.",
+   "Now these managers recommend the idea to others.",
+   "“Even the managers who had once ______ the idea” shows a change of mind. Earlier they “opposed” it.",
+   "Put both in: they feared chaos, and the managers who once opposed the idea now recommend it. The answer is “chaos … opposed”."
+  ],
+  "wrong": {
+   "success … opposed": "People do not “fear” success in this story. Success would not worry a manager.",
+   "chaos … supported": "If they had supported the idea, recommending it now would be no change and “Even” would not fit.",
+   "progress … supported": "“progress” is not something to fear, and “supported” shows no change of mind."
+  },
+  "tip": "“Even ... now” tells you the person has changed. Choose the opposite of their present view.",
+  "words": [
+   [
+    "chaos",
+    "complete disorder"
+   ],
+   [
+    "oppose",
+    "be against"
+   ]
+  ]
+ },
+ "sentence-completion-two-blanks-8": {
+  "answer": "closer … anxious",
+  "ask": "The exam date was coming near and Divya could not sleep well. We must fill both blanks.",
+  "steps": [
+   "A date “comes closer” as time passes. So the first word is “closer”.",
+   "“Stopped sleeping well” shows worry.",
+   "The word for worried is “anxious”.",
+   "Both fit: as the date came closer, she became more anxious.",
+   "Full sentence: “As the exam date came closer, Divya became more anxious and stopped sleeping well.” The answer is “closer … anxious”."
+  ],
+  "wrong": {
+   "nearly … relaxed": "“nearly” means “almost”, and a relaxed person would sleep well.",
+   "closer … relaxed": "“closer” fits, but “relaxed” goes against losing sleep.",
+   "nearly … anxious": "“anxious” fits, but “came nearly” is wrong English because “nearly” does not mean “near”."
+  },
+  "tip": "“Near” and “nearly” are different words. “Nearly” means almost.",
+  "words": [
+   [
+    "anxious",
+    "worried"
+   ]
+  ]
+ },
+ "sentence-completion-two-blanks-9": {
+  "answer": "clearly … little",
+  "ask": "A guide speaks in such a way that some visitors can follow her. We must fill how she speaks and how much English they know.",
+  "steps": [
+   "The first blank tells how she “speaks”. A word that describes a verb is an adverb.",
+   "So we need “clearly”, not the adjective “clear”.",
+   "“Even visitors” means visitors who would be expected to struggle.",
+   "Those are visitors with “little” knowledge of English.",
+   "Full sentence: “The guide speaks so clearly that even visitors with little knowledge of English can follow her.” The answer is “clearly … little”."
+  ],
+  "wrong": {
+   "clearly … perfect": "Visitors with perfect English would follow anyone, so “even” would make no sense.",
+   "clear … little": "“clear” is an adjective. It cannot describe the verb “speaks” in standard English.",
+   "quickly … little": "Speaking quickly makes it harder to follow, so weak learners could not keep up."
+  },
+  "tip": "After a verb such as “speaks”, choose the -ly form.",
+  "words": [
+   [
+    "follow",
+    "understand what is said"
+   ]
+  ]
+ },
+ "sentence-completion-two-blanks-10": {
+  "answer": "scarce … carefully",
+  "ask": "Water is hard to get in this region, and farmers use it in a certain way. We must fill both blanks.",
+  "steps": [
+   "“So farmers have learnt” shows that the first fact causes the second.",
+   "If farmers save every drop, water must be in short supply. The word is “scarce”.",
+   "When something is scarce, people use it “carefully”.",
+   "“Scarce” is an adjective for water, and “carefully” is an adverb for “use”.",
+   "Full sentence: “Water is scarce in this region, so farmers have learnt to use every drop carefully.” The answer is “scarce … carefully”."
+  ],
+  "wrong": {
+   "scarcely … careful": "“scarcely” means “hardly” and cannot describe water. “careful” cannot describe the verb “use”.",
+   "plentiful … carefully": "If water were plentiful, farmers would have no reason to learn to save it.",
+   "scarce … carelessly": "Wasting a scarce thing does not follow from “so”."
+  },
+  "tip": "Check the word form too: an adjective after “is”, an adverb to describe an action.",
+  "words": [
+   [
+    "scarce",
+    "not enough, hard to get"
+   ],
+   [
+    "plentiful",
+    "available in large amounts"
+   ]
+  ]
+ },
+ "sentence-completion-long-sentences-1": {
+  "answer": "has already finished",
+  "ask": "A sentence about an intern has extra details between two commas. We must pick the main verb.",
+  "steps": [
+   "Remove the part between the commas: “who joined only last week”.",
+   "What is left is “The intern ______ the whole report by herself.”",
+   "A sentence needs a complete main verb.",
+   "“Has already finished” is complete: it has the helper “has” and the form “finished”.",
+   "Full sentence: “The intern, who joined only last week, has already finished the whole report by herself.” The answer is “has already finished”."
+  ],
+  "wrong": {
+   "to have already finished": "“to have already finished” starts with “to”, so it cannot be the main verb.",
+   "already finishing": "“already finishing” is an -ing word with no helper such as “is”.",
+   "having already finished": "“having already finished” only introduces an action. The sentence would never be completed."
+  },
+  "tip": "An -ing word or a “to” form alone can never be the main verb.",
+  "words": [
+   [
+    "intern",
+    "a trainee at work"
+   ]
+  ]
+ },
+ "sentence-completion-long-sentences-2": {
+  "answer": "plans the next day",
+  "ask": "Ramya does three things every evening. We must give the third one in the right form.",
+  "steps": [
+   "The first action is “checks her mail”.",
+   "The second is “updates her task list”.",
+   "Both start with a verb in the same present form with -s.",
+   "Items in a list must have the same shape. So the third is “plans”.",
+   "Full sentence: “Every evening, Ramya checks her mail, updates her task list and plans the next day.” The answer is “plans the next day”."
+  ],
+  "wrong": {
+   "planning the next day": "“planning the next day” uses -ing, which does not match “checks” and “updates”.",
+   "the next day’s plan": "“the next day’s plan” is a noun group with no verb, so it breaks the list of actions.",
+   "to plan the next day": "“to plan the next day” uses “to”, which again does not match the other two verbs."
+  },
+  "tip": "In a list, read the earlier items and copy their form exactly.",
+  "words": [
+   [
+    "update",
+    "bring up to date"
+   ]
+  ]
+ },
+ "sentence-completion-long-sentences-3": {
+  "answer": "the students left the hall",
+  "ask": "The sentence starts with “After finishing the test”. We must choose the part that completes it.",
+  "steps": [
+   "The opening words do not say who finished the test.",
+   "The rule: the doer must come right after the comma.",
+   "Ask who can finish a test. Only people can.",
+   "“The students” are people, so they must come next.",
+   "Full sentence: “After finishing the test, the students left the hall.” The answer is “the students left the hall”."
+  ],
+  "wrong": {
+   "the papers were collected": "“the papers were collected” puts papers after the comma, as if the papers finished the test.",
+   "the bell rang loudly": "“the bell rang loudly” would mean the bell took the test.",
+   "the hall was soon empty": "“the hall was soon empty” would mean the hall finished the test."
+  },
+  "tip": "After an opening like this, check the very first noun after the comma. It must be able to do the action.",
+  "words": [
+   [
+    "hall",
+    "a large room"
+   ]
+  ]
+ },
+ "sentence-completion-long-sentences-4": {
+  "answer": "belongs",
+  "ask": "A box of old files has an owner, the accounts office. We must pick the right verb form.",
+  "steps": [
+   "Find the real subject. It is “The box”.",
+   "The words “of old files that I found in the cupboard” only describe the box.",
+   "Remove them: “The box ______ to the accounts office.”",
+   "One box is singular, so the verb takes -s.",
+   "“Belong” is not used with “be ... -ing” for ownership. Full sentence: “The box ... belongs to the accounts office.” The answer is “belongs”."
+  ],
+  "wrong": {
+   "belonging": "“belonging” has no helper, so it cannot be the main verb.",
+   "are belonging": "“are belonging” is plural and also uses -ing, which ownership verbs do not take.",
+   "belong": "“belong” is the plural form. It tempts because “files” is near, but the subject is one box."
+  },
+  "tip": "The word after “of” is usually not the subject. Look before “of”.",
+  "words": [
+   [
+    "belong to",
+    "be owned by"
+   ]
+  ]
+ },
+ "sentence-completion-long-sentences-5": {
+  "answer": "needs new staff urgently",
+  "ask": "A long sentence about a support team has no main verb yet. We must choose the part that gives it one. The calls, states and holidays are only extra details.",
+  "steps": [
+   "Remove the part that starts with “which handles” and ends at “public holidays”.",
+   "What remains is “The customer support team ______ because two of its members are leaving this month.”",
+   "The team needs a full main verb here.",
+   "“Needs new staff urgently” has the full verb “needs”. “Team” is one group, so it takes -s.",
+   "Put it back in the sentence: the team needs new staff urgently because two members are leaving. The answer is “needs new staff urgently”."
+  ],
+  "wrong": {
+   "which needs new staff urgently": "“which needs new staff urgently” starts a second “which” part, so the sentence still has no main verb.",
+   "in need of new staff urgently": "“in need of new staff urgently” has no verb. It would need “is” before it.",
+   "needing new staff urgently": "“needing new staff urgently” is an -ing word with no helper and cannot be the main verb."
+  },
+  "tip": "In very long sentences, cross out the “which” part first. The gap becomes easy to see.",
+  "words": [
+   [
+    "urgently",
+    "very soon, without delay"
+   ]
+  ]
+ },
+ "sentence-completion-long-sentences-6": {
+  "answer": "that receipts are printed",
+  "ask": "Testers must check three things before a new billing system starts. We must write the third thing in the right form.",
+  "steps": [
+   "The list begins after “must check”.",
+   "First item: “that old invoices can still be opened”.",
+   "Second item: “that taxes are calculated correctly”.",
+   "Both have the shape “that + subject + verb”. The third item must copy it.",
+   "Full sentence: “... that taxes are calculated correctly, and that receipts are printed within a few seconds.” The answer is “that receipts are printed”."
+  ],
+  "wrong": {
+   "receipts being printed": "“receipts being printed” uses -ing and has no “that”, so it does not match the first two items.",
+   "the printing of receipts": "“the printing of receipts” is a noun group. It breaks the pattern of small sentences.",
+   "to print the receipts": "“to print the receipts” uses “to”. We cannot say “check ... to print” in this list."
+  },
+  "tip": "When two earlier items start with “that”, the next one almost always starts with “that”.",
+  "words": [
+   [
+    "invoice",
+    "a bill"
+   ],
+   [
+    "receipt",
+    "a paper showing money was paid"
+   ]
+  ]
+ },
+ "sentence-completion-long-sentences-7": {
+  "answer": "Mrs Kulkarni was given a warm farewell",
+  "ask": "A long opening describes someone who worked thirty years and trained clerks. We must choose what comes after the comma. The December retirement is only the time.",
+  "steps": [
+   "The opening “Having worked ... and trained ...” has no name in it.",
+   "The rule: the person who did these things must come right after the comma.",
+   "Only a human can work in a bank and train clerks. That is Mrs Kulkarni.",
+   "So the next words must begin with “Mrs Kulkarni”.",
+   "Full reading: “... trained dozens of young clerks, Mrs Kulkarni was given a warm farewell when she finally retired.” The answer is “Mrs Kulkarni was given a warm farewell”."
+  ],
+  "wrong": {
+   "the farewell for Mrs Kulkarni was warm": "“the farewell for Mrs Kulkarni was warm” starts with the farewell, so the farewell seems to have worked thirty years.",
+   "there was a warm farewell for Mrs Kulkarni": "“there was a warm farewell” starts with “there”, which cannot train clerks.",
+   "a warm farewell was given to Mrs Kulkarni": "“a warm farewell was given” again puts the farewell next to the opening."
+  },
+  "tip": "Only look at the first noun after the comma. Pick the option that begins with the real doer.",
+  "words": [
+   [
+    "farewell",
+    "a goodbye event"
+   ],
+   [
+    "retire",
+    "stop working because of age"
+   ]
+  ]
+ },
+ "sentence-completion-long-sentences-8": {
+  "answer": "were kept waiting in the lobby",
+  "ask": "A hotel promised rooms by noon, but the guests had a different experience until nearly four. We must choose the main verb part. The train journey is extra detail.",
+  "steps": [
+   "Remove the part between commas: “most of whom had travelled overnight by train”.",
+   "What is left: “the guests ______ until nearly four in the afternoon.”",
+   "So we need a full main verb.",
+   "“Although” tells us the promise of noon was broken. So the guests had to wait.",
+   "Full reading: “the guests ... were kept waiting in the lobby until nearly four in the afternoon.” The answer is “were kept waiting in the lobby”."
+  ],
+  "wrong": {
+   "keeping them waiting in the lobby": "“keeping them waiting” has no helper verb, so the sentence has no main verb.",
+   "who were waiting in the lobby": "“who were waiting” starts another “who” part and still leaves no main verb.",
+   "were given their rooms at noon": "“were given their rooms at noon” keeps the promise, which fights with “Although” and with “until nearly four”."
+  },
+  "tip": "Check two things: is there a full verb, and does it suit “Although”?",
+  "words": [
+   [
+    "lobby",
+    "the waiting area near the hotel entrance"
+   ]
+  ]
+ },
+ "sentence-completion-long-sentences-9": {
+  "answer": "but he also ended the long queues",
+  "ask": "A canteen contractor did two good things. The sentence starts with “Not only”. We must finish the pair.",
+  "steps": [
+   "“Not only” is half of a word pair. Its partner is “but also”.",
+   "The first half is “did the new canteen contractor lower the price”.",
+   "The second half needs its own subject and a full verb.",
+   "“He ended” is a full past verb and matches “did lower”.",
+   "Full reading: “Not only did the contractor lower the price ..., but he also ended the long queues, which had been the most common complaint.” The answer is “but he also ended the long queues”."
+  ],
+  "wrong": {
+   "but he also ending the long queues": "“but he also ending the long queues” has the right pair but “ending” is not a full verb.",
+   "and so he ended the long queues": "“and so he ended” shows a result and does not complete “Not only”.",
+   "so that he also ended the long queues": "“so that he also ended” shows purpose and also breaks the pair."
+  },
+  "tip": "See “Not only” at the start, then hunt for “but ... also” with a proper verb.",
+  "words": [
+   [
+    "queue",
+    "a line of waiting people"
+   ],
+   [
+    "complaint",
+    "saying you are not happy"
+   ]
+  ]
+ },
+ "sentence-completion-long-sentences-10": {
+  "answer": "that the ground was flooded",
+  "ask": "The rain was very heavy on the festival night and the ground was flooded. We must pick the joining word after “So heavy was the rain”. The two days of building are extra detail.",
+  "steps": [
+   "The sentence starts with “So heavy”.",
+   "“So + quality” is a pair with “that”. It means the quality was so strong that something happened.",
+   "The thing that happened is that the ground was flooded.",
+   "So we need “that”.",
+   "Full reading: “So heavy was the rain ... that the ground was flooded and the main stage had to be taken down.” The answer is “that the ground was flooded”."
+  ],
+  "wrong": {
+   "because the ground was flooded": "“because” would say the flood caused the heavy rain, which is backwards.",
+   "than the ground was flooded": "“than” is used to compare, as in “heavier than”. There is “So”, not “heavier”.",
+   "so the ground was flooded": "“so” repeats the idea of the first “so” and does not complete the pair."
+  },
+  "tip": "So ... that. Such ... that. Learn them as pairs.",
+  "words": [
+   [
+    "flooded",
+    "covered with water"
+   ]
+  ]
+ },
+ "sentence-completion-1": {
+  "answer": "clear",
+  "ask": "The instructions were long, but they had another quality that surprises us. We must pick it.",
+  "steps": [
+   "The first word is “Although”. It tells us the two halves will contrast.",
+   "Long instructions are usually hard and boring to follow.",
+   "The second half says “surprisingly”. So the quality is something we did not expect.",
+   "The unexpected good quality is that they were “clear”.",
+   "Full sentence: “Although the instructions were long, they were surprisingly clear.” The answer is “clear”."
+  ],
+  "wrong": {
+   "tedious": "“tedious” means boring. Long things are often boring, so there is no surprise.",
+   "vague": "“vague” means not clear. It is also a bad quality and gives no contrast.",
+   "lengthy": "“lengthy” means long. It only repeats the first half."
+  },
+  "tip": "“Surprisingly” after “Although” asks for the opposite of what you expect.",
+  "words": [
+   [
+    "tedious",
+    "boring"
+   ],
+   [
+    "vague",
+    "not clear"
+   ]
+  ]
+ },
+ "sentence-completion-2": {
+  "answer": "reluctant",
+  "ask": "A project deadline was near, and the manager had a certain feeling about approving leave. We must pick that feeling.",
+  "steps": [
+   "The word “because” gives the reason: the deadline is near.",
+   "When work is due soon, a manager needs people at work.",
+   "So the manager would not be happy to allow leave.",
+   "The word for unwilling is “reluctant”.",
+   "Full sentence: “The manager was reluctant to approve the leave because the project deadline was near.” The answer is “reluctant”."
+  ],
+  "wrong": {
+   "eager": "“eager” means very keen. A near deadline does not make a manager keen to lose staff.",
+   "delighted": "“delighted” means very happy, which does not follow from deadline pressure.",
+   "careless": "“careless” means not paying attention. The reason shows concern, not carelessness."
+  },
+  "tip": "Read the “because” part first. It decides the word in the blank.",
+  "words": [
+   [
+    "reluctant",
+    "not willing"
+   ],
+   [
+    "approve",
+    "say yes to"
+   ]
+  ]
+ },
+ "sentence-completion-3": {
+  "answer": "with",
+  "ask": "Vendors have to follow a security policy. We must pick the word after “comply”.",
+  "steps": [
+   "“Comply” means to obey a rule.",
+   "It takes one fixed preposition, “with”.",
+   "We comply with a law, comply with a rule, comply with a policy.",
+   "So the blank is “with”.",
+   "Full sentence: “All vendors must comply with the new security policy.” The answer is “with”."
+  ],
+  "wrong": {
+   "to": "“to” goes with similar verbs such as “conform to” or “stick to”, so it feels right but does not follow “comply”.",
+   "by": "“by” goes with “abide by”, which has the same meaning.",
+   "on": "“on” goes with verbs such as “insist on”, not “comply”."
+  },
+  "tip": "Comply with, abide by, adhere to. Three ways to say obey, three different small words.",
+  "words": [
+   [
+    "comply",
+    "obey"
+   ],
+   [
+    "vendor",
+    "a seller or supplier"
+   ]
+  ]
+ },
+ "sentence-completion-4": {
+  "answer": "subtle",
+  "ask": "Three engineers needed a week to find a bug. We must say what kind of bug it was.",
+  "steps": [
+   "The clue is in the result: it “took three engineers a week to find it”.",
+   "So the bug was very hard to notice.",
+   "The word for something hard to notice is “subtle”.",
+   "The “b” in “subtle” is silent.",
+   "Full sentence: “The bug was so subtle that it took three engineers a week to find it.” The answer is “subtle”."
+  ],
+  "wrong": {
+   "obvious": "“obvious” means easy to see. An easy bug would be found quickly.",
+   "minor": "“minor” means small in importance. A small effect does not mean hard to find.",
+   "visible": "“visible” means can be seen, which goes against the long search."
+  },
+  "tip": "In “so ... that”, use the result after “that” to choose the word.",
+  "words": [
+   [
+    "bug",
+    "a fault in a computer program"
+   ],
+   [
+    "subtle",
+    "hard to notice"
+   ]
+  ],
+  "rules": [
+   "sentence-completion/vocabulary/find-the-clue"
+  ]
+ },
+ "sentence-completion-5": {
+  "answer": "consequently",
+  "ask": "She prepared well, and then answered every question with confidence. We must pick the linking word.",
+  "steps": [
+   "The first part is “She prepared thoroughly”.",
+   "The second part is “she answered every question with confidence”.",
+   "Good preparation leads to confident answers. So this is cause and result.",
+   "“Consequently” means “as a result”.",
+   "Full sentence: “She prepared thoroughly; consequently, she answered every question with confidence.” The answer is “consequently”."
+  ],
+  "wrong": {
+   "nevertheless": "“nevertheless” means “even so”. It needs a surprise, but success after preparation is expected.",
+   "otherwise": "“otherwise” means “if not”. She did prepare, so it cannot fit.",
+   "however": "“however” shows contrast, and these two parts agree."
+  },
+  "tip": "Cause then expected result: choose consequently, therefore or as a result.",
+  "words": [
+   [
+    "thoroughly",
+    "completely and carefully"
+   ]
+  ]
+ },
+ "sentence-completion-6": {
+  "answer": "by",
+  "ask": "A form must reach the office before a time on Friday. We must pick the word before “5 pm”.",
+  "steps": [
+   "“Late entries will be rejected” tells us 5 pm is the last time.",
+   "For a last time, English uses “by”.",
+   "“By 5 pm” means at 5 pm or any time before it.",
+   "Submitting is one action done once.",
+   "Full sentence: “Please submit the form by 5 pm on Friday; late entries will be rejected.” The answer is “by”."
+  ],
+  "wrong": {
+   "until": "“until” is for an action that goes on up to a time, such as “wait until 5”. Submitting happens once.",
+   "since": "“since” marks a starting point in the past.",
+   "during": "“during” needs a period of time, such as “during the week”, not one clock time."
+  },
+  "tip": "Finish something by a time. Continue something until a time.",
+  "words": [
+   [
+    "submit",
+    "hand in"
+   ],
+   [
+    "rejected",
+    "not accepted"
+   ]
+  ],
+  "rules": [
+   "sentence-completion/vocabulary/find-the-clue"
+  ]
+ },
+ "sentence-completion-7": {
+  "answer": "postpone",
+  "ask": "A company did something to the launch until the servers were ready. We must pick the verb.",
+  "steps": [
+   "Read the end: “until the servers were ready”.",
+   "So the launch could not happen yet. It had to wait.",
+   "It will still happen later, once the servers are ready.",
+   "Moving an event to a later time is “postpone”.",
+   "Full sentence: “The company decided to postpone the launch until the servers were ready.” The answer is “postpone”."
+  ],
+  "wrong": {
+   "cancel": "“cancel” means stop it completely. A cancelled launch does not wait for servers.",
+   "hasten": "“hasten” means make it happen faster, which is the opposite of waiting.",
+   "announce": "“announce” means tell people. “Announce until” does not give a sensible meaning here."
+  },
+  "tip": "“Until” after the blank points to a delay.",
+  "words": [
+   [
+    "launch",
+    "the first release of a product"
+   ],
+   [
+    "postpone",
+    "move to later"
+   ]
+  ],
+  "rules": [
+   "sentence-completion/vocabulary/find-the-clue"
+  ]
+ },
+ "sentence-completion-8": {
+  "answer": "evidence",
+  "ask": "An argument sounded convincing but was missing something that supports it. We must pick that thing.",
+  "steps": [
+   "“But” tells us the second half is a weak point.",
+   "The words “to support it” are the key clue.",
+   "What supports an argument? Facts and proof.",
+   "The word for facts and proof is “evidence”.",
+   "Full sentence: “His argument was persuasive, but it lacked evidence to support it.” The answer is “evidence”."
+  ],
+  "wrong": {
+   "emotion": "“emotion” may help persuade, but it does not prove an argument.",
+   "length": "“length” does not support anything. A long argument can still be weak.",
+   "opinion": "“opinion” is a personal view. An opinion is what needs support, it does not give it."
+  },
+  "tip": "Argument, claim and theory are all supported by evidence.",
+  "words": [
+   [
+    "persuasive",
+    "able to make people agree"
+   ],
+   [
+    "evidence",
+    "facts that show something is true"
+   ]
+  ],
+  "rules": [
+   "sentence-completion/vocabulary/find-the-clue",
+   "sentence-completion/vocabulary/words-that-go-together"
+  ]
+ },
+ "sentence-completion-9": {
+  "answer": "warnings",
+  "ask": "The team went on using an old library even though something happened many times. We must pick what happened.",
+  "steps": [
+   "“Despite” means “even though there was this”.",
+   "The thing after it should have made the team stop.",
+   "But they kept using the old library.",
+   "What should stop people from using an old library? Warnings about it.",
+   "Full sentence: “Despite repeated warnings, the team kept using the outdated library.” The answer is “warnings”."
+  ],
+  "wrong": {
+   "praise": "“praise” would be a reason to keep using it, so there is no surprise.",
+   "success": "“success” is also a reason to continue, which does not suit “Despite”.",
+   "delays": "“delays” might happen, but “warnings” speak directly against the choice. Repeated delays do not tell the team to stop using it."
+  },
+  "tip": "After “Despite”, pick the thing that pushes against the action in the main part.",
+  "words": [
+   [
+    "outdated",
+    "old and no longer good"
+   ],
+   [
+    "library",
+    "a set of ready-made program code"
+   ]
+  ]
+ },
+ "sentence-completion-10": {
+  "answer": "reduce",
+  "ask": "New software makes claim processing take less time. We must pick the verb that goes before “the time”.",
+  "steps": [
+   "After the blank we have an object: “the time needed”.",
+   "So we need a verb that can act on an object.",
+   "“Reduce” means make something smaller, and it takes an object.",
+   "So the software will reduce the time.",
+   "Full sentence: “The new software will reduce the time needed to process a claim.” The answer is “reduce”."
+  ],
+  "wrong": {
+   "decline": "“decline” means go down by itself or say no. We do not “decline the time”.",
+   "fall": "“fall” never takes an object. Time may fall, but software cannot “fall the time”.",
+   "lower down": "“lower down” means move something to a lower place. It is not used for time."
+  },
+  "tip": "If a noun comes right after the blank, throw out verbs that cannot take an object.",
+  "words": [
+   [
+    "claim",
+    "a request for money you are owed"
+   ]
+  ],
+  "rules": [
+   "sentence-completion/vocabulary/words-that-go-together"
+  ]
+ },
+ "sentence-completion-11": {
+  "answer": "were",
+  "ask": "Both the trainer and the students did not know about the room change. We must pick the verb after “Neither ... nor”.",
+  "steps": [
+   "The pattern is “Neither A nor B + verb”.",
+   "The verb agrees with B, the noun nearer to it.",
+   "Here B is “the students”, which is plural.",
+   "The sentence is about the past state, so we use the plural past “were”.",
+   "Full sentence: “Neither the trainer nor the students were aware of the room change.” The answer is “were”."
+  ],
+  "wrong": {
+   "was": "“was” is singular. It would agree with “trainer”, which is the farther noun.",
+   "is": "“is” is also singular and does not match “students”.",
+   "has been": "“has been” is singular too, so it cannot follow “students”."
+  },
+  "tip": "With “neither ... nor” and “either ... or”, look only at the noun just before the blank.",
+  "words": [
+   [
+    "aware",
+    "knowing about"
+   ]
+  ],
+  "rules": [
+   "sentence-completion/long-sentences/word-pairs"
+  ]
+ },
+ "sentence-completion-12": {
+  "answer": "slight",
+  "ask": "Two reports were almost the same. We must describe the size of the differences.",
+  "steps": [
+   "The key words are “almost identical”. Identical means exactly the same.",
+   "“Almost” means there is very little that is different.",
+   "“Only” also shows that the differences are small.",
+   "A word for small is “slight”.",
+   "Full sentence: “The two reports were almost identical, with only slight differences in the figures.” The answer is “slight”."
+  ],
+  "wrong": {
+   "major": "“major” means big. Big differences would not leave the reports almost the same.",
+   "striking": "“striking” means easy to notice because it is big or unusual.",
+   "vast": "“vast” means very large, which is the opposite of the clue."
+  },
+  "tip": "Three of these words point to something large or easy to notice. The odd one out is the answer here.",
+  "words": [
+   [
+    "identical",
+    "exactly the same"
+   ],
+   [
+    "slight",
+    "small"
+   ]
+  ],
+  "rules": [
+   "sentence-completion/vocabulary/find-the-clue"
+  ]
+ },
+ "sentence-completion-13": {
+  "answer": "had informed us",
+  "ask": "The client did not tell us early, so we did not change the design. We must pick the verb after “If the client”.",
+  "steps": [
+   "The main part says “we would have changed”. This talks about a past that did not happen.",
+   "This pattern is the third conditional.",
+   "Its “if” part uses “had + past participle”.",
+   "So we write “had informed us”.",
+   "Full sentence: “If the client had informed us earlier, we would have changed the design.” The answer is “had informed us”."
+  ],
+  "wrong": {
+   "informed us": "“informed us” is used with “would change”, not “would have changed”.",
+   "informs us": "“informs us” is for a real future chance, with “will”.",
+   "would inform us": "“would inform us” puts “would” in the “if” part, which standard English avoids."
+  },
+  "tip": "See “would have” in one half, then put “had” in the “if” half.",
+  "words": [
+   [
+    "inform",
+    "tell"
+   ]
+  ]
+ },
+ "sentence-completion-14": {
+  "answer": "brief",
+  "ask": "Only five minutes remained, so the speaker was given a request. We must say what it was.",
+  "steps": [
+   "The word “as” here means “because”.",
+   "The reason: only five minutes were left.",
+   "With little time, the talk must be short.",
+   "The word for short in speech is “brief”.",
+   "Full sentence: “The speaker was asked to be brief, as only five minutes were left.” The answer is “brief”."
+  ],
+  "wrong": {
+   "elaborate": "“elaborate” means add many details, which takes more time.",
+   "detailed": "“detailed” also makes a talk longer.",
+   "repetitive": "“repetitive” means saying things again, which wastes time and is not something to ask for."
+  },
+  "tip": "A shortage of time points to words like brief or concise.",
+  "words": [
+   [
+    "brief",
+    "short"
+   ],
+   [
+    "elaborate",
+    "give more details"
+   ]
+  ]
+ },
+ "sentence-completion-15": {
+  "answer": "share",
+  "ask": "Employees must not do something with secret data “with outsiders”. We must pick the verb.",
+  "steps": [
+   "Look at the words after the blank: “with outsiders”.",
+   "The verb must fit with “with”.",
+   "We “share” something with someone.",
+   "A company rule would forbid giving secret data to people outside.",
+   "Full sentence: “Employees are not allowed to share confidential data with outsiders.” The answer is “share”."
+  ],
+  "wrong": {
+   "hide": "“hide” would forbid keeping data secret from outsiders, which is the reverse of a safety rule.",
+   "protect": "“protect” is what employees should do, so a rule would not forbid it.",
+   "store": "“store” means keep in a place. “Store data with outsiders” is not what “confidential data” rules usually mean here, and “share” is the natural partner of “with”."
+  },
+  "tip": "The preposition after the blank often points to the verb: share with, protect from, hide from.",
+  "words": [
+   [
+    "confidential",
+    "secret"
+   ],
+   [
+    "outsider",
+    "a person not in the company"
+   ]
+  ],
+  "rules": [
+   "sentence-completion/vocabulary/words-that-go-together"
+  ]
+ },
+ "sentence-completion-16": {
+  "answer": "extent",
+  "ask": "The river was so badly polluted that fishing stopped. We must complete “to such an ______”.",
+  "steps": [
+   "The fixed phrase is “to such an extent that”.",
+   "It means “so much that”.",
+   "“Extent” means how far or how much something goes.",
+   "So the pollution was so great that fishing had to stop.",
+   "Full sentence: “The river was polluted to such an extent that fishing had to stop.” The answer is “extent”."
+  ],
+  "wrong": {
+   "amount": "“amount” is for quantity of things, and it takes “such an amount of”, not this phrase.",
+   "effect": "“effect” means result. “To such an effect” means “with that meaning”, not “so much”.",
+   "end": "“end” appears in “to this end”, which means “for this purpose”."
+  },
+  "tip": "To such an extent = to such a degree = so much.",
+  "words": [
+   [
+    "polluted",
+    "made dirty"
+   ],
+   [
+    "extent",
+    "degree"
+   ]
+  ]
+ },
+ "sentence-completion-17": {
+  "answer": "honest",
+  "ask": "A man gave back a lost wallet with all its money. We must describe this act.",
+  "steps": [
+   "The key words are “with all the money in it”.",
+   "He could have kept the money, but he did not.",
+   "Giving back what is not yours shows honesty.",
+   "The blank needs a positive word about character.",
+   "Full sentence: “It was honest of him to return the lost wallet with all the money in it.” The answer is “honest”."
+  ],
+  "wrong": {
+   "clever": "“clever” is about being smart. Returning money shows good character, not sharp thinking.",
+   "careless": "“careless” is negative and does not describe a good act.",
+   "curious": "“curious” means wanting to know. It has nothing to do with returning a wallet."
+  },
+  "tip": "Name the quality the action shows. Do not pick a positive word that is about something else.",
+  "words": [
+   [
+    "honest",
+    "truthful, not stealing"
+   ]
+  ]
+ },
+ "sentence-completion-18": {
+  "answer": "diligently",
+  "ask": "Trainees worked in a certain way to finish a module. We must pick the right form of the word.",
+  "steps": [
+   "The blank tells how they “worked”.",
+   "A word that describes a verb is an adverb.",
+   "Adverbs often end in -ly.",
+   "“Diligently” means with care and hard effort.",
+   "Full sentence: “The trainees worked diligently to finish the module before the review.” The answer is “diligently”."
+  ],
+  "wrong": {
+   "diligent": "“diligent” is an adjective. It describes a person, as in “a diligent trainee”.",
+   "diligence": "“diligence” is a noun, the name of the quality.",
+   "more diligent": "“more diligent” is a comparing adjective, with nothing to compare with."
+  },
+  "tip": "After an action verb, try the -ly form first.",
+  "words": [
+   [
+    "diligently",
+    "with steady hard work"
+   ],
+   [
+    "module",
+    "one part of a course"
+   ]
+  ],
+  "rules": [
+   "sentence-completion/vocabulary/find-the-clue"
+  ]
+ }
+}
