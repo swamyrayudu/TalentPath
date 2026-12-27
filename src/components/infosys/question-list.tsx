@@ -21,8 +21,8 @@ interface Row {
 
 type Sort = 'important' | 'number';
 const SORTS: { value: Sort; label: string }[] = [
-  { value: 'important', label: 'Most important first' },
   { value: 'number', label: 'By number' },
+  { value: 'important', label: 'Most important first' },
 ];
 const SAVED = 'talentpath:infy-sort';
 
@@ -36,11 +36,11 @@ const GROUPS = [
 export function QuestionList({ slots, questions }: { slots: SheetSlot[]; questions: Row[] }) {
   const { progress } = useSheetProgress();
   const [slot, setSlot] = useState(slots[0].slot);
-  const [sort, setSort] = useState<Sort>('important');
+  const [sort, setSort] = useState<Sort>('number');
 
   useEffect(() => {
     try {
-      if (localStorage.getItem(SAVED) === 'number') setSort('number');
+      if (localStorage.getItem(SAVED) === 'important') setSort('important');
     } catch {
       // Storage blocked: keep the default.
     }
