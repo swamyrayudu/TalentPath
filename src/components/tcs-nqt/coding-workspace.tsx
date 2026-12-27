@@ -57,14 +57,8 @@ export type HiddenTests = {
   slug: string;
   count: number;
 };
+/** As in the exam, the page never says why a hidden test failed: it shows only Passed or Failed. */
 type Verdict = 'passed' | 'wrong' | 'slow' | 'crashed';
-
-const VERDICTS: Record<Verdict, string> = {
-  passed: 'Passed',
-  wrong: 'Wrong answer',
-  slow: 'Too slow',
-  crashed: 'Crashed',
-};
 
 /** Starter code by language. A language that is missing gets the general one. */
 export type Starters = Partial<Record<string, string>>;
@@ -474,15 +468,13 @@ export function CodingWorkspace({
                       }`}
                     >
                       {v === 'passed' ? <Check className="size-4" /> : <X className="size-4" />}
-                      {VERDICTS[v]}
+                      {v === 'passed' ? 'Passed' : 'Failed'}
                     </span>
                   </li>
                 ))}
               </ul>
               <p className="text-xs text-muted-foreground">
-                {verdicts.includes('slow')
-                  ? '“Too slow” means the input is large. Find a faster method.'
-                  : 'These test cases are hidden, as in the exam. You see only the result.'}
+                These test cases are hidden, as in the exam. You see only the result.
               </p>
             </>
           )}
