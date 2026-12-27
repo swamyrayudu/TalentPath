@@ -19,7 +19,7 @@ export const CHECKED_ON = '22 December 2026';
 /** `minutes` is our own suggestion: the real test has one clock for everything. */
 export const SLOTS: { slot: InfySlot; title: string; about: string; plain: string; minutes: number }[] = [
   { slot: 'easy', title: 'Question 1', about: 'Start here', plain: 'Dynamic programming, greedy, sorting, heaps and graphs inside a long story.', minutes: 30 },
-  { slot: 'medium', title: 'Question 2', about: 'Do this next', plain: 'Subarrays, greedy, binary search and first dynamic programming.', minutes: 40 },
+  { slot: 'medium', title: 'Question 2', about: 'Do this next', plain: 'Two ideas in one question: graphs, trees, heaps, greedy and dynamic programming.', minutes: 40 },
   { slot: 'hard', title: 'Question 3', about: 'For SP', plain: 'Dynamic programming, graphs and fast counting.', minutes: 50 },
   { slot: 'complex', title: 'Question 4', about: 'The hardest, do last', plain: 'Two hard ideas joined, often on a tree or a changing list.', minutes: 60 },
 ];
