@@ -207,15 +207,6 @@ export function CodingWorkspace({
     return res.json();
   };
 
-  /** One visible test through the shared compiler API. */
-  const runOne = async (test: Test): Promise<Result> => {
-    const data = await post('/api/compile', { stdin: test.input + '\n' }, true);
-    if (!data.success) {
-      return { ok: false, output: data.output ?? '', error: data.stderr || data.error || 'The code did not run.' };
-    }
-    return { ok: normalise(data.output) === normalise(test.output), output: data.output };
-  };
-
   const check = (test: Test, output: string, error?: string): Result => ({
     ok: !error && normalise(output) === normalise(test.output),
     output,
@@ -243,26 +234,22 @@ export function CodingWorkspace({
     };
   };
 
-  /** Run the visible tests one after the other on the compiler service. */
+  const read = (data: { compileError?: string; results?: { output: string; error: string }[] }, list: Test[]): Result[] => {
+    if (data.compileError) return [{ ok: false, output: '', error: data.compileError }];
+    if (!Array.isArray(data.results)) throw new Error('The code was not accepted');
+    return data.results.map((r, i) => check(list[i], r.output, r.error));
+  };
+
+  /** All visible tests in one run on the compiler service. */
   const runThere = async (list: Test[]) => {
-    const collected: Result[] = [];
-    for (const test of list) {
-      const result = await runOne(test);
-      collected.push(result);
-      setResults([...collected]);
-      // A compile or runtime error will repeat for every test.
-      if (result.error) break;
-    }
-    return collected;
+    const all = read(await post('/api/compile/tests', { inputs: list.map((t) => t.input) }, false), list);
+    // A crash will repeat for every test, so the first one is enough.
+    const crash = all.findIndex((r) => r.error);
+    return crash === -1 ? all : all.slice(0, crash + 1);
   };
 
   /** All samples of a question with hidden tests, in one run on the compiler service. */
-  const runSamples = async ({ samplesUrl, slug }: HiddenTests): Promise<Result[]> => {
-    const data = await post(samplesUrl, { slug }, false);
-    if (data.compileError) return [{ ok: false, output: '', error: data.compileError }];
-    if (!Array.isArray(data.results)) throw new Error('The code was not accepted');
-    return data.results.map((r: { output: string; error: string }, i: number) => check(tests[i], r.output, r.error));
-  };
+  const runSamples = async ({ samplesUrl, slug }: HiddenTests) => read(await post(samplesUrl, { slug }, false), tests);
 
   const score = (passed: number, total: number) => {
     if (passed === total) setStatus(progressKey, 'solved');
@@ -328,8 +315,8 @@ export function CodingWorkspace({
         await submitHidden(hidden);
       } else {
         const local = language === 'python' ? await runHere(tests) : null;
-        if (local?.sure) setResults(local.results);
         const all = local?.sure ? local.results : await runThere(tests);
+        setResults(all);
         score(all.filter((r) => r.ok).length, tests.length);
       }
     } catch (error) {

@@ -61,6 +61,9 @@ const TCS_NQT: PaperExam = {
   programBase: `${BASE}/papers/coding`,
   keyPrefix: 'tcs-nqt:code:',
 };
+/** A clock that ran out longer ago than this ran out while nobody was looking. */
+const AWAY_MS = 90_000;
+
 const attemptKey = (slug: string) => `talentpath:nqt-paper:${slug}`;
 
 const clock = (ms: number) => {
@@ -94,6 +97,9 @@ export function PaperRunner({
   const [now, setNow] = useState(() => Date.now());
   const [openProblem, setOpenProblem] = useState(0);
   const [reviewAll, setReviewAll] = useState(false);
+  /** The open section ended while the student was away. They choose how to go on. */
+  const [away, setAway] = useState(false);
+  const [stopping, setStopping] = useState(false);
   // The coding round is the last stage. A one-section test has none.
   const lastStage = problems.length > 0 ? sections.length : sections.length - 1;
 
@@ -118,7 +124,7 @@ export function PaperRunner({
     }
   }, [attempt, loaded, slug]);
 
-  const running = !!attempt && !attempt.finished;
+  const running = !!attempt && !attempt.finished && !away;
   const finished = !!attempt?.finished;
 
   useEffect(() => {
@@ -147,9 +153,19 @@ export function PaperRunner({
   }, [lastStage, minutesFor]);
 
   const expired = running && now >= attempt.deadline;
+  const deadline = attempt?.deadline ?? 0;
   useEffect(() => {
-    if (expired) nextStage();
-  }, [expired, nextStage]);
+    if (!expired) return;
+    if (Date.now() - deadline > AWAY_MS) setAway(true);
+    else nextStage();
+  }, [expired, deadline, nextStage]);
+
+  /** Back to the start screen. The answers of this attempt are gone. */
+  const startAgain = () => {
+    setAway(false);
+    setStopping(false);
+    setAttempt(null);
+  };
 
   const start = () => {
     // A new attempt starts with empty editors.
@@ -222,8 +238,8 @@ export function PaperRunner({
         );
       }
     }
-    wasRunning.current = running;
-  }, [running, finished, attempt, progressKey, setStatus, sections, scores, topics, slug, title, addResult, addMistakes]);
+    wasRunning.current = running || away;
+  }, [running, away, finished, attempt, progressKey, setStatus, sections, scores, topics, slug, title, addResult, addMistakes]);
 
   if (!loaded) return <p className="py-16 text-center text-sm text-muted-foreground">Loading paper…</p>;
 
@@ -295,7 +311,7 @@ export function PaperRunner({
                 </p>
               )}
             </div>
-            <Button variant="outline" size="sm" className="gap-2" onClick={() => setAttempt(null)}>
+            <Button variant="outline" size="sm" className="gap-2" onClick={startAgain}>
               <RotateCcw className="size-4" />
               Take it again
             </Button>
@@ -425,6 +441,43 @@ export function PaperRunner({
     );
   }
 
+  // ── Back after the clock ran out ───────────────────────────
+  if (away) {
+    const name = (stage: number) => sections[stage]?.title ?? 'Coding';
+    const last = attempt.stage >= lastStage;
+    return (
+      <section className="rounded-2xl border bg-card p-6">
+        <h1 className="text-xl font-semibold tracking-tight">You left {title} before the end</h1>
+        <p className="mt-1 max-w-2xl text-sm leading-relaxed text-muted-foreground">
+          The time for “{name(attempt.stage)}” ran out while you were away.{' '}
+          {last
+            ? 'You can start the paper again, or see the result of what you answered.'
+            : `You can start the paper again, or go on with “${name(attempt.stage + 1)}”, ${minutesFor(attempt.stage + 1)} minutes.`}
+        </p>
+        {signedOut ? (
+          <LoginNote className="mt-6">Sign in to go on.</LoginNote>
+        ) : (
+          <div className="mt-6 flex flex-wrap gap-2">
+            <Button className="gap-2" disabled={!signedIn} onClick={startAgain}>
+              <RotateCcw className="size-4" />
+              Start again
+            </Button>
+            <Button
+              variant="outline"
+              disabled={!signedIn}
+              onClick={() => {
+                setAway(false);
+                nextStage();
+              }}
+            >
+              {last ? 'See result' : `Go on with ${name(attempt.stage + 1)}`}
+            </Button>
+          </div>
+        )}
+      </section>
+    );
+  }
+
   if (signedOut) return <LoginNote>Sign in to go on with this paper. Its clock is still running.</LoginNote>;
 
   // ── Running ────────────────────────────────────────────────
@@ -446,15 +499,34 @@ export function PaperRunner({
             {section && ` · Question ${attempt.question + 1} of ${section.questions.length}`}
           </p>
         </div>
-        <p
-          className={`flex shrink-0 items-center gap-2 text-lg font-semibold tabular-nums ${
-            remaining < 60_000 ? 'text-rose-600 dark:text-rose-400' : ''
-          }`}
-        >
-          <Clock className="size-4" strokeWidth={1.75} />
-          {clock(remaining)}
-        </p>
+        <div className="flex shrink-0 items-center gap-3">
+          <Button variant="ghost" size="sm" aria-expanded={stopping} onClick={() => setStopping(!stopping)}>
+            Stop
+          </Button>
+          <p
+            className={`flex items-center gap-2 text-lg font-semibold tabular-nums ${
+              remaining < 60_000 ? 'text-rose-600 dark:text-rose-400' : ''
+            }`}
+          >
+            <Clock className="size-4" strokeWidth={1.75} />
+            {clock(remaining)}
+          </p>
+        </div>
       </div>
+
+      {stopping && (
+        <div className="mt-3 flex shrink-0 flex-wrap items-center justify-between gap-3 rounded-2xl border bg-card px-5 py-3">
+          <p className="text-sm">Stop this paper? The answers you gave in it will be lost.</p>
+          <div className="flex gap-2">
+            <Button variant="outline" size="sm" onClick={() => setStopping(false)}>
+              Go on
+            </Button>
+            <Button size="sm" onClick={startAgain}>
+              Stop paper
+            </Button>
+          </div>
+        </div>
+      )}
 
       {section ? (
         <div className="mt-4">

@@ -63,8 +63,9 @@ const LANGUAGES: Record<string, { file: string; compile: string; run: string; he
 /** Longest code that is accepted, in characters. */
 export const MAX_CODE = 60_000;
 
-export const canJudge = (slug: string, language: string) =>
-  Object.hasOwn(HIDDEN, slug) && Object.hasOwn(LANGUAGES, language);
+export const canRun = (language: string) => Object.hasOwn(LANGUAGES, language);
+
+export const canJudge = (slug: string, language: string) => Object.hasOwn(HIDDEN, slug) && canRun(language);
 
 const encode = (text: string) => Buffer.from(text, 'utf8').toString('base64');
 const decode = (text: string | null) => (text ? Buffer.from(text, 'base64').toString('utf8') : '');
